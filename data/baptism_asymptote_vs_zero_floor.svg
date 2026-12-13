@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580">
+<style>text{font-family:sans-serif;fill:#1f2937}</style>
+<rect width="1040" height="580" fill="#ffffff"/>
+<text x="520.0" y="30" text-anchor="middle" font-size="16" font-weight="bold">U.S. Watchtower Baptisms: Pre-2025 Born-In Asymptote vs. Zero-Floor Dog-Leg</text>
+<line x1="85" y1="525.0" x2="1010" y2="525.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="529.0" text-anchor="end" font-size="11">0</text>
+<line x1="85" y1="472.8" x2="1010" y2="472.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="476.8" text-anchor="end" font-size="11">10,000</text>
+<line x1="85" y1="420.6" x2="1010" y2="420.6" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="424.6" text-anchor="end" font-size="11">20,000</text>
+<line x1="85" y1="368.3" x2="1010" y2="368.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="372.3" text-anchor="end" font-size="11">30,000</text>
+<line x1="85" y1="316.1" x2="1010" y2="316.1" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="320.1" text-anchor="end" font-size="11">40,000</text>
+<line x1="85" y1="263.9" x2="1010" y2="263.9" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="267.9" text-anchor="end" font-size="11">50,000</text>
+<line x1="85" y1="211.7" x2="1010" y2="211.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="215.7" text-anchor="end" font-size="11">60,000</text>
+<line x1="85" y1="159.4" x2="1010" y2="159.4" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="163.4" text-anchor="end" font-size="11">70,000</text>
+<line x1="85" y1="107.2" x2="1010" y2="107.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="111.2" text-anchor="end" font-size="11">80,000</text>
+<line x1="85" y1="55.0" x2="1010" y2="55.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="75" y="59.0" text-anchor="end" font-size="11">90,000</text>
+<line x1="98.8" y1="55" x2="98.8" y2="525" stroke="#f3f4f6" stroke-width="1"/>
+<text x="98.8" y="543" text-anchor="middle" font-size="11">1970</text>
+<line x1="236.9" y1="55" x2="236.9" y2="525" stroke="#f3f4f6" stroke-width="1"/>
+<text x="236.9" y="543" text-anchor="middle" font-size="11">1980</text>
+<line x1="374.9" y1="55" x2="374.9" y2="525" stroke="#f3f4f6" stroke-width="1"/>
+<text x="374.9" y="543" text-anchor="middle" font-size="11">1990</text>
+<line x1="513.0" y1="55" x2="513.0" y2="525" stroke="#f3f4f6" stroke-width="1"/>
+<text x="513.0" y="543" text-anchor="middle" font-size="11">2000</text>
+<line x1="651.0" y1="55" x2="651.0" y2="525" stroke="#f3f4f6" stroke-width="1"/>
+<text x="651.0" y="543" text-anchor="middle" font-size="11">2010</text>
+<line x1="789.1" y1="55" x2="789.1" y2="525" stroke="#f3f4f6" stroke-width="1"/>
+<text x="789.1" y="543" text-anchor="middle" font-size="11">2020</text>
+<line x1="927.2" y1="55" x2="927.2" y2="525" stroke="#f3f4f6" stroke-width="1"/>
+<text x="927.2" y="543" text-anchor="middle" font-size="11">2030</text>
+<line x1="1010.0" y1="55" x2="1010.0" y2="525" stroke="#f3f4f6" stroke-width="1"/>
+<text x="1010.0" y="543" text-anchor="middle" font-size="11">2036</text>
+<line x1="85" y1="55" x2="85" y2="525" stroke="#374151" stroke-width="1.2"/>
+<line x1="85" y1="525" x2="1010" y2="525" stroke="#374151" stroke-width="1.2"/>
+<text x="547.5" y="568" text-anchor="middle" font-size="12">Service Year</text>
+<text x="22" y="290.0" text-anchor="middle" font-size="12" transform="rotate(-90 22 290.0)">Annual Baptisms</text>
+<polygon points="292.1,501.7 305.9,499.8 333.5,496.6 361.1,490.6 402.5,489.0 416.3,490.1 430.1,489.6 444.0,488.1 457.8,486.7 471.6,485.5 485.4,483.2 499.2,481.0 513.0,478.9 526.8,476.8 540.6,475.1 554.4,473.2 568.2,471.5 582.0,469.6 595.8,467.6 609.6,466.2 623.4,465.3 637.2,464.6 651.0,463.1 664.9,462.5 678.7,461.9 692.5,460.9 706.3,461.1 720.1,460.8 733.9,460.8 775.3,457.6 789.1,457.4 802.9,456.5 816.7,454.2 830.5,453.1 844.3,450.6 858.1,449.3 858.1,472.6 844.3,473.5 830.5,475.2 816.7,476.0 802.9,477.6 789.1,478.2 775.3,478.3 733.9,480.6 720.1,480.6 706.3,480.8 692.5,480.6 678.7,481.3 664.9,481.7 651.0,482.1 637.2,483.2 623.4,483.7 609.6,484.3 595.8,485.2 582.0,486.6 568.2,487.9 554.4,489.1 540.6,490.5 526.8,491.6 513.0,493.1 499.2,494.5 485.4,496.0 471.6,497.6 457.8,498.5 444.0,499.5 430.1,500.5 416.3,500.9 402.5,500.1 361.1,501.2 333.5,505.3 305.9,507.5 292.1,508.8" fill="#93c5fd" fill-opacity="0.35"/>
+<line x1="858.1" y1="55" x2="858.1" y2="525" stroke="#6b7280" stroke-dasharray="5,4" stroke-width="1.2"/>
+<line x1="374.9" y1="398.1" x2="1010.0" y2="398.1" stroke="#2563eb" stroke-dasharray="2,4" stroke-width="1.3"/>
+<polyline fill="none" stroke="#1f2937" stroke-width="1.8" points="85.0,369.7 98.8,322.4 126.4,274.6 154.0,98.9 195.4,378.8 209.3,418.1 223.1,384.2 236.9,379.8 250.7,376.2 264.5,348.8 278.3,340.6 292.1,339.0 305.9,345.6 319.7,307.2 333.5,320.3 347.3,298.3 361.1,272.5 374.9,278.3 388.7,292.2 402.5,312.4 416.3,307.9 430.1,320.8 444.0,295.7 457.8,297.0 471.6,288.9 485.4,329.9 499.2,354.8 513.0,366.8 526.8,380.2 540.6,369.3 554.4,366.2 568.2,365.3 582.0,376.8 595.8,374.0 609.6,330.5 623.4,339.1 637.2,343.6 651.0,341.6 664.9,352.9 678.7,357.7 692.5,357.3 706.3,336.7 720.1,376.9 733.9,375.7 775.3,375.6 789.1,397.3 802.9,422.5 816.7,440.4 830.5,404.7 844.3,403.0 858.1,400.5"/>
+<circle cx="85.0" cy="369.7" r="2.6" fill="#1f2937"/>
+<circle cx="98.8" cy="322.4" r="2.6" fill="#1f2937"/>
+<circle cx="126.4" cy="274.6" r="2.6" fill="#1f2937"/>
+<circle cx="154.0" cy="98.9" r="2.6" fill="#1f2937"/>
+<circle cx="195.4" cy="378.8" r="2.6" fill="#1f2937"/>
+<circle cx="209.3" cy="418.1" r="2.6" fill="#1f2937"/>
+<circle cx="223.1" cy="384.2" r="2.6" fill="#1f2937"/>
+<circle cx="236.9" cy="379.8" r="2.6" fill="#1f2937"/>
+<circle cx="250.7" cy="376.2" r="2.6" fill="#1f2937"/>
+<circle cx="264.5" cy="348.8" r="2.6" fill="#1f2937"/>
+<circle cx="278.3" cy="340.6" r="2.6" fill="#1f2937"/>
+<circle cx="292.1" cy="339.0" r="2.6" fill="#1f2937"/>
+<circle cx="305.9" cy="345.6" r="2.6" fill="#1f2937"/>
+<circle cx="319.7" cy="307.2" r="2.6" fill="#1f2937"/>
+<circle cx="333.5" cy="320.3" r="2.6" fill="#1f2937"/>
+<circle cx="347.3" cy="298.3" r="2.6" fill="#1f2937"/>
+<circle cx="361.1" cy="272.5" r="2.6" fill="#1f2937"/>
+<circle cx="374.9" cy="278.3" r="2.6" fill="#1f2937"/>
+<circle cx="388.7" cy="292.2" r="2.6" fill="#1f2937"/>
+<circle cx="402.5" cy="312.4" r="2.6" fill="#1f2937"/>
+<circle cx="416.3" cy="307.9" r="2.6" fill="#1f2937"/>
+<circle cx="430.1" cy="320.8" r="2.6" fill="#1f2937"/>
+<circle cx="444.0" cy="295.7" r="2.6" fill="#1f2937"/>
+<circle cx="457.8" cy="297.0" r="2.6" fill="#1f2937"/>
+<circle cx="471.6" cy="288.9" r="2.6" fill="#1f2937"/>
+<circle cx="485.4" cy="329.9" r="2.6" fill="#1f2937"/>
+<circle cx="499.2" cy="354.8" r="2.6" fill="#1f2937"/>
+<circle cx="513.0" cy="366.8" r="2.6" fill="#1f2937"/>
+<circle cx="526.8" cy="380.2" r="2.6" fill="#1f2937"/>
+<circle cx="540.6" cy="369.3" r="2.6" fill="#1f2937"/>
+<circle cx="554.4" cy="366.2" r="2.6" fill="#1f2937"/>
+<circle cx="568.2" cy="365.3" r="2.6" fill="#1f2937"/>
+<circle cx="582.0" cy="376.8" r="2.6" fill="#1f2937"/>
+<circle cx="595.8" cy="374.0" r="2.6" fill="#1f2937"/>
+<circle cx="609.6" cy="330.5" r="2.6" fill="#1f2937"/>
+<circle cx="623.4" cy="339.1" r="2.6" fill="#1f2937"/>
+<circle cx="637.2" cy="343.6" r="2.6" fill="#1f2937"/>
+<circle cx="651.0" cy="341.6" r="2.6" fill="#1f2937"/>
+<circle cx="664.9" cy="352.9" r="2.6" fill="#1f2937"/>
+<circle cx="678.7" cy="357.7" r="2.6" fill="#1f2937"/>
+<circle cx="692.5" cy="357.3" r="2.6" fill="#1f2937"/>
+<circle cx="706.3" cy="336.7" r="2.6" fill="#1f2937"/>
+<circle cx="720.1" cy="376.9" r="2.6" fill="#1f2937"/>
+<circle cx="733.9" cy="375.7" r="2.6" fill="#1f2937"/>
+<circle cx="775.3" cy="375.6" r="2.6" fill="#1f2937"/>
+<circle cx="789.1" cy="397.3" r="2.6" fill="#1f2937"/>
+<circle cx="802.9" cy="422.5" r="2.6" fill="#1f2937"/>
+<circle cx="816.7" cy="440.4" r="2.6" fill="#1f2937"/>
+<circle cx="830.5" cy="404.7" r="2.6" fill="#1f2937"/>
+<circle cx="844.3" cy="403.0" r="2.6" fill="#1f2937"/>
+<circle cx="858.1" cy="400.5" r="2.6" fill="#1f2937"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="6,4" points="374.9,287.0 388.7,293.6 402.5,299.9 416.3,305.7 430.1,311.2 444.0,316.4 457.8,321.3 471.6,325.9 485.4,330.2 499.2,334.2 513.0,338.0 526.8,341.6 540.6,345.0 554.4,348.1 568.2,351.1 582.0,353.9 595.8,356.6 609.6,359.0 623.4,361.4 637.2,363.5 651.0,365.6 664.9,367.5 678.7,369.4 692.5,371.1 706.3,372.7 720.1,374.2 733.9,375.6 747.7,377.0 761.5,378.2 775.3,379.4 789.1,380.5 802.9,381.6 816.7,382.5 830.5,383.5 844.3,384.3 858.1,385.2 871.9,385.9 885.7,386.7 899.6,387.3 913.4,388.0 927.2,388.6 941.0,389.1 954.8,389.7 968.6,390.2 982.4,390.6 996.2,391.1 1010.0,391.5"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.4" points="858.1,400.5 871.9,414.0 885.7,426.2 899.6,436.9 913.4,446.5 927.2,455.1 941.0,462.7 954.8,469.5 968.6,475.6 982.4,481.0 996.2,485.8 1010.0,490.1"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.4" points="858.1,400.5 871.9,420.3 885.7,436.9 899.6,450.9 913.4,462.7 927.2,472.6 941.0,481.0 954.8,488.0 968.6,493.9 982.4,498.8 996.2,503.0 1010.0,506.5"/>
+<rect x="665" y="67" width="335" height="118" fill="#ffffff" fill-opacity="0.92" stroke="#d1d5db" rx="4"/>
+<line x1="675" y1="84" x2="697" y2="84" stroke="#1f2937" stroke-width="2.4"/>
+<text x="705" y="88" font-size="11">Observed U.S. Baptisms (1950-2025)</text>
+<rect x="675" y="100" width="22" height="10" fill="#93c5fd" fill-opacity="0.5"/>
+<text x="705" y="109" font-size="11">Born-In Band (0.9%-1.3% of 15-yr Lagged Pubs)</text>
+<line x1="675" y1="126" x2="697" y2="126" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6,4"/>
+<text x="705" y="130" font-size="11">Pre-2025 Asymptote Fit (Floor ~ 24,306/yr)</text>
+<line x1="675" y1="147" x2="697" y2="147" stroke="#d97706" stroke-width="2.4"/>
+<text x="705" y="151" font-size="11">Zero-Floor Dog-Leg (6-yr half-life)</text>
+<line x1="675" y1="168" x2="697" y2="168" stroke="#dc2626" stroke-width="2.4"/>
+<text x="705" y="172" font-size="11">Zero-Floor Dog-Leg (4-yr half-life)</text>
+</svg>

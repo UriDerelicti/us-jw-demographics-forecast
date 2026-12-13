@@ -1,0 +1,809 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"Memorial\\\" \\\"partakers\\\" \\\"United States\\\" OR \\\"Memorial attendance\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"7744\",\"chunk_id\":\"1226759\",\"chunk_index\":17,\"title\":\"The Love That Leads To Life \u2014 The Watchtower\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7744/redirect?text=Help%20All%20Nations%20to%20Come%20to%20Jehovah's%20House%20of%20Prayer%20HAT%20a%20precious%20privilege%20prayer%20is!%20What%20could%20we%2C%20as%20Jehovah's%20dedicated%20Christian%20ministers%2C%20do%20without%20\",\"excerpt\":\"Help All Nations to Come to Jehovah's House of Prayer HAT a precious privilege prayer is! What could we, as Jehovah's dedicated Christian ministers, do without it? Even as we depend upon Jehovah's spirit, his organization and his Word, we also depend upon prayer. Jesus had great need of prayer\u2014twenty of his are recorded for us; and if he had to lean so heavily on prayer, certainly we imperfect creatures need to do so still more!-Heb. 5:7. In prayer we pour out our hearts to Jehovah, uttering words of praise to him and expressing our appreciation for all he has done for us as the Giver of every good gift and every perfect present, spiritual and material. Because we are imperfect and weak, we also need to pray continually for forgiveness and wisdom and strength to do God's will. We also want to pray for his blessing upon all the activities of his servants. Mature Christian ministers can testify to the value of prayer in ever so many instances; as when seeking for the truth, at\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-04-01\",\"publication_year\":1965,\"publication_month\":4,\"publication_day\":1,\"start_offset\":63257,\"end_offset\":67386,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.564,\"scores\":{\"vector\":0.624,\"phrase\":1,\"boost\":0,\"final\":1.564},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7577\",\"chunk_id\":\"1225690\",\"chunk_index\":14,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141964\",\"url\":\"https://thewt.org/api/rag/article/7577/redirect?text=Instead%20of%20setting%20before%20themselves%20a%20good%20example%20or%20a%20high%20standard%2C%20they%20are%20content%20to%20settle%20for%20the%20very%20low%20average.%20Parents%20often%20hear%20the%20expression%2C%20\",\"excerpt\":\"Instead of setting before themselves a good example or a high standard, they are content to settle for the very low average. Parents often hear the expression, \\\"Everyone else is doing it, so why not me?\\\" presented as a strong argument. *If you will but pause and think about it, this putting the opinion of imperfect fellow creatures ahead of God's right principles is in fact idolatry. Consider what God's Word has to say about it: \\\"What is lofty among men is a disgusting thing in God's sight.\\\" \\\"For not the way man sees is the way God sees, because mere man sees what appears to the eyes; but as for Jehovah, he sees what the heart is.\\\" \\\"Woe, whenever all men speak well of you.\\\" (Luke 16:15; 1 Sam. 16:7; Luke 6:26) When it was already too late King Saul of Israel admitted to this desire for popularity when he said: \\\"I have sinned; for I have overstepped the order of Jehovah and your words, because I feared the people and so obeyed their voice.\\\" (1 Sam. 15:24) Slaves or employees are\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-03-01\",\"publication_year\":1964,\"publication_month\":3,\"publication_day\":1,\"start_offset\":53032,\"end_offset\":57385,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.564,\"scores\":{\"vector\":0.626,\"phrase\":1,\"boost\":0,\"final\":1.564},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8325\",\"chunk_id\":\"1127002\",\"chunk_index\":27,\"title\":\"Special Issue \u2014 Awake!\u20141964\",\"url\":\"https://thewt.org/api/rag/article/8325/redirect?text=Today%20all%20religions%20are%20being%20called%20to%20account%20by%20God.%20Their%20foundations%20are%20being%20closely%20examined%2C%20as%20this%20special%20issue%20of%20Awake!%20clearly%20shows.%20What%20will%20b\",\"excerpt\":\"Today all religions are being called to account by God. Their foundations are being closely examined, as this special issue of Awake! clearly shows. What will be the outcome? What part will you be called upon to play? You have a choice. Inform yourself so that your decision will be a wise one. Send for and read \\\"Babylon the Great Has Fallen!\\\" God's Kingdom Rules! Sent postpaid for 5/6 (for Australia, 6/6; for South Africa, 55c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me \\\"Babylon the Great Has Fallen!\\\" God's Kingdom Rules! I am enclosing 5/6 (for Australia, 6/6; for South Africa, 55c). Name ............................................................... Post ............................................................... Town ............................................................... Street and Number or Route and Box ............................................................... Postal District No. ........ County\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-04-22\",\"publication_year\":1964,\"publication_month\":4,\"publication_day\":22,\"start_offset\":102364,\"end_offset\":103383,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.558,\"scores\":{\"vector\":0.622,\"phrase\":1,\"boost\":0,\"final\":1.558},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7578\",\"chunk_id\":\"1104452\",\"chunk_index\":5,\"title\":\"Faithful Women Ministers \u2014 The Watchtower\u20141964\",\"url\":\"https://thewt.org/api/rag/article/7578/redirect?text=you%20can%20say%20you%20are%20studying%20his%20Word%2C%20building%20up%20your%20faith%2C%20putting%20on%20a%20new%20Christian%20personality%2C%20associating%20with%20God's%20people%20and%20doing%20the%20work%20of%20witne\",\"excerpt\":\"you can say you are studying his Word, building up your faith, putting on a new Christian personality, associating with God's people and doing the work of witnessing to his kingdom before the end comes, then you can have confidence that you are doing what God wants you to do. You will be like the faithful man of ancient times who survived a world's destruction. Genesis 6:22 tells us of him: \\\"And Noah proceeded to do according to all that God had commanded him. He did just so.\\\" That is why he survived the end of that world. He listened to God and did \\\"just so.\\\" Today is a time of decision. You must decide whether you will do what God wants you to do or not. Before the end of this system of things comes, the inspired Bible record urges you to \\\"choose life in order that you may keep alive, you and your offspring, by loving Jehovah your God, by listening to his voice and by sticking to him; for he is your life and the length of your days.\\\"\u2014Deut. 30:19, 20. So do not be concerned only\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-03-15\",\"publication_year\":1964,\"publication_month\":3,\"publication_day\":15,\"start_offset\":19327,\"end_offset\":23298,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.557,\"scores\":{\"vector\":0.615,\"phrase\":1,\"boost\":0,\"final\":1.557},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"8325\",\"chunk_id\":\"1126997\",\"chunk_index\":22,\"title\":\"Special Issue \u2014 Awake!\u20141964\",\"url\":\"https://thewt.org/api/rag/article/8325/redirect?text=Does%20that%20inspired%20Word%20teach%20that%20the%20reason%20everlasting%20life%20is%20possible%20is%20that%20all%20men%20have%20immortal%20souls%20that%20survive%20the%20end%20of%20one's%20human%20life%3F%20No%2C%20it%20\",\"excerpt\":\"Does that inspired Word teach that the reason everlasting life is possible is that all men have immortal souls that survive the end of one's human life? No, it plainly says that \\\"the soul that is sinning\u2014it itself will die.\\\" (Ezek. 18:4) To gain eternal life, one must take in knowledge of Jehovah God and his Son Jesus Christ, believe it and order his life in harmony with it. Those failing to do so face everlasting cutting off in death.\u2014John 17:3; 3:36; Rev. 21:8. However, those dead who are worthy of life God will remember and, in his due time, will call them forth to life in his righteous new order. \\\"Do not marvel at this,\\\" Jesus assuringly said, \\\"because the hour is coming in which all those in the memorial tombs will hear his voice and come out.\\\" What blessings will be enjoyed then! For a limited number of 144,000, these blessings will be enjoyed in heaven as rulers with Jesus Christ, while for the vast majority of obedient mankind the blessing of everlasting life will be enjoyed\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-04-22\",\"publication_year\":1964,\"publication_month\":4,\"publication_day\":22,\"start_offset\":83326,\"end_offset\":87568,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.556,\"scores\":{\"vector\":0.618,\"phrase\":1,\"boost\":0,\"final\":1.556},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7739\",\"chunk_id\":\"1226574\",\"chunk_index\":21,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7739/redirect?text=12%20137%2011%20151%201%2065%205%201%2C513%2016%2C416%20688%2030%2C412%20Sierra%20Leone%20336%20419%2018%20476%2084%201%2C008%2019%2018%2C103%20178%2C925%201%2C328%2090%2C896%2058%2C279%20775%20Gambia%207%2049%201%2053%2015%2095%201%201%2C004%204%2C842\",\"excerpt\":\"12 137 11 151 1 65 5 1,513 16,416 688 30,412 Sierra Leone 336 419 18 476 84 1,008 19 18,103 178,925 1,328 90,896 58,279 775 Gambia 7 49 1 53 15 95 1 1,004 4,842 80 4,147 2,030 24 Guinea 44 48 9 52 15 56 3 1,307 28,816 32 2,475 9,554 74 South Africa 17,688 18,251 1 19,221 1,173 16,518 477 345,951 4,021,444 27,697 1,631,984 1,183,428 1701 Basutol 156 184 -6* 199 25 70 8 2,969 55,707 40 4,833 14,224 219 Buenquilandan 205 226 10 248 15 157 5 2,897 50,089 69 5,694 15,050 216 South-West Africa 150 142 1 154 13 152 2 2,822 76,088 15 5,694 2,070 24 Swaziland 366 426 16 448 27 532 10 4,370 105,614 162 20,765 6,735 96 Southern Rhodesia 10,360 9,994 14 10,776 493 15,076 340 90,442 1,985,712 3,035 249,661 380,362 8,748 Spain 2,768 3,252 17 3,502 188 2,062 68 46,834 680,934 29 178,241 334,101 4,485 Andorra 83 111 34 15 3 3 8 100 214,597 300 197 Canary Islands 81 114 34 18 60 2 1,069 214,597 631 190 197 Surinam 427 441 43 487 40 339 10 1,636,198 100,049 858 81,243 33,719 411 Sweden 9,361 9,658 6\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-01-01\",\"publication_year\":1965,\"publication_month\":1,\"publication_day\":1,\"start_offset\":77310,\"end_offset\":81679,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.554,\"scores\":{\"vector\":0.611,\"phrase\":1,\"boost\":0,\"final\":1.554},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\",\"Memorial attendance\"]},{\"article_id\":\"7745\",\"chunk_id\":\"1108616\",\"chunk_index\":4,\"title\":\"April 15,1965 \u2014 The Watchtower\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7745/redirect?text=Do%20not%20these%20loving%20provisions%20of%20our%20God%20endear%20him%20to%20you%3F%20Indeed%2C%20%22Jehovah%20is%20merciful%20and%20gracious%2C%20slow%20to%20anger%20and%20abundant%20in%20loving-kindness.%22%20You%20can%20\",\"excerpt\":\"Do not these loving provisions of our God endear him to you? Indeed, \\\"Jehovah is merciful and gracious, slow to anger and abundant in loving-kindness.\\\" You can go to him in prayer, and \\\"throw all your anxiety upon him, because he cares for you.\\\" O how his love recommends him to us! Yet, at the same time, God's love and mercy are perfectly balanced by his justice. \u2014Ps. 103:8-14; 1 Pet. 5:7; Ps. 55:22. A LOVER OF JUSTICE His dealings are in complete harmony with this inspired description of him: \\\"Perfect is his activity, for all his ways are justice. A God of faithfulness, with whom there is no injustice; righteous and upright is he.\\\" As we would expect of such a just ruler, his laws and commandments are not harsh or burdensome, nor does he exploit mankind. However, God does require obedience, and when persons become hardened in a course of evildoing, his justice requires due punishment. He himself tells us: \\\"I, Jehovah, am loving justice, hating robbery along with unrighteousness. And\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-04-15\",\"publication_year\":1965,\"publication_month\":4,\"publication_day\":15,\"start_offset\":14663,\"end_offset\":18931,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.549,\"scores\":{\"vector\":0.613,\"phrase\":1,\"boost\":0,\"final\":1.549},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"4934\",\"chunk_id\":\"1221838\",\"chunk_index\":20,\"title\":\"Awake!, October 8, 1958 \u2014 Awake!\u20141958\",\"url\":\"https://thewt.org/api/rag/article/4934/redirect?text=To%20him%20Jehovah%20says%3A%20%E2%80%9CLook!%20my%20servant%20whom%20I%20chose%2C%20my%20beloved%2C%20whom%20my%20soul%20approved!%20I%20will%20put%20my%20spirit%20upon%20him%2C%20and%20he%20will%20make%20clear%20to%20the%20nations%20wha\",\"excerpt\":\"To him Jehovah says: \u201cLook! my servant whom I chose, my beloved, whom my soul approved! I will put my spirit upon him, and he will make clear to the nations what judgment is. . . . Indeed, in his name nations will hope.\u201d So you can find no hope for peace by looking to the rulers of this wicked world, but in the name of Christ Jesus the believing people of all nations will hope.\u2014Matt. 12:18-21. Why will they hope in his name? Isaiah answers; \u201cThe government shall be upon his shoulder; and his name shall be called Wonderful, Counsellor, Mighty God, Everlasting Father, Prince of Peace. Of the increase of his government and of peace there shall be no end, upon the throne of David, and upon his kingdom, to establish it, and to uphold it with justice and with righteousness from henceforth even for ever. The zeal of Jehovah of hosts will perform this,\u201d Yes, world peace will come in Jehovah\u2019s way.\u2014Isa. 9:6, 7, AS. Before Jehovah brings world peace, however, he must first subdue all\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1958-10-08\",\"publication_year\":1958,\"publication_month\":10,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.548,\"scores\":{\"vector\":0.611,\"phrase\":1,\"boost\":0,\"final\":1.548},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7578\",\"chunk_id\":\"1104473\",\"chunk_index\":26,\"title\":\"Faithful Women Ministers \u2014 The Watchtower\u20141964\",\"url\":\"https://thewt.org/api/rag/article/7578/redirect?text=FIELD%20MINISTRY%20Throughout%20March%20Jehovah's%20witnesses%20will%20continue%20to%20conduct%20themselves%20in%20a%20manner%20worthy%20of%20the%20good%20news%2C%20not%20only%20by%20leading%20clean%20moral%20liv\",\"excerpt\":\"FIELD MINISTRY Throughout March Jehovah's witnesses will continue to conduct themselves in a manner worthy of the good news, not only by leading clean moral lives, but also by sharing the Kingdom message with all they meet. They will be offering to all persons a year's subscription for the outstanding Bible-study aid, The Watertower, together with three Bible booklets, on a contribution of $1. MEMORIAL \\\"Keep doing this in remembrance of me,\\\" said Jesus Christ as he instituted a simple observance to memorialize his death. This year the date to observe this memorial falls on Saturday, March 28, after 6 p.m., Standard Time. All of Jehovah's witnesses, whether their hope is to be joint heirs with Christ in the heavenly kingdom or to be earthly heirs of the new system of things, will assemble at their local places of meeting on this occasion. After an appropriate discourse, the Memorial emblems, the bread and the wine, will be passed, separately, after Jehovah's blessing has been asked\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-03-15\",\"publication_year\":1964,\"publication_month\":3,\"publication_day\":15,\"start_offset\":101118,\"end_offset\":102712,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7742\",\"chunk_id\":\"1226661\",\"chunk_index\":26,\"title\":\"Who Will Be Resurrected From The Dead? \u2014 The Watchtower\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7742/redirect?text=AUGUST%2012-15%3A%20Quebec%2C%20Que.%20(French)%2C%20Cambrai%20Curling%20Club.%20AUGUST%20.19-22%3A%20Calgary%2C%20Alta.%2C%20Stampede%20Corral%3B%20Saint%20John%2C%20N.B.%2C%20Thistle%20Curling%20Club.%20AUGUST%2026-29%3A\",\"excerpt\":\"AUGUST 12-15: Quebec, Que. (French), Cambrai Curling Club. AUGUST .19-22: Calgary, Alta., Stampede Corral; Saint John, N.B., Thistle Curling Club. AUGUST 26-29: London, Ont., Grandstand, Western Fairgrounds; Sydney, N.S., Sydney Academy Auditorium. UNITED STATES JUNE 24-27: Seattle, Wash., Seattle Center, 225 Mercer. St. JULY 1-4: Monterey, Calif., Monterey County Fairgrounds, Fairground Rd. & Casa Verde Ave. JULY 8-11: Sacramento, Calif., Grandstand, State Fairgrounds, Cor. Broadway & Stockton Blvd.; San Diego, Calif., Balboa Stadium, 1502 Russ Blvd. JULY 15-18: Albuquerque, N.M., Albuquerque Civic Auditorium, 820 Lomas Blvd. JULY 22-25: Lubbock, Tex., Fair Park Coliseum, Fairgrounds at Avenue A. JULY 29- AUGUST 1: Chattanooga, Tenn., Engel Stadium, 5th & 0' Neal Sts. Memphis, Tenn., Mid-South Coliseum, Mid-South Fairgrounds; Odessa, Tex., Ector County Coliseum, 42d St. & Andrews Highway; Corpus Christi, Tex. (Spanish only), Memorial Coliseum, 510 S. Shoreline Drive. AUGUST 12-15:\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-03-01\",\"publication_year\":1965,\"publication_month\":3,\"publication_day\":1,\"start_offset\":98797,\"end_offset\":101346,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7576\",\"chunk_id\":\"1225675\",\"chunk_index\":25,\"title\":\"Of Which God Are You A Witness? \u2014 The Watchtower\u20141964\",\"url\":\"https://thewt.org/api/rag/article/7576/redirect?text=Of%20course%2C%20if%20there%20is%20no%20indication%20on%20the%20label%20of%20a%20package%20of%20animal%20food%20that%20the%20product%20contains%20blood%2C%20a%20Christian%20might%20conclude%20that%20it%20could%20be%20used.\",\"excerpt\":\"Of course, if there is no indication on the label of a package of animal food that the product contains blood, a Christian might conclude that it could be used. Still, his conscience might trouble him. In that case he should put his conscience to rest by making reasonable inquiry and acting in accord with the information he receives, for a Christian surely desires to have a good conscience before God.\u20141 Pet. 3:21. But now, what about fertilizer that has blood in it? One who is going to show respect for God's law on blood would not use it. True, according to the Mosaic law, blood when taken from a body was to be poured upon the ground and covered over with dust. (Lev. 17: 13, 14) The objective was, however, that the blood should serve no useful purpose when thus disposed of. It was not placed on the ground with the thought in mind that it would serve as fertilizer. Hence, no Christian farmer today could properly spread blood on his fields to fertilize the soil, nor would he use\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-02-15\",\"publication_year\":1964,\"publication_month\":2,\"publication_day\":15,\"start_offset\":96637,\"end_offset\":99649,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"5300\",\"chunk_id\":\"1222409\",\"chunk_index\":13,\"title\":\"Awake!, November 22, 1959 \u2014 Awake!\u20141959\",\"url\":\"https://thewt.org/api/rag/article/5300/redirect?text=For%20many%20years%20Jehovah's%20witnesses%20have%20been%20using%20all%20types%20of%20halls%2C%20including%20war%20memorials%2C%20without%20any%20trouble.%20Even%20a%20number%20of%20local%20R.S.A.%20groups%20were%20r\",\"excerpt\":\"For many years Jehovah's witnesses have been using all types of halls, including war memorials, without any trouble. Even a number of local R.S.A. groups were renting their private halls to the Witnesses. Then suddenly in January, 1958, the Dominion executive committee threw a bombshell at Jehovah\u2019s witnesses by passing an unjust resolution asking public officials to discriminate against them. Since then it has not ceased throwing verbal and printed hand grenades at the Society. ASK FOR THE NEXT ISSUE \u2022 It is said that there are now more than one million ipecies of plants and animals. How waa it possible for Noah to get all the different kinds of animal* and fowl* into the ark? How did the variety of animal and plant life originate? Don\u2019t mis* the article \\\"They Produce \u2018According to Their Kinda? \u201d \u2022 Few housewives realize that the cabinet under the kitchen sink may contain a dozen different poisons. What is the most common killer of children among household commodities? What should\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1959-11-22\",\"publication_year\":1959,\"publication_month\":11,\"publication_day\":22,\"start_offset\":17235,\"end_offset\":20400,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"4937\",\"chunk_id\":\"1221709\",\"chunk_index\":2,\"title\":\"Awake!, November 22, 1958 \u2014 Awake!\u20141958\",\"url\":\"https://thewt.org/api/rag/article/4937/redirect?text=The%20persons%20who%20fear%20that%20the%20earth%20will%20eventually%20have%20too%20many%20people%2C%20despite%20the%20fact%20that%20death%20continues%20to%20take%20its%20yearly%20toll%2C%20are%20horrified%20when%20told\",\"excerpt\":\"The persons who fear that the earth will eventually have too many people, despite the fact that death continues to take its yearly toll, are horrified when told that the time is coming when humans will not die. They envision the earth jammed with people. In spite of their fears eternal life is certain. Man\u2019s Creator promised it, and he never goes back on a promise. \u201cThe gift God gives is everlasting life by Christ Jesus our Lord.\u201d \u201cThe righteous themselves will possess the earth, and they will reside forever upon it.\u201d\u2014Rom. 6:23; Ps. 37:29. The problems created today by an exploding population will not exist when God fulfills his promise. Earth's inhabitants will not be divided into nationalistic groups that cause heavy concentrations of people in certain areas. They will be one people under one government and will be free to spread over the earth. No racial or national barriers will stand in their way. Since that righteous government will be the kingdom over which Christ was made\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1958-11-22\",\"publication_year\":1958,\"publication_month\":11,\"publication_day\":22,\"start_offset\":7283,\"end_offset\":10718,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"5553\",\"chunk_id\":\"1222755\",\"chunk_index\":5,\"title\":\"Awake!, May 22, 1960 \u2014 Awake!\u20141960\",\"url\":\"https://thewt.org/api/rag/article/5553/redirect?text=When%20Jesus%20instituted%20this%20celebration%20of%20his%20death%2C%20he%20took%20a%20loaf%20of%20unleavened%20bread%2C%20gave%20thanks%2C%20broke%20it%20and%20gave%20it%20to%20his%20apostles%2C%20saying%3A%20%22This%20means%20\",\"excerpt\":\"When Jesus instituted this celebration of his death, he took a loaf of unleavened bread, gave thanks, broke it and gave it to his apostles, saying: \\\"This means my body which is to be given in your behalf. Keep doing this in remembrance of me.\u201d (Luke 22:19) The commemoration of his death is properly kept by having this observance each year on the day Jesus instituted it\u2014Nisan 14. For Christians this was the only Scripturally established observance. Any other observance, including the resurrection festival, which was observed later on and became known as Easter, is without any Scriptural authorization. Note what The Encyclopaedia. Britannica says: \u201cThe ecclesiastical historian [of the fifth century] Socrates (Hist. Eccl., V. 22) states, with perfect truth, that neither the Lord nor his apostles enjoined the keeping of this or any other festival. He says: \u2018The apostles had no thought of appointing festival days, but of promoting a life of blamelessness and piety.' This is doubtless the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1960-05-22\",\"publication_year\":1960,\"publication_month\":5,\"publication_day\":22,\"start_offset\":19150,\"end_offset\":22741,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"5295\",\"chunk_id\":\"1222282\",\"chunk_index\":1,\"title\":\"Awake!, September 8, 1959 \u2014 Awake!\u20141959\",\"url\":\"https://thewt.org/api/rag/article/5295/redirect?text=modern%20viiurches%20and%20Social%20Clubs%20Proper%20Use%20of%20the%20Mind%20A%20Look%20at%20Male%20Clothing%20Nature%20Notes%20Watch%20Tower%20House%2C%20London%20Geography%20and%20People%20in%20North%20America%203%20\",\"excerpt\":\"modern viiurches and Social Clubs Proper Use of the Mind A Look at Male Clothing Nature Notes Watch Tower House, London Geography and People in North America 3 Who Is the Dalal Lama? 5 No Pampering for Delinquents 9 Home Sweet Home 13 \u201cYour Word Is Truth\\\" 14 Must Christians Be Abstainers? 16 Watching the World 21 8 Si til \u00a3 Y OU may have noticed that the weekly programs of many churches today read much like the program for a social club. The emphasis is more and more on social activities. This stressing of the social element is part of what some writers call \u2018going modem.\u2019 A modem church, in fact, is a social club. An article entitled \u201cThe Churches Go Modem\u201d in the Saturday Evening Post of October 4, 1958, said: \u201cChurch membership has grown from 35 percent of the 75,000,000 who populated these United States in 1900 to 60 percent of today\u2019s 170,000,000. . . , The gradual transformation of the churches themselves, both as institutions and as buildings, is more interesting than numbers.\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1959-09-08\",\"publication_year\":1959,\"publication_month\":9,\"publication_day\":8,\"start_offset\":3757,\"end_offset\":7509,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7681\",\"chunk_id\":\"1225208\",\"chunk_index\":23,\"title\":\"January 8, 1964 \u2014 Awake!\u20141964\",\"url\":\"https://thewt.org/api/rag/article/7681/redirect?text=The%20imprisonment%20of%20Satan%20is%20concurrent%20with%20the%201%2C000-year%20reign%20of%20Christ.%20The%20period%20immediately%20preceding%20it%2C%20called%20the%20%22last%20days%22%20at%202%20Timothy%203%3A1%2C%20is%20ma\",\"excerpt\":\"The imprisonment of Satan is concurrent with the 1,000-year reign of Christ. The period immediately preceding it, called the \\\"last days\\\" at 2 Timothy 3:1, is marked by Christ's enthronement, his casting of Satan out of heaven and his dividing of the nations. He rules during this period while his enemies are still in power. (Ps. 110:1, 2) The same can be said of those who are resurrected and joined with him as co-rulers. What is written at Revelation 20:4 does not conflict with the fact that some of the chosen would be united with Christ on heavenly thrones during the last days that precede the millennium. The latter part of that scripture says: \\\"They came to life and ruled as kings with the Christ for a thousand years.\\\" This 1,000-year period of reconstruction work during which Satan is in the abyss should not be regarded as the limit to their being kings. We are told at Revelation 22:5 that \\\"they will rule as kings forever and ever.\\\" The thousand years is singled out by Revelation\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-01-08\",\"publication_year\":1964,\"publication_month\":1,\"publication_day\":8,\"start_offset\":87767,\"end_offset\":91445,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"5824\",\"chunk_id\":\"1223594\",\"chunk_index\":6,\"title\":\"Awake!, August 8, 1961 \u2014 Awake!\u20141961\",\"url\":\"https://thewt.org/api/rag/article/5824/redirect?text=Yes%2C%20God%E2%80%99s%20Word%20tells%20us%20that%20life%20for%20the%20dead%20who%20lie%20in%20memorial%20tombs%20and%20for%20the%20living%20who%20exercise%20faith%20is%20sure%20by%20God%E2%80%99s%20love.%20Therefore%2C%20anointed%20Chris\",\"excerpt\":\"Yes, God\u2019s Word tells us that life for the dead who lie in memorial tombs and for the living who exercise faith is sure by God\u2019s love. Therefore, anointed Christians can mock death as the apostle did: \u201cDeath, where is your victory? Death, where is your sting?\u201d \u201cThanks to God, for he gives us the victory through our Lord Jesus Christ!\u201d\u20141 Cor. 15:55, 57; John 3:16. PDPU LATION I N C REAS E \u201cMost of the ethnic groups in the world have birth rates which would result in fourfold to sevenfold increases if their death rates were reduced substantially. . . . Such a sevenfold rate, had it existed, could have produced our present world population from an Adam and Eve created less than 800 years ago.\u201d\u2014 The Saturday Evening Post of August 6, 1960. HE expectant crowd in the street of the small Indian town waits with keen anticipation. Veena knows why as this is her home, but for Ruth everything is new and strange, so unlike the which she has talk. Ruth: Why, bridegroom for Western world from\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1961-08-08\",\"publication_year\":1961,\"publication_month\":8,\"publication_day\":8,\"start_offset\":22841,\"end_offset\":26665,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7728\",\"chunk_id\":\"1226415\",\"chunk_index\":26,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7728/redirect?text=O'Brien%20of%20Notre%20Dame%20University's%20Bureau%20of%20Religious%20Research%20stated%3A%20%22Catholics%20seem%20to%20have%20overlooked%20the%20importance%20and%20necessity%20of%20continuing%20the%20conver\",\"excerpt\":\"O'Brien of Notre Dame University's Bureau of Religious Research stated: \\\"Catholics seem to have overlooked the importance and necessity of continuing the convert apostolate to the individual.\\\" However, Time says: \\\"One traditional means of evangelism that still works is person-to-person contact, in homes or offices, made by Christians who witness to their faith.\\\" Jehovah's witnesses use this apostolic method. Are you guided by What is the real background of twentieth-century religion? Is there a definite link between the pagan Eastern religions and the Western religions of Christendom? How far into antiquity can their origins be traced? Learn the facts! Read the 704-page hardbound book \\\"Babylon the Great Has Fallen!\\\" God's Kingdom Rules! Send only 5/6 (for Australia, 6/6; for South Africa, 55c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me \\\"Hopeless the Great His Fulfill\\\"! God's Kingdom Fulfill! I am enclosing the booklet \\\"Look! I Am Making All Things New.\\\" For mailing the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-07-22\",\"publication_year\":1965,\"publication_month\":7,\"publication_day\":22,\"start_offset\":100059,\"end_offset\":103865,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7741\",\"chunk_id\":\"1226617\",\"chunk_index\":7,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7741/redirect?text=will%20be%20liable%20to%20the%20fiery%20Gehenna.%22%20Thus%20Jesus%20grades%20the%20%22fiery%20Gehenna%22%20as%20third%20and%20worst.%20Why%3F%20Because%20the%20one%20who%20called%20another%20a%20despicable%20fool%20and%20wh\",\"excerpt\":\"will be liable to the fiery Gehenna.\\\" Thus Jesus grades the \\\"fiery Gehenna\\\" as third and worst. Why? Because the one who called another a despicable fool and who was sentenced to the fiery Gehenna is put to death and not given a burial. His corpse is burned up in the fires of Gehenna and the ashes are never collected for preserving in an urn. So he was pictured as not going to Ha'des. 2 A few verses later on in the same Sermon on the Mount Jesus shows that the sinner's corpse is thrown into Gehenna as a crematory. In Matthew 5:29, 30 Jesus says; \\\"If, now, that right eye of yours is making you stumble, tear it out and throw it away from you. For it is more beneficial to you for one of your members to be lost to you than for your whole body to be pitched into Gehenna. Also, if your right hand is making you stumble, cut it off and throw it away from you [not, torment it]. For it is more beneficial for one of your members to be lost to you than for your whole body to land in Gehenna.\\\" 4\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-02-15\",\"publication_year\":1965,\"publication_month\":2,\"publication_day\":15,\"start_offset\":31087,\"end_offset\":34805,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"5288\",\"chunk_id\":\"1222029\",\"chunk_index\":3,\"title\":\"Awake!, May 22, 1959 \u2014 Awake!\u20141959\",\"url\":\"https://thewt.org/api/rag/article/5288/redirect?text=earth.%E2%80%99%20%E2%80%9D%20(Matt.%206%3A9%2C10)%20Ah%2C%20here%20is%20God%E2%80%99s%20answer%20to%20the%20prayer%20of%20distressed%20humanity%E2%80%94his%20kingdom!%20%E2%80%9CThe%20Kingdom%20of%20the%20Heavens%E2%80%9D%20Because%20God%E2%80%99s%20kingdom%20will%20brin\",\"excerpt\":\"earth.\u2019 \u201d (Matt. 6:9,10) Ah, here is God\u2019s answer to the prayer of distressed humanity\u2014his kingdom! \u201cThe Kingdom of the Heavens\u201d Because God\u2019s kingdom will bring about God\u2019s will right here on the earth, nothing is of greater importance to mankind than the Kingdom. All other interests are secondary to the Kingdom, since Jesus said: \u201cKeep on, then, seeking first the kingdom.\u201d (Matt. 6:33) Because of its primary importance Jesus quit the carpentry work and worked full time at preaching God\u2019s kingdom, thereby bringing good news to distressed mankind: \u201cJesus set out on a tour of all the cities and villages, teaching in their synagogues and preaching the good news of the kingdom.\u201d \u2014Matt. 9:35. Kingdom is a real government It is a heavenly government. Showing that God\u2019s kingdom is heavenly, Jesus introduced many of his illustrations by the phrase: \u201cThe kingdom of the heavens is like ...\u201d (Matt. 13:31) It is impossible to read very far in the gospel accounts of Matthew, Mark or Luke without\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1959-05-22\",\"publication_year\":1959,\"publication_month\":5,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"4922\",\"chunk_id\":\"1221431\",\"chunk_index\":24,\"title\":\"Awake!, April 8, 1958 \u2014 Awake!\u20141958\",\"url\":\"https://thewt.org/api/rag/article/4922/redirect?text=It%20may%20be%20said%20to%20be%20a%20threefold%20purpose.%20The%20recounting%20of%20what%20took%20place%20on%20the%20night%20of%20Jesus'%20betrayal%20should%20help%20all%20to%20grow%20in%20appreciation%20of%20God%E2%80%99s%20lov\",\"excerpt\":\"It may be said to be a threefold purpose. The recounting of what took place on the night of Jesus' betrayal should help all to grow in appreciation of God\u2019s love for us and of the great victory he gained In Jesus' having kept integrity. Secondly, it should help us to grow in appreciation of what Jesus himself did for us. And thirdly, it should make us more determined than ever to follow his example in keeping integrity in spite of what may come. When should the Lord\u2019s evening meal be celebrated? Some do so weekly, others monthly and some quarterly. Since Jesus instituted the memorial of his death on the annual Passover, which commemorated the deliverance of Israel from Egypt, it is but reasonable to conclude, in the absence of any specific Scriptural commands, that the memorial of his death should also be celebrated annually, and on its date, Nisan 14. When is Nisan 14, 1959? Nisan was the first month of Israel\u2019s lunar year and began with the new moon nearest the spring equinox. This\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1958-04-08\",\"publication_year\":1958,\"publication_month\":4,\"publication_day\":8,\"start_offset\":19595,\"end_offset\":23429,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"5819\",\"chunk_id\":\"1223470\",\"chunk_index\":20,\"title\":\"Awake!, May 22, 1961 \u2014 Awake!\u20141961\",\"url\":\"https://thewt.org/api/rag/article/5819/redirect?text=%E2%80%9CFat%20preservative%20added%2C%E2%80%9D%20%E2%80%9CFat%20antioxidant%20present%20to%20retard%20rancidity%2C%E2%80%9D%20and%20so%20forth.%20But%20if%20any%20of%20these%20chemicals%20should%20be%20found%20harmful%2C%20as%20food%20additives%20\",\"excerpt\":\"\u201cFat preservative added,\u201d \u201cFat antioxidant present to retard rancidity,\u201d and so forth. But if any of these chemicals should be found harmful, as food additives have been found time and again (such as saffrol in soft drinks, coumarin in chocolate and Red No. 1 coal-tar dye), users should know this. The only safe course is to list the chemical and describe its action as well as the quantity used. Seventh, there is out-and-out misrepresentation. For example, a famous name appears prominently on an appliance, but closer examination reveals that only a very small part of it, such as the thermostat, is made by this maker. Or watches are listed as having more jewels than they actually have; or they may have such a number of jewels, but merely as ornaments, not serving the purpose of jewels in watches, that of bearings. An appliance has the letters UL prominently displayed, claiming approval by the Underwriters Laboratory, and yet the product may not have received this seal of approval or\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1961-05-22\",\"publication_year\":1961,\"publication_month\":5,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"4921\",\"chunk_id\":\"1221400\",\"chunk_index\":22,\"title\":\"Awake!, March 22, 1958 \u2014 Awake!\u20141958\",\"url\":\"https://thewt.org/api/rag/article/4921/redirect?text=d%20everything%20else%20for%20the%20sake%20of%20being%20with%20his%20wife.%E2%80%94Gen.%203%3A%201-6.%20God%E2%80%99s%20Word%20tells%20us%20that%20at%20the%20end%20of%20930%20years%20Adam%20died.%20What%20happened%20to%20him%20upon%20his%20de\",\"excerpt\":\"d everything else for the sake of being with his wife.\u2014Gen. 3: 1-6. God\u2019s Word tells us that at the end of 930 years Adam died. What happened to him upon his death? Did he go to heaven? Then he profited by disobeying, and that although he started all mankind on the road to death. No, he did not go to heaven, for Jesus when on earth plainly said, \u201cNo man has ascended into heaven.\u201d\u2014John 3: 13. Then did Adam go to a burning hell? Would he go to a burning hell for a single act of disobedience? Then certainly God should have warned him of that penalty. Even the laws of man do not permit a change in punishment after the crime has been committed. No, neither heavenly bliss nor a burning hell awaited Adam at death, but extinction, in keeping with God\u2019s sentence: \u201cIn the sweat of your face you will eat bread until you return to the ground, for out of it you were taken. For dust you are and to dust you will return.\u201d Where was Adam before he was created? There was no Adam. Where was he after he\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1958-03-22\",\"publication_year\":1958,\"publication_month\":3,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7724\",\"chunk_id\":\"1226248\",\"chunk_index\":27,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7724/redirect?text=Send%20today.%20It%20is%20only%203%2F6%20(for%20Australia%2C%204%2F-%3B%20for%20South%20Africa%2C%2035c).%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20Please%20send%20me%20the%20stirring%20364-page%2C%20hardbound%20b\",\"excerpt\":\"Send today. It is only 3/6 (for Australia, 4/-; for South Africa, 35c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the stirring 364-page, hardbound book \\\"New Heaven and a New Earth.\\\" I am the finely booked Living in Hope of a Bikinious New World. Name Post Town Street and Number or Route and Box Postal District No. County \\\"WORD OF TRUTH\\\" DISTRICT ASSEMBLIES of Jehovah's Witnesses God's Word, the Bible, is indispensable to the Christian way of life. To focus attention on this Book of Books, the Watch Tower Society is sponsoring a series of \\\"Word of Truth\\\" District Assemblies this summer during June, July and August. Have you made arrangements yet to attend? To help you locate the assembly nearest you, a list of cities is given below with the names and addresses of the convention sites and also the address of the convention and rooming headquarters in each area. If you would like assistance in locating rooming accommodations, write to Watchtower Convention at the rooming\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-05-22\",\"publication_year\":1965,\"publication_month\":5,\"publication_day\":22,\"start_offset\":103310,\"end_offset\":107243,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7713\",\"chunk_id\":\"1225968\",\"chunk_index\":18,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141964\",\"url\":\"https://thewt.org/api/rag/article/7713/redirect?text=This%20would%20be%20no%20real%20contrast%2C%20for%20eternal%20life%20would%20then%20be%20possible%20by%20the%20%22resurrection%20of%20judgment%22%20as%20well%20as%20by%20the%20%22resurrection%20of%20life.%22%20And%20since%20Je\",\"excerpt\":\"This would be no real contrast, for eternal life would then be possible by the \\\"resurrection of judgment\\\" as well as by the \\\"resurrection of life.\\\" And since Jesus said that \\\"all\\\" would come out and that all would come out to a \\\"resurrection,\\\" to a \\\"resurrection\\\" either of life or of judgment, it would then reduce itself to a universal salvation of \\\"all those in the memorial tombs\\\" who hear Jesus' voice and come out. To the contrary of this, \\\"judgment\\\" here means, not a divisible judgment, but a single judgment with but one sentence that adjudges the practicers of vile things to a loss of all life. 14 Accordingly, John 5:28, 29 indicates two general classes that are distinguished from each other by the outcome of their course of action after they are resurrected. In John 5:29 Jesus uses the Greek word krisis only in connection with those who do vile things, but this does not mean that those who gain the \\\"resurrection of life\\\" do not pass through a trial or testing before they\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-12-01\",\"publication_year\":1964,\"publication_month\":12,\"publication_day\":1,\"start_offset\":73132,\"end_offset\":76994,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.214,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.214},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]}],\"result_count\":25,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"Memorial\" \"partakers\" \"United States\" OR \"Memorial attendance\"",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "7744",
+            "chunk_id": "1226759",
+            "chunk_index": 17,
+            "title": "The Love That Leads To Life \u2014 The Watchtower\u20141965",
+            "url": "https://thewt.org/api/rag/article/7744/redirect?text=Help%20All%20Nations%20to%20Come%20to%20Jehovah's%20House%20of%20Prayer%20HAT%20a%20precious%20privilege%20prayer%20is!%20What%20could%20we%2C%20as%20Jehovah's%20dedicated%20Christian%20ministers%2C%20do%20without%20",
+            "excerpt": "Help All Nations to Come to Jehovah's House of Prayer HAT a precious privilege prayer is! What could we, as Jehovah's dedicated Christian ministers, do without it? Even as we depend upon Jehovah's spirit, his organization and his Word, we also depend upon prayer. Jesus had great need of prayer\u2014twenty of his are recorded for us; and if he had to lean so heavily on prayer, certainly we imperfect creatures need to do so still more!-Heb. 5:7. In prayer we pour out our hearts to Jehovah, uttering words of praise to him and expressing our appreciation for all he has done for us as the Giver of every good gift and every perfect present, spiritual and material. Because we are imperfect and weak, we also need to pray continually for forgiveness and wisdom and strength to do God's will. We also want to pray for his blessing upon all the activities of his servants. Mature Christian ministers can testify to the value of prayer in ever so many instances; as when seeking for the truth, at\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-04-01",
+            "publication_year": 1965,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 63257,
+            "end_offset": 67386,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.564,
+            "scores": {
+              "vector": 0.624,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.564
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7577",
+            "chunk_id": "1225690",
+            "chunk_index": 14,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141964",
+            "url": "https://thewt.org/api/rag/article/7577/redirect?text=Instead%20of%20setting%20before%20themselves%20a%20good%20example%20or%20a%20high%20standard%2C%20they%20are%20content%20to%20settle%20for%20the%20very%20low%20average.%20Parents%20often%20hear%20the%20expression%2C%20",
+            "excerpt": "Instead of setting before themselves a good example or a high standard, they are content to settle for the very low average. Parents often hear the expression, \"Everyone else is doing it, so why not me?\" presented as a strong argument. *If you will but pause and think about it, this putting the opinion of imperfect fellow creatures ahead of God's right principles is in fact idolatry. Consider what God's Word has to say about it: \"What is lofty among men is a disgusting thing in God's sight.\" \"For not the way man sees is the way God sees, because mere man sees what appears to the eyes; but as for Jehovah, he sees what the heart is.\" \"Woe, whenever all men speak well of you.\" (Luke 16:15; 1 Sam. 16:7; Luke 6:26) When it was already too late King Saul of Israel admitted to this desire for popularity when he said: \"I have sinned; for I have overstepped the order of Jehovah and your words, because I feared the people and so obeyed their voice.\" (1 Sam. 15:24) Slaves or employees are\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-03-01",
+            "publication_year": 1964,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 53032,
+            "end_offset": 57385,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.564,
+            "scores": {
+              "vector": 0.626,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.564
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8325",
+            "chunk_id": "1127002",
+            "chunk_index": 27,
+            "title": "Special Issue \u2014 Awake!\u20141964",
+            "url": "https://thewt.org/api/rag/article/8325/redirect?text=Today%20all%20religions%20are%20being%20called%20to%20account%20by%20God.%20Their%20foundations%20are%20being%20closely%20examined%2C%20as%20this%20special%20issue%20of%20Awake!%20clearly%20shows.%20What%20will%20b",
+            "excerpt": "Today all religions are being called to account by God. Their foundations are being closely examined, as this special issue of Awake! clearly shows. What will be the outcome? What part will you be called upon to play? You have a choice. Inform yourself so that your decision will be a wise one. Send for and read \"Babylon the Great Has Fallen!\" God's Kingdom Rules! Sent postpaid for 5/6 (for Australia, 6/6; for South Africa, 55c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me \"Babylon the Great Has Fallen!\" God's Kingdom Rules! I am enclosing 5/6 (for Australia, 6/6; for South Africa, 55c). Name ............................................................... Post ............................................................... Town ............................................................... Street and Number or Route and Box ............................................................... Postal District No. ........ County\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-04-22",
+            "publication_year": 1964,
+            "publication_month": 4,
+            "publication_day": 22,
+            "start_offset": 102364,
+            "end_offset": 103383,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.558,
+            "scores": {
+              "vector": 0.622,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.558
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7578",
+            "chunk_id": "1104452",
+            "chunk_index": 5,
+            "title": "Faithful Women Ministers \u2014 The Watchtower\u20141964",
+            "url": "https://thewt.org/api/rag/article/7578/redirect?text=you%20can%20say%20you%20are%20studying%20his%20Word%2C%20building%20up%20your%20faith%2C%20putting%20on%20a%20new%20Christian%20personality%2C%20associating%20with%20God's%20people%20and%20doing%20the%20work%20of%20witne",
+            "excerpt": "you can say you are studying his Word, building up your faith, putting on a new Christian personality, associating with God's people and doing the work of witnessing to his kingdom before the end comes, then you can have confidence that you are doing what God wants you to do. You will be like the faithful man of ancient times who survived a world's destruction. Genesis 6:22 tells us of him: \"And Noah proceeded to do according to all that God had commanded him. He did just so.\" That is why he survived the end of that world. He listened to God and did \"just so.\" Today is a time of decision. You must decide whether you will do what God wants you to do or not. Before the end of this system of things comes, the inspired Bible record urges you to \"choose life in order that you may keep alive, you and your offspring, by loving Jehovah your God, by listening to his voice and by sticking to him; for he is your life and the length of your days.\"\u2014Deut. 30:19, 20. So do not be concerned only\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-03-15",
+            "publication_year": 1964,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 19327,
+            "end_offset": 23298,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.557,
+            "scores": {
+              "vector": 0.615,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.557
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8325",
+            "chunk_id": "1126997",
+            "chunk_index": 22,
+            "title": "Special Issue \u2014 Awake!\u20141964",
+            "url": "https://thewt.org/api/rag/article/8325/redirect?text=Does%20that%20inspired%20Word%20teach%20that%20the%20reason%20everlasting%20life%20is%20possible%20is%20that%20all%20men%20have%20immortal%20souls%20that%20survive%20the%20end%20of%20one's%20human%20life%3F%20No%2C%20it%20",
+            "excerpt": "Does that inspired Word teach that the reason everlasting life is possible is that all men have immortal souls that survive the end of one's human life? No, it plainly says that \"the soul that is sinning\u2014it itself will die.\" (Ezek. 18:4) To gain eternal life, one must take in knowledge of Jehovah God and his Son Jesus Christ, believe it and order his life in harmony with it. Those failing to do so face everlasting cutting off in death.\u2014John 17:3; 3:36; Rev. 21:8. However, those dead who are worthy of life God will remember and, in his due time, will call them forth to life in his righteous new order. \"Do not marvel at this,\" Jesus assuringly said, \"because the hour is coming in which all those in the memorial tombs will hear his voice and come out.\" What blessings will be enjoyed then! For a limited number of 144,000, these blessings will be enjoyed in heaven as rulers with Jesus Christ, while for the vast majority of obedient mankind the blessing of everlasting life will be enjoyed\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-04-22",
+            "publication_year": 1964,
+            "publication_month": 4,
+            "publication_day": 22,
+            "start_offset": 83326,
+            "end_offset": 87568,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.556,
+            "scores": {
+              "vector": 0.618,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.556
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7739",
+            "chunk_id": "1226574",
+            "chunk_index": 21,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141965",
+            "url": "https://thewt.org/api/rag/article/7739/redirect?text=12%20137%2011%20151%201%2065%205%201%2C513%2016%2C416%20688%2030%2C412%20Sierra%20Leone%20336%20419%2018%20476%2084%201%2C008%2019%2018%2C103%20178%2C925%201%2C328%2090%2C896%2058%2C279%20775%20Gambia%207%2049%201%2053%2015%2095%201%201%2C004%204%2C842",
+            "excerpt": "12 137 11 151 1 65 5 1,513 16,416 688 30,412 Sierra Leone 336 419 18 476 84 1,008 19 18,103 178,925 1,328 90,896 58,279 775 Gambia 7 49 1 53 15 95 1 1,004 4,842 80 4,147 2,030 24 Guinea 44 48 9 52 15 56 3 1,307 28,816 32 2,475 9,554 74 South Africa 17,688 18,251 1 19,221 1,173 16,518 477 345,951 4,021,444 27,697 1,631,984 1,183,428 1701 Basutol 156 184 -6* 199 25 70 8 2,969 55,707 40 4,833 14,224 219 Buenquilandan 205 226 10 248 15 157 5 2,897 50,089 69 5,694 15,050 216 South-West Africa 150 142 1 154 13 152 2 2,822 76,088 15 5,694 2,070 24 Swaziland 366 426 16 448 27 532 10 4,370 105,614 162 20,765 6,735 96 Southern Rhodesia 10,360 9,994 14 10,776 493 15,076 340 90,442 1,985,712 3,035 249,661 380,362 8,748 Spain 2,768 3,252 17 3,502 188 2,062 68 46,834 680,934 29 178,241 334,101 4,485 Andorra 83 111 34 15 3 3 8 100 214,597 300 197 Canary Islands 81 114 34 18 60 2 1,069 214,597 631 190 197 Surinam 427 441 43 487 40 339 10 1,636,198 100,049 858 81,243 33,719 411 Sweden 9,361 9,658 6\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-01-01",
+            "publication_year": 1965,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 77310,
+            "end_offset": 81679,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.554,
+            "scores": {
+              "vector": 0.611,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.554
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States",
+              "Memorial attendance"
+            ]
+          },
+          {
+            "article_id": "7745",
+            "chunk_id": "1108616",
+            "chunk_index": 4,
+            "title": "April 15,1965 \u2014 The Watchtower\u20141965",
+            "url": "https://thewt.org/api/rag/article/7745/redirect?text=Do%20not%20these%20loving%20provisions%20of%20our%20God%20endear%20him%20to%20you%3F%20Indeed%2C%20%22Jehovah%20is%20merciful%20and%20gracious%2C%20slow%20to%20anger%20and%20abundant%20in%20loving-kindness.%22%20You%20can%20",
+            "excerpt": "Do not these loving provisions of our God endear him to you? Indeed, \"Jehovah is merciful and gracious, slow to anger and abundant in loving-kindness.\" You can go to him in prayer, and \"throw all your anxiety upon him, because he cares for you.\" O how his love recommends him to us! Yet, at the same time, God's love and mercy are perfectly balanced by his justice. \u2014Ps. 103:8-14; 1 Pet. 5:7; Ps. 55:22. A LOVER OF JUSTICE His dealings are in complete harmony with this inspired description of him: \"Perfect is his activity, for all his ways are justice. A God of faithfulness, with whom there is no injustice; righteous and upright is he.\" As we would expect of such a just ruler, his laws and commandments are not harsh or burdensome, nor does he exploit mankind. However, God does require obedience, and when persons become hardened in a course of evildoing, his justice requires due punishment. He himself tells us: \"I, Jehovah, am loving justice, hating robbery along with unrighteousness. And\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-04-15",
+            "publication_year": 1965,
+            "publication_month": 4,
+            "publication_day": 15,
+            "start_offset": 14663,
+            "end_offset": 18931,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.549,
+            "scores": {
+              "vector": 0.613,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.549
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "4934",
+            "chunk_id": "1221838",
+            "chunk_index": 20,
+            "title": "Awake!, October 8, 1958 \u2014 Awake!\u20141958",
+            "url": "https://thewt.org/api/rag/article/4934/redirect?text=To%20him%20Jehovah%20says%3A%20%E2%80%9CLook!%20my%20servant%20whom%20I%20chose%2C%20my%20beloved%2C%20whom%20my%20soul%20approved!%20I%20will%20put%20my%20spirit%20upon%20him%2C%20and%20he%20will%20make%20clear%20to%20the%20nations%20wha",
+            "excerpt": "To him Jehovah says: \u201cLook! my servant whom I chose, my beloved, whom my soul approved! I will put my spirit upon him, and he will make clear to the nations what judgment is. . . . Indeed, in his name nations will hope.\u201d So you can find no hope for peace by looking to the rulers of this wicked world, but in the name of Christ Jesus the believing people of all nations will hope.\u2014Matt. 12:18-21. Why will they hope in his name? Isaiah answers; \u201cThe government shall be upon his shoulder; and his name shall be called Wonderful, Counsellor, Mighty God, Everlasting Father, Prince of Peace. Of the increase of his government and of peace there shall be no end, upon the throne of David, and upon his kingdom, to establish it, and to uphold it with justice and with righteousness from henceforth even for ever. The zeal of Jehovah of hosts will perform this,\u201d Yes, world peace will come in Jehovah\u2019s way.\u2014Isa. 9:6, 7, AS. Before Jehovah brings world peace, however, he must first subdue all\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1958-10-08",
+            "publication_year": 1958,
+            "publication_month": 10,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.548,
+            "scores": {
+              "vector": 0.611,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.548
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7578",
+            "chunk_id": "1104473",
+            "chunk_index": 26,
+            "title": "Faithful Women Ministers \u2014 The Watchtower\u20141964",
+            "url": "https://thewt.org/api/rag/article/7578/redirect?text=FIELD%20MINISTRY%20Throughout%20March%20Jehovah's%20witnesses%20will%20continue%20to%20conduct%20themselves%20in%20a%20manner%20worthy%20of%20the%20good%20news%2C%20not%20only%20by%20leading%20clean%20moral%20liv",
+            "excerpt": "FIELD MINISTRY Throughout March Jehovah's witnesses will continue to conduct themselves in a manner worthy of the good news, not only by leading clean moral lives, but also by sharing the Kingdom message with all they meet. They will be offering to all persons a year's subscription for the outstanding Bible-study aid, The Watertower, together with three Bible booklets, on a contribution of $1. MEMORIAL \"Keep doing this in remembrance of me,\" said Jesus Christ as he instituted a simple observance to memorialize his death. This year the date to observe this memorial falls on Saturday, March 28, after 6 p.m., Standard Time. All of Jehovah's witnesses, whether their hope is to be joint heirs with Christ in the heavenly kingdom or to be earthly heirs of the new system of things, will assemble at their local places of meeting on this occasion. After an appropriate discourse, the Memorial emblems, the bread and the wine, will be passed, separately, after Jehovah's blessing has been asked\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-03-15",
+            "publication_year": 1964,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 101118,
+            "end_offset": 102712,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7742",
+            "chunk_id": "1226661",
+            "chunk_index": 26,
+            "title": "Who Will Be Resurrected From The Dead? \u2014 The Watchtower\u20141965",
+            "url": "https://thewt.org/api/rag/article/7742/redirect?text=AUGUST%2012-15%3A%20Quebec%2C%20Que.%20(French)%2C%20Cambrai%20Curling%20Club.%20AUGUST%20.19-22%3A%20Calgary%2C%20Alta.%2C%20Stampede%20Corral%3B%20Saint%20John%2C%20N.B.%2C%20Thistle%20Curling%20Club.%20AUGUST%2026-29%3A",
+            "excerpt": "AUGUST 12-15: Quebec, Que. (French), Cambrai Curling Club. AUGUST .19-22: Calgary, Alta., Stampede Corral; Saint John, N.B., Thistle Curling Club. AUGUST 26-29: London, Ont., Grandstand, Western Fairgrounds; Sydney, N.S., Sydney Academy Auditorium. UNITED STATES JUNE 24-27: Seattle, Wash., Seattle Center, 225 Mercer. St. JULY 1-4: Monterey, Calif., Monterey County Fairgrounds, Fairground Rd. & Casa Verde Ave. JULY 8-11: Sacramento, Calif., Grandstand, State Fairgrounds, Cor. Broadway & Stockton Blvd.; San Diego, Calif., Balboa Stadium, 1502 Russ Blvd. JULY 15-18: Albuquerque, N.M., Albuquerque Civic Auditorium, 820 Lomas Blvd. JULY 22-25: Lubbock, Tex., Fair Park Coliseum, Fairgrounds at Avenue A. JULY 29- AUGUST 1: Chattanooga, Tenn., Engel Stadium, 5th & 0' Neal Sts. Memphis, Tenn., Mid-South Coliseum, Mid-South Fairgrounds; Odessa, Tex., Ector County Coliseum, 42d St. & Andrews Highway; Corpus Christi, Tex. (Spanish only), Memorial Coliseum, 510 S. Shoreline Drive. AUGUST 12-15:\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-03-01",
+            "publication_year": 1965,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 98797,
+            "end_offset": 101346,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7576",
+            "chunk_id": "1225675",
+            "chunk_index": 25,
+            "title": "Of Which God Are You A Witness? \u2014 The Watchtower\u20141964",
+            "url": "https://thewt.org/api/rag/article/7576/redirect?text=Of%20course%2C%20if%20there%20is%20no%20indication%20on%20the%20label%20of%20a%20package%20of%20animal%20food%20that%20the%20product%20contains%20blood%2C%20a%20Christian%20might%20conclude%20that%20it%20could%20be%20used.",
+            "excerpt": "Of course, if there is no indication on the label of a package of animal food that the product contains blood, a Christian might conclude that it could be used. Still, his conscience might trouble him. In that case he should put his conscience to rest by making reasonable inquiry and acting in accord with the information he receives, for a Christian surely desires to have a good conscience before God.\u20141 Pet. 3:21. But now, what about fertilizer that has blood in it? One who is going to show respect for God's law on blood would not use it. True, according to the Mosaic law, blood when taken from a body was to be poured upon the ground and covered over with dust. (Lev. 17: 13, 14) The objective was, however, that the blood should serve no useful purpose when thus disposed of. It was not placed on the ground with the thought in mind that it would serve as fertilizer. Hence, no Christian farmer today could properly spread blood on his fields to fertilize the soil, nor would he use\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-02-15",
+            "publication_year": 1964,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 96637,
+            "end_offset": 99649,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "5300",
+            "chunk_id": "1222409",
+            "chunk_index": 13,
+            "title": "Awake!, November 22, 1959 \u2014 Awake!\u20141959",
+            "url": "https://thewt.org/api/rag/article/5300/redirect?text=For%20many%20years%20Jehovah's%20witnesses%20have%20been%20using%20all%20types%20of%20halls%2C%20including%20war%20memorials%2C%20without%20any%20trouble.%20Even%20a%20number%20of%20local%20R.S.A.%20groups%20were%20r",
+            "excerpt": "For many years Jehovah's witnesses have been using all types of halls, including war memorials, without any trouble. Even a number of local R.S.A. groups were renting their private halls to the Witnesses. Then suddenly in January, 1958, the Dominion executive committee threw a bombshell at Jehovah\u2019s witnesses by passing an unjust resolution asking public officials to discriminate against them. Since then it has not ceased throwing verbal and printed hand grenades at the Society. ASK FOR THE NEXT ISSUE \u2022 It is said that there are now more than one million ipecies of plants and animals. How waa it possible for Noah to get all the different kinds of animal* and fowl* into the ark? How did the variety of animal and plant life originate? Don\u2019t mis* the article \"They Produce \u2018According to Their Kinda? \u201d \u2022 Few housewives realize that the cabinet under the kitchen sink may contain a dozen different poisons. What is the most common killer of children among household commodities? What should\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1959-11-22",
+            "publication_year": 1959,
+            "publication_month": 11,
+            "publication_day": 22,
+            "start_offset": 17235,
+            "end_offset": 20400,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "4937",
+            "chunk_id": "1221709",
+            "chunk_index": 2,
+            "title": "Awake!, November 22, 1958 \u2014 Awake!\u20141958",
+            "url": "https://thewt.org/api/rag/article/4937/redirect?text=The%20persons%20who%20fear%20that%20the%20earth%20will%20eventually%20have%20too%20many%20people%2C%20despite%20the%20fact%20that%20death%20continues%20to%20take%20its%20yearly%20toll%2C%20are%20horrified%20when%20told",
+            "excerpt": "The persons who fear that the earth will eventually have too many people, despite the fact that death continues to take its yearly toll, are horrified when told that the time is coming when humans will not die. They envision the earth jammed with people. In spite of their fears eternal life is certain. Man\u2019s Creator promised it, and he never goes back on a promise. \u201cThe gift God gives is everlasting life by Christ Jesus our Lord.\u201d \u201cThe righteous themselves will possess the earth, and they will reside forever upon it.\u201d\u2014Rom. 6:23; Ps. 37:29. The problems created today by an exploding population will not exist when God fulfills his promise. Earth's inhabitants will not be divided into nationalistic groups that cause heavy concentrations of people in certain areas. They will be one people under one government and will be free to spread over the earth. No racial or national barriers will stand in their way. Since that righteous government will be the kingdom over which Christ was made\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1958-11-22",
+            "publication_year": 1958,
+            "publication_month": 11,
+            "publication_day": 22,
+            "start_offset": 7283,
+            "end_offset": 10718,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "5553",
+            "chunk_id": "1222755",
+            "chunk_index": 5,
+            "title": "Awake!, May 22, 1960 \u2014 Awake!\u20141960",
+            "url": "https://thewt.org/api/rag/article/5553/redirect?text=When%20Jesus%20instituted%20this%20celebration%20of%20his%20death%2C%20he%20took%20a%20loaf%20of%20unleavened%20bread%2C%20gave%20thanks%2C%20broke%20it%20and%20gave%20it%20to%20his%20apostles%2C%20saying%3A%20%22This%20means%20",
+            "excerpt": "When Jesus instituted this celebration of his death, he took a loaf of unleavened bread, gave thanks, broke it and gave it to his apostles, saying: \"This means my body which is to be given in your behalf. Keep doing this in remembrance of me.\u201d (Luke 22:19) The commemoration of his death is properly kept by having this observance each year on the day Jesus instituted it\u2014Nisan 14. For Christians this was the only Scripturally established observance. Any other observance, including the resurrection festival, which was observed later on and became known as Easter, is without any Scriptural authorization. Note what The Encyclopaedia. Britannica says: \u201cThe ecclesiastical historian [of the fifth century] Socrates (Hist. Eccl., V. 22) states, with perfect truth, that neither the Lord nor his apostles enjoined the keeping of this or any other festival. He says: \u2018The apostles had no thought of appointing festival days, but of promoting a life of blamelessness and piety.' This is doubtless the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1960-05-22",
+            "publication_year": 1960,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": 19150,
+            "end_offset": 22741,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "5295",
+            "chunk_id": "1222282",
+            "chunk_index": 1,
+            "title": "Awake!, September 8, 1959 \u2014 Awake!\u20141959",
+            "url": "https://thewt.org/api/rag/article/5295/redirect?text=modern%20viiurches%20and%20Social%20Clubs%20Proper%20Use%20of%20the%20Mind%20A%20Look%20at%20Male%20Clothing%20Nature%20Notes%20Watch%20Tower%20House%2C%20London%20Geography%20and%20People%20in%20North%20America%203%20",
+            "excerpt": "modern viiurches and Social Clubs Proper Use of the Mind A Look at Male Clothing Nature Notes Watch Tower House, London Geography and People in North America 3 Who Is the Dalal Lama? 5 No Pampering for Delinquents 9 Home Sweet Home 13 \u201cYour Word Is Truth\" 14 Must Christians Be Abstainers? 16 Watching the World 21 8 Si til \u00a3 Y OU may have noticed that the weekly programs of many churches today read much like the program for a social club. The emphasis is more and more on social activities. This stressing of the social element is part of what some writers call \u2018going modem.\u2019 A modem church, in fact, is a social club. An article entitled \u201cThe Churches Go Modem\u201d in the Saturday Evening Post of October 4, 1958, said: \u201cChurch membership has grown from 35 percent of the 75,000,000 who populated these United States in 1900 to 60 percent of today\u2019s 170,000,000. . . , The gradual transformation of the churches themselves, both as institutions and as buildings, is more interesting than numbers.\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1959-09-08",
+            "publication_year": 1959,
+            "publication_month": 9,
+            "publication_day": 8,
+            "start_offset": 3757,
+            "end_offset": 7509,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7681",
+            "chunk_id": "1225208",
+            "chunk_index": 23,
+            "title": "January 8, 1964 \u2014 Awake!\u20141964",
+            "url": "https://thewt.org/api/rag/article/7681/redirect?text=The%20imprisonment%20of%20Satan%20is%20concurrent%20with%20the%201%2C000-year%20reign%20of%20Christ.%20The%20period%20immediately%20preceding%20it%2C%20called%20the%20%22last%20days%22%20at%202%20Timothy%203%3A1%2C%20is%20ma",
+            "excerpt": "The imprisonment of Satan is concurrent with the 1,000-year reign of Christ. The period immediately preceding it, called the \"last days\" at 2 Timothy 3:1, is marked by Christ's enthronement, his casting of Satan out of heaven and his dividing of the nations. He rules during this period while his enemies are still in power. (Ps. 110:1, 2) The same can be said of those who are resurrected and joined with him as co-rulers. What is written at Revelation 20:4 does not conflict with the fact that some of the chosen would be united with Christ on heavenly thrones during the last days that precede the millennium. The latter part of that scripture says: \"They came to life and ruled as kings with the Christ for a thousand years.\" This 1,000-year period of reconstruction work during which Satan is in the abyss should not be regarded as the limit to their being kings. We are told at Revelation 22:5 that \"they will rule as kings forever and ever.\" The thousand years is singled out by Revelation\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-01-08",
+            "publication_year": 1964,
+            "publication_month": 1,
+            "publication_day": 8,
+            "start_offset": 87767,
+            "end_offset": 91445,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "5824",
+            "chunk_id": "1223594",
+            "chunk_index": 6,
+            "title": "Awake!, August 8, 1961 \u2014 Awake!\u20141961",
+            "url": "https://thewt.org/api/rag/article/5824/redirect?text=Yes%2C%20God%E2%80%99s%20Word%20tells%20us%20that%20life%20for%20the%20dead%20who%20lie%20in%20memorial%20tombs%20and%20for%20the%20living%20who%20exercise%20faith%20is%20sure%20by%20God%E2%80%99s%20love.%20Therefore%2C%20anointed%20Chris",
+            "excerpt": "Yes, God\u2019s Word tells us that life for the dead who lie in memorial tombs and for the living who exercise faith is sure by God\u2019s love. Therefore, anointed Christians can mock death as the apostle did: \u201cDeath, where is your victory? Death, where is your sting?\u201d \u201cThanks to God, for he gives us the victory through our Lord Jesus Christ!\u201d\u20141 Cor. 15:55, 57; John 3:16. PDPU LATION I N C REAS E \u201cMost of the ethnic groups in the world have birth rates which would result in fourfold to sevenfold increases if their death rates were reduced substantially. . . . Such a sevenfold rate, had it existed, could have produced our present world population from an Adam and Eve created less than 800 years ago.\u201d\u2014 The Saturday Evening Post of August 6, 1960. HE expectant crowd in the street of the small Indian town waits with keen anticipation. Veena knows why as this is her home, but for Ruth everything is new and strange, so unlike the which she has talk. Ruth: Why, bridegroom for Western world from\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1961-08-08",
+            "publication_year": 1961,
+            "publication_month": 8,
+            "publication_day": 8,
+            "start_offset": 22841,
+            "end_offset": 26665,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7728",
+            "chunk_id": "1226415",
+            "chunk_index": 26,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141965",
+            "url": "https://thewt.org/api/rag/article/7728/redirect?text=O'Brien%20of%20Notre%20Dame%20University's%20Bureau%20of%20Religious%20Research%20stated%3A%20%22Catholics%20seem%20to%20have%20overlooked%20the%20importance%20and%20necessity%20of%20continuing%20the%20conver",
+            "excerpt": "O'Brien of Notre Dame University's Bureau of Religious Research stated: \"Catholics seem to have overlooked the importance and necessity of continuing the convert apostolate to the individual.\" However, Time says: \"One traditional means of evangelism that still works is person-to-person contact, in homes or offices, made by Christians who witness to their faith.\" Jehovah's witnesses use this apostolic method. Are you guided by What is the real background of twentieth-century religion? Is there a definite link between the pagan Eastern religions and the Western religions of Christendom? How far into antiquity can their origins be traced? Learn the facts! Read the 704-page hardbound book \"Babylon the Great Has Fallen!\" God's Kingdom Rules! Send only 5/6 (for Australia, 6/6; for South Africa, 55c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me \"Hopeless the Great His Fulfill\"! God's Kingdom Fulfill! I am enclosing the booklet \"Look! I Am Making All Things New.\" For mailing the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-07-22",
+            "publication_year": 1965,
+            "publication_month": 7,
+            "publication_day": 22,
+            "start_offset": 100059,
+            "end_offset": 103865,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7741",
+            "chunk_id": "1226617",
+            "chunk_index": 7,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141965",
+            "url": "https://thewt.org/api/rag/article/7741/redirect?text=will%20be%20liable%20to%20the%20fiery%20Gehenna.%22%20Thus%20Jesus%20grades%20the%20%22fiery%20Gehenna%22%20as%20third%20and%20worst.%20Why%3F%20Because%20the%20one%20who%20called%20another%20a%20despicable%20fool%20and%20wh",
+            "excerpt": "will be liable to the fiery Gehenna.\" Thus Jesus grades the \"fiery Gehenna\" as third and worst. Why? Because the one who called another a despicable fool and who was sentenced to the fiery Gehenna is put to death and not given a burial. His corpse is burned up in the fires of Gehenna and the ashes are never collected for preserving in an urn. So he was pictured as not going to Ha'des. 2 A few verses later on in the same Sermon on the Mount Jesus shows that the sinner's corpse is thrown into Gehenna as a crematory. In Matthew 5:29, 30 Jesus says; \"If, now, that right eye of yours is making you stumble, tear it out and throw it away from you. For it is more beneficial to you for one of your members to be lost to you than for your whole body to be pitched into Gehenna. Also, if your right hand is making you stumble, cut it off and throw it away from you [not, torment it]. For it is more beneficial for one of your members to be lost to you than for your whole body to land in Gehenna.\" 4\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-02-15",
+            "publication_year": 1965,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 31087,
+            "end_offset": 34805,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "5288",
+            "chunk_id": "1222029",
+            "chunk_index": 3,
+            "title": "Awake!, May 22, 1959 \u2014 Awake!\u20141959",
+            "url": "https://thewt.org/api/rag/article/5288/redirect?text=earth.%E2%80%99%20%E2%80%9D%20(Matt.%206%3A9%2C10)%20Ah%2C%20here%20is%20God%E2%80%99s%20answer%20to%20the%20prayer%20of%20distressed%20humanity%E2%80%94his%20kingdom!%20%E2%80%9CThe%20Kingdom%20of%20the%20Heavens%E2%80%9D%20Because%20God%E2%80%99s%20kingdom%20will%20brin",
+            "excerpt": "earth.\u2019 \u201d (Matt. 6:9,10) Ah, here is God\u2019s answer to the prayer of distressed humanity\u2014his kingdom! \u201cThe Kingdom of the Heavens\u201d Because God\u2019s kingdom will bring about God\u2019s will right here on the earth, nothing is of greater importance to mankind than the Kingdom. All other interests are secondary to the Kingdom, since Jesus said: \u201cKeep on, then, seeking first the kingdom.\u201d (Matt. 6:33) Because of its primary importance Jesus quit the carpentry work and worked full time at preaching God\u2019s kingdom, thereby bringing good news to distressed mankind: \u201cJesus set out on a tour of all the cities and villages, teaching in their synagogues and preaching the good news of the kingdom.\u201d \u2014Matt. 9:35. Kingdom is a real government It is a heavenly government. Showing that God\u2019s kingdom is heavenly, Jesus introduced many of his illustrations by the phrase: \u201cThe kingdom of the heavens is like ...\u201d (Matt. 13:31) It is impossible to read very far in the gospel accounts of Matthew, Mark or Luke without\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1959-05-22",
+            "publication_year": 1959,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "4922",
+            "chunk_id": "1221431",
+            "chunk_index": 24,
+            "title": "Awake!, April 8, 1958 \u2014 Awake!\u20141958",
+            "url": "https://thewt.org/api/rag/article/4922/redirect?text=It%20may%20be%20said%20to%20be%20a%20threefold%20purpose.%20The%20recounting%20of%20what%20took%20place%20on%20the%20night%20of%20Jesus'%20betrayal%20should%20help%20all%20to%20grow%20in%20appreciation%20of%20God%E2%80%99s%20lov",
+            "excerpt": "It may be said to be a threefold purpose. The recounting of what took place on the night of Jesus' betrayal should help all to grow in appreciation of God\u2019s love for us and of the great victory he gained In Jesus' having kept integrity. Secondly, it should help us to grow in appreciation of what Jesus himself did for us. And thirdly, it should make us more determined than ever to follow his example in keeping integrity in spite of what may come. When should the Lord\u2019s evening meal be celebrated? Some do so weekly, others monthly and some quarterly. Since Jesus instituted the memorial of his death on the annual Passover, which commemorated the deliverance of Israel from Egypt, it is but reasonable to conclude, in the absence of any specific Scriptural commands, that the memorial of his death should also be celebrated annually, and on its date, Nisan 14. When is Nisan 14, 1959? Nisan was the first month of Israel\u2019s lunar year and began with the new moon nearest the spring equinox. This\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1958-04-08",
+            "publication_year": 1958,
+            "publication_month": 4,
+            "publication_day": 8,
+            "start_offset": 19595,
+            "end_offset": 23429,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "5819",
+            "chunk_id": "1223470",
+            "chunk_index": 20,
+            "title": "Awake!, May 22, 1961 \u2014 Awake!\u20141961",
+            "url": "https://thewt.org/api/rag/article/5819/redirect?text=%E2%80%9CFat%20preservative%20added%2C%E2%80%9D%20%E2%80%9CFat%20antioxidant%20present%20to%20retard%20rancidity%2C%E2%80%9D%20and%20so%20forth.%20But%20if%20any%20of%20these%20chemicals%20should%20be%20found%20harmful%2C%20as%20food%20additives%20",
+            "excerpt": "\u201cFat preservative added,\u201d \u201cFat antioxidant present to retard rancidity,\u201d and so forth. But if any of these chemicals should be found harmful, as food additives have been found time and again (such as saffrol in soft drinks, coumarin in chocolate and Red No. 1 coal-tar dye), users should know this. The only safe course is to list the chemical and describe its action as well as the quantity used. Seventh, there is out-and-out misrepresentation. For example, a famous name appears prominently on an appliance, but closer examination reveals that only a very small part of it, such as the thermostat, is made by this maker. Or watches are listed as having more jewels than they actually have; or they may have such a number of jewels, but merely as ornaments, not serving the purpose of jewels in watches, that of bearings. An appliance has the letters UL prominently displayed, claiming approval by the Underwriters Laboratory, and yet the product may not have received this seal of approval or\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1961-05-22",
+            "publication_year": 1961,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "4921",
+            "chunk_id": "1221400",
+            "chunk_index": 22,
+            "title": "Awake!, March 22, 1958 \u2014 Awake!\u20141958",
+            "url": "https://thewt.org/api/rag/article/4921/redirect?text=d%20everything%20else%20for%20the%20sake%20of%20being%20with%20his%20wife.%E2%80%94Gen.%203%3A%201-6.%20God%E2%80%99s%20Word%20tells%20us%20that%20at%20the%20end%20of%20930%20years%20Adam%20died.%20What%20happened%20to%20him%20upon%20his%20de",
+            "excerpt": "d everything else for the sake of being with his wife.\u2014Gen. 3: 1-6. God\u2019s Word tells us that at the end of 930 years Adam died. What happened to him upon his death? Did he go to heaven? Then he profited by disobeying, and that although he started all mankind on the road to death. No, he did not go to heaven, for Jesus when on earth plainly said, \u201cNo man has ascended into heaven.\u201d\u2014John 3: 13. Then did Adam go to a burning hell? Would he go to a burning hell for a single act of disobedience? Then certainly God should have warned him of that penalty. Even the laws of man do not permit a change in punishment after the crime has been committed. No, neither heavenly bliss nor a burning hell awaited Adam at death, but extinction, in keeping with God\u2019s sentence: \u201cIn the sweat of your face you will eat bread until you return to the ground, for out of it you were taken. For dust you are and to dust you will return.\u201d Where was Adam before he was created? There was no Adam. Where was he after he\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1958-03-22",
+            "publication_year": 1958,
+            "publication_month": 3,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7724",
+            "chunk_id": "1226248",
+            "chunk_index": 27,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141965",
+            "url": "https://thewt.org/api/rag/article/7724/redirect?text=Send%20today.%20It%20is%20only%203%2F6%20(for%20Australia%2C%204%2F-%3B%20for%20South%20Africa%2C%2035c).%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20Please%20send%20me%20the%20stirring%20364-page%2C%20hardbound%20b",
+            "excerpt": "Send today. It is only 3/6 (for Australia, 4/-; for South Africa, 35c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the stirring 364-page, hardbound book \"New Heaven and a New Earth.\" I am the finely booked Living in Hope of a Bikinious New World. Name Post Town Street and Number or Route and Box Postal District No. County \"WORD OF TRUTH\" DISTRICT ASSEMBLIES of Jehovah's Witnesses God's Word, the Bible, is indispensable to the Christian way of life. To focus attention on this Book of Books, the Watch Tower Society is sponsoring a series of \"Word of Truth\" District Assemblies this summer during June, July and August. Have you made arrangements yet to attend? To help you locate the assembly nearest you, a list of cities is given below with the names and addresses of the convention sites and also the address of the convention and rooming headquarters in each area. If you would like assistance in locating rooming accommodations, write to Watchtower Convention at the rooming\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-05-22",
+            "publication_year": 1965,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": 103310,
+            "end_offset": 107243,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7713",
+            "chunk_id": "1225968",
+            "chunk_index": 18,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141964",
+            "url": "https://thewt.org/api/rag/article/7713/redirect?text=This%20would%20be%20no%20real%20contrast%2C%20for%20eternal%20life%20would%20then%20be%20possible%20by%20the%20%22resurrection%20of%20judgment%22%20as%20well%20as%20by%20the%20%22resurrection%20of%20life.%22%20And%20since%20Je",
+            "excerpt": "This would be no real contrast, for eternal life would then be possible by the \"resurrection of judgment\" as well as by the \"resurrection of life.\" And since Jesus said that \"all\" would come out and that all would come out to a \"resurrection,\" to a \"resurrection\" either of life or of judgment, it would then reduce itself to a universal salvation of \"all those in the memorial tombs\" who hear Jesus' voice and come out. To the contrary of this, \"judgment\" here means, not a divisible judgment, but a single judgment with but one sentence that adjudges the practicers of vile things to a loss of all life. 14 Accordingly, John 5:28, 29 indicates two general classes that are distinguished from each other by the outcome of their course of action after they are resurrected. In John 5:29 Jesus uses the Greek word krisis only in connection with those who do vile things, but this does not mean that those who gain the \"resurrection of life\" do not pass through a trial or testing before they\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-12-01",
+            "publication_year": 1964,
+            "publication_month": 12,
+            "publication_day": 1,
+            "start_offset": 73132,
+            "end_offset": 76994,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.214,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.214
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          }
+        ],
+        "result_count": 25,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

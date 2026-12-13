@@ -1,0 +1,972 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"SERVICE YEAR REPORT\\\" \\\"United States\\\" OR \\\"U.S. of America\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"oldest_first\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"6817\",\"chunk_id\":\"1253970\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=1950%20YEARBOOK%20of%20Jehovah%E2%80%99s%20witnesses%20containing%20report%20for%20the%20service%20year%20of%201949%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT\",\"excerpt\":\"1950 YEARBOOK of Jehovah\u2019s witnesses containing report for the service year of 1949 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 2, N.Y., U.S.A. Branch offices appear on last page Copyright, 1949, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Alaska ..................................... Argentina ................................. Australia .................................. Austria .................................... Bahamas .................................. Basutoland ................................ Bechuanaland ............................. Belgian Congo ............................. Belgium.................................... Bermuda ................................... Bolivia ..................................... Brazil ..................................... British Guiana ............................ British Honduras .......................... British Isles ............................... British West Indies ....................... Burma ..................................... Cameroon .................................. Canada .................................... Ceylon ..................................... Chile ....................................... China ...................................... Colombia\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4501,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.561,\"scores\":{\"vector\":0.617,\"phrase\":1,\"boost\":0,\"final\":1.561},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6817\",\"chunk_id\":\"1253980\",\"chunk_index\":10,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=The%20Watch%20Tower%20Bible%20%26%20Tract%20Society%2C%20the%20governing%20body%20of%20Jehovah%E2%80%99s%20witnesses%2C%20has%20pointed%20out%20through%20its%20publications%20that%20the%20kingdom%20of%20heaven%20was%20establ\",\"excerpt\":\"The Watch Tower Bible & Tract Society, the governing body of Jehovah\u2019s witnesses, has pointed out through its publications that the kingdom of heaven was established in 1914, and it has shown in its writings how the signs of the present day are fulfilling prophecy in proof of the establishment of that kingdom. The first World War was one of the first signs foretold by Jesus in the 24th chapter of Matthew as marking the end of the Gentile times and the beginning of Christ\u2019s reign in heaven. The Watchtower magazine has proved this many times in its columns. Were there many proclaimers or announcers of this established Kingdom then? Yes, there were quite a number scattered throughout the world; but when the world war broke forth in all its fury, many of the Branch offices of the Society were closed and Jehovah\u2019s witnesses almost everywhere were cast into prison, many killed, and their organization considerably broken up. In fact, those at the headquarters offices at 124 Columbia Heights, Brooklyn, New York, were taken away and put in Atlanta prison, but by following through with the slow court procedure and taking the case before the Supreme Court of the United States, the officers of the Society were acquitted. By the time the officials of the Society were freed from jail the clergy and the government officials felt that the Watch Tower Society and its representatives were pretty well knocked out and would remain inactive. They were as though dead in the streets.\u2014Rev. 11: 8. You cannot keep Jehovah\u2019s witnesses silent. They must preach the Word! They were revived from the deathlike condition and began storing up more treasures in heaven. In 1918 there were only 3,868 persons announcing the King and the Kingdom in all the world. Being strengthened by the spirit of the Lord, and because of their determination to press on, maintaining their integrity, they were richly blessed. Never slacking their hand, they went forward, singing praises \u201cyet more and more\u201d, and as\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":35389,\"end_offset\":39363,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\",\"United States\"]},{\"article_id\":\"6817\",\"chunk_id\":\"1253987\",\"chunk_index\":17,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=These%20meetings%20were%20well%20advertised%2C%20and%20handbills%20were%20distributed%2C%20placards%20printed%2C%20notices%20put%20in%20stores%2C%20letters%20sent%20out%20to%20interested%20persons%E2%80%94all%20requiri\",\"excerpt\":\"These meetings were well advertised, and handbills were distributed, placards printed, notices put in stores, letters sent out to interested persons\u2014all requiring additional printing on the part of the Society. Along with letterheads and normal supplies for office use, the handbill and tract orders made it necessary for the Society to print 231 million pieces during 1949. This is over and above the printing of the magazines, books, Bibles and booklets. Such work can be carried on because some people are giving what they have to the poor. Jehovah\u2019s witnesses love to give to the people world-wide, regardless of nationality, color or creed. That is why they devote their time, physical strength and funds to the preaching of the gospel. Contributions were made by them during the past year to carry on the Society\u2019s worldwide expansion program. One feature of its expansion program was in helping its missionaries and smaller Branch organizations financially to the extent of $591,358.96. At the present time there are 63 Branch offices of the Watch Tower Bible & Tract Society directing the work in different areas of the earth. There are also 107 missionary homes, in 77 different countries. The total number of missionaries who are now in foreign assignments outside the United States and Canada, except Quebec, is 652, all of whom are graduates of the Watchtower Bible School of Gilead. Five hundred of these are working out of the 107 missionary homes, while others of these trained missionaries are doing general pioneer work in different countries. Some are working in Bethel homes, and some are circuit or district servants or Branch servants. Another great field for personal expansion activity is the pioneer work. During the 1949 service year there was an average of 1,451 special pioneers assigned to certain territories that needed special attention, and these have done excellent work. In this special pioneer group are included the missionaries who are scattered\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":59072,\"end_offset\":62111,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.212,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.212},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6818\",\"chunk_id\":\"1254237\",\"chunk_index\":1,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=Spain%20....................................%20Sudan%20....................................%20Surinam%20...................................%20255%20253%2083%20155%20257%20Swaziland%20S\",\"excerpt\":\"Spain .................................... Sudan .................................... Surinam ................................... 255 253 83 155 257 Swaziland Sweden Switzerland Syria Tanganyika Territory Thailand Togo Turkey Uganda United States of America Uruguay Venezuela Virgin Islands Yugoslavia 1951 YEARBOOK of Jehovah\u2019s Witnesses H JEHOVAH knows those who belong to him.\u201d I (2 Tim. 2:19, NW) His creatures, then, should try to know Jehovah. The majority of men have failed in gaining knowledge of Jehovah because of their indifference toward his Word. It is through his Word, the Bible, that Jehovah has revealed himself to men; yet very few persons have taken time to read this collection of letters to us or even to listen to those who have read and are familiar with the Bible. The many letters and books contained within the Bible were written under inspiration for our learning and admonition. However, by far the greater number of the human race have chosen a god to their own liking or have set themselves above God and outside his authority. They do not see how he shows loving-kindness and protection under any and all conditions to those who belong to him. At the same time, men of the world do not fear Jehovah, the one who is able to destroy those opposing him. When Paul wrote to Timothy the words, \u201cJehovah knows those who belong to him,\u201d he had in mind a situation that existed many centuries earlier. It was an occasion that happened in the wilderness near Sinai where Moses had led the children of Israel when they left the land of Egypt. This was what happened: Ko-rah, Dathan and Abiram became arrogant and, along with two hundred and fifty of the Israelites who were leaders in the community, gathered together and protested against Moses and Aaron. They said they had had enough of Moses and Aaron and that they needed their services no longer. They claimed these two men 5 had exalted\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":3880,\"end_offset\":8221,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.57,\"scores\":{\"vector\":0.626,\"phrase\":1,\"boost\":0,\"final\":1.57},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6818\",\"chunk_id\":\"1254247\",\"chunk_index\":11,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=These%20are%20questions%20that%20we%20can%20all%20propound%20to%20ourselves.%20Then%20again%20as%20we%20look%20over%20all%20of%20these%20countries%2C%20we%20find%20that%2045%20countries%20out%20of%20the%20115%20report%20at\",\"excerpt\":\"These are questions that we can all propound to ourselves. Then again as we look over all of these countries, we find that 45 countries out of the 115 report at least a 34 per cent or more increase in their publishers in the field on the average every month as compared with last year. We wonder, How can they have such a marvelous increase? Again the same questions might be asked. INDIVIDUAL ACTION TOWARD INCREASE When we look at our task and the results thus far, the 18 per cent increase for all nations on the average is splendid; but if we are going to see Theocracy\u2019s increase as we have never seen it before, what must we do during the year 1951? Individually, we cannot bring in a half a publisher or a third of a publisher, but we can, as publishers of the new world, aid another creature to understand God\u2019s purposes, help him in going out in the work, grounding him well in the truth, and letting him see his privilege of being a minister of the Most High to join in this great shout like that of thunder and sing praises that Jehovah is King. By Jehovah\u2019s undeserved kindness a far greater crowd will sing these praises before Armageddon, and Jehovah\u2019s witnesses will share in gathering them. Would it not be well, then, for every one of Jehovah\u2019s witnesses today to try to help at least one person to gain sufficient knowledge of the truth during the coming year so as to aid him to become a regular publisher? We may have to conduct many studies to gain one for the Lord; but if we are able to do this and every- 1950 SERVICE YEAR REPORT OF 1949 1950 %Inc. Peak Av. No. Av. Av. over Pubs. Pio. Public Country Pubs. Pubs. 1949 1950 Pubs. Meet\u2019gs U. S. of America 82 958 98,468 19 108,144 5,273 71,964 Alaska 32 52 63 72 5 40 Azores 5 New 8 Bahamas 52 74 42 90 9 47 Bermuda\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":39883,\"end_offset\":44384,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\",\"U.S. of America\"]},{\"article_id\":\"6818\",\"chunk_id\":\"1254251\",\"chunk_index\":15,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=784%2019%2C394%2038%2C842%20597%207%2035%2C560%2064%2C730%20357%2015%2C129%2024%2C770%20271%203%2C940%2015%2C611%202%2C761%20322%2013%2C238%2015%2C954%2C418%2054%2C707%2C445%20622%2C094%2017%2C376%2C611%2018%2C782%2C972%20234%2C952%20one%20made%20i\",\"excerpt\":\"784 19,394 38,842 597 7 35,560 64,730 357 15,129 24,770 271 3,940 15,611 2,761 322 13,238 15,954,418 54,707,445 622,094 17,376,611 18,782,972 234,952 one made it his goal, regardless of in what land, territory, city, village or countryside he lives, the number of publishers would be doubled by the end of the service year. Every company will continue to strive for the quota of a 10 per cent increase as it has in previous years, but it should not stop at that. Why not, in addition, have every company, by the Lord\u2019s grace, strive for at least a 34 per cent increase on its peak number of publishers? In other words, let every company take the peak of publishers that it had during last year and add 34 per cent to that and make that your quota for your peak to be reached during your 1951 service year. If every organization, company, country or branch, can accomplish this, it will mean that by the end of 1951 we will have over a half million ministers interested in preaching this good news of the Kingdom. That will mean 500,396 persons, to be exact; surely a great crowd whose voice will sound like many waters and like heavy thunder, proclaiming that \u201cJehovah our God, the Almighty, has begun to rule as king\u201d. Can we expect such things to happen as we draw nearer to the battle of Armageddon? There is no reason why we should not, if all the good-will people are to be gathered into God\u2019s organization. Take last year\u2019s Memorial figures for example. There were 511,203 persons who assembled to celebrate the Lord\u2019s death. Why not aid one and all to proclaim him as King? When the prophet Zechariah said, \u201cThus says the Lord of hosts: Tn those days, ten men, from nations of every language, shall lay hold of him who is a Jew, saying \u201cLet us go with you; for we have heard that God is with you!\u201d \u2019 \u201d what did he mean? (Zech. 8 : 23, AT) He meant a greater crowd would manifest themselves. Ten men would take hol\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":56062,\"end_offset\":59143,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.21,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.21},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6819\",\"chunk_id\":\"1254533\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=yearbook%20OF%20JEHOVAH%E2%80%99S%20W1TNESSE%3A%201952%20Yearbook%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201951%20Also%20daily%20texts%20and%20comments%20Corporate%20Publ\",\"excerpt\":\"yearbook OF JEHOVAH\u2019S W1TNESSE: 1952 Yearbook of Jehovah\u2019s Witnesses containing report for the service year of 1951 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 2, N. Y., U. S. A. Branch offices appear on last page Copyright, 1951, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President P. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Alaska ............................ Angola ............................ Argentina ........................ Australia ......................... Austria ........................... Azores ............................ Bahamas ......................... Basutoland....................... Bechuanaland ..................... Belgian Congo ................... Belgium .......................... Bermuda ......................... Bolivia ........................... Borneo ............................ Brazil ............................. British Guiana ................... British Honduras ................. British Isles....................... British West Indies ............... Bulgaria .......................... Burma ............................ Cameroun ......................... Canada ........................... Ceylon ............................ Chile .............................. China ............................. Colombia\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4494,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.546,\"scores\":{\"vector\":0.607,\"phrase\":1,\"boost\":0,\"final\":1.546},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6819\",\"chunk_id\":\"1254687\",\"chunk_index\":154,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=Of%20the%2018%20brothers%20sentenced%20in%20February%201947%2C%209%20are%20still%20in%20prison.%20After%20these%2C%20other%20publishers%20got%20shorter%20or%20longer%20sentences%2C%20so%20that%20at%20present%20there%20ar\",\"excerpt\":\"Of the 18 brothers sentenced in February 1947, 9 are still in prison. After these, other publishers got shorter or longer sentences, so that at present there are 20 of our brothers in prison. All these we regularly help with food packages. In this respect we were very grateful to the Lord that we received from abroad some food and a quantity of clothes, shoes, etc. With these we were able to help many destitute ones. It is our resolution to serve faithfully with the Lord's help under the direction of his \u201cfaithful and discreet slave\u201d and to thus participate with our feeble strength in the vindication of his holy name. We do not know what the Lord in his wisdom will permit to come upon us yet, but whatever may be our experiences in the future we will ask him to strengthen us so that we may endure faithfully to the end. For this we pray and thank Jehovah, to whom all praise is due. IN APPRECIATION Jehovah\u2019s witnesses are very grateful to their God for the undeserved kindness shown to them, for truly it is a privilege and honor to be one of those called to declare the good news to the nations. The congregation of the body of Christ, which had its beginning nineteen hundred years ago, was chosen especially by God to do this great work. Today there is a remnant of this body of Christ still upon the earth. But they are not alone in making this expression of appreciation, because today thousands upon thousands of \u201cother sheep\u201d are busying themselves with the Kingdom interests. Christ Jesus has informed us that he has \u201cother sheep\u201d, and these he will gather together so that there will be one Shepherd and one flock. The report of Jehovah\u2019s witnesses as set forth in this Yearbook for 1952 shows that there is one flock and that all of the flock have the one Shepherd. The report reveals their joy in service and the happiness they have in associating one with another in declaring the good news of the Kingdom in all parts of the world as they have opportunity. All o\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":574347,\"end_offset\":576970,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\"]},{\"article_id\":\"6819\",\"chunk_id\":\"1254548\",\"chunk_index\":15,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=Thus%20the%20organization%20functions%20and%20good%20results%20are%20forthcoming.%20As%20the%20years%20roll%20on%2C%20the%20persons%20interested%20in%20the%20true%20Word%20of%20God%20associate%20themselves%20with\",\"excerpt\":\"Thus the organization functions and good results are forthcoming. As the years roll on, the persons interested in the true Word of God associate themselves with Jehovah\u2019s witnesses and become part of this peaceful, life-loving new world society. As stated, not only do they pray and look forward to life in a paradise earth, but they work for it. They spend their time and energy and funds in the interests of God\u2019s kingdom; they devote themselves wholeheartedly to that work now. They believe it with all their heart and they preach it. Jehovah\u2019s witnesses world-wide constitute a society of ministers. There is no clergy class or laity class; all of them are one society of people happy in the glorious treasure of service they have received from the Most High God. These Kingdom workers use many corporations throughout the world to earry on their work, as in the state of Pennsylvania, in the United States, they use the Watch Tower Bible & Tract Society. This corporation deals primarily with the foreign branch activity and the missionary service. In America the Lord\u2019s people have another corporation, known as the Watchtower Bible and Tract Society, Incorporated, of New York state. This Society operates the Bethel home and the large printing plant located in Brooklyn, New York. Also, it directs the general activity of the witnesses of Jehovah throughout the United States. It also operates radio station WBBR and directs the Watchtower Bible School of Gilead, where missionaries are specially trained for foreign service. Having been trained under the supervision of the Watchtower Bible School of Gilead, the missionaries are then sent forth to lands throughout the world by the Watch Tower Bible & Tract Society, a Pennsylvania corporation. In many other countries of the earth there are corporations formed, such as the International Bible Students Association of Great Britain and Canada. There are other corporations in Cuba, Brazil, France, Switzerland, Sweden and other\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":54815,\"end_offset\":58498,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.208,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.208},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6820\",\"chunk_id\":\"1255552\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6820/redirect?text=1953%20YEARBOOK%20OF%20JEHOWi%E2%80%99S%20WITNESSES%201953%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201952%20Also%20daily%20texts%20and%20comments%20Corporate%20\",\"excerpt\":\"1953 YEARBOOK OF JEHOWi\u2019S WITNESSES 1953 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of 1952 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC, INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 2, N. Y., U. S. A. Branch offices appear on last page Copyright, 1952, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A PRYCE HUGHES Vice-President E. C, CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Aden Protectorate ......................... Alaska .................................. Algeria .................................... Angola .................................... Argentina ................................. Australia .................................. Austria .................................... Azores ..................................... Bahamas .................................. Basutoland ................................ Bechuanaland ............................. Belgian Congo ............................. Belgium .................................. Bermuda .................................. Bolivia .................................... Brazil ..................................... British Guiana ............................. British Honduras .......................... British Isles ............................... British West Indies ....................... Bulgaria ................................. Burma\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1953\",\"publication_year\":1953,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4491,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.546,\"scores\":{\"vector\":0.608,\"phrase\":1,\"boost\":0,\"final\":1.546},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6820\",\"chunk_id\":\"1255566\",\"chunk_index\":14,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6820/redirect?text=If%20you%20do%2C%20we%20can%20expect%20a%2020%20per%20cent%20increase%20in%20the%20peak%20number%20of%20publishers%20in%20every%20company%20in%20the%20world%20and%20a%20corresponding%2020%20per%20cent%20increase%20in%20the%20y\",\"excerpt\":\"If you do, we can expect a 20 per cent increase in the peak number of publishers in every company in the world and a corresponding 20 per cent increase in the year\u2019s peak report for 1953. Why not strive to hit this new peak of 512,044 by the end of April 1953? It can be done by striving for maturity and happiness and by really helping the 54,707 individuals who symbolized their dedication to Jehovah\u2019s service last year by water baptism. Jehovah God will bring these mature, happy ministers into his kingdom of righteousness in not too long a time. Paul said: \u201cForgetting the things behind and stretching forward to the things ahead, I am pursuing down toward the goal for the prize of the calling above and which God extends in Christ Jesus. Let us, then, as many of us as are mature, be of this mental attitude; and if you are mentally inclined otherwise in any respect, God will reveal the above attitude to you. At any rate, to what extent we have made progress, let us go on walking orderly in this same routine.\u201d (Phil. 3:13-16, NW) The anointed remnant must be of this mental attitude, and the other sheep too are urged to follow the same advice. All of us have experienced the sorrow and unhappiness of this old world. Now having turned to God\u2019s Word we have learned what it means to be happy and joyful in his organization. So Peter said: \u201cAccordingly, put away all moral badness and all deceitfulness and hypocrisy and envies and all kinds of backbiting, and, as newborn infants, form a longing for the unadulterated milk belonging to the word, that through it you may grow to salvation, provided you have tasted that the Lord is kind.\u201d (1 Pet. 2:1-3, NW) So Jehovah\u2019s servants everywhere are trying to help the \u201cnewborn infants\u201d to grow up and gain salvation. There are many of these young ones who need help as babes in the truth. At the Memorial service of Jehovah\u2019s witnesses last year there were 667,099 who associated themselves with God\u2019s people on that one night. It is eas\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1953\",\"publication_year\":1953,\"publication_month\":null,\"start_offset\":50745,\"end_offset\":54676,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\",\"U.S. of America\"]},{\"article_id\":\"6820\",\"chunk_id\":\"1255582\",\"chunk_index\":30,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6820/redirect?text=Wolf%2C%20Hans%20Wood%2C%20Victor%20Winston%20Woodard%2C%20Hermon%20Alexander%20Woodburn%2C%20James%20Hardy%20Woodburn%2C%20Martin%20Woodburn%2C%20Sydney%20Woodworth%2C%20Harold%20P.%20Woodworth%2C%20W.%20Eldon%20Worsl\",\"excerpt\":\"Wolf, Hans Wood, Victor Winston Woodard, Hermon Alexander Woodburn, James Hardy Woodburn, Martin Woodburn, Sydney Woodworth, Harold P. Woodworth, W. Eldon Worsley, Arthur Albert Wosu, Amos Anucha Wozniak, Andre Wright, Clare James Wright, William H. Wrobel, Paul Wulle, Otto Wuttke, Ricardo Wynes, Emlyn Wynn, John Alfred Yacos, William Yaremchuk, William Yeatts, Hugh Macmillan Yeatts, Lowell K. Yeatts, Thomas Russell Young, Charles W. O. Young, William Loyd Yount, Warren Yuchnlewicz, Stanley Zaharladls, John Zaklan, Arthur S. Zamora. Belisarlo Zavitz, Gerald Zbinden, Kornelius Zbylut, Michel Zedi, Ernst Zenke, Howard Winston Zetty, Edward Zieroth, Willi Zilke, Otto Zook, Aquilla B. Zuercher, Franz WATCHTOWER BIBLE SCHOOL OF GILEAD This Bible school was established February 1, 1943. The purpose of the school is to give further divine education to ordained ministers. The Society calls from its world-wide field specially selected men and women and gives them training at Gilead School for missionary work. In the past nine and one-half years we have entered 2,039 such students; and of that number, 1,953 have completed the course. The 19 classes were made up of 653 single brothers, 614 single sisters and 686 married persons. Ordained ministers were called from 46 different countries including the United States; so it is not a school just for Americans, but it is a school to train Jehovah\u2019s witnesses no matter where they live in the world, and 784 of those who have finished the course have come from countries outside the United States. The only ones who are given this education are those selected by the president of the Society upon the recommendation of the branch servants. The life at the School is a very busy one, because from eight o\u2019clock in the morning until 12:15 the students are going to classes, and in the afternoon from 1:15 until 2:30 there is a lecture period by one of the instructors or a guest speaker. Suitable homework is given to all of tho\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1953\",\"publication_year\":1953,\"publication_month\":null,\"start_offset\":110970,\"end_offset\":115182,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6821\",\"chunk_id\":\"1255827\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6821/redirect?text=1954%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201953%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT\",\"excerpt\":\"1954 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of 1953 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N. Y., U. S. A. Branch offices appear on last page Copyright, 1953, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Page Aden Alaska Algeria Angola Argentina Aruba, N.W.1 Australia Austria Azores Bahamas Basutoland Bechuanaland Belgian Congo Belgium Bermuda Bolivia Bonaire, N.W.1 Brazil British Guiana British Honduras British Isles British West Indies Bulgaria Burma Cameroun Canada Ceylon Chile China Colombia Costa Rica Cuba Cyprus Czechoslovakia Dahomey Denmark Dominican Republic Ecuador Egypt Eire (Ireland) El Salvador Ethiopia Faroe Islands Fiji Finland France French Equatorial Africa . 77 French Indo-China Gambia Germany, Eastern Germany, Western Gold Coast Greece Guadeloupe Guam Guatemala Haiti Hawaii Honduras Hong Kong Hungary Iceland India Indonesia Iran Iraq Islands (Sibia) Israel Italy Ivory Coast Page Page Jamaica ................185 Puerto Rico Japan ......................187 Romania Jordan ....................193 Saar\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1954\",\"publication_year\":1954,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4460,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.553,\"scores\":{\"vector\":0.614,\"phrase\":1,\"boost\":0,\"final\":1.553},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6821\",\"chunk_id\":\"1255889\",\"chunk_index\":62,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6821/redirect?text=ill.%20It%20is%20sincerely%20hoped%20that%20those%20who%20have%20taken%20their%20stand%20in%20the%20New%20World%20society%20are%20advancing%20to%20maturity.%20From%20the%20report%20of%20the%20branch%20servant%20it%20ap\",\"excerpt\":\"ill. It is sincerely hoped that those who have taken their stand in the New World society are advancing to maturity. From the report of the branch servant it appears that it is very easy to place literature; but we know that the responsibility is to follow up on our placements and to aid those who are seeking truth and righteousness. A few of the comments by the branch servant are printed here. One who had a good share In placing literature was a publisher who came out of the Lutheran Church and who has the advantage of knowing the local Indian dialect of La Paz department, which is Aymara. He has done much good placing literature, making back-calls and talking to the Indians who speak this language. But this year while others took a trip to the New World Society Assembly in New York he decided to take a vacation from his small repair shop and pioneer. The results of the three months of activity were gratifying; for he placed 510 books and Bibles, 1,006 individual magazines and made numerous back-calls. He witnessed in towns on the altiplano just out of La Paz and in towns and rurals of Yungas province, and the people were especially interested in the message in these rurals, where they also speak the dialect. He had good experiences to relate at nearly every service meeting. In Oruro it seems that the subscription campaign has never subsided, for even though the brothers there participate in bound-book and booklet campaigns they still send in many subscriptions. Here is an experience related by one of the Gilead graduates who has been there just a short time. \u201cWhile working business territory during the Watchtower campaign we asked permission to talk to the employees of the Mineral Bank. Permission was granted. We were ushered into the working part of the bank, a section unheard of in banks in the United States. We obtained only two or three subscriptions, because one man said he would get the names of all who would like the subscriptions. We returned time and\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1954\",\"publication_year\":1954,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.552,\"scores\":{\"vector\":0.614,\"phrase\":1,\"boost\":0,\"final\":1.552},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6821\",\"chunk_id\":\"1255842\",\"chunk_index\":15,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6821/redirect?text=free.%E2%80%99%20More%20and%20more%20let%20each%20of%20us%20%E2%80%9Cmake%20known%20to%20the%20sons%20of%20men%20his%20mighty%20acts%2C%20and%20the%20glory%20of%20the%20majesty%20of%20his%20kingdom.%E2%80%9D%20%E2%80%9CBECOME%20DOERS%20OF%20THE%20WORD%2C%20AND\",\"excerpt\":\"free.\u2019 More and more let each of us \u201cmake known to the sons of men his mighty acts, and the glory of the majesty of his kingdom.\u201d \u201cBECOME DOERS OF THE WORD, AND NOT HEARERS ONLY\u201d J EHOVAH\u2019S command to those in the New World society is to \u201cpreach the word.\u201d That word is the truth about Jehovah God and his Son, Christ Jesus, the new world of righteousness and all the (Continued on page 36) 1953 SERVICE YEAR REPORT OF 1952 1953 %Inc. Peak Av. No. Av. Av. over Pubs. Pio. Public Country Pubs. Pubs. 1952 1953 Pubs. Meet'gs U. S. of America 126,626 139,966 11 153,624 6,921 97,607 Alaska 72 101 40 109 8 53 Bermuda 15 17 13 21 3 12 Fr. Equ. Africa 83 235 183 416 1 10 Guadeloupe 77 86 12 109 2 143 Guam 13 23 8 27 1 Iceland 8 7 8 5 9 Islands <Sibia) 3 4 33 4 4 65 Israel IS 21 31 31 5 11 Korea 124 312 152 417 14 21 Morocco 1 New 1 St. Martin, F.W.I. 3 4 33 6 1 20 Argentina 2,232 2,579 16 2,742 96 1,393 Australia 5,716 6,302 10 7,141 320 4,739 American Samoa 1 1 1 1 Fiji Islands 30 36 20 51 4 24 Papua 2 5 150 11 1 Western Samoa 4 16 300 19 2 3 Austria 2,772 3,101 12 3,410 77 2,137 Bahamas 93 92 100 8 73 Belgium 3,120 3,406 9 3,623 96 1,644 Luxembourg 96 109 14 116 5 88 Bolivia 100 95 113 29 54 Brazil 5,103 5,774 13 6,429 194 3,546 British Guiana 284 325 14 376 39 263 British Honduras 78 76 87 10 52 British Isles 24,847 26,104 5 28.097 1,000 25,533 Eire 116 143 23 173 38 192 Malta 2 New 2 British W.I. (Trln.) 1,192 1,163 1,293 71 1,183 Anguilla 1 2 100 2 Antigua 35 37 6 46 3 55 Barbados 415 480 16 581 16 567 Carnacou 1 8 700 12 18 Dominica 45 53 18 62 2 54 Grenada 73 85 16 113 4 98 Montserrat 6 5 9 8 Nevis 13 20 54 22 2 32 St. Kitts 37 43 16 52 4 11 St. Lucia 27 28 4 33 4 57 St. Vincent 36 40 11 44 5 25 Tobago 35 29 47 2 23 Burma 109 108 123 9 52 Canada 20,338 22,350 10 24,882 994 12,914 Chile 720 824 14 913 79 464 China 24 20 25 3 Colombia 281 368 31 405 35 226 Costa Rica 1,583 1,551 1,714 38 600 Cuba 8,634 9,085 5 9,917 329 4,673 Cyprus 313 328 5 361 15 89 Denmark 6,056 6,765\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1954\",\"publication_year\":1954,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\",\"U.S. of America\"]},{\"article_id\":\"6822\",\"chunk_id\":\"1256117\",\"chunk_index\":16,\"title\":\"1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6822/redirect?text=They%20are%20not%20afraid%20of%20the%20wars%20or%20the%20rumors%20of%20wars.%20The%20reason%3A%20They%20have%20hope.%20They%20know%20the%20outcome.%20They%20have%20read%2C%20yes%2C%20studied%20God%E2%80%99s%20Word%20and%20so%20feel%20co\",\"excerpt\":\"They are not afraid of the wars or the rumors of wars. The reason: They have hope. They know the outcome. They have read, yes, studied God\u2019s Word and so feel content and satisfied and sure. Let each of us, then, holding fast the public declaration of our hope, be like that man of whom the psalmist wrote: \u201cHe shall not be afraid of evil tidings: his heart is fixed, trusting in Jehovah.\u201d\u2014Ps. 112:7, AS. THEY ARE NOT AFRAID Jehovah\u2019s witnesses are filled with confidence in Jehovah, the living God. They see his direction of them and they observe how he aids them in their service. They appreciate that they are backed up by his holy spirit or active force. They see the strength in the unity of Jehovah\u2019s organization and they rejoice in sticking together in performing his purposes. Knowing that Jehovah is with them, Jehovah\u2019s witnesses are not afraid. The psalmist says: \u201cJehovah is my light and my salvation; whom shall I fear? Jehovah is the strength of my life; of whom shall I be afraid? When evil-doers came upon me to eat up my flesh, even mine adversaries and my foes, they stumbled and fell. Though a host should encamp against me, my heart shall not fear: though war should rise against me, even then will I be confident. One thing have I asked of Jehovah, that will I seek after: That I may dwell in the house of Jehovah all the days of my life, to behold the beauty of Jehovah, and to inquire in his temple.\u201d (Ps. 27:14, AS) Every one of Jehovah\u2019s witnesses wants to dwell in the house of Jehovah forever. They have dedicated themselves as Jehovah\u2019s slaves and they are fully cognizant of Jehovah\u2019s will concerning them. They know what he wants them to do despite any outside influences. Knowing that the taking in of more knowledge of him and his purposes is the right thing to do and the way to life eternal, and knowing that they want to live so they can serve Jehovah, they certainly will not be fearful of anyone else. So they ask: \u201cWhom shall I fear?\u201d If they fear man,\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1955\",\"publication_year\":1955,\"publication_month\":null,\"start_offset\":53086,\"end_offset\":57239,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\"]},{\"article_id\":\"6822\",\"chunk_id\":\"1256101\",\"chunk_index\":0,\"title\":\"1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6822/redirect?text=1955%20YEARBOOK%20OF%20JEHOVAH%E2%80%99S%20WITNESSES%20containing%20report%20for%20the%20service%20year%20of%201954%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT\",\"excerpt\":\"1955 YEARBOOK OF JEHOVAH\u2019S WITNESSES containing report for the service year of 1954 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N. Y., U. S. A. Branch offices appear on last page Copyright, 1954, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Aden Alaska Algeria Angola Argentina Aruba, N. W. 1 Australia Austria Azores Bahamas Basutoland Bechuanaland Belgian Congo Belgium Bermuda Bolivia Bonaire, N. W. I Brazil British Guiana British Honduras British Isles Bulgaria Burma Cameroun Canada Ceylon Chile China Colombia Costa Rica Cuba Cyprus ... Czechoslovakia . Dahomey Denmark Dominican Republic Ecuador Egypt Page Eire El Salvador Eritrea ....... Ethiopia Falkland Islands Faroe Islands Fiji Finland France French Equatorial Africa . 76 French Togoland Gambia Germany, Eastern Germany, Western Gold Coast Greece Greenland Guadeloupe Guam Guatemala Haiti Hawaii Honduras Hong Kong Hungary Iceland India Indochina Indonesia Iran Iraq Israel Italy Ivory Coast Jamaica Japan Jordan Kalimantan ..... Page Page Kenya Korea Kuwait Lebanon Leeward\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1955\",\"publication_year\":1955,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4489,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.206,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.206},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6822\",\"chunk_id\":\"1256127\",\"chunk_index\":26,\"title\":\"1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6822/redirect?text=Of%20these%2C%2017%2C884%20professed%20to%20be%20of%20the%20anointed%2C%20confidently%20hoping%20to%20be%20joint%20heirs%20with%20Christ%20Jesus%2C%20believing%20in%20their%20heart%20that%20because%20they%20are%20begotte\",\"excerpt\":\"Of these, 17,884 professed to be of the anointed, confidently hoping to be joint heirs with Christ Jesus, believing in their heart that because they are begotten by God\u2019s holy spirit they, according to the will of Jehovah, will receive their resurrection to heavenly glory. All the others, well over 800,000, happily look forward to life on the new earth under the permanent rulership of the kingdom of heaven. Jehovah\u2019s witnesses have a big work to bring all of these on to maturity so that they, all of them, can be able ministers. The Watch Tower Bible and Tract Society is very glad to see that Jehovah has blessed and prospered the efforts to organize the work world-wide. With millions afield who have been served we are very grateful, too, for the unsolicited contributions that our brothers in all parts of the earth have sent in to the Society so that this constantly expanding witness can be carried on to the ends of the earth. To care for the work outside the United States the Society spent through its seventy-five branch offices over three million dollars during the year. To sustain missionaries alone and to aid them in their field activity the Society has spent nearly half a million dollars. How it cheers our hearts to see that a work of such proportions can be accomplished with such a small amount of funds! Of course, each local congregation has spent freely, too, to take care of its Kingdom Hall and to put on local public meetings in all parts of its territory; and if to that we were to add what individual publishers themselves spent during the year for transportation, by car, bus, train, plane and otherwise, to get to the homes of their willing listeners, as well as to attend circuit, district and national assemblies for training themselves to do better service in the public interest, it would total many, many more millions. But this is their gift to Jehovah God, an expression of their joy, their thankfulness that they can spend of what they, in fact, have\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1955\",\"publication_year\":1955,\"publication_month\":null,\"start_offset\":88108,\"end_offset\":92199,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.206,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.206},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256391\",\"chunk_index\":14,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=The%20communistic%20nations%2C%20the%20democratic%20nations%2C%20the%20religionists%2C%20the%20politicians%2C%20the%20commercialists%2C%20all%20object%20to%20the%20persistent%20earth-wide%20heralding%20of%20God\",\"excerpt\":\"The communistic nations, the democratic nations, the religionists, the politicians, the commercialists, all object to the persistent earth-wide heralding of God\u2019s wonderful triumphant kingdom for the blessing of all mankind. The objectors do not want it! They are opposed to God\u2019s kingdom. But despite all the opposition that comes against Jehovah\u2019s witnesses they move forward in greater numbers and with greater zeal than ever before in carrying out exclusive devotion to the Sovereign Ruler, Jehovah. They are dedicated to God for doing this service. They know by experience that Jesus\u2019 words are true: \u201cMy load is light.\u201d They also know that if they take up this load and get under the yoke with Christ Jesus they are going headlong into opposition from the Devil\u2019s organization. But despite the opposers\u2019 activity, Jehovah\u2019s witnesses in the year 1955 have had the grandest field-service report ever offered in honor of Jehovah\u2019s name and in defense of his Word. They have been bringing the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":52743,\"end_offset\":57240,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\",\"U.S. of America\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256377\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=1956%20YEARBOOK%20OF%20JEHOVAH%E2%80%99S%20WITNESSES%201956%20Yearbook%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201955%20Also%20daily%20texts%20and%20comments%20Corporate\",\"excerpt\":\"1956 YEARBOOK OF JEHOVAH\u2019S WITNESSES 1956 Yearbook of Jehovah\u2019s Witnesses containing report for the service year of 1955 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1955, by Watch Tower Bible & Tract Society of Pennsylvania Made In the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer INDEX OF COUNTRIES Page Alaska\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4043,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.206,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.206},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256399\",\"chunk_index\":22,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=If%20it%20were%20not%20for%20the%20generosity%20of%20Jehovah%E2%80%99s%20witnesses%20in%20supporting%20the%20printing%20of%20these%20sermons%2C%20this%20extensive%20distribution%20could%20never%20be%20accomplished.%20F\",\"excerpt\":\"If it were not for the generosity of Jehovah\u2019s witnesses in supporting the printing of these sermons, this extensive distribution could never be accomplished. Furthermore, if it were not for the zeal and the devotion that all of these witnesses are giving to Jehovah God, this distribution could never be reported here. It is their labor of love that makes it possible for the New World society to put the literature out in such tremendous quantities. To do this work is a joy to the heart of every one of Jehovah\u2019s servants; and they fully agree with Christ Jesus when he said, \u201cMy load is light.\u201d Our work is to preach this good news of the Kingdom. The Devil\u2019s organization, the archenemy of Jehovah God, is trying to make this work very difficult and tries to throw every obstacle in its way that he can to slow it down or turn God\u2019s servants away from true worship. In this he will fail, for in the end all persons who gain eternal life will give to Jehovah God exclusive devotion. He will be\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":81023,\"end_offset\":84471,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.206,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.206},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6824\",\"chunk_id\":\"1256669\",\"chunk_index\":17,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=Add%20that%20to%20those%20baptized%20during%20the%20past%20seven%20years%20and%20you%20have%20673%2C445%20people%20that%20should%20be%20publishers%20of%20the%20Kingdom.%20But%20the%20record%20shows%20that%20there%20are\",\"excerpt\":\"Add that to those baptized during the past seven years and you have 673,445 people that should be publishers of the Kingdom. But the record shows that there are only 591,556 working ministers. Very easily the question can be asked: Where are the other 80,000? Have they died? No, not all of them; at least not physically. They are not in their graves. But some have become sick spiritually and they need the help of those who have come on to maturity. Remember what Jesus said: \u201cFeed my little sheep.\u201d The responsibility falls upon every one of Jehovah\u2019s witnesses world-wide to do that very thing. Are you doing it? Will you do it? Will the year 1957 be outstanding as far as you are concerned in doing the will of Jehovah God? Do you hear Jesus saying to you, \u201cFeed my little sheep\u201d? And will it bring real joy to your heart to have in mind and to live the text Jehovah\u2019s witnesses will keep before them during 1957: \u201cFrom day to day tell the good news of salvation by him\u201d? Do you appreciate\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":60064,\"end_offset\":64549,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\",\"U.S. of America\"]},{\"article_id\":\"6824\",\"chunk_id\":\"1256652\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=%3E%2FJehovah%E2%80%99s%20witnesses%20containing%20report%20for%20the%20service%20year%20of%201956%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT%20SOCIETY%20OF%20PEN\",\"excerpt\":\">/Jehovah\u2019s witnesses containing report for the service year of 1956 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1956, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Alaska Algeria Angola Anguilla Argentina Aruba Australia Austria Azores Bahamas\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4132,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6824\",\"chunk_id\":\"1256654\",\"chunk_index\":2,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=things.%20Now%20we%20know%20that%20the%20judgment%20of%20God%20is%2C%20in%20accord%20with%20truth%2C%20against%20those%20who%20practice%20such%20things.%20But%20do%20you%20have%20this%20idea%2C%20O%20man%2C%20while%20you%20judge\",\"excerpt\":\"things. Now we know that the judgment of God is, in accord with truth, against those who practice such things. But do you have this idea, O man, while you judge those who practice such things and yet you do them, that you will escape the judgment of God?\u201d (Rom. 2:1-3, NW) In other words, \u201cThe ways of mem are before the eyes of Jehovah.\u201d So where is your heart\u2014with this debauchery or against it? Foremost statesmen of this present evil world are telling people everywhere how to run their affairs, how government should be handled and how to live at peace. But what do we find? Anxiety among the rulers, depravity among the peoples, distress among the nations. Today all nations (regardless of claims still by some to be Christian) have hardened their hearts against God and his kingdom. They do not want that kingdom. (Matt. 6:10; 24:9) They are against being ruled by God, Jehovah, and by His enthroned King, Christ Jesus. (Ps. 2:1-3; Dan. 2:44; 12:1, AS; Acts 4:24-30; Matt. 24:9, 15; Rev.\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":7798,\"end_offset\":12283,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6825\",\"chunk_id\":\"1257251\",\"chunk_index\":302,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=NORWAY%3A%20In-kognitogaten%2028%20B%2C%20Oslo.%20NYASALAND%3A%20Box%2083%2C%20Blantyre.%20PAKISTAN%3A%208-E%20Habibullah%20Rd.%2C%20Lahore.%20PANAMA%3B%20Apartado%201386%2C%20Panama.%20PARAGUAY%3A%20Ayolas%20394%2C%20Asun\",\"excerpt\":\"NORWAY: In-kognitogaten 28 B, Oslo. NYASALAND: Box 83, Blantyre. PAKISTAN: 8-E Habibullah Rd., Lahore. PANAMA; Apartado 1386, Panama. PARAGUAY: Ayolas 394, Asuncion. PERU: Pasaje Velarde 165, Lima. PHILIPPINE REPUBLIC: 186 Roosevelt Ave., San Francisco del Monte, Quezon City. PUERTO RICO: 704 Calle Lafayette, Pda. 21, Urb. Hip., San-turce34. SIERRA LEONE: Box 136,Freetown. SINGAPORE 15: 33 Poole Road. SOUTH AFRICA: Private Bag, P.O. Elandsfon-tein, Transvaal. SOUTHERN RHODESIA: P.O. Box 1462, Salisbury. SURINAM: Box 49, Weidestraat 82 B, Paramaribo. SWEDEN: Jakobsberg. SWITZERLAND: Allmendstrasse 39, Berne 22. THAILAND: Box 67, Bangkok. TRINIDAD, B.W.I.: 21 Taylor St., Woodbrook, Port of Spain. UNITED STATES OF AMERICA: 117 Adams St., Brooklyn 1, N.Y. URUGUAY: Joaquin de Salterain 1264, Montevideo. VENEZUELA: Avda. Honduras, Quinta Luz, Urb. Las Acacias, Caracas, D.F.\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":1067916,\"end_offset\":1068791,\"offsets_trusted\":true,\"offset_recovery_method\":\"exact\",\"score\":1.545,\"scores\":{\"vector\":0.609,\"phrase\":1,\"boost\":0,\"final\":1.545},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6825\",\"chunk_id\":\"1256968\",\"chunk_index\":19,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=The%20Society%20prints%20Bibles%2C%20books%2C%20booklets%2C%20magazines%20and%20tracts%20for%20distribution%20world-wide.%20This%20is%20now%20done%20in%20over%20120%20languages.%20Last%20year%20alone%20their%20prin\",\"excerpt\":\"The Society prints Bibles, books, booklets, magazines and tracts for distribution world-wide. This is now done in over 120 languages. Last year alone their printing plants produced 3,127,083 Bibles and bound books, and 13,420,097 booklets, pamphlets of thirty-two and sixty-four pages. The Watchtower was printed in forty-seven different languages to the number of 75,442,810 copies and Awake! magazine in sixteen languages to the number of 61,005,344. Jehovah\u2019s witnesses are very enthusiastic about distributing The Watchtower and Awake! and they had an outstanding year. It was necessary to print 136,448,154 copies of these two magazines, to compare with the 108,606,757 printed the previous year. Once a year Jehovah\u2019s witnesses celebrate the Memorial, that is, the death of Christ Jesus. Many of our readers joined in this celebration, which the Bible indicates must be celebrated once each year. In 1957, on April 14, there were 1,075,163 persons who gathered together in our yearly\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":67768,\"end_offset\":70209,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\"]},{\"article_id\":\"6825\",\"chunk_id\":\"1256949\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=1958%201958%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201957%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20A.\",\"excerpt\":\"1958 1958 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of 1957 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE A. TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1957, by Watch Tower Bible & Tract Society of Pennsylvania Made In the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President P. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary-Treasurer Page Alaska Albania Algeria Angola Anguilla Antigua Argentina Aruba\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4233,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6826\",\"chunk_id\":\"1257283\",\"chunk_index\":31,\"title\":\"Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6826/redirect?text=That%20alone%20would%20require%20more%20than%2025%2C000%2C000%20hours%20and%2C%20in%20addition%20to%20that%2C%20much%20traveling%20time%20to%20and%20from%20the%20study%20is%20involved%2C%20but%20not%20counted.%20Would%20you%20\",\"excerpt\":\"That alone would require more than 25,000,000 hours and, in addition to that, much traveling time to and from the study is involved, but not counted. Would you not say that it takes love to do such kind of work? That is why Jehovah\u2019s witnesses believe the expression of Paul when he said: \u201cLet all your affairs take place with love.\u201d Be interested in people, regardless of race, color, creed, be it in good season or bad season. As you study the chart on pages 52 to 59 of the activity of Jehovah\u2019s witnesses in the Yearbook you will see that those of Jehovah\u2019s witnesses behind the Iron Curtain are working just as hard, if not harder, and are having better results in gathering other sheep than Christians living in the Western bloc of nations or in neutral countries. Look at the report! It is most truly amazing! For eight countries behind the Iron Curtain there has been a 21-percent increase in the number of those taking their stand for the Kingdom. Whereas throughout the whole world the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1959\",\"publication_year\":1959,\"publication_month\":null,\"start_offset\":104395,\"end_offset\":108890,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"service\",\"year\",\"report\"],\"matched_phrases\":[\"SERVICE YEAR REPORT\",\"U.S. of America\"]},{\"article_id\":\"6826\",\"chunk_id\":\"1257252\",\"chunk_index\":0,\"title\":\"Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6826/redirect?text=1959%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%20IQ58%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT\",\"excerpt\":\"1959 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of IQ58 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1958, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer \u2014---------- ---- WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer o----- INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary-Treasurer Page Afghanistan Alaska Albania .............. 123\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1959\",\"publication_year\":1959,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4437,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6826\",\"chunk_id\":\"1257263\",\"chunk_index\":11,\"title\":\"Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6826/redirect?text=Regardless%20of%20what%20Christendom%20does%20%E2%80%94and%20the%20evidence%20shows%20that%20Christendom%20has%20been%20asleep%20as%20far%20as%20looking%20after%20Kingdom%20interests%20is%20concerned%2C%20and%20has%20bee\",\"excerpt\":\"Regardless of what Christendom does \u2014and the evidence shows that Christendom has been asleep as far as looking after Kingdom interests is concerned, and has been stripped naked to Christian eyes\u2014Jehovah\u2019s witnesses must and will stay awake in these last days of the end of this system of things and preach. This is the time to do the divine will of gathering the \u201cother sheep\u201d from all nations, kindreds, tongues, religions and from all walks of life, rich or poor.\u2014John 10:16. STAYING BY THESE THINGS FOR SALVATION It is so necessary for a Christian to stay by these things he was taught in his early Christian life. Paul said to Timothy: \u201cPreach the word, be at it urgently in favorable season, in troublesome season.\u201d (2 Tim. 4:2) Nothing may be allowed to separate a Christian from the love of God no matter how hard the opposition may be. It is no time to be sleepy or to relax or to be eating and drinking and be looking after the anxieties of this life. The persistence on the part of Christ\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1959\",\"publication_year\":1959,\"publication_month\":null,\"start_offset\":37419,\"end_offset\":41531,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]}],\"result_count\":30,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"SERVICE YEAR REPORT\" \"United States\" OR \"U.S. of America\"",
+        "search_mode": "hybrid",
+        "sort": "oldest_first",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "6817",
+            "chunk_id": "1253970",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=1950%20YEARBOOK%20of%20Jehovah%E2%80%99s%20witnesses%20containing%20report%20for%20the%20service%20year%20of%201949%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT",
+            "excerpt": "1950 YEARBOOK of Jehovah\u2019s witnesses containing report for the service year of 1949 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 2, N.Y., U.S.A. Branch offices appear on last page Copyright, 1949, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Alaska ..................................... Argentina ................................. Australia .................................. Austria .................................... Bahamas .................................. Basutoland ................................ Bechuanaland ............................. Belgian Congo ............................. Belgium.................................... Bermuda ................................... Bolivia ..................................... Brazil ..................................... British Guiana ............................ British Honduras .......................... British Isles ............................... British West Indies ....................... Burma ..................................... Cameroon .................................. Canada .................................... Ceylon ..................................... Chile ....................................... China ...................................... Colombia\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4501,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.561,
+            "scores": {
+              "vector": 0.617,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.561
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6817",
+            "chunk_id": "1253980",
+            "chunk_index": 10,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=The%20Watch%20Tower%20Bible%20%26%20Tract%20Society%2C%20the%20governing%20body%20of%20Jehovah%E2%80%99s%20witnesses%2C%20has%20pointed%20out%20through%20its%20publications%20that%20the%20kingdom%20of%20heaven%20was%20establ",
+            "excerpt": "The Watch Tower Bible & Tract Society, the governing body of Jehovah\u2019s witnesses, has pointed out through its publications that the kingdom of heaven was established in 1914, and it has shown in its writings how the signs of the present day are fulfilling prophecy in proof of the establishment of that kingdom. The first World War was one of the first signs foretold by Jesus in the 24th chapter of Matthew as marking the end of the Gentile times and the beginning of Christ\u2019s reign in heaven. The Watchtower magazine has proved this many times in its columns. Were there many proclaimers or announcers of this established Kingdom then? Yes, there were quite a number scattered throughout the world; but when the world war broke forth in all its fury, many of the Branch offices of the Society were closed and Jehovah\u2019s witnesses almost everywhere were cast into prison, many killed, and their organization considerably broken up. In fact, those at the headquarters offices at 124 Columbia Heights, Brooklyn, New York, were taken away and put in Atlanta prison, but by following through with the slow court procedure and taking the case before the Supreme Court of the United States, the officers of the Society were acquitted. By the time the officials of the Society were freed from jail the clergy and the government officials felt that the Watch Tower Society and its representatives were pretty well knocked out and would remain inactive. They were as though dead in the streets.\u2014Rev. 11: 8. You cannot keep Jehovah\u2019s witnesses silent. They must preach the Word! They were revived from the deathlike condition and began storing up more treasures in heaven. In 1918 there were only 3,868 persons announcing the King and the Kingdom in all the world. Being strengthened by the spirit of the Lord, and because of their determination to press on, maintaining their integrity, they were richly blessed. Never slacking their hand, they went forward, singing praises \u201cyet more and more\u201d, and as",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 35389,
+            "end_offset": 39363,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6817",
+            "chunk_id": "1253987",
+            "chunk_index": 17,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=These%20meetings%20were%20well%20advertised%2C%20and%20handbills%20were%20distributed%2C%20placards%20printed%2C%20notices%20put%20in%20stores%2C%20letters%20sent%20out%20to%20interested%20persons%E2%80%94all%20requiri",
+            "excerpt": "These meetings were well advertised, and handbills were distributed, placards printed, notices put in stores, letters sent out to interested persons\u2014all requiring additional printing on the part of the Society. Along with letterheads and normal supplies for office use, the handbill and tract orders made it necessary for the Society to print 231 million pieces during 1949. This is over and above the printing of the magazines, books, Bibles and booklets. Such work can be carried on because some people are giving what they have to the poor. Jehovah\u2019s witnesses love to give to the people world-wide, regardless of nationality, color or creed. That is why they devote their time, physical strength and funds to the preaching of the gospel. Contributions were made by them during the past year to carry on the Society\u2019s worldwide expansion program. One feature of its expansion program was in helping its missionaries and smaller Branch organizations financially to the extent of $591,358.96. At the present time there are 63 Branch offices of the Watch Tower Bible & Tract Society directing the work in different areas of the earth. There are also 107 missionary homes, in 77 different countries. The total number of missionaries who are now in foreign assignments outside the United States and Canada, except Quebec, is 652, all of whom are graduates of the Watchtower Bible School of Gilead. Five hundred of these are working out of the 107 missionary homes, while others of these trained missionaries are doing general pioneer work in different countries. Some are working in Bethel homes, and some are circuit or district servants or Branch servants. Another great field for personal expansion activity is the pioneer work. During the 1949 service year there was an average of 1,451 special pioneers assigned to certain territories that needed special attention, and these have done excellent work. In this special pioneer group are included the missionaries who are scattered\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 59072,
+            "end_offset": 62111,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.212,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.212
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254237",
+            "chunk_index": 1,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=Spain%20....................................%20Sudan%20....................................%20Surinam%20...................................%20255%20253%2083%20155%20257%20Swaziland%20S",
+            "excerpt": "Spain .................................... Sudan .................................... Surinam ................................... 255 253 83 155 257 Swaziland Sweden Switzerland Syria Tanganyika Territory Thailand Togo Turkey Uganda United States of America Uruguay Venezuela Virgin Islands Yugoslavia 1951 YEARBOOK of Jehovah\u2019s Witnesses H JEHOVAH knows those who belong to him.\u201d I (2 Tim. 2:19, NW) His creatures, then, should try to know Jehovah. The majority of men have failed in gaining knowledge of Jehovah because of their indifference toward his Word. It is through his Word, the Bible, that Jehovah has revealed himself to men; yet very few persons have taken time to read this collection of letters to us or even to listen to those who have read and are familiar with the Bible. The many letters and books contained within the Bible were written under inspiration for our learning and admonition. However, by far the greater number of the human race have chosen a god to their own liking or have set themselves above God and outside his authority. They do not see how he shows loving-kindness and protection under any and all conditions to those who belong to him. At the same time, men of the world do not fear Jehovah, the one who is able to destroy those opposing him. When Paul wrote to Timothy the words, \u201cJehovah knows those who belong to him,\u201d he had in mind a situation that existed many centuries earlier. It was an occasion that happened in the wilderness near Sinai where Moses had led the children of Israel when they left the land of Egypt. This was what happened: Ko-rah, Dathan and Abiram became arrogant and, along with two hundred and fifty of the Israelites who were leaders in the community, gathered together and protested against Moses and Aaron. They said they had had enough of Moses and Aaron and that they needed their services no longer. They claimed these two men 5 had exalted\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 3880,
+            "end_offset": 8221,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.57,
+            "scores": {
+              "vector": 0.626,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.57
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254247",
+            "chunk_index": 11,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=These%20are%20questions%20that%20we%20can%20all%20propound%20to%20ourselves.%20Then%20again%20as%20we%20look%20over%20all%20of%20these%20countries%2C%20we%20find%20that%2045%20countries%20out%20of%20the%20115%20report%20at",
+            "excerpt": "These are questions that we can all propound to ourselves. Then again as we look over all of these countries, we find that 45 countries out of the 115 report at least a 34 per cent or more increase in their publishers in the field on the average every month as compared with last year. We wonder, How can they have such a marvelous increase? Again the same questions might be asked. INDIVIDUAL ACTION TOWARD INCREASE When we look at our task and the results thus far, the 18 per cent increase for all nations on the average is splendid; but if we are going to see Theocracy\u2019s increase as we have never seen it before, what must we do during the year 1951? Individually, we cannot bring in a half a publisher or a third of a publisher, but we can, as publishers of the new world, aid another creature to understand God\u2019s purposes, help him in going out in the work, grounding him well in the truth, and letting him see his privilege of being a minister of the Most High to join in this great shout like that of thunder and sing praises that Jehovah is King. By Jehovah\u2019s undeserved kindness a far greater crowd will sing these praises before Armageddon, and Jehovah\u2019s witnesses will share in gathering them. Would it not be well, then, for every one of Jehovah\u2019s witnesses today to try to help at least one person to gain sufficient knowledge of the truth during the coming year so as to aid him to become a regular publisher? We may have to conduct many studies to gain one for the Lord; but if we are able to do this and every- 1950 SERVICE YEAR REPORT OF 1949 1950 %Inc. Peak Av. No. Av. Av. over Pubs. Pio. Public Country Pubs. Pubs. 1949 1950 Pubs. Meet\u2019gs U. S. of America 82 958 98,468 19 108,144 5,273 71,964 Alaska 32 52 63 72 5 40 Azores 5 New 8 Bahamas 52 74 42 90 9 47 Bermuda\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 39883,
+            "end_offset": 44384,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT",
+              "U.S. of America"
+            ]
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254251",
+            "chunk_index": 15,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=784%2019%2C394%2038%2C842%20597%207%2035%2C560%2064%2C730%20357%2015%2C129%2024%2C770%20271%203%2C940%2015%2C611%202%2C761%20322%2013%2C238%2015%2C954%2C418%2054%2C707%2C445%20622%2C094%2017%2C376%2C611%2018%2C782%2C972%20234%2C952%20one%20made%20i",
+            "excerpt": "784 19,394 38,842 597 7 35,560 64,730 357 15,129 24,770 271 3,940 15,611 2,761 322 13,238 15,954,418 54,707,445 622,094 17,376,611 18,782,972 234,952 one made it his goal, regardless of in what land, territory, city, village or countryside he lives, the number of publishers would be doubled by the end of the service year. Every company will continue to strive for the quota of a 10 per cent increase as it has in previous years, but it should not stop at that. Why not, in addition, have every company, by the Lord\u2019s grace, strive for at least a 34 per cent increase on its peak number of publishers? In other words, let every company take the peak of publishers that it had during last year and add 34 per cent to that and make that your quota for your peak to be reached during your 1951 service year. If every organization, company, country or branch, can accomplish this, it will mean that by the end of 1951 we will have over a half million ministers interested in preaching this good news of the Kingdom. That will mean 500,396 persons, to be exact; surely a great crowd whose voice will sound like many waters and like heavy thunder, proclaiming that \u201cJehovah our God, the Almighty, has begun to rule as king\u201d. Can we expect such things to happen as we draw nearer to the battle of Armageddon? There is no reason why we should not, if all the good-will people are to be gathered into God\u2019s organization. Take last year\u2019s Memorial figures for example. There were 511,203 persons who assembled to celebrate the Lord\u2019s death. Why not aid one and all to proclaim him as King? When the prophet Zechariah said, \u201cThus says the Lord of hosts: Tn those days, ten men, from nations of every language, shall lay hold of him who is a Jew, saying \u201cLet us go with you; for we have heard that God is with you!\u201d \u2019 \u201d what did he mean? (Zech. 8 : 23, AT) He meant a greater crowd would manifest themselves. Ten men would take hol",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 56062,
+            "end_offset": 59143,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.21,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.21
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254533",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=yearbook%20OF%20JEHOVAH%E2%80%99S%20W1TNESSE%3A%201952%20Yearbook%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201951%20Also%20daily%20texts%20and%20comments%20Corporate%20Publ",
+            "excerpt": "yearbook OF JEHOVAH\u2019S W1TNESSE: 1952 Yearbook of Jehovah\u2019s Witnesses containing report for the service year of 1951 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 2, N. Y., U. S. A. Branch offices appear on last page Copyright, 1951, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President P. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Alaska ............................ Angola ............................ Argentina ........................ Australia ......................... Austria ........................... Azores ............................ Bahamas ......................... Basutoland....................... Bechuanaland ..................... Belgian Congo ................... Belgium .......................... Bermuda ......................... Bolivia ........................... Borneo ............................ Brazil ............................. British Guiana ................... British Honduras ................. British Isles....................... British West Indies ............... Bulgaria .......................... Burma ............................ Cameroun ......................... Canada ........................... Ceylon ............................ Chile .............................. China ............................. Colombia\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4494,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.546,
+            "scores": {
+              "vector": 0.607,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.546
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254687",
+            "chunk_index": 154,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=Of%20the%2018%20brothers%20sentenced%20in%20February%201947%2C%209%20are%20still%20in%20prison.%20After%20these%2C%20other%20publishers%20got%20shorter%20or%20longer%20sentences%2C%20so%20that%20at%20present%20there%20ar",
+            "excerpt": "Of the 18 brothers sentenced in February 1947, 9 are still in prison. After these, other publishers got shorter or longer sentences, so that at present there are 20 of our brothers in prison. All these we regularly help with food packages. In this respect we were very grateful to the Lord that we received from abroad some food and a quantity of clothes, shoes, etc. With these we were able to help many destitute ones. It is our resolution to serve faithfully with the Lord's help under the direction of his \u201cfaithful and discreet slave\u201d and to thus participate with our feeble strength in the vindication of his holy name. We do not know what the Lord in his wisdom will permit to come upon us yet, but whatever may be our experiences in the future we will ask him to strengthen us so that we may endure faithfully to the end. For this we pray and thank Jehovah, to whom all praise is due. IN APPRECIATION Jehovah\u2019s witnesses are very grateful to their God for the undeserved kindness shown to them, for truly it is a privilege and honor to be one of those called to declare the good news to the nations. The congregation of the body of Christ, which had its beginning nineteen hundred years ago, was chosen especially by God to do this great work. Today there is a remnant of this body of Christ still upon the earth. But they are not alone in making this expression of appreciation, because today thousands upon thousands of \u201cother sheep\u201d are busying themselves with the Kingdom interests. Christ Jesus has informed us that he has \u201cother sheep\u201d, and these he will gather together so that there will be one Shepherd and one flock. The report of Jehovah\u2019s witnesses as set forth in this Yearbook for 1952 shows that there is one flock and that all of the flock have the one Shepherd. The report reveals their joy in service and the happiness they have in associating one with another in declaring the good news of the Kingdom in all parts of the world as they have opportunity. All o",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 574347,
+            "end_offset": 576970,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT"
+            ]
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254548",
+            "chunk_index": 15,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=Thus%20the%20organization%20functions%20and%20good%20results%20are%20forthcoming.%20As%20the%20years%20roll%20on%2C%20the%20persons%20interested%20in%20the%20true%20Word%20of%20God%20associate%20themselves%20with",
+            "excerpt": "Thus the organization functions and good results are forthcoming. As the years roll on, the persons interested in the true Word of God associate themselves with Jehovah\u2019s witnesses and become part of this peaceful, life-loving new world society. As stated, not only do they pray and look forward to life in a paradise earth, but they work for it. They spend their time and energy and funds in the interests of God\u2019s kingdom; they devote themselves wholeheartedly to that work now. They believe it with all their heart and they preach it. Jehovah\u2019s witnesses world-wide constitute a society of ministers. There is no clergy class or laity class; all of them are one society of people happy in the glorious treasure of service they have received from the Most High God. These Kingdom workers use many corporations throughout the world to earry on their work, as in the state of Pennsylvania, in the United States, they use the Watch Tower Bible & Tract Society. This corporation deals primarily with the foreign branch activity and the missionary service. In America the Lord\u2019s people have another corporation, known as the Watchtower Bible and Tract Society, Incorporated, of New York state. This Society operates the Bethel home and the large printing plant located in Brooklyn, New York. Also, it directs the general activity of the witnesses of Jehovah throughout the United States. It also operates radio station WBBR and directs the Watchtower Bible School of Gilead, where missionaries are specially trained for foreign service. Having been trained under the supervision of the Watchtower Bible School of Gilead, the missionaries are then sent forth to lands throughout the world by the Watch Tower Bible & Tract Society, a Pennsylvania corporation. In many other countries of the earth there are corporations formed, such as the International Bible Students Association of Great Britain and Canada. There are other corporations in Cuba, Brazil, France, Switzerland, Sweden and other\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 54815,
+            "end_offset": 58498,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.208,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.208
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6820",
+            "chunk_id": "1255552",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6820/redirect?text=1953%20YEARBOOK%20OF%20JEHOWi%E2%80%99S%20WITNESSES%201953%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201952%20Also%20daily%20texts%20and%20comments%20Corporate%20",
+            "excerpt": "1953 YEARBOOK OF JEHOWi\u2019S WITNESSES 1953 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of 1952 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC, INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 2, N. Y., U. S. A. Branch offices appear on last page Copyright, 1952, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A PRYCE HUGHES Vice-President E. C, CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Aden Protectorate ......................... Alaska .................................. Algeria .................................... Angola .................................... Argentina ................................. Australia .................................. Austria .................................... Azores ..................................... Bahamas .................................. Basutoland ................................ Bechuanaland ............................. Belgian Congo ............................. Belgium .................................. Bermuda .................................. Bolivia .................................... Brazil ..................................... British Guiana ............................. British Honduras .......................... British Isles ............................... British West Indies ....................... Bulgaria ................................. Burma\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1953",
+            "publication_year": 1953,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4491,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.546,
+            "scores": {
+              "vector": 0.608,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.546
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6820",
+            "chunk_id": "1255566",
+            "chunk_index": 14,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6820/redirect?text=If%20you%20do%2C%20we%20can%20expect%20a%2020%20per%20cent%20increase%20in%20the%20peak%20number%20of%20publishers%20in%20every%20company%20in%20the%20world%20and%20a%20corresponding%2020%20per%20cent%20increase%20in%20the%20y",
+            "excerpt": "If you do, we can expect a 20 per cent increase in the peak number of publishers in every company in the world and a corresponding 20 per cent increase in the year\u2019s peak report for 1953. Why not strive to hit this new peak of 512,044 by the end of April 1953? It can be done by striving for maturity and happiness and by really helping the 54,707 individuals who symbolized their dedication to Jehovah\u2019s service last year by water baptism. Jehovah God will bring these mature, happy ministers into his kingdom of righteousness in not too long a time. Paul said: \u201cForgetting the things behind and stretching forward to the things ahead, I am pursuing down toward the goal for the prize of the calling above and which God extends in Christ Jesus. Let us, then, as many of us as are mature, be of this mental attitude; and if you are mentally inclined otherwise in any respect, God will reveal the above attitude to you. At any rate, to what extent we have made progress, let us go on walking orderly in this same routine.\u201d (Phil. 3:13-16, NW) The anointed remnant must be of this mental attitude, and the other sheep too are urged to follow the same advice. All of us have experienced the sorrow and unhappiness of this old world. Now having turned to God\u2019s Word we have learned what it means to be happy and joyful in his organization. So Peter said: \u201cAccordingly, put away all moral badness and all deceitfulness and hypocrisy and envies and all kinds of backbiting, and, as newborn infants, form a longing for the unadulterated milk belonging to the word, that through it you may grow to salvation, provided you have tasted that the Lord is kind.\u201d (1 Pet. 2:1-3, NW) So Jehovah\u2019s servants everywhere are trying to help the \u201cnewborn infants\u201d to grow up and gain salvation. There are many of these young ones who need help as babes in the truth. At the Memorial service of Jehovah\u2019s witnesses last year there were 667,099 who associated themselves with God\u2019s people on that one night. It is eas",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1953",
+            "publication_year": 1953,
+            "publication_month": null,
+            "start_offset": 50745,
+            "end_offset": 54676,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT",
+              "U.S. of America"
+            ]
+          },
+          {
+            "article_id": "6820",
+            "chunk_id": "1255582",
+            "chunk_index": 30,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6820/redirect?text=Wolf%2C%20Hans%20Wood%2C%20Victor%20Winston%20Woodard%2C%20Hermon%20Alexander%20Woodburn%2C%20James%20Hardy%20Woodburn%2C%20Martin%20Woodburn%2C%20Sydney%20Woodworth%2C%20Harold%20P.%20Woodworth%2C%20W.%20Eldon%20Worsl",
+            "excerpt": "Wolf, Hans Wood, Victor Winston Woodard, Hermon Alexander Woodburn, James Hardy Woodburn, Martin Woodburn, Sydney Woodworth, Harold P. Woodworth, W. Eldon Worsley, Arthur Albert Wosu, Amos Anucha Wozniak, Andre Wright, Clare James Wright, William H. Wrobel, Paul Wulle, Otto Wuttke, Ricardo Wynes, Emlyn Wynn, John Alfred Yacos, William Yaremchuk, William Yeatts, Hugh Macmillan Yeatts, Lowell K. Yeatts, Thomas Russell Young, Charles W. O. Young, William Loyd Yount, Warren Yuchnlewicz, Stanley Zaharladls, John Zaklan, Arthur S. Zamora. Belisarlo Zavitz, Gerald Zbinden, Kornelius Zbylut, Michel Zedi, Ernst Zenke, Howard Winston Zetty, Edward Zieroth, Willi Zilke, Otto Zook, Aquilla B. Zuercher, Franz WATCHTOWER BIBLE SCHOOL OF GILEAD This Bible school was established February 1, 1943. The purpose of the school is to give further divine education to ordained ministers. The Society calls from its world-wide field specially selected men and women and gives them training at Gilead School for missionary work. In the past nine and one-half years we have entered 2,039 such students; and of that number, 1,953 have completed the course. The 19 classes were made up of 653 single brothers, 614 single sisters and 686 married persons. Ordained ministers were called from 46 different countries including the United States; so it is not a school just for Americans, but it is a school to train Jehovah\u2019s witnesses no matter where they live in the world, and 784 of those who have finished the course have come from countries outside the United States. The only ones who are given this education are those selected by the president of the Society upon the recommendation of the branch servants. The life at the School is a very busy one, because from eight o\u2019clock in the morning until 12:15 the students are going to classes, and in the afternoon from 1:15 until 2:30 there is a lecture period by one of the instructors or a guest speaker. Suitable homework is given to all of tho",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1953",
+            "publication_year": 1953,
+            "publication_month": null,
+            "start_offset": 110970,
+            "end_offset": 115182,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6821",
+            "chunk_id": "1255827",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6821/redirect?text=1954%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201953%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT",
+            "excerpt": "1954 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of 1953 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N. Y., U. S. A. Branch offices appear on last page Copyright, 1953, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Page Aden Alaska Algeria Angola Argentina Aruba, N.W.1 Australia Austria Azores Bahamas Basutoland Bechuanaland Belgian Congo Belgium Bermuda Bolivia Bonaire, N.W.1 Brazil British Guiana British Honduras British Isles British West Indies Bulgaria Burma Cameroun Canada Ceylon Chile China Colombia Costa Rica Cuba Cyprus Czechoslovakia Dahomey Denmark Dominican Republic Ecuador Egypt Eire (Ireland) El Salvador Ethiopia Faroe Islands Fiji Finland France French Equatorial Africa . 77 French Indo-China Gambia Germany, Eastern Germany, Western Gold Coast Greece Guadeloupe Guam Guatemala Haiti Hawaii Honduras Hong Kong Hungary Iceland India Indonesia Iran Iraq Islands (Sibia) Israel Italy Ivory Coast Page Page Jamaica ................185 Puerto Rico Japan ......................187 Romania Jordan ....................193 Saar\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1954",
+            "publication_year": 1954,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4460,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.553,
+            "scores": {
+              "vector": 0.614,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.553
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6821",
+            "chunk_id": "1255889",
+            "chunk_index": 62,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6821/redirect?text=ill.%20It%20is%20sincerely%20hoped%20that%20those%20who%20have%20taken%20their%20stand%20in%20the%20New%20World%20society%20are%20advancing%20to%20maturity.%20From%20the%20report%20of%20the%20branch%20servant%20it%20ap",
+            "excerpt": "ill. It is sincerely hoped that those who have taken their stand in the New World society are advancing to maturity. From the report of the branch servant it appears that it is very easy to place literature; but we know that the responsibility is to follow up on our placements and to aid those who are seeking truth and righteousness. A few of the comments by the branch servant are printed here. One who had a good share In placing literature was a publisher who came out of the Lutheran Church and who has the advantage of knowing the local Indian dialect of La Paz department, which is Aymara. He has done much good placing literature, making back-calls and talking to the Indians who speak this language. But this year while others took a trip to the New World Society Assembly in New York he decided to take a vacation from his small repair shop and pioneer. The results of the three months of activity were gratifying; for he placed 510 books and Bibles, 1,006 individual magazines and made numerous back-calls. He witnessed in towns on the altiplano just out of La Paz and in towns and rurals of Yungas province, and the people were especially interested in the message in these rurals, where they also speak the dialect. He had good experiences to relate at nearly every service meeting. In Oruro it seems that the subscription campaign has never subsided, for even though the brothers there participate in bound-book and booklet campaigns they still send in many subscriptions. Here is an experience related by one of the Gilead graduates who has been there just a short time. \u201cWhile working business territory during the Watchtower campaign we asked permission to talk to the employees of the Mineral Bank. Permission was granted. We were ushered into the working part of the bank, a section unheard of in banks in the United States. We obtained only two or three subscriptions, because one man said he would get the names of all who would like the subscriptions. We returned time and\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1954",
+            "publication_year": 1954,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.552,
+            "scores": {
+              "vector": 0.614,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.552
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6821",
+            "chunk_id": "1255842",
+            "chunk_index": 15,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6821/redirect?text=free.%E2%80%99%20More%20and%20more%20let%20each%20of%20us%20%E2%80%9Cmake%20known%20to%20the%20sons%20of%20men%20his%20mighty%20acts%2C%20and%20the%20glory%20of%20the%20majesty%20of%20his%20kingdom.%E2%80%9D%20%E2%80%9CBECOME%20DOERS%20OF%20THE%20WORD%2C%20AND",
+            "excerpt": "free.\u2019 More and more let each of us \u201cmake known to the sons of men his mighty acts, and the glory of the majesty of his kingdom.\u201d \u201cBECOME DOERS OF THE WORD, AND NOT HEARERS ONLY\u201d J EHOVAH\u2019S command to those in the New World society is to \u201cpreach the word.\u201d That word is the truth about Jehovah God and his Son, Christ Jesus, the new world of righteousness and all the (Continued on page 36) 1953 SERVICE YEAR REPORT OF 1952 1953 %Inc. Peak Av. No. Av. Av. over Pubs. Pio. Public Country Pubs. Pubs. 1952 1953 Pubs. Meet'gs U. S. of America 126,626 139,966 11 153,624 6,921 97,607 Alaska 72 101 40 109 8 53 Bermuda 15 17 13 21 3 12 Fr. Equ. Africa 83 235 183 416 1 10 Guadeloupe 77 86 12 109 2 143 Guam 13 23 8 27 1 Iceland 8 7 8 5 9 Islands <Sibia) 3 4 33 4 4 65 Israel IS 21 31 31 5 11 Korea 124 312 152 417 14 21 Morocco 1 New 1 St. Martin, F.W.I. 3 4 33 6 1 20 Argentina 2,232 2,579 16 2,742 96 1,393 Australia 5,716 6,302 10 7,141 320 4,739 American Samoa 1 1 1 1 Fiji Islands 30 36 20 51 4 24 Papua 2 5 150 11 1 Western Samoa 4 16 300 19 2 3 Austria 2,772 3,101 12 3,410 77 2,137 Bahamas 93 92 100 8 73 Belgium 3,120 3,406 9 3,623 96 1,644 Luxembourg 96 109 14 116 5 88 Bolivia 100 95 113 29 54 Brazil 5,103 5,774 13 6,429 194 3,546 British Guiana 284 325 14 376 39 263 British Honduras 78 76 87 10 52 British Isles 24,847 26,104 5 28.097 1,000 25,533 Eire 116 143 23 173 38 192 Malta 2 New 2 British W.I. (Trln.) 1,192 1,163 1,293 71 1,183 Anguilla 1 2 100 2 Antigua 35 37 6 46 3 55 Barbados 415 480 16 581 16 567 Carnacou 1 8 700 12 18 Dominica 45 53 18 62 2 54 Grenada 73 85 16 113 4 98 Montserrat 6 5 9 8 Nevis 13 20 54 22 2 32 St. Kitts 37 43 16 52 4 11 St. Lucia 27 28 4 33 4 57 St. Vincent 36 40 11 44 5 25 Tobago 35 29 47 2 23 Burma 109 108 123 9 52 Canada 20,338 22,350 10 24,882 994 12,914 Chile 720 824 14 913 79 464 China 24 20 25 3 Colombia 281 368 31 405 35 226 Costa Rica 1,583 1,551 1,714 38 600 Cuba 8,634 9,085 5 9,917 329 4,673 Cyprus 313 328 5 361 15 89 Denmark 6,056 6,765\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1954",
+            "publication_year": 1954,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT",
+              "U.S. of America"
+            ]
+          },
+          {
+            "article_id": "6822",
+            "chunk_id": "1256117",
+            "chunk_index": 16,
+            "title": "1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6822/redirect?text=They%20are%20not%20afraid%20of%20the%20wars%20or%20the%20rumors%20of%20wars.%20The%20reason%3A%20They%20have%20hope.%20They%20know%20the%20outcome.%20They%20have%20read%2C%20yes%2C%20studied%20God%E2%80%99s%20Word%20and%20so%20feel%20co",
+            "excerpt": "They are not afraid of the wars or the rumors of wars. The reason: They have hope. They know the outcome. They have read, yes, studied God\u2019s Word and so feel content and satisfied and sure. Let each of us, then, holding fast the public declaration of our hope, be like that man of whom the psalmist wrote: \u201cHe shall not be afraid of evil tidings: his heart is fixed, trusting in Jehovah.\u201d\u2014Ps. 112:7, AS. THEY ARE NOT AFRAID Jehovah\u2019s witnesses are filled with confidence in Jehovah, the living God. They see his direction of them and they observe how he aids them in their service. They appreciate that they are backed up by his holy spirit or active force. They see the strength in the unity of Jehovah\u2019s organization and they rejoice in sticking together in performing his purposes. Knowing that Jehovah is with them, Jehovah\u2019s witnesses are not afraid. The psalmist says: \u201cJehovah is my light and my salvation; whom shall I fear? Jehovah is the strength of my life; of whom shall I be afraid? When evil-doers came upon me to eat up my flesh, even mine adversaries and my foes, they stumbled and fell. Though a host should encamp against me, my heart shall not fear: though war should rise against me, even then will I be confident. One thing have I asked of Jehovah, that will I seek after: That I may dwell in the house of Jehovah all the days of my life, to behold the beauty of Jehovah, and to inquire in his temple.\u201d (Ps. 27:14, AS) Every one of Jehovah\u2019s witnesses wants to dwell in the house of Jehovah forever. They have dedicated themselves as Jehovah\u2019s slaves and they are fully cognizant of Jehovah\u2019s will concerning them. They know what he wants them to do despite any outside influences. Knowing that the taking in of more knowledge of him and his purposes is the right thing to do and the way to life eternal, and knowing that they want to live so they can serve Jehovah, they certainly will not be fearful of anyone else. So they ask: \u201cWhom shall I fear?\u201d If they fear man,\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1955",
+            "publication_year": 1955,
+            "publication_month": null,
+            "start_offset": 53086,
+            "end_offset": 57239,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT"
+            ]
+          },
+          {
+            "article_id": "6822",
+            "chunk_id": "1256101",
+            "chunk_index": 0,
+            "title": "1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6822/redirect?text=1955%20YEARBOOK%20OF%20JEHOVAH%E2%80%99S%20WITNESSES%20containing%20report%20for%20the%20service%20year%20of%201954%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT",
+            "excerpt": "1955 YEARBOOK OF JEHOVAH\u2019S WITNESSES containing report for the service year of 1954 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N. Y., U. S. A. Branch offices appear on last page Copyright, 1954, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Aden Alaska Algeria Angola Argentina Aruba, N. W. 1 Australia Austria Azores Bahamas Basutoland Bechuanaland Belgian Congo Belgium Bermuda Bolivia Bonaire, N. W. I Brazil British Guiana British Honduras British Isles Bulgaria Burma Cameroun Canada Ceylon Chile China Colombia Costa Rica Cuba Cyprus ... Czechoslovakia . Dahomey Denmark Dominican Republic Ecuador Egypt Page Eire El Salvador Eritrea ....... Ethiopia Falkland Islands Faroe Islands Fiji Finland France French Equatorial Africa . 76 French Togoland Gambia Germany, Eastern Germany, Western Gold Coast Greece Greenland Guadeloupe Guam Guatemala Haiti Hawaii Honduras Hong Kong Hungary Iceland India Indochina Indonesia Iran Iraq Israel Italy Ivory Coast Jamaica Japan Jordan Kalimantan ..... Page Page Kenya Korea Kuwait Lebanon Leeward\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1955",
+            "publication_year": 1955,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4489,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.206,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.206
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6822",
+            "chunk_id": "1256127",
+            "chunk_index": 26,
+            "title": "1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6822/redirect?text=Of%20these%2C%2017%2C884%20professed%20to%20be%20of%20the%20anointed%2C%20confidently%20hoping%20to%20be%20joint%20heirs%20with%20Christ%20Jesus%2C%20believing%20in%20their%20heart%20that%20because%20they%20are%20begotte",
+            "excerpt": "Of these, 17,884 professed to be of the anointed, confidently hoping to be joint heirs with Christ Jesus, believing in their heart that because they are begotten by God\u2019s holy spirit they, according to the will of Jehovah, will receive their resurrection to heavenly glory. All the others, well over 800,000, happily look forward to life on the new earth under the permanent rulership of the kingdom of heaven. Jehovah\u2019s witnesses have a big work to bring all of these on to maturity so that they, all of them, can be able ministers. The Watch Tower Bible and Tract Society is very glad to see that Jehovah has blessed and prospered the efforts to organize the work world-wide. With millions afield who have been served we are very grateful, too, for the unsolicited contributions that our brothers in all parts of the earth have sent in to the Society so that this constantly expanding witness can be carried on to the ends of the earth. To care for the work outside the United States the Society spent through its seventy-five branch offices over three million dollars during the year. To sustain missionaries alone and to aid them in their field activity the Society has spent nearly half a million dollars. How it cheers our hearts to see that a work of such proportions can be accomplished with such a small amount of funds! Of course, each local congregation has spent freely, too, to take care of its Kingdom Hall and to put on local public meetings in all parts of its territory; and if to that we were to add what individual publishers themselves spent during the year for transportation, by car, bus, train, plane and otherwise, to get to the homes of their willing listeners, as well as to attend circuit, district and national assemblies for training themselves to do better service in the public interest, it would total many, many more millions. But this is their gift to Jehovah God, an expression of their joy, their thankfulness that they can spend of what they, in fact, have\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1955",
+            "publication_year": 1955,
+            "publication_month": null,
+            "start_offset": 88108,
+            "end_offset": 92199,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.206,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.206
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256391",
+            "chunk_index": 14,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=The%20communistic%20nations%2C%20the%20democratic%20nations%2C%20the%20religionists%2C%20the%20politicians%2C%20the%20commercialists%2C%20all%20object%20to%20the%20persistent%20earth-wide%20heralding%20of%20God",
+            "excerpt": "The communistic nations, the democratic nations, the religionists, the politicians, the commercialists, all object to the persistent earth-wide heralding of God\u2019s wonderful triumphant kingdom for the blessing of all mankind. The objectors do not want it! They are opposed to God\u2019s kingdom. But despite all the opposition that comes against Jehovah\u2019s witnesses they move forward in greater numbers and with greater zeal than ever before in carrying out exclusive devotion to the Sovereign Ruler, Jehovah. They are dedicated to God for doing this service. They know by experience that Jesus\u2019 words are true: \u201cMy load is light.\u201d They also know that if they take up this load and get under the yoke with Christ Jesus they are going headlong into opposition from the Devil\u2019s organization. But despite the opposers\u2019 activity, Jehovah\u2019s witnesses in the year 1955 have had the grandest field-service report ever offered in honor of Jehovah\u2019s name and in defense of his Word. They have been bringing the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 52743,
+            "end_offset": 57240,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT",
+              "U.S. of America"
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256377",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=1956%20YEARBOOK%20OF%20JEHOVAH%E2%80%99S%20WITNESSES%201956%20Yearbook%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201955%20Also%20daily%20texts%20and%20comments%20Corporate",
+            "excerpt": "1956 YEARBOOK OF JEHOVAH\u2019S WITNESSES 1956 Yearbook of Jehovah\u2019s Witnesses containing report for the service year of 1955 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1955, by Watch Tower Bible & Tract Society of Pennsylvania Made In the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer INDEX OF COUNTRIES Page Alaska\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4043,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.206,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.206
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256399",
+            "chunk_index": 22,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=If%20it%20were%20not%20for%20the%20generosity%20of%20Jehovah%E2%80%99s%20witnesses%20in%20supporting%20the%20printing%20of%20these%20sermons%2C%20this%20extensive%20distribution%20could%20never%20be%20accomplished.%20F",
+            "excerpt": "If it were not for the generosity of Jehovah\u2019s witnesses in supporting the printing of these sermons, this extensive distribution could never be accomplished. Furthermore, if it were not for the zeal and the devotion that all of these witnesses are giving to Jehovah God, this distribution could never be reported here. It is their labor of love that makes it possible for the New World society to put the literature out in such tremendous quantities. To do this work is a joy to the heart of every one of Jehovah\u2019s servants; and they fully agree with Christ Jesus when he said, \u201cMy load is light.\u201d Our work is to preach this good news of the Kingdom. The Devil\u2019s organization, the archenemy of Jehovah God, is trying to make this work very difficult and tries to throw every obstacle in its way that he can to slow it down or turn God\u2019s servants away from true worship. In this he will fail, for in the end all persons who gain eternal life will give to Jehovah God exclusive devotion. He will be\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 81023,
+            "end_offset": 84471,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.206,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.206
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256669",
+            "chunk_index": 17,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=Add%20that%20to%20those%20baptized%20during%20the%20past%20seven%20years%20and%20you%20have%20673%2C445%20people%20that%20should%20be%20publishers%20of%20the%20Kingdom.%20But%20the%20record%20shows%20that%20there%20are",
+            "excerpt": "Add that to those baptized during the past seven years and you have 673,445 people that should be publishers of the Kingdom. But the record shows that there are only 591,556 working ministers. Very easily the question can be asked: Where are the other 80,000? Have they died? No, not all of them; at least not physically. They are not in their graves. But some have become sick spiritually and they need the help of those who have come on to maturity. Remember what Jesus said: \u201cFeed my little sheep.\u201d The responsibility falls upon every one of Jehovah\u2019s witnesses world-wide to do that very thing. Are you doing it? Will you do it? Will the year 1957 be outstanding as far as you are concerned in doing the will of Jehovah God? Do you hear Jesus saying to you, \u201cFeed my little sheep\u201d? And will it bring real joy to your heart to have in mind and to live the text Jehovah\u2019s witnesses will keep before them during 1957: \u201cFrom day to day tell the good news of salvation by him\u201d? Do you appreciate\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 60064,
+            "end_offset": 64549,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT",
+              "U.S. of America"
+            ]
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256652",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=%3E%2FJehovah%E2%80%99s%20witnesses%20containing%20report%20for%20the%20service%20year%20of%201956%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT%20SOCIETY%20OF%20PEN",
+            "excerpt": ">/Jehovah\u2019s witnesses containing report for the service year of 1956 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1956, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Alaska Algeria Angola Anguilla Argentina Aruba Australia Austria Azores Bahamas\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4132,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256654",
+            "chunk_index": 2,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=things.%20Now%20we%20know%20that%20the%20judgment%20of%20God%20is%2C%20in%20accord%20with%20truth%2C%20against%20those%20who%20practice%20such%20things.%20But%20do%20you%20have%20this%20idea%2C%20O%20man%2C%20while%20you%20judge",
+            "excerpt": "things. Now we know that the judgment of God is, in accord with truth, against those who practice such things. But do you have this idea, O man, while you judge those who practice such things and yet you do them, that you will escape the judgment of God?\u201d (Rom. 2:1-3, NW) In other words, \u201cThe ways of mem are before the eyes of Jehovah.\u201d So where is your heart\u2014with this debauchery or against it? Foremost statesmen of this present evil world are telling people everywhere how to run their affairs, how government should be handled and how to live at peace. But what do we find? Anxiety among the rulers, depravity among the peoples, distress among the nations. Today all nations (regardless of claims still by some to be Christian) have hardened their hearts against God and his kingdom. They do not want that kingdom. (Matt. 6:10; 24:9) They are against being ruled by God, Jehovah, and by His enthroned King, Christ Jesus. (Ps. 2:1-3; Dan. 2:44; 12:1, AS; Acts 4:24-30; Matt. 24:9, 15; Rev.\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 7798,
+            "end_offset": 12283,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1257251",
+            "chunk_index": 302,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=NORWAY%3A%20In-kognitogaten%2028%20B%2C%20Oslo.%20NYASALAND%3A%20Box%2083%2C%20Blantyre.%20PAKISTAN%3A%208-E%20Habibullah%20Rd.%2C%20Lahore.%20PANAMA%3B%20Apartado%201386%2C%20Panama.%20PARAGUAY%3A%20Ayolas%20394%2C%20Asun",
+            "excerpt": "NORWAY: In-kognitogaten 28 B, Oslo. NYASALAND: Box 83, Blantyre. PAKISTAN: 8-E Habibullah Rd., Lahore. PANAMA; Apartado 1386, Panama. PARAGUAY: Ayolas 394, Asuncion. PERU: Pasaje Velarde 165, Lima. PHILIPPINE REPUBLIC: 186 Roosevelt Ave., San Francisco del Monte, Quezon City. PUERTO RICO: 704 Calle Lafayette, Pda. 21, Urb. Hip., San-turce34. SIERRA LEONE: Box 136,Freetown. SINGAPORE 15: 33 Poole Road. SOUTH AFRICA: Private Bag, P.O. Elandsfon-tein, Transvaal. SOUTHERN RHODESIA: P.O. Box 1462, Salisbury. SURINAM: Box 49, Weidestraat 82 B, Paramaribo. SWEDEN: Jakobsberg. SWITZERLAND: Allmendstrasse 39, Berne 22. THAILAND: Box 67, Bangkok. TRINIDAD, B.W.I.: 21 Taylor St., Woodbrook, Port of Spain. UNITED STATES OF AMERICA: 117 Adams St., Brooklyn 1, N.Y. URUGUAY: Joaquin de Salterain 1264, Montevideo. VENEZUELA: Avda. Honduras, Quinta Luz, Urb. Las Acacias, Caracas, D.F.",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 1067916,
+            "end_offset": 1068791,
+            "offsets_trusted": true,
+            "offset_recovery_method": "exact",
+            "score": 1.545,
+            "scores": {
+              "vector": 0.609,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.545
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1256968",
+            "chunk_index": 19,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=The%20Society%20prints%20Bibles%2C%20books%2C%20booklets%2C%20magazines%20and%20tracts%20for%20distribution%20world-wide.%20This%20is%20now%20done%20in%20over%20120%20languages.%20Last%20year%20alone%20their%20prin",
+            "excerpt": "The Society prints Bibles, books, booklets, magazines and tracts for distribution world-wide. This is now done in over 120 languages. Last year alone their printing plants produced 3,127,083 Bibles and bound books, and 13,420,097 booklets, pamphlets of thirty-two and sixty-four pages. The Watchtower was printed in forty-seven different languages to the number of 75,442,810 copies and Awake! magazine in sixteen languages to the number of 61,005,344. Jehovah\u2019s witnesses are very enthusiastic about distributing The Watchtower and Awake! and they had an outstanding year. It was necessary to print 136,448,154 copies of these two magazines, to compare with the 108,606,757 printed the previous year. Once a year Jehovah\u2019s witnesses celebrate the Memorial, that is, the death of Christ Jesus. Many of our readers joined in this celebration, which the Bible indicates must be celebrated once each year. In 1957, on April 14, there were 1,075,163 persons who gathered together in our yearly\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 67768,
+            "end_offset": 70209,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT"
+            ]
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1256949",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=1958%201958%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201957%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20A.",
+            "excerpt": "1958 1958 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of 1957 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE A. TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1957, by Watch Tower Bible & Tract Society of Pennsylvania Made In the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President P. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary-Treasurer Page Alaska Albania Algeria Angola Anguilla Antigua Argentina Aruba\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4233,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6826",
+            "chunk_id": "1257283",
+            "chunk_index": 31,
+            "title": "Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6826/redirect?text=That%20alone%20would%20require%20more%20than%2025%2C000%2C000%20hours%20and%2C%20in%20addition%20to%20that%2C%20much%20traveling%20time%20to%20and%20from%20the%20study%20is%20involved%2C%20but%20not%20counted.%20Would%20you%20",
+            "excerpt": "That alone would require more than 25,000,000 hours and, in addition to that, much traveling time to and from the study is involved, but not counted. Would you not say that it takes love to do such kind of work? That is why Jehovah\u2019s witnesses believe the expression of Paul when he said: \u201cLet all your affairs take place with love.\u201d Be interested in people, regardless of race, color, creed, be it in good season or bad season. As you study the chart on pages 52 to 59 of the activity of Jehovah\u2019s witnesses in the Yearbook you will see that those of Jehovah\u2019s witnesses behind the Iron Curtain are working just as hard, if not harder, and are having better results in gathering other sheep than Christians living in the Western bloc of nations or in neutral countries. Look at the report! It is most truly amazing! For eight countries behind the Iron Curtain there has been a 21-percent increase in the number of those taking their stand for the Kingdom. Whereas throughout the whole world the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1959",
+            "publication_year": 1959,
+            "publication_month": null,
+            "start_offset": 104395,
+            "end_offset": 108890,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "report"
+            ],
+            "matched_phrases": [
+              "SERVICE YEAR REPORT",
+              "U.S. of America"
+            ]
+          },
+          {
+            "article_id": "6826",
+            "chunk_id": "1257252",
+            "chunk_index": 0,
+            "title": "Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6826/redirect?text=1959%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%20IQ58%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT",
+            "excerpt": "1959 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of IQ58 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1958, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer \u2014---------- ---- WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer o----- INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary-Treasurer Page Afghanistan Alaska Albania .............. 123\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1959",
+            "publication_year": 1959,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4437,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6826",
+            "chunk_id": "1257263",
+            "chunk_index": 11,
+            "title": "Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6826/redirect?text=Regardless%20of%20what%20Christendom%20does%20%E2%80%94and%20the%20evidence%20shows%20that%20Christendom%20has%20been%20asleep%20as%20far%20as%20looking%20after%20Kingdom%20interests%20is%20concerned%2C%20and%20has%20bee",
+            "excerpt": "Regardless of what Christendom does \u2014and the evidence shows that Christendom has been asleep as far as looking after Kingdom interests is concerned, and has been stripped naked to Christian eyes\u2014Jehovah\u2019s witnesses must and will stay awake in these last days of the end of this system of things and preach. This is the time to do the divine will of gathering the \u201cother sheep\u201d from all nations, kindreds, tongues, religions and from all walks of life, rich or poor.\u2014John 10:16. STAYING BY THESE THINGS FOR SALVATION It is so necessary for a Christian to stay by these things he was taught in his early Christian life. Paul said to Timothy: \u201cPreach the word, be at it urgently in favorable season, in troublesome season.\u201d (2 Tim. 4:2) Nothing may be allowed to separate a Christian from the love of God no matter how hard the opposition may be. It is no time to be sleepy or to relax or to be eating and drinking and be looking after the anxieties of this life. The persistence on the part of Christ\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1959",
+            "publication_year": 1959,
+            "publication_month": null,
+            "start_offset": 37419,
+            "end_offset": 41531,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          }
+        ],
+        "result_count": 30,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 30
+  }
+]

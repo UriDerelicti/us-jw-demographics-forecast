@@ -1,0 +1,139 @@
+{
+  "1972_total_hours": {
+    "cell": "1972:total_hours",
+    "panel_value": 34032676,
+    "wt_stats_row": {
+      "service_year": "1972",
+      "country": "United States of America",
+      "country_key": "unitedstatesamerica",
+      "population": "205154000",
+      "peak_pubs": "431179",
+      "ratio": "476",
+      "avg_pubs": "418239",
+      "pct_increase": "4.0",
+      "baptized": "47953",
+      "aux_pioneers": "",
+      "pioneers": "23330",
+      "congregations": "5794",
+      "hours": "34032676",
+      "studies": "",
+      "memorial": "",
+      "partakers": "",
+      "confidence": "ok",
+      "source": "1973 Yearbook (yb73-E)",
+      "pct_increase_derived": "0"
+    },
+    "implied_hrs_per_pub_mo": {
+      "1967": 13.78,
+      "1972": 6.78,
+      "1977": 11.95
+    },
+    "local_yb73_hits": [
+      {
+        "file": "jw_yb_1973_sec_0.html",
+        "snippet": "2:16 ) They spent 291,894,945 hours in that joyful work\u200b\u2014going from house to house, making return visits, conducting home Bible studies, and so forth, while distributing Bibles, books, magazines and other literature."
+      },
+      {
+        "file": "jw_yb_1973_sec_3.html",
+        "snippet": "They would then mark the points of the shadow of their house, a tree in front of the house or some such stationary object at the various hours and thus gain some knowledge of the \u201cprogress\u201d of shadows in relation to the passage of time."
+      },
+      {
+        "file": "jw_yb_1973_sec_3.html",
+        "snippet": "What a way to reassure a stranger traveling after dark! Anyway, the driver turned and managed to pick up the jungle road, but how could Brother Knorr be sure that that would take him to Accra? How relieved he was when, after four hours of motoring through the woods, a sign appeared that said \u201cYou Ar"
+      },
+      {
+        "file": "jw_yb_1973_sec_3.html",
+        "snippet": "In Accra the difficulties started just a few hours before the program was to begin."
+      },
+      {
+        "file": "jw_yb_1973_sec_4.html",
+        "snippet": "To attend they had traveled two days on foot and twelve hours by bus."
+      },
+      {
+        "file": "jw_yb_1973_sec_4.html",
+        "snippet": "For instance, Miguel Saenz (appointed in 1968) and his wife once traveled four hours on a rickety bus, then walked in ankle-deep mud for several miles during a heavy downpour."
+      },
+      {
+        "file": "jw_yb_1973_sec_5.html",
+        "snippet": "Bucketsful of water were poured over his face and nose until he was unconscious, and then he was left for several hours until he revived."
+      },
+      {
+        "file": "jw_yb_1973_sec_5.html",
+        "snippet": "From Kure it is several hours\u2019 journey by ship to Beppu, where an American sister, wife of an officer in the American occupation forces, is making a fine effort to witness to other American personnel, as well as to the Japanese\u200b\u2014by using her maid as an interpreter."
+      },
+      {
+        "file": "jw_yb_1973_sec_7.html",
+        "snippet": "\u201d Pioneers were required to put in twenty-five hours a week in house-to-house service; auxiliaries, half that amount."
+      },
+      {
+        "file": "jw_yb_1973_sec_7.html",
+        "snippet": "Sometimes a city would be subjected to continuous bombardment for twelve to fourteen hours."
+      }
+    ],
+    "mcp_yb73_hits": [
+      {
+        "year": 1973,
+        "article_id": "8317",
+        "chunk_id": "1259717",
+        "title": null,
+        "text": ""
+      },
+      {
+        "year": 1973,
+        "article_id": "8317",
+        "chunk_id": "1259951",
+        "title": null,
+        "text": ""
+      },
+      {
+        "year": 1973,
+        "article_id": "8317",
+        "chunk_id": "1259719",
+        "title": null,
+        "text": ""
+      }
+    ]
+  },
+  "1998_peak_publishers": {
+    "cell": "1998:peak_publishers",
+    "panel_value": 1040283,
+    "wt_stats_row": {
+      "service_year": "1998",
+      "country": "United States of America",
+      "country_key": "unitedstatesamerica",
+      "population": "269295000",
+      "peak_pubs": "1040283",
+      "ratio": "259",
+      "avg_pubs": "944218",
+      "pct_increase": "2.0",
+      "baptized": "37351",
+      "aux_pioneers": "",
+      "pioneers": "105151",
+      "congregations": "11064",
+      "hours": "182823355",
+      "studies": "405282",
+      "memorial": "2066919",
+      "partakers": "",
+      "confidence": "ok",
+      "source": "1999 Yearbook (yb99-E) + page read",
+      "pct_increase_derived": "0"
+    },
+    "peak_yoy_pct": {
+      "1997_to_1998": 6.73,
+      "1998_to_1999": -5.75
+    },
+    "avg_yoy_pct_1997_to_1998": 1.59,
+    "mcp_yb99_hits": []
+  },
+  "2005_pioneers": {
+    "cell": "2005:pioneers",
+    "panel_2004_pioneers": 125982,
+    "panel_2005_pioneers": 94049,
+    "wt_stats_2004_aux_pioneers": null,
+    "wt_stats_2005_aux_pioneers": 28031,
+    "reconstructed_2005_total_pioneers": 122080,
+    "raw_yoy_pct": -25.35,
+    "reconstructed_yoy_pct": -3.1,
+    "structural_break_confirmed": true
+  }
+}

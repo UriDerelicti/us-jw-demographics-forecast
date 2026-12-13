@@ -1,0 +1,984 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"Memorial\\\" attended \\\"United States\\\" OR \\\"partakers\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"oldest_first\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"12043\",\"chunk_id\":\"1369039\",\"chunk_index\":20,\"title\":\"The Watchtower, January 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12043/redirect?text=But%20you%20must%20strive%20to%20find%20his%20kingdom%2C%20and%20you%20will%20have%20these%20other%20things%20besides.%20Do%20not%20be%20afraid%2C%20little%20flock%2C%20for%20your%20Father%20has%20chosen%20to%20give%20you%20th\",\"excerpt\":\"But you must strive to find his kingdom, and you will have these other things besides. Do not be afraid, little flock, for your Father has chosen to give you the kingdom. Sell what belongs to you, and give away the money! Get yourselves purses that will never wear out, inexhaustible riches in heaven, where thieves cannot get near nor moths destroy. For wherever your treasure is, your heart will be too.\\\"\u2014Luke 12:29-34, An Amer. Trans. 15 Certainly there is nothing to be fearful about in going forward in preaching the Word of God. Not with such promises! There will be hardships, difficulties and problems to overcome; maybe some will be killed. Jesus told us to expect that kind of treatment. But life! This is the gift to those who love Jehovah. Jesus said, \\\"Verily, verily, I say unto you, If a man keep my saying, he shall never see death.\\\" (John 8:51) But even though persons do see death now, there is a reward for those who love righteousness and who have been storing up treasures in heaven. Jesus said, \\\"I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: and whosoever liveth and believeth in me shall never die. Believest thou this?\\\" (John 11:25, 26) Furthermore, the time is coming, in the new world, when there will be no more death. (Rev. 21:4) Of course, most of the people of the world today do not believe in the resurrection of Jesus How was the missionary work carried on, and where? How was the pioneer work carried on? With what quality? In view of God's provisions we must seek first what? How? Why be fearless in going forward, though faced with death? Christ nor in the merit of his sacrifice. That is why Jehovah's witnesses as God's ministers must preach the good news of God's Word to the people, so that they may have the opportunity of believing. Many are listening, and some are taking heed and starting to study. 16 At one of the most important meetings of the Lord's people in the earth today, t\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-01\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":1,\"start_offset\":72401,\"end_offset\":76198,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12043\",\"chunk_id\":\"1369020\",\"chunk_index\":1,\"title\":\"The Watchtower, January 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12043/redirect?text=To%20persons%20already%20subscribing%20for%20The%20Watchtower%20a%20year's%20subscription%20for%20the%20companion%20magazine%20Awake!%20may%20be%20offered%2C%20however%20without%20the%20premium%20added.%20We%20\",\"excerpt\":\"To persons already subscribing for The Watchtower a year's subscription for the companion magazine Awake! may be offered, however without the premium added. We especially invite our Watchtower readers one and all to join in this campaign during February. A postcard to us will bring instructions and references to local fellow campaigners. Yes, by all means, report on our form the success with which Jehovah God blesses your activities during February. \\\"WATCHTOWER\\\" STUDIES Week of February 5: \\\"Be Rich in Good Works,\\\" 1-18 inclusive, The Watchtower January 1, 1950. Week of February 12: \\\"Be Rich in Good Works,\\\" 19-29 inclusive, also \\\"A Sound Investment\\\", 1-9 inclusive, The Watchtower January 1, 1950. Week of February 19: \\\"Reviewing the Past Year's Work World-wide,\\\" 1-17 inclusive, The Watchtower January 1, 1950. ITS MISSION THIS journal is published for the purpose of enabling the people to know Jehovah God and his purposes as expressed in the Bible. It publishes Bible instruction specifically designed to aid Jehovah's witnesses and all people of good-will. It arranges systematic Bible study for its readers and the Society supplies other literature to aid in such studies. It publishes suitable material for radio broadcasting and for other means of public instruction in the Scriptures. It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. Notice to Subscribers: Remittances should be sent to office in your country in compliance with regulations to guarantee safe delivery of money. Remittances are accepted at Brooklyn from countries where no office is located,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-01\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":1,\"start_offset\":3959,\"end_offset\":8440,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12043\",\"chunk_id\":\"1369033\",\"chunk_index\":14,\"title\":\"The Watchtower, January 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12043/redirect?text=They%20consistently%20add%20to%20their%20heavenly%20treasure%20by%20preaching%20the%20good%20news%20of%20the%20Kingdom.%20What%20treasure%20do%20we%20have%3F%20How%20do%20we%20store%20treasure%20above%3F%20REVIEWING%20\",\"excerpt\":\"They consistently add to their heavenly treasure by preaching the good news of the Kingdom. What treasure do we have? How do we store treasure above? REVIEWING THE PAST YEAR'S WORK WORLD-WIDE EHOVAH'S witnesses are ministers of God, ordained to preach the Word. Let us then review what they have done and see if they are trying to store up treasures in heaven, or only treasures upon this earth. Are they giving to the poor and bringing to them the comfort and good news? 2 The Watch Tower Bible & Tract Society, the governing body of Jehovah's witnesses, has pointed out through its publications that the kingdom of heaven was established in 1914, and it has shown in its writings how the signs of the present day are fulfilling prophecy in proof of the establishment of that king- What are Jehovah's witnesses? What do we ask about them? Were there many Kingdom publishers in 1914? What befell them? dom. The first World War was one of the first signs foretold by Jesus in the 24th chapter of Matthew as marking the end of the Gentile times and the beginning of Christ's reign in heaven. The Watch tower magazine has proved this many times in its columns. Were there many proclaimers or announcers of this established Kingdom then? Yes, there were quite a number scattered throughout the world; but when the world war broke forth in all its fury, many of the Branch offices of the Society were closed and Jehovah's witnesses almost everywhere were cast into prison, many killed, and their organization considerably broken up. In fact, those at the headquarters offices at 124 Columbia Heights, Brooklyn, New York, were taken away and put in Atlanta prison; but by following through with the slow court procedure and taking the case before the Supreme Court of the United States, the officers of the Society were acquitted. By the time the officials of the Society were freed from jail the clergy and the government officials felt that the Watch Tower Society and its\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-01\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":1,\"start_offset\":52394,\"end_offset\":56766,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2632\",\"chunk_id\":\"1216199\",\"chunk_index\":1,\"title\":\"Awake!, January 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2632/redirect?text=ord%20Is%20Truth%E2%80%9D%20Control%20Your%20Spirit%20Tickey%E2%80%99s%20Day%20Watching%20the%20World%2016%2018%2019%2020%2021%2022%2023%2024%2025%2027%2029%20%2FUVAKES%2F%20%C2%AE%5ENow%20it%20is%20high%2C%20time%20to%20awake.%20'%E2%80%94Romans%2013%3A11%20Qj%20.\",\"excerpt\":\"ord Is Truth\u201d Control Your Spirit Tickey\u2019s Day Watching the World 16 18 19 20 21 22 23 24 25 27 29 /UVAKES/ \u00ae^Now it is high, time to awake. '\u2014Romans 13:11 Qj .................. \u25a0 I 1 ^*^\u2014\u00bb-\u00bbTTWT^\u00bb\u2014 \u0964 , II M M\u2014 VoFum* XXXI Brooklyn, N. \u00a5., January 8, 1950 Number 1 BRITAIN\u2019S DEVALUATION DUNKIRK By \u201cAwake!\u201d correspondent In Britain T HE devaluation Dunkirk which Britain now faces has arisen from one of the gravest financial and economic crises in the nation's history. It will demand ail the resolution and sustained endeavor that characterized the British military epic of Dunkirk in World War II to get the nation out of its present predicament But even given all the unity of purpose which this people can muster when occasion demands it is not at all certain wl ^ther the economic and financial difficulties will be completely surmounted. When Prime Minister Attlee told the nation on October 24 that they were entering on their last chance to save Britain\u2019s future as a trading nation it will be readily appreciated that devaluation means much more than the mere \\\"adjustment ip the rate of exchange between the pound sterling and the dollar\u2019\\\", as devaluation is so euphemistically termed in public speeches by certain ministers of the government. And yet in the face of so grave a situation neither the prime minister nor the Cabinet seems inclined to take thoroughly courageous and drastic action and thus give a realistic lead to the nation. To traders and others the decision to devalue came as something of a shock, but in financial circles it had been more or less expected, notwithstanding Sir Stafford Cripp\u2019s firm assurance that there would be no devaluation of sterling. What was surprising, even to the financiers, was the lowness of the rata chosen for the pound. It wp.s $2,80 to the pound, which represents a depreciation of about 30 percent, whereas nobody had previously thought it would he more than 20-25 percent, a dollar rate of 3 or 3,20 to the pound. Since 1939 the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-08\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2632\",\"chunk_id\":\"1216201\",\"chunk_index\":3,\"title\":\"Awake!, January 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2632/redirect?text=price-attractive%20to%20the%20foreign%20buyer%20to%20encourage%20demand%2C%20hut%20just%20think%20what%20a%20great%20expansion%20of%20trade%20will%20be%20necessary%20now%20that%20the%20exchange%20rate%20of%20the%20po\",\"excerpt\":\"price-attractive to the foreign buyer to encourage demand, hut just think what a great expansion of trade will be necessary now that the exchange rate of the pound is so much lower in relation to the dollar. Even to maintain the pre-devaluation amount of exports to dollar countries, a large increase in Britain's exports is now imperative. To still further expand is going to be a tough problem. Parallel with this object is obviously increased production by British industry, and here we meet a situation which fairly bristles with difficulties. For a year dr so British industry generally has been working virtually at capacity and the only way left open for greater production so as to meet export needs is either by working longer hours or by more intensified work which in some cases may involve the installation and use of the most modem machinery. Here the position comes right up against trade union policy and practice, and although some of the leaders are anxious to support the government in its appeal for more productive effort, others at the moment are quite unconvinced, and the question of wages in relation to a longer working week is quite thorny. Another problem is that some industries, pottery for instance, not only are operating at full capacity but have already been working overtime to meet demand. This, of course, means that 4f Britain is to increase still further her exports to the dollar markets then some- articles now on sale in British shops will become very scarce in the future. Again, even if Britain were able to manufacture on a sufficiently large scale to sell abroad to such an extent as to bridge the dollar gap, can she be certain that the United States and other dollar countries will take what she has to offer? It is true that so far as the United States is concerned the Truman administration is prepared to reduce the tariff barriers which for so long have hindered the flow of goods from other countries, and that gesture for the encouragement of\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-08\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2632\",\"chunk_id\":\"1216215\",\"chunk_index\":17,\"title\":\"Awake!, January 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2632/redirect?text=st%20with%20the%20green%20of%20the%20jungle%20growth%20on%20either%20side.%20You%20will%20notice%20that%20we%20have%20just%20left%20the%20city%2C%20and%20that%20high%20board%20fence%20ahead%20encloses%20the%20Cancha%20de%20G\",\"excerpt\":\"st with the green of the jungle growth on either side. You will notice that we have just left the city, and that high board fence ahead encloses the Cancha de Gallos, which simply means cockpit. Cockfights are very popular in El. Salvador; but the excitement of the fight is not the only attraction. There is another\u2014betting. Sometimes thousands of colons are exchanged during one of these fights. Cockfights had their probable origin in Mexico and were later carried to-Europe, where they became popular in many countries, especially in England, where the Royal Cockpit enjoyed much popularity.Later Spain, helped tp spread it through the Americas, where the fighting and breeding of cocks became a very well-developed art. In Spain, in the early history of the sport, the cocks were fought with no other weapons supplied them than those given by nature; but as we shall soon sec, the Americans have devised far moire lethal means for drawing blood and insuring a mortal wound in the fighting birds. Even the ancient Greeks were cockfight enthusiasts. Records show that they had developed breeding and training io a very high degree. One practice was to feed garlic and on- ions to the fighters to enhance their natural combative instincts. The sport is cruel and is frowned upon in most countries today by the cultured people and in some countries, such as the United States, there are laws prohibiting cockfights. Well, we have finally arrived, and will you look at all of those cars lined up in front! They are mostly expensive American makes too, as you will notice, testifying to the relative wealth of the owners who spend their Sundays here. The man at the gate has given us permission to enter as visiting observers, so we need not worry about paying or showing membership cards. Now, then, once through the gate, we are just part of the crowd. Wouldn't yon judge there to be about forty or fifty men Here? Notice how this high board fence forms a square patio arrangement. It must be at\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-08\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12044\",\"chunk_id\":\"1369060\",\"chunk_index\":17,\"title\":\"The Watchtower, January 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12044/redirect?text=After%20the%20assembly%20the%20following%20letter%20was%20received%20from%20the%20city%20manager%20and%20auditorium%20superintendent%3A%20%22We%20would%20like%20to%20take%20this%20occasion%20to%20state%20that%20you\",\"excerpt\":\"After the assembly the following letter was received from the city manager and auditorium superintendent: \\\"We would like to take this occasion to state that your convention held here in Raleigh was a well-conducted affair. During all of this time we did not have a complaint, and the director of buildings stated that your group was fine and very cooperative. We hope that as individuals and as a group you will again return to Raleigh to visit us.\\\" As it so frequently seems to occur, this assembly of Jehovah's witnesses in Raleigh was held about the same time as a convention of the American Legion. The Legion convention moved out of the auditorium on Tuesday; on Friday Jehovah's witnesses were holding their sessions there. As usual, the contrast was remarkable. One hotel manager observed that he holds his breath when the Legion announces its convention, but really likes the way Jehovah's witnesses conduct themselves. This shows that we are constantly on trial and being scrutinized in our actions. How important it is that our behavior be Christian at all times! On Saturday 2,659 attended, and on Sunday 3,778 more than filled the auditorium. DETROIT, PORTLAND, SPRINGFIELD Three district assemblies were held in the United States on the days July 1-4, in Detroit, Michigan; Portland, Oregon, and Springfield, Massachusetts. The program at Detroit was specially appreciated because of daily discourses by N. H. Knorr, president of the Watch Tower Bible & Tract Society. On Sunday he delivered the public talk \\\"It Is Later than You Think!\\\" to 12,402 persons, a crowd that overflowed the capacity of the state fairgrounds Coliseum. On Saturday 7,500 attended and 231 were immersed. During the course of the assembly one of the preconvention experiences was related relative to obtaining rooming accommodations. A publisher called at a nice home in an exclusive section. In response to the publisher's request for rooms the man of the house said, \\\"Sure, I have a room, and\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-15\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":15,\"start_offset\":70200,\"end_offset\":74578,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.571,\"scores\":{\"vector\":0.646,\"phrase\":1,\"boost\":0,\"final\":1.571},\"matched_terms\":[\"attended\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12044\",\"chunk_id\":\"1369063\",\"chunk_index\":20,\"title\":\"The Watchtower, January 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12044/redirect?text=As%20soon%20as%20I%20get%20back%20home%20I'm%20breaking%20off%20from%20my%20church%20for%20good!%22%20A%20man%2C%20husband%20of%20one%20of%20Jehovah's%20witnesses%2C%20would%20never%20attend%20meetings%20before%3B%20but%20he%20d\",\"excerpt\":\"As soon as I get back home I'm breaking off from my church for good!\\\" A man, husband of one of Jehovah's witnesses, would never attend meetings before; but he did this time. \\\"I can't find a stranger among them, they're all friends!\\\" was his comment. Nothing could keep him away after that. Many other similar experiences indicate that Sioux Falls and vicinity will provide a fertile field for backcalls and home Bible studies for the future. The fourteenth and last of the United States district assemblies was held in Baltimore, Maryland, August 26-28, and it was the second American one attended by Brother Knorr. The most unusual feature of this occasion was the appearance on television of Brothers Knorr and Larson, using about eight minutes of a program in an interview at the station's studio. A large television receiving set was placed on the auditorium stage during this time, and part of the audience was able to see and hear this unique convention addition. Closing off his public talk to the 11,668 that overflowed the armory's main auditorium, Brother Knorr stressed the lateness of the time and the importance of each one's studying his Bible. Two hundred and nine were immersed at the Baltimore assembly. On the day after each of these fourteen assemblies closed a representative from the Society's headquarters met with the district and circuit servants and their wives to discuss organizational problems and methods to assist companies and field workers. Such meetings forward better organization and enable more efficient preaching work to be done among the peoples in the various territories. Surely these district assemblies have been a blessing to Jehovah's covenant people, and they accept them as a further expression of his love for them. But also these occasions were used by the witnesses to preach to thousands of persons in those cities, calling on them at the homes and businesses, and meeting them on the streets. Thousands of these visited persons responded by c\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-15\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":15,\"start_offset\":81694,\"end_offset\":86102,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.567,\"scores\":{\"vector\":0.642,\"phrase\":1,\"boost\":0,\"final\":1.567},\"matched_terms\":[\"attended\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12044\",\"chunk_id\":\"1369057\",\"chunk_index\":14,\"title\":\"The Watchtower, January 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12044/redirect?text=The%20meetings%20may%20be%20of%20only%20two%20or%20three%20gathered%20in%20His%20name%20in%20a%20private%20home%3B%20they%20may%20consist%20of%20dozens%20in%20a%20small%20community%20area%2C%20or%20hundreds%20in%20local%20King\",\"excerpt\":\"The meetings may be of only two or three gathered in His name in a private home; they may consist of dozens in a small community area, or hundreds in local Kingdom Halls, or several thousand in auditoriums or stadiums serving attenders from several states. And not only do these meetings welcome into their midst any good-will persons desiring to attend, but also these meetings reach out to private homes and public streets to extend their blessings to all men. All of this was demonstrated by the district assemblies of Jehovah's witnesses recently held in the United States. The country is divided into seven districts, and in each of these districts two assemblies were held to serve those sections, to make a total of fourteen district assemblies in the United States in 1949. The program schedule was the same for all of the meetings, but since the various speakers were supplied with only outlines the detailed material of the same talk varied with each speaker. But the general information given at these district assemblies will eventually appear in The Watchtower, so space need not be given to that in this article. This article will endeavor to give some highlights from each of the district assemblies, points that make that particular assembly stand apart from the others. FT. WORTH, JACKSONVILLE Dramatic events centered around the meeting-place in the first of these district assemblies, held May 27-30 at Fort Worth, Texas. Two weeks prior to the assembly a tremendous fire devastated La Grave Field, where the convention was to be held. The stands were reduced to a mass of twisted steel, which had buckled with the intense heat, practically melting it in places. Littered over the grounds were heaps of charred debris. When one knows that this field was considered one of the most modern minor league ball parks in the country, and that along with it were destroyed expensive sound equipment and newly installed television broadcasting equipment, one can understand why the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-15\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":15,\"start_offset\":59212,\"end_offset\":63329,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.561,\"scores\":{\"vector\":0.637,\"phrase\":1,\"boost\":0,\"final\":1.561},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2633\",\"chunk_id\":\"1216231\",\"chunk_index\":3,\"title\":\"Awake!, January 22, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2633/redirect?text=upon%20utterances%20of%20a%20number%20of%20workers%2C%20some%20of%20whom%20have%20worked%20for%20twenty%20or%20more%20years%20in%20the%20same%20works%20and%20who%20are%20now%20expected%20to%20do%20jobs%20in%20a%20time%20which%20\",\"excerpt\":\"upon utterances of a number of workers, some of whom have worked for twenty or more years in the same works and who are now expected to do jobs in a time which they declare absolutely impossible. It seems that the communist taskmasters are every bit as zealous as capitalists in cracking the whip over the back of the laboring man. Contentment has not resulted. Shortage of Materials and Trade The Czechoslovakian government is said to have grave difficulties as regards providing certain important raw materials which can be supplied only in sufficient quantities or in any quantities by the United States and other countries of the Western world. The communists are inflamed about this situation and say that only a war can solve this problem, that all the raw materials of the world are the common property of the peoples and that the capitalist world must be overthrown so that 'the democratic peoples have free access to these necessary supplies\u2019. After the world has become a \u2018\u2018people\u2019s democracy\u201d there will b&'plenty for all. The problem is really a very serious one for these communist governments, and they may in the end see no other way out than to try to conquer the \u201crotten capitalist world\u201d. Czechoslovakia depends to a very great extent upon trade with the West. One can see this when visiting the International Fair at Prague. According to the Fair authorities\u2019 pwn statistics some 80 percent of the textile production goes to countries outside the communist realm. The day that the capitalist importers of these goods should decide to boycott Czechoslovakia, such action would have very grave consequences upon the national economy of this country. It seems that foreign merchants have already become less interested in Czechoslovakia as a supplier, for last spring airplanes brought but a few buyers from England, and this autumn certain hotels where foreigners were wont to stay had even far less visitors than last spring. Russia will not mean a compensation in this respect,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-22\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2633\",\"chunk_id\":\"1216233\",\"chunk_index\":5,\"title\":\"Awake!, January 22, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2633/redirect?text=the%20simplest%20make%20(there%20are%20only%20such)%20costs%202%2C000%20dinar%20(%2440)%2C%20a%20coat%20of%20average%20quality%2010%2C000%20dinar%20(%24200)%2C%20a%20shirt%20which%20in%20America%20may%20cost%20%242.50%2C%20700%20to%20\",\"excerpt\":\"the simplest make (there are only such) costs 2,000 dinar ($40), a coat of average quality 10,000 dinar ($200), a shirt which in America may cost $2.50, 700 to 800 dinar ($14 to $16), a pound of fat 250 dinar ($5), etc., etc. Consider such prices (and even the normal prices) and the monthly salary of $60, and you will understand that the situation is very, very bad. Secret Police and Spying The party dictatorship, like that in Russia and in the other communist-controlled countries, calls for an omnipresent secret police armed to the teeth. Secret agents are everywhere, in hotels, trains, among the crowds on the streets, in queues, generally everywhere where people gather. The spying system covers the whole country. In the cities practically every house with several families has its communist watcher whose duty is especially to see who goes in and out of the house, particularly persons who do not live in the house* I know of examples where such communist watchers want to know with whom strangers to the house have been and what they have done there. It may happen that a few minutes after you have begun talking to somebody in the street a secret agent places himself at a yard or so beside you to listen to what you say. In such a case you quietly move on, of course. At the International Fair at Zagreb girls were stationed in the enclosures of foreign exhibitors to watch Yugoslavian visitors contacting foreign representatives. Thus before you open your mouth you have always to make sure that nobody hears you who might betray you to the secret police, for if you said anything disrespectful about the ruling party or showed your discontent with existing conditions, a few days or weeks afterward you might hear a knock at your apartment sometime after midnight and, opening, be invited to follow the men who came for you. You may not even remember that you made certain statements or where you made them, or you may not have done it in an intention to agitate against the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-22\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2633\",\"chunk_id\":\"1216238\",\"chunk_index\":10,\"title\":\"Awake!, January 22, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2633/redirect?text=s%20ordeal%2C%20C%20In%20times%20of%20water%20shortages%20these%20humble%20folks%20also%20have%20another%20problem%20besides%20getting%20water%20for%20themsdYea%20and%20their%20livestock.%20They%20have%20a%20great%20\",\"excerpt\":\"s ordeal, C In times of water shortages these humble folks also have another problem besides getting water for themsdYea and their livestock. They have a great deal of self-respect (lmt demands tliat they wash themael^s and their clothing. Ro in the same trickling streams from which they endeavor to quench their thurt, they also do the family washing, turning out snow-white shirts and dressejj. C These conditions arc nothing novo! to the people of Antigua. Through the centuries of the past they have thirsted for water, hs, for example, in the fateful year of 1933, when water was hauled in from nearby islands and sold at frightful prices. Tn 1937, 5,000 cattle perished from thirst and human life was in peril before relief camp. C Until ream Uy the good people of this ' f no water\\\" island suffered from another type of water shortage, not \\\"a thirst for water, but of hearing Iho words of Jehovah\\\", (Amos 8: H f Am, Stan. Fer.) They eriftj to God and He ULimvvd Heir prayers and sont His faithful witnesses to this parched comer of Christendom. Tbe&e brought showers of refreshing rain from the Lord, \u201cliving waters\\\" that whosoever drank thereof would not thirst again. (John 4:1114) \u201cAnd the parched ground shall become a pool, and the thirsty land springs of water/\u2019 when the prophecy is ctunpieie- ly fulfilled in ths new world.\u2014Isaiah 35: 7. AWAKE! ian population and making: him incapable of waging war due to the fact that his factories have been destroyed. Such mass bombing, in the language of the militarist, is called strategic bombing as opposed to tactical bombing, which latter employment of air power has to do with giving air support to ground forces, guarding bases and supply lines from the air, and harassing the enemy by hammering < at his advance forces, communication lines and supply depots. Strategic, not tactical bombing, is \\\"the heart of the air offensive\\\" which is supposed to be the main factor toward winning the next war, according to the secretary of the air\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-01-22\",\"publication_year\":1950,\"publication_month\":1,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12045\",\"chunk_id\":\"1369083\",\"chunk_index\":17,\"title\":\"The Watchtower, February 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12045/redirect?text=23%20It%20was%20the%20majority%20who%20had%20no%20time%20to%20hear%20what%20Noah%20was%20telling%20them%2C%20much%20less%20turn%20from%20their%20willfulness%20and%20join%20with%20him%20in%20what%20they%20considered%20a%20gro\",\"excerpt\":\"23 It was the majority who had no time to hear what Noah was telling them, much less turn from their willfulness and join with him in what they considered a gross waste of time\u2014building a great boat and preaching that generation's doom. Whose time was most profitably spent, you can judge. Again a generation is 'too busy' to stop using its remaining time in the manner in which it is accustomed. Many will pay a high price to learn that they wasted their remaining days when their lives are snuffed out by the righteous wrath of God. 24 Each day makes the \\\"appointed time\\\" shorter. Each day presents opportunities to proclaim God's name and purpose that will never be repeated. And each day faithful ministers are buying up their opportunities, with the result that a growing throng is halting from the headlong plunge that the nations are taking toward destruction. As they halt and hear and learn they joyfully consecrate their lives to the service of Jehovah and share in the most profitable activity ever presented to man. To them the remaining time does not seem too long; rather, it is extremely short in which to accomplish the work which must yet be done. \\\"The harvest truly is great, but the labourers are few.\\\" (Luke 10:2) But though the time is short Jehovah promises, \\\"The little one shall become a thousand, and a small one a strong nation: I, Jehovah, will hasten it in its time.\\\" (Isa. 60:22, A.S.V.) A yet unnumbered multitude will heed the warning message and join their voices in praising Jehovah's name, and it can be your happy lot to help them to learn the truth. In the thousands of years ahead in which you may enjoy the blessings which Jehovah has in store for those who serve him, you will never have cause to regret that you were among those who 'did not act thoughtlessly, but, like sensible men, made the most of your opportunities in these evil, shortly-to-end times'. Why do we readers have reason to rejoice over God's patience? Since the remaining time has\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-02-01\",\"publication_year\":1950,\"publication_month\":2,\"publication_day\":1,\"start_offset\":62575,\"end_offset\":67074,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.375,\"scores\":{\"vector\":0,\"keyword\":0.545,\"phrase\":1,\"boost\":0,\"final\":1.375},\"matched_terms\":[\"attended\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2634\",\"chunk_id\":\"1216495\",\"chunk_index\":3,\"title\":\"Awake!, February 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2634/redirect?text=be%20preached%20oven%20though%20it%20divide%20father%2C%20mother%2C%20son%2C%20daughter.%20(Luke%2012%3A51-53)%20They%20prefer%20blasphemy%20against%20God%20to%20error%20exposure%20that%20shocks%20vulnerable%20reli\",\"excerpt\":\"be preached oven though it divide father, mother, son, daughter. (Luke 12:51-53) They prefer blasphemy against God to error exposure that shocks vulnerable religious susceptibilities, because they appreciate not that \\\"God must prove true, though every man be false\u2019 7 . (Romans 3:4, An Amer. Trans.) Better that mankind be divided and some right than united and all wrong. Proper to Use Sarcasm? In the name of tolerance some legislators would become intolerant of freedom of speech and worship. They would frame mischief by law. (Psalm 94:20) Last year a bill was introduced in an Australian state assembly to prevent \u201cblasphemous writings likely to incite abbot'r^niT* again st any religion or any religious denomination or sect\u201d. One of the published purposes of the bill was to halt \\\"the insulting and abusive slanders on all forms of organized religion in the journals of such bodies as the Communist party and the witnesses of Jehovah\u201d. Any prosecuted would have the burden of proving their literature not guilty; it would be considered guilty till proved innocent. Again, a bill introduced in the California state legislature sought to make it unlawful for anyone to distribute or prepare \\\"any propaganda designed to belittle, ridicule, upbraid, condemn or Sold up to scorn and contempt any religious system or denomination\\\" More than ten years ago the United States Supreme Court declared such gag laws unconstitutional.\u2014310 U.S, 296. Occasionally a reader of Awake! will make a similar protest against the use of sarcasm. One recently objected; \u201cIs the sarcasm necessary, that appears so consistently in the main articles of Awake!! Ca^\u2019t we have straight report- ing for a change, and leave sarcasm to the world and its writers 1 Tact should be our Theocratic weapon. Why isn\u2019t tact being used in the Awake!?\u2019 Undoubtedly these questions are asked in sincerity, and deserve respectful answering. /\u00ab Sarcasm Theocratic? First, there is a proper hhtred, Jehovah. hates\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-02-08\",\"publication_year\":1950,\"publication_month\":2,\"publication_day\":8,\"start_offset\":10726,\"end_offset\":14882,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2634\",\"chunk_id\":\"1216499\",\"chunk_index\":7,\"title\":\"Awake!, February 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2634/redirect?text=writes%20for%20those%20who%20sigh%20and%20cry%20for%20all%20the%20abominable%20conditions%20in%20the%20land%2C%20who%20are%20not%20satisfied%20'with%20present%20conditions%20or%20imperfect%20human%20leaders%20but%20w\",\"excerpt\":\"writes for those who sigh and cry for all the abominable conditions in the land, who are not satisfied 'with present conditions or imperfect human leaders but who look for something better. Ah it strives to meet this purpose it sticks to righteous principles, Bible principles, and among which is found full justification for sturdy speech. And in those righteous Bible principles nothing is found to justify evil in the name of tolerance. ________ noticeable X thing about Japan is its people. Everywhere you look there are people both old and young. Plenty of people uu the sidewalks; plenty more in the \u20ac streets. People on bicycles and people rui buses mid streetcars. Everywhere masses of people\u2014some riding, some walking, and some just stand ing around or squatting on their heels. In city or country there are people wherever one goes, and wherever there are people there are babies. Most of the women party habits on their backs, and tied to the backs of many young girls and boys are more babies. The baby-rjiiRnig business is indeed one of Japan's greatest industries, with production figures well over a million births a year. Feeding the hungry mouths of this vast population is the most serious problem. There are approximately 80,000,000 people living in 147,690 square miles, yet only 15 percent of this area can be cultivated, because the greater part of the islands is Tnoiiiitairious. During the war most of the food went to the military forces, so much so that even workers in the war industries got only two light meals a day. Since the ending of hostilities conditions have gradually improved, and this last year, the first in many, the people seemed to have gotten enough to eat. By stringent government control on both production and consumption, Japan is able to raise approximately 85 percent of her food. All basic items are rationed FEBRUARY 8, lU5ti and prices are fixed by the government, A quota system is used for all farms, one in which the kinds of\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-02-08\",\"publication_year\":1950,\"publication_month\":2,\"publication_day\":8,\"start_offset\":25332,\"end_offset\":28970,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2634\",\"chunk_id\":\"1216503\",\"chunk_index\":11,\"title\":\"Awake!, February 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2634/redirect?text=uB%20abode%3B%20every%20burned%20Louk%20or%20house%20enlighteuB%20the%20world%3B%20every%20suppr%5Eserl%20nr%20expunged%20word%20reverberates%20through%20the%20earth%20from%20aide%20to%20side.%20The%20minds%20of%20men%20\",\"excerpt\":\"uB abode; every burned Louk or house enlighteuB the world; every suppr^serl nr expunged word reverberates through the earth from aide to side. The minds of men are at last aroused; reason looks out and justifies her own and malice finds all her work ip vain. Lt is the whipper who is whipped and the tyrant who is undone. From Ralph Euiensju\u2019s essay uii \u201cCuuipejibatkni\u201d. \\\"c/Vffe of Trivia/ity\u201d *- The president of West Virginia\u2019s Marshall College has gone on record as believing Americana are killing time io an \u201cage of triviality\\\". Dr. Stewart H. Smith declared: h Some people say that we are living in the atomic age. Olteru call it the age of science. It is fsally the age of triviality. Moot of us arc using all kinds of childish esc a pc inechauuuns to avoid being serious about the thing* that really matter\u201d He continued to tell thousands of delegates attending the education association convention that Americans are \u201cwitnessing a progressive degeneration of our standards of taste, our sense of values and our judgment of what in sound Qnd true and valid. Fifteen years ago the radio programs were well filled with irally good programs\u2014the world\u2019s great rnusie, great pZays, good speakers, talented comedians, serious and effective reporting of the events of the day. But today thousands of radio stations, potential instruments of cultural and spiritual growth, are filling the air waves with blood-curdling crime stories, tmemie soap operas, time-killing breakfast elnh programs. From the lovely melodies of Stephen Faster and Victor Herbert, we went to ragtime, then to jaa f to jive and finally to the dignified title of \u2018be-bop*. I am told the current readers eunsume 20,000,000 ramie bocks weekly. This is just another effortless way to kill time.\\\" Mountains and O F ALL the panicky signs of a dis-astron? oil shortage during 1948, the ninst alarming appeared in the form of a price upshot that catapulted crude oil from $1.25 to $3*00 a barrel delivered on the New York market. Oil\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-02-08\",\"publication_year\":1950,\"publication_month\":2,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12046\",\"chunk_id\":\"1369092\",\"chunk_index\":1,\"title\":\"The Watchtower, February 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12046/redirect?text=It%20adheres%20strictly%20to%20the%20Bible%20as%20authority%20for%20its%20utterances.%20It%20is%20entirely%20free%20and%20separate%20from%20all%20religion%2C%20parties%2C%20sects%20or%20other%20worldly%20organizati\",\"excerpt\":\"It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. Notice to Subscribers: Remittances should be sent to office in your country in compliance with regulations to guarantee safe delivery of money. Remittances are accepted at Brooklyn from countries where no office is located, by international money order only. Subscription rates in different countries are stated below in local currency. Notice of expiration (with renewal blank) is sent at least two issues before subscription expires. Change of address when sent to our office may be expected effective within one month. Send your old as well as new address. Please address the Watch Tower Society in every case. Offices Yearly Subscription Rate America (U.S.), 117 Adams St., Brooklyn 1, N.Y. $1.00 Australia, 11 Beresford Rd., Strathfield, N.S.W. 6s British West Indies, 21 Taylor St., Woodbrook, Port of Spain, Trinidad $1.25 Burma, 39 Signal Pagoda Road, Rangoon Rs. 3/8 Canada, 40 Irwin Ave., Toronto 5, Ontario $1.00 England, 34 Craven Terrace, London, W. 2 5s India, 167 Love Lane, Bombay 27 Rs. 3/8 Jamaica, 151 King St., Kingston 5s Newfoundland, Post Box 521, St. John's $1.00 New Zealand, G. P.O. Box 30, Wellington, C. 1 6s Nigeria, West Africa, P.O. Box 695, Lagos 5s Philippine Republic, 104 Roosevelt Road, San Francisco del Monte, Quezon City 2 pesos South Africa, 623 Boston House, Cape Town 5s T. Hawaii, 1228 Pensacola St., Honolulu 14 $1.00 \\\"WATCHTOWER\\\" STUDIES Week of April 2: \\\"Stick to Your Work,\\\" 1-24 inclusive, The Watchtower February 15, 1950. Week of April 9: \\\"How to\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-02-15\",\"publication_year\":1950,\"publication_month\":2,\"publication_day\":15,\"start_offset\":3648,\"end_offset\":7988,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2635\",\"chunk_id\":\"1216536\",\"chunk_index\":14,\"title\":\"Awake!, February 22, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2635/redirect?text=new%20AOMj%2F%2C%20and%20Am%20praise%20from%20Me%20and%20of%20the%20earth%3B%20ye%20that%20g%2C%20Jwh%20to%20ths%20sea%2C%20and%20ail%20Mat%20%C2%AB%20therein%2C%20ike%20isles%2C%20and%20the%20inhabitants%20thereof.%20Let%20the%20wilderness%20\",\"excerpt\":\"new AOMj/, and Am praise from Me and of the earth; ye that g, Jwh to ths sea, and ail Mat \u00ab therein, ike isles, and the inhabitants thereof. Let the wilderness and the cities thereof lift up their voice . . . let them shout from the top of Mtf ntoun/dinj. Lei tJL?m give glory unto Jehovah t and declare his praise in the islands.\u2014 Isaiah 42; 10-12, Am. Stan. Ver. WRITING WHO INVENTED IT ? N OT so long ago people believed that Moses was the first to invent writing, doing so in order to carry out God's commandment: \u201cThe Lord said unto Moses, Write this for a memorial in a book/\u2019 (Exodus 17:14) However, many Bible critics pooh-poohed the idea that Moses wrote the Pentateuch, claiming that writing was invented long after Moses died. Archaeologists, however, have in recent years, dug up indisputable proof that both these former theories are wrong. Writing, it has been learned, was at a high state of development many centuries before Moses' day. Who, then, was the first to write: Abraham? Noah? Enoch? Seth? or Adam? Twenty-three of our alphabetic letters came from the Romans of 2,000 years ago. They had taken IS of them from the Greeks about the fourth century before Christ, The Greeks in turn had picked up 15 of them from Phoenician traders in the early part of the eighth century B.C. Where the Phoenicians got them is an unanswered question. Maybe they fabricated some of the letters themselves or maybe they drew upon Cretan, Assyrian, Babylonian or Egyptian sources, \u201cThese are questions,\u201d says 0. F. Ege, \u201cthat probably will never be answered satisfactorily. Many arguments and theories are advanced,\\\" (The Story of the Alphabet) A couple of years ago it was announced that \u201cthe. oldest form of characters from which the English alphabet originated\\\", dating back to the 15th century B.C., had been found in the Sinai peninsula. From this, let none jump to the erroneous conclusion that writing had its beginning in the Sinai peninsula or in the 15th century B.C. A century\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-02-22\",\"publication_year\":1950,\"publication_month\":2,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"2635\",\"chunk_id\":\"1216523\",\"chunk_index\":1,\"title\":\"Awake!, February 22, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2635/redirect?text=ns%2C%20Snakes%2C%20Frog*%20Aviation%E2%80%99s%201949%20Record%20Fruiu%20of%20Scientific%20Research%20%22Thy%20Word%20la%20Truth%E2%80%9D%20Marriage%20or%20Singleness%2C%20Which!%20Aluminum%20from%20the%20Ground%20Up%20Watching%20th\",\"excerpt\":\"ns, Snakes, Frog* Aviation\u2019s 1949 Record Fruiu of Scientific Research \\\"Thy Word la Truth\u201d Marriage or Singleness, Which! Aluminum from the Ground Up Watching the World XlW-AKE/ \u00ae\u2122Now it is high time to awake.\u2014 Romans 13:11 9j Volume XXXI Brooklyn, N f y., February 22, 1S50 Number 4 \u25a0 j \u25a0 1 1 ~ 2 \u25a0 _ \u2014 _\u25a0- -*\u25a0 INSIDE THE ITALIAN BOOT By \\\"Awake!\u201d correspondent In Italy S TILL badly bruised and bleeding* the world staggers to its feet to face another fC holy year\u201d in 1950. In Italy it is called Anno Santo and great prospects are in view. Among other things, it will bring a gOodly influx of dollars, pounds and pesos as an anticipated two million pilgrims and tourists converge upon the \u201cEternal City\u201d Rome in response to papal invitation. The pope, expressing hope that 1950 would result in \u201cthe return of humanity to God\u201d, declared it the year of \u201cthe great return\\\". Whether or not it will be so in a spiritual sense leaves room for conjecture. But all indications favor a substantial return in the numbers of visitors to Italy and Rome as world travel agencies gear themselves for the heavy traffic expected. However, when the travelers arrive, what will they find? Inside the water-bounded boot what is taking place ? First you must cast an approving eye over the natural beauty of the land / its scenic spots would be hard to match. Up in the north, the stolid, snow-tipped peaks of the Italian Alps reach up into the blue, making wide-eyed passengers crane their necks upward from passing trains to take in the full height of their beauty. Just to the south and following the Po river eastward spreads out the fertile Fadana plain, in whose center throbs the nation's industrial heart, IJi-lan, first in economic importance and second only to Rome in population. The curving coastline to the west delights the tourist with its unparalleled climate and seaside resorts that have made famous the Italian Riviera. But the coastline on the east offers picturesque Venice, whose streets are\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-02-22\",\"publication_year\":1950,\"publication_month\":2,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2635\",\"chunk_id\":\"1216529\",\"chunk_index\":7,\"title\":\"Awake!, February 22, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2635/redirect?text=peaker%20avers%2C%20%E2%80%9Cwe%20wouldn%E2%80%99t%20have%20millions%20unemployed%2C%20nor%20would%20we%20have%20hundreds%20of%20thousands%20starving%20while%20we%20have%20plenty%20to%20eat.%20The%20influence%20of%20women%20has%20ke\",\"excerpt\":\"peaker avers, \u201cwe wouldn\u2019t have millions unemployed, nor would we have hundreds of thousands starving while we have plenty to eat. The influence of women has kept men from being worse animals than they are.\u201d Lady Astor thinks women\u2019s peacemaking activities are among the future\u2019s surest hopes. \u201cJust wait another 50 years, we\u2019ve got a lot of mistakes to undo,\u201d she promises. Quoth one more : \u201cThe world is governed by cunning, selfish men, who go into politics with axes to grind, whereas women instinctively and universally are prone to place human needs first . , . After thousands of years of blundering man-rule, woman might take matters in hand and succeed where man has shamefully failed.\u201d Woman*a Rise Politically But the trend for a feminine \u201cchampion of the people\u201d has far exceeded public opinion and conversational topic. Harvard Law School, for the first time in its 132 years, has opened its portals to women applicants. Public administration is Hinong the courses now open to women applicants. Gone are the days when the Victorian Miss thought ward heelers were district shoe makers, a lobby merely-a reception room, planks just so much lumber, and the Department of the Interior existed solely to devise a \u201cnew look\u201d for her little nest. Actually, women\u2019s political appointments are appearing almost daily. Ever since Susan Anthony's fight for her underprivileged sisters won its final triumph in 1920, women have forsaken home by the range and become mayors, senators, representatives of the House, ninljnssadors, members of the cabinet, director of th\u00a3 LJ. S. mint, secretary of labor, ministers to Norway, Denmark, Luxemburg, etc. While foreign nations have long accepted woman's administrative reign, its ascent in the United States has been a slow and hard-fought process. The early crusader a for equal political rights received taunts anil jeers, and sometimes physical violence for their efforts. On duly 19, 1848, the first Women\u2019s Bight's convention was held. Many women\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-02-22\",\"publication_year\":1950,\"publication_month\":2,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12047\",\"chunk_id\":\"1369116\",\"chunk_index\":0,\"title\":\"The Watchtower, March 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12047/redirect?text=The%20Watchtower%20%E2%80%94%20March%201%2C%201950%20WATCHTOWER%20Announcing%20Jehovah's%20Kingdom%20%22They%20shall%20know%20that%20I%20am%20Jehovah.%22%20-Ezekiel%2035%3A15.%20VOL.%20LXXI%20SEMIMONTHLY%20No.%205%20MARCH%201%2C\",\"excerpt\":\"The Watchtower \u2014 March 1, 1950 WATCHTOWER Announcing Jehovah's Kingdom \\\"They shall know that I am Jehovah.\\\" -Ezekiel 35:15. VOL. LXXI SEMIMONTHLY No. 5 MARCH 1, 1950 CONTENTS A CALL TO PRAISE ... 67 Misdirected Eulogies ... 68 Why Know and Praise Him ... 69 UNITING OUR PRAISES UNIVERSALLY ... 70 How Do So? ... 72 In Helpful Association ... 73 Facilitating Our Praising Together ... 74 A VISIT TO CENTRAL AMERICA ... 76 LETTER [Further on Blood Transfusion] 79 FIELD EXPERIENCE ... 80 \\\"ANNOUNCING MESSIAH'S PRESENCE\\\" TESTIMONY PERIOD ... 66 \\\"WATCHTOWER\\\" STUDIES ... 66 MEMORIAL FOR 1950 ... 66 The WATCHTOWER PUBLISHED SEMIMONTHLY BY WATCH TOWER BIBLE & TRACT SOCIETY 117 Adams Street Brooklyn 1, N.Y., U.S.A. OFFICERS N. H. KNORR, President GRANT SUITER, Secretary \\\"And all thy children shall be taught of Jehovah; and great shall be the peace of thy children.\\\" - Isaiah 54:13. THE BIBLE CLEARLY TEACHES THAT JEHOVAH is the only true God, from everlasting to everlasting, and is the Maker of heaven and earth and Giver of life to his creatures; that the Word or Logos was the beginning of his creation and his active agent in creating all other things; and that a cherub son of God rebelled against Jehovah and raised the issue of His universal sovereignty; THAT GOD created the earth for man, made perfect man for the earth and placed him upon it; that man yielded to the unfaithful cherub, or Satan, and willfully disobeyed God's law and was sentenced to death; that by reason of Adam's wrong act all men are born sinners and without the right to life; THAT THE OLD WORLD of Satan began its \\\"time of the end\\\" A.D. 1914, and Christ Jesus has been placed by Jehovah upon the throne, has ousted Satan from heaven, and now proceeds to vindicate His name and establish the \\\"new earth\\\"; THAT THE LOGOS was made human as the man Jesus and suffered death in order to produce the ransom or redemptive price for obedient men; that\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-01\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":1,\"start_offset\":0,\"end_offset\":4154,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12047\",\"chunk_id\":\"1369118\",\"chunk_index\":2,\"title\":\"The Watchtower, March 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12047/redirect?text=Write%20us%2C%20should%20you%20need%20any%20assistance%20to%20that%20end.%20Each%20one's%20report%20will%20enhance%20the%20world-wide%20total.%20So%20submit%20your%20report%20on%20our%20form%20for%20such.%20Week%20of%20A\",\"excerpt\":\"Write us, should you need any assistance to that end. Each one's report will enhance the world-wide total. So submit your report on our form for such. Week of April 16: \\\"A Call to Praise,\\\" 1-12 inclusive, also \\\"Uniting Our Praises Universally\\\", 1-5 inclusive, The Watchtower March 1, 1950. Week of April 23: \\\"Uniting Our Praises Universally,\\\" 6-23 inclusive, The Watchtower March 1, 1950. MEMORIAL FOR 1950 The new moon nearest the spring equinox in the north temperate zone determines the first month of the year according to Jehovah's decree. (Ex. 12:1, 2) This year the month Nisan begins at sunset of March 19, and hence the fourteenth day of Nisan would begin at sundown of Saturday, April 1, 1950. This agrees with the date nineteen years previous according to the metonic cycle. That day, after 6 p.m., Standard Time, would be the correct time for the annual observance of Christ's death according to his command. At an appointed hour that night companies, units, and groups of the consecrated people of God should assemble. After an opening song and prayer, some appointed consecrated person, preferably one of Jehovah's anointed ones, should present extemporaneously or read a discussion upon the meaning of the Memorial emblems. Then prayer should be offered over the emblems and they should be served, for any of the remnant of the anointed members of Christ's body to partake of. The emblems should be unleavened bread and red wine, to copy our Lord's example. All persons of good-will, whether consecrated or not, are cordially invited to attend this significant and blessed celebration, even though they are not authorized to partake of the emblems as members of Christ's body. After the Memorial appropriate service announcements for the group may be made, a closing song sung, and the meeting dismissed with prayer. A report should be made to the Society of the entire number attending at each gathering, and the number of those partaking of the emblems. The WATCHTOWER\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-01\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":1,\"start_offset\":7079,\"end_offset\":11459,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12047\",\"chunk_id\":\"1369134\",\"chunk_index\":18,\"title\":\"The Watchtower, March 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12047/redirect?text=In%20this%20way%20Brother%20Knorr%20would%20be%20able%20to%20handle%20important%20matters%20pertaining%20to%20the%20Kingdom%20work%2C%20check%20Branch%20offices%2C%20discuss%20problems%20of%20expansion%20and%20thos\",\"excerpt\":\"In this way Brother Knorr would be able to handle important matters pertaining to the Kingdom work, check Branch offices, discuss problems of expansion and those confronting missionary homes, and address the local companies that Brother Morgan had already served; and at the same time he would not miss visiting and counseling Gilead graduates in these countries. Early in the morning of November 30 a group of brethren from Brooklyn Bethel, including Brother Knorr, who was by this time feeling quite well and working every day, accompanied Brother Morgan to the airport at Newark, New Jersey. There was a very heavy smog over the city that morning, and especially over the airfield; but promptly at 9 a.m. the airport loudspeakers announced the departure of Eastern Airline's Flight 501 to Houston, Texas. The brethren seeing Brother Morgan off wished him the Lord's blessing upon his journey, and within a few minutes the giant new-type Constellation thundered down the runway and soon disappeared in the haze on its southwesterly flight. With its pressurized cabin it cruised at an altitude of more than 11,000 feet, crossing southeastern United States at better than 300 miles per hour. Riding was smooth for the greater portion of the trip. A few minutes before 2 p.m. the captain called for seat belts to be fastened, and promptly at 2:05 the wheels touched down on the Houston runway. Reservations called for a continuance of the trip to Mexico City via Pan American World Airways at 3:30 p.m. But there was a delay of thirty minutes because of repairs being made on the Pan American DC-4. However, not many minutes after 4 p.m. the \\\"Clipper Archer\\\" was out over the Gulf of Mexico, taking a straight course for the capital city of Old Mexico. MEXICO A few minutes after 8 p.m. the lights of Mexico City began to appear in the distance. All was pitch dark in the sky above as we flew over the city and circled to the west, but the brilliance of the multicolored lights below evidenced\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-01\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":1,\"start_offset\":62319,\"end_offset\":66819,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2636\",\"chunk_id\":\"1216555\",\"chunk_index\":4,\"title\":\"Awake!, March 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2636/redirect?text=d%20many%20inside%20and%20outside%20the%20country.%20So%20much%20so%20that%2C%20in%20spite%20of%20what%20are.termed%20%E2%80%9Cprice%20controls%E2%80%9D%2C%20everyone%20along%20the%20routes%20of%20travel%20is%20doing%20a%20roaring%20big\",\"excerpt\":\"d many inside and outside the country. So much so that, in spite of what are.termed \u201cprice controls\u201d, everyone along the routes of travel is doing a roaring big business. Especially is this true inside Rome. You must have \u201cescorts\u201d and \u201cguides\u201d. A bed too and a room you must have. You must eat. And for all this you must pay, even before you get to see the man from whom you buy your indulgences. \u201cA holy year is a source of exceptional revenue for Rome.\u201d (New York Times, December 17,1948) The cost for a 12-day stay is officially estimated at $96 over and above travel expenses to and from Rome, and this does not include a pilgrim badge you must buy for $3 before you leave the United States. No, the pilgrims do not buy the buildings or beds at these prices, for the United States government already advanced $15,680,000 to pay for hotel and housing facilities. So you see everyone besides Rome pays for the buildings and nobody besides Rome owns them. Other unholy problems to be contended with by \u201choly year\u201d pilgrims include Rome\u2019s 7,000 pickpockets and 1,000 female thieves. Besides these, there are 4,000 prostitutes running 722 bawdy houses, and 6,000 free-lance harlots walking the streets of this \u201ceternal city\u201d of wickedness. These too, to qnote the mistress of one Roman brothel, are praying for \u201ca prosperous holy year\u201d. The Vatican, while considering these wicked excesses as unavoidable evils that must be tolerated, endeavors to minimize and mask them over with its own display of architectural beauty, gilded glory and splendor, works of art and relics of antiquity. If the visitors to Rome, both Catholics and non-Catholics, can be awed with this temporal magnificence, if they can be .spiritually overpowered by the mystic ritual, chanting and idolatry, they may return home convinced in their minds that the Catholic Church is the greatest power on earth and, consequently # think it futile to oppose her politically or otherwise. But whether this supreme objective of the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-08\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2636\",\"chunk_id\":\"1216557\",\"chunk_index\":6,\"title\":\"Awake!, March 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2636/redirect?text=that%20they%20shall%20be%20destroyed%20for%20ever.%E2%80%9D%20Psalm%2092%3A%207.%20A%20LASKA!%20How%20differently%20this%20Indian%20name%20for%20%E2%80%9CGreat%20Land%22%20appeals%20Io%20the%20varied-interests%E2%80%94military%E2%80%99%2C%20comme\",\"excerpt\":\"that they shall be destroyed for ever.\u201d Psalm 92: 7. A LASKA! How differently this Indian name for \u201cGreat Land\\\" appeals Io the varied-interests\u2014military\u2019, commercial, political\u2014who seek it, each for his own end. Even religion has rier stake in the coastal towns and the vast roaches of the hinterland. For these powerful interests it may well become a pawn in the international game ? , To tho peoples \u201coutside\u201d, by which term Alaskans refer to the Spates and elsewhere, it offers a \u201chist frontier**. Appealing, though dangerous and doubtless filled with hardships, it is hoped that in its uiitrammeled freshness, its vast wealth and resources, lie success and hope. To those who merely like to roam through far climes in imagination, it may bring to mind the haunting phrases of Robert W, Service: \u201cAnd iey rnoun tains hemmed you in with a silence yon 'most could hear,\u201d and upon them is the \u201cspell of tho Yukon\u201d. Alask* ia all of these things and more! Neither air executive, in a land where the people travel thirty times as many , air miles per person as in the United States: nor the businessman, who surveys practically untapped stores of forest, coal, and metallic wealth: nor the fishing magnates, who take a hundred million fish a year from Alaskan waters, dare estimate the full potentialities-of this land once derided as \u201cthe icebox\u201d of \u201cSeward\u2019s folly\u2019\u2019. Near Nome, standing on the Bering sea, one can see with the naked eye on a clear day the rugged shore of Siberia. Its Knocks on the Door of the Union proximity to Russia was further emphasized when the U. S. army delivered thousands of planes to the Russians at Ladd Field, Fairbanks, Alaska. So easily were they ferried by the Russians to their own land, many generals dmibtiess meditated that they could as easily be flown back by enemies. To Billie Mitchell, late air-minded tactician of the army who foresaw the attack on Pearl Harbor, this had occurred long before. Ho crystal ized his conviction in the now-famous summary:\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-08\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2636\",\"chunk_id\":\"1216559\",\"chunk_index\":8,\"title\":\"Awake!, March 8, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2636/redirect?text=thwestern%20Aleutian%20Islands%20(Attu)%20would%20touch%20Los%20Angeles.%20This%20vast%20northland%20empire%20of%20586%2C400%20square%20miles%20is%20about%20one-fifth%20the%20size%20of%20the%20United%20States%20a\",\"excerpt\":\"thwestern Aleutian Islands (Attu) would touch Los Angeles. This vast northland empire of 586,400 square miles is about one-fifth the size of the United States and if admitted into the Union would dw-arf the state of Texas. The combined area of Norway, Sweden and Denmark, which have a \u201ccomparable climate\u201d and were supporting a population of 13,000,000 before the war, is less than that of Alaska. Former secretary of the interior, J. A. Krug, gave a comprehensive summary of Alaska\u2019s three main climatic divisions, in the New York Times Magazine a few years ago. \u201cSoutheastern Alaska,\u201d his article states, \u201cthe Panhandle strip stretching down to within 700 miles of the State of Washington, is a mountainous forest country with some of the world\u2019s best fishing grounds off shore. The southern coast, including Kenai peninsula and Kodiak island [and the Panhandle], is like southern Sweden and Norway and is not unlike parts of Maine in climate and vegetation. The central heartland of the Yukon and the Tanana river valleys is similar .to the Swedish and Finnish interior and again is not unlike the high plains country of the upper Missouri Valley. The northern and western regions are like the northern coast of the Scandinavian Peninsula.\u201d About one third of the Alaskans live in the t Panhandle strip, another third in the central heartland around Fairbanks and Anchorage and the prosperous Matanu-ska farming valley. The Indians live chiefly in the Panhandle and southern coastal area while the Aleuts live on the Alaskan peninsula MARCH 8, 1950 and the Aleutian islands. The Eskimos live in the north and west, doing much whaling and trapping along the Arctie shore. The terrain occupied by the Eski-mnuan stock is a region primarily of seacoast and tundra, largely treeless and frozen throughout most of the year. This severe environment presented a challenge which the Eskimo had to meet or die. On the headwaters of the Yukon salmon are a great source of summer food, while lake trout\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-08\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12048\",\"chunk_id\":\"1369142\",\"chunk_index\":0,\"title\":\"The Watchtower, March 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12048/redirect?text=The%20Watchtower%20%E2%80%94%20March%2015%2C%201950%20WATCHTOWER%20Announcing%20Jehovah's%20Kingdom%20Ezekiel%2035%3A15.%20VOL.%20LXXI%20SEMIMONTHLY%20No.%206%20MARCH%2015%2C1950%20CONTENTS%20FEARLESS%20AT%20THE%20WORLD'\",\"excerpt\":\"The Watchtower \u2014 March 15, 1950 WATCHTOWER Announcing Jehovah's Kingdom Ezekiel 35:15. VOL. LXXI SEMIMONTHLY No. 6 MARCH 15,1950 CONTENTS FEARLESS AT THE WORLD'S END ... 83 Causes for Fear; How to Be Met ... 84 THE WAY TO REMAIN FEARLESS TO THE FINAL END ... 85 A Modern Example of Fearlessness ... 90 Rewards of Being Fearless at the World's End ... 91 EL SALVADOR AND THE HONDURAN COUNTRIES 92 LETTERS [Absence of Prayer at Public Meetings! also, Attending Funerals and Marriages\u2014Where?] 95 FIELD EXPERIENCE 96 \\\"Announcing Messiah's Prophecy\\\" \\\"ANNOUNCING MESSIAH'S PRESENCE\\\" TESTIMONY PERIOD ... 82 \\\"WATCHTOWER\\\" STUDIES ... 82 MEMORIAL FOR 1950 ... 82 CW.T.B. & T.S. The WATCHTOWER PUBLISHED SEMIMONTHLY BY WATCH TOWER BIBLE & TRACT SOCIETY 117 Adams Street Brooklyn 1, N.Y., U.S.A. OFFICERS N. H. KNORR, President GRANT SUITER, Secretary \\\"And all thy children shall be taught of Jehovah; and great shall be the peace of thy children.\\\" - Isaiah 54:13. THE BIBLE CLEARLY TEACHES THAT JEHOVAH is the only true God, from everlasting to everlasting, and is the Maker of heaven and earth and Giver of life to his creatures; that the Word or Logos was the beginning of his creation and his active agent in creating all other things; and that a cherub son of God rebelled against Jehovah and raised the issue of His universal sovereignty; THAT THE LOGOS was made human as the man Jesus and suffered death in order to produce the ransom or redemptive price for obedient men; that God raised up Christ Jesus divine and exalted him to heaven above every other creature and clothed him with all power and authority as head of God's new capital organization; THAT THE OLD WORLD of Satan began its \\\"time of the end\\\" A.D. 1914, and Christ Jesus has been placed by Jehovah upon the throne, has ousted Satan from heaven, and now proceeds to vindicate His name and establish the \\\"new earth\\\"; THAT GOD created the earth for man, made perfec\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-15\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":15,\"start_offset\":0,\"end_offset\":4486,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12048\",\"chunk_id\":\"1369144\",\"chunk_index\":2,\"title\":\"The Watchtower, March 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12048/redirect?text=ALL%20SINCERE%20STUDENTS%20OF%20THE%20BIBLE%20who%20by%20reason%20of%20infirmity%2C%20poverty%20or%20adversity%20are%20unable%20to%20pay%20the%20subscription%20price%20may%20have%20The%20Watchtower%20free%20upon%20wr\",\"excerpt\":\"ALL SINCERE STUDENTS OF THE BIBLE who by reason of infirmity, poverty or adversity are unable to pay the subscription price may have The Watchtower free upon written application to the publishers made once each year, stating the reason for so requesting it. We are glad to thus aid the needy, but the written application once each year is required by the postal regulations. Printed in the United States of America Entered as second-class matter at the post office at Brooklyn, N.Y., under the Act of March 3, 1879. MEMORIAL FOR 1950 The new moon nearest the spring equinox in the north temperate zone determines the first month of the year according to Jehovah's decree. (Ex. 12:1, 2) This year the month Nisan begins at sunset of March 19, and hence the fourteenth day of Nisan would begin at sundown of Saturday, April 1, 1950. This agrees with the date nineteen years previous according to the metonic cycle. That day, after 6 p.m., Standard Time, would be the correct time for the annual observance of Christ's death according to his command. At an appointed hour that night companies, units, and groups of the consecrated people of God should assemble. After an opening song and prayer, some appointed consecrated person, preferably one of Jehovah's anointed ones, should present extemporaneously or read a discussion upon the meaning of the Memorial emblems. Then prayer should be offered over the emblems and they should be served, for any of the remnant of the anointed members of Christ's body to partake of. The emblems should be unleavened bread and red wine, to copy our Lord's example. All persons of good-will, whether consecrated or not, are cordially invited to attend this significant and blessed celebration, even though they are not authorized to partake of the emblems as members of Christ's body. After the Memorial appropriate service announcements for the group may be made, a closing song sung, and the meeting dismissed with prayer. A report should be made to the S\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-15\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":15,\"start_offset\":7190,\"end_offset\":11484,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"12048\",\"chunk_id\":\"1369164\",\"chunk_index\":22,\"title\":\"The Watchtower, March 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12048/redirect?text=This%20meant%20that%20Brother%20Morgan%20missed%20seeing%20the%20missionaries%20again%20at%20San%20Pedro%20Sula%2C%20who%20were%20waiting%20at%20that%20field.%20After%20the%20plane%20had%20refueled%20it%20got%20away%20\",\"excerpt\":\"This meant that Brother Morgan missed seeing the missionaries again at San Pedro Sula, who were waiting at that field. After the plane had refueled it got away to Tegucigalpa. It was indeed good to get out of that drenching rain and off the muddy field and see the sunshine when arriving in Tegucigalpa. It was here that Brother Morgan stayed overnight and then met Brother Knorr the next morning at the airport on his way to Nicaragua. The elapsed time between Brother Morgan's visits and Brother Knorr's was growing shorter. It was only a matter of days, and it seemed to the brethren as though it were a continuous convention with a little rest period in between. At Belize Brother Knorr was driven into the city by truck, enjoying the company of the brethren and the beautiful scenery along the Belize river, which is really jungle country. Some of the missionaries have gone away back into the country of British Honduras where the mahogany trees are cut and lumber floated down the river. Six small companies have been organized in various parts of British Honduras and there has been a steady growth in the number of publishers in this country. In 1946 when the first graduates of Gilead arrived there were only thirteen publishers and the one company at Belize. Now there are fifty-five publishers and six companies in different parts of the country. When the two truckloads of brethren arrived in Belize they drove right to the Kingdom Hall. Brother Knorr did not have opportunity to speak to them at the airport, so they assembled in the Kingdom Hall for a few minutes and Brother Knorr talked to them in the late afternoon. It was a great pleasure to greet some who had been there on his former visits, and also to see many new faces, and wish them well. The evening was spent in the missionary home talking over the problems, of which there were many. One of the great problems is that of impressing on the minds of the publishers their responsibilities. Many new publishers wa\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-15\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":15,\"start_offset\":77485,\"end_offset\":81777,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"2637\",\"chunk_id\":\"1216583\",\"chunk_index\":3,\"title\":\"Awake!, March 22, 1950 \u2014 Awake!\u20141950\",\"url\":\"https://thewt.org/api/rag/article/2637/redirect?text=d%20stop%20the%20bloodshed%20with%20the%20laws%20that%20.it%20had%20but%20wasn%E2%80%99t%20eager%20to%20do%20so%2C%20since%20it%20was%20desirous%20of%20intimidating%20the%20Liberals%20and%20falsifying%20the%20voting.%20As%20the%20\",\"excerpt\":\"d stop the bloodshed with the laws that .it had but wasn\u2019t eager to do so, since it was desirous of intimidating the Liberals and falsifying the voting. As the politicans \\\"wrangled, the widespread violence not only continued but mounted in intensity, with Conservative Roman Catholic and Liberal Roman Catholic slaughtering each other. Eearing that many thousands of their voters MARCH 22, 1950 had been scared out of going to the polls in the rurals, the Liberals withdrew their presidential candidate, Dario Echandia, attempting at the same time to postpone the elections. Echandia announced that they would not recognize the result of the ,f bloodv farce\u201d. The next move of the Liberals, it appeared, would be to impeach the president. (The vice-president, \\\"whom congress elects by a majority vote in Colombia, was a Liberal.) But on November 9, at 4 p.m,, the president suddenly placed the entire country under martial law and obliged congress to discontinue its session, El Espectadar carried headlines of the impeachment attempts being started, but few 7 copies reached the public, us the military police immediately confiscated them from the newsboys and closed the editorial offices. Complete censorship was placed on all newspapers and radio stations. Curfew \\\"was also put into effect as one of the emergency measures. Meetings and public gatherings would need special permission from the military authorities. What About President-Elect Gomez? As scheduled, the November 27 elections were realized, but only the Conservatives voted. It was interesting to note that, in a country whose population is only eleven millioh, where the women do not enjoy the right of suffrage and when the Liberals did not go to the polls, over one million- votes elected Laureano Gomez to the presidency. In the June congressional elections when both parties went to the polls, one out of every six persons voted. The new president, who is to take office August 7, 1950, is one of the most-hated men in\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-22\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]}],\"result_count\":30,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"Memorial\" attended \"United States\" OR \"partakers\"",
+        "search_mode": "hybrid",
+        "sort": "oldest_first",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "12043",
+            "chunk_id": "1369039",
+            "chunk_index": 20,
+            "title": "The Watchtower, January 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12043/redirect?text=But%20you%20must%20strive%20to%20find%20his%20kingdom%2C%20and%20you%20will%20have%20these%20other%20things%20besides.%20Do%20not%20be%20afraid%2C%20little%20flock%2C%20for%20your%20Father%20has%20chosen%20to%20give%20you%20th",
+            "excerpt": "But you must strive to find his kingdom, and you will have these other things besides. Do not be afraid, little flock, for your Father has chosen to give you the kingdom. Sell what belongs to you, and give away the money! Get yourselves purses that will never wear out, inexhaustible riches in heaven, where thieves cannot get near nor moths destroy. For wherever your treasure is, your heart will be too.\"\u2014Luke 12:29-34, An Amer. Trans. 15 Certainly there is nothing to be fearful about in going forward in preaching the Word of God. Not with such promises! There will be hardships, difficulties and problems to overcome; maybe some will be killed. Jesus told us to expect that kind of treatment. But life! This is the gift to those who love Jehovah. Jesus said, \"Verily, verily, I say unto you, If a man keep my saying, he shall never see death.\" (John 8:51) But even though persons do see death now, there is a reward for those who love righteousness and who have been storing up treasures in heaven. Jesus said, \"I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: and whosoever liveth and believeth in me shall never die. Believest thou this?\" (John 11:25, 26) Furthermore, the time is coming, in the new world, when there will be no more death. (Rev. 21:4) Of course, most of the people of the world today do not believe in the resurrection of Jesus How was the missionary work carried on, and where? How was the pioneer work carried on? With what quality? In view of God's provisions we must seek first what? How? Why be fearless in going forward, though faced with death? Christ nor in the merit of his sacrifice. That is why Jehovah's witnesses as God's ministers must preach the good news of God's Word to the people, so that they may have the opportunity of believing. Many are listening, and some are taking heed and starting to study. 16 At one of the most important meetings of the Lord's people in the earth today, t",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-01",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 72401,
+            "end_offset": 76198,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12043",
+            "chunk_id": "1369020",
+            "chunk_index": 1,
+            "title": "The Watchtower, January 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12043/redirect?text=To%20persons%20already%20subscribing%20for%20The%20Watchtower%20a%20year's%20subscription%20for%20the%20companion%20magazine%20Awake!%20may%20be%20offered%2C%20however%20without%20the%20premium%20added.%20We%20",
+            "excerpt": "To persons already subscribing for The Watchtower a year's subscription for the companion magazine Awake! may be offered, however without the premium added. We especially invite our Watchtower readers one and all to join in this campaign during February. A postcard to us will bring instructions and references to local fellow campaigners. Yes, by all means, report on our form the success with which Jehovah God blesses your activities during February. \"WATCHTOWER\" STUDIES Week of February 5: \"Be Rich in Good Works,\" 1-18 inclusive, The Watchtower January 1, 1950. Week of February 12: \"Be Rich in Good Works,\" 19-29 inclusive, also \"A Sound Investment\", 1-9 inclusive, The Watchtower January 1, 1950. Week of February 19: \"Reviewing the Past Year's Work World-wide,\" 1-17 inclusive, The Watchtower January 1, 1950. ITS MISSION THIS journal is published for the purpose of enabling the people to know Jehovah God and his purposes as expressed in the Bible. It publishes Bible instruction specifically designed to aid Jehovah's witnesses and all people of good-will. It arranges systematic Bible study for its readers and the Society supplies other literature to aid in such studies. It publishes suitable material for radio broadcasting and for other means of public instruction in the Scriptures. It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. Notice to Subscribers: Remittances should be sent to office in your country in compliance with regulations to guarantee safe delivery of money. Remittances are accepted at Brooklyn from countries where no office is located,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-01",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 3959,
+            "end_offset": 8440,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12043",
+            "chunk_id": "1369033",
+            "chunk_index": 14,
+            "title": "The Watchtower, January 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12043/redirect?text=They%20consistently%20add%20to%20their%20heavenly%20treasure%20by%20preaching%20the%20good%20news%20of%20the%20Kingdom.%20What%20treasure%20do%20we%20have%3F%20How%20do%20we%20store%20treasure%20above%3F%20REVIEWING%20",
+            "excerpt": "They consistently add to their heavenly treasure by preaching the good news of the Kingdom. What treasure do we have? How do we store treasure above? REVIEWING THE PAST YEAR'S WORK WORLD-WIDE EHOVAH'S witnesses are ministers of God, ordained to preach the Word. Let us then review what they have done and see if they are trying to store up treasures in heaven, or only treasures upon this earth. Are they giving to the poor and bringing to them the comfort and good news? 2 The Watch Tower Bible & Tract Society, the governing body of Jehovah's witnesses, has pointed out through its publications that the kingdom of heaven was established in 1914, and it has shown in its writings how the signs of the present day are fulfilling prophecy in proof of the establishment of that king- What are Jehovah's witnesses? What do we ask about them? Were there many Kingdom publishers in 1914? What befell them? dom. The first World War was one of the first signs foretold by Jesus in the 24th chapter of Matthew as marking the end of the Gentile times and the beginning of Christ's reign in heaven. The Watch tower magazine has proved this many times in its columns. Were there many proclaimers or announcers of this established Kingdom then? Yes, there were quite a number scattered throughout the world; but when the world war broke forth in all its fury, many of the Branch offices of the Society were closed and Jehovah's witnesses almost everywhere were cast into prison, many killed, and their organization considerably broken up. In fact, those at the headquarters offices at 124 Columbia Heights, Brooklyn, New York, were taken away and put in Atlanta prison; but by following through with the slow court procedure and taking the case before the Supreme Court of the United States, the officers of the Society were acquitted. By the time the officials of the Society were freed from jail the clergy and the government officials felt that the Watch Tower Society and its\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-01",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 52394,
+            "end_offset": 56766,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2632",
+            "chunk_id": "1216199",
+            "chunk_index": 1,
+            "title": "Awake!, January 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2632/redirect?text=ord%20Is%20Truth%E2%80%9D%20Control%20Your%20Spirit%20Tickey%E2%80%99s%20Day%20Watching%20the%20World%2016%2018%2019%2020%2021%2022%2023%2024%2025%2027%2029%20%2FUVAKES%2F%20%C2%AE%5ENow%20it%20is%20high%2C%20time%20to%20awake.%20'%E2%80%94Romans%2013%3A11%20Qj%20.",
+            "excerpt": "ord Is Truth\u201d Control Your Spirit Tickey\u2019s Day Watching the World 16 18 19 20 21 22 23 24 25 27 29 /UVAKES/ \u00ae^Now it is high, time to awake. '\u2014Romans 13:11 Qj .................. \u25a0 I 1 ^*^\u2014\u00bb-\u00bbTTWT^\u00bb\u2014 \u0964 , II M M\u2014 VoFum* XXXI Brooklyn, N. \u00a5., January 8, 1950 Number 1 BRITAIN\u2019S DEVALUATION DUNKIRK By \u201cAwake!\u201d correspondent In Britain T HE devaluation Dunkirk which Britain now faces has arisen from one of the gravest financial and economic crises in the nation's history. It will demand ail the resolution and sustained endeavor that characterized the British military epic of Dunkirk in World War II to get the nation out of its present predicament But even given all the unity of purpose which this people can muster when occasion demands it is not at all certain wl ^ther the economic and financial difficulties will be completely surmounted. When Prime Minister Attlee told the nation on October 24 that they were entering on their last chance to save Britain\u2019s future as a trading nation it will be readily appreciated that devaluation means much more than the mere \"adjustment ip the rate of exchange between the pound sterling and the dollar\u2019\", as devaluation is so euphemistically termed in public speeches by certain ministers of the government. And yet in the face of so grave a situation neither the prime minister nor the Cabinet seems inclined to take thoroughly courageous and drastic action and thus give a realistic lead to the nation. To traders and others the decision to devalue came as something of a shock, but in financial circles it had been more or less expected, notwithstanding Sir Stafford Cripp\u2019s firm assurance that there would be no devaluation of sterling. What was surprising, even to the financiers, was the lowness of the rata chosen for the pound. It wp.s $2,80 to the pound, which represents a depreciation of about 30 percent, whereas nobody had previously thought it would he more than 20-25 percent, a dollar rate of 3 or 3,20 to the pound. Since 1939 the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-08",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2632",
+            "chunk_id": "1216201",
+            "chunk_index": 3,
+            "title": "Awake!, January 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2632/redirect?text=price-attractive%20to%20the%20foreign%20buyer%20to%20encourage%20demand%2C%20hut%20just%20think%20what%20a%20great%20expansion%20of%20trade%20will%20be%20necessary%20now%20that%20the%20exchange%20rate%20of%20the%20po",
+            "excerpt": "price-attractive to the foreign buyer to encourage demand, hut just think what a great expansion of trade will be necessary now that the exchange rate of the pound is so much lower in relation to the dollar. Even to maintain the pre-devaluation amount of exports to dollar countries, a large increase in Britain's exports is now imperative. To still further expand is going to be a tough problem. Parallel with this object is obviously increased production by British industry, and here we meet a situation which fairly bristles with difficulties. For a year dr so British industry generally has been working virtually at capacity and the only way left open for greater production so as to meet export needs is either by working longer hours or by more intensified work which in some cases may involve the installation and use of the most modem machinery. Here the position comes right up against trade union policy and practice, and although some of the leaders are anxious to support the government in its appeal for more productive effort, others at the moment are quite unconvinced, and the question of wages in relation to a longer working week is quite thorny. Another problem is that some industries, pottery for instance, not only are operating at full capacity but have already been working overtime to meet demand. This, of course, means that 4f Britain is to increase still further her exports to the dollar markets then some- articles now on sale in British shops will become very scarce in the future. Again, even if Britain were able to manufacture on a sufficiently large scale to sell abroad to such an extent as to bridge the dollar gap, can she be certain that the United States and other dollar countries will take what she has to offer? It is true that so far as the United States is concerned the Truman administration is prepared to reduce the tariff barriers which for so long have hindered the flow of goods from other countries, and that gesture for the encouragement of\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-08",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2632",
+            "chunk_id": "1216215",
+            "chunk_index": 17,
+            "title": "Awake!, January 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2632/redirect?text=st%20with%20the%20green%20of%20the%20jungle%20growth%20on%20either%20side.%20You%20will%20notice%20that%20we%20have%20just%20left%20the%20city%2C%20and%20that%20high%20board%20fence%20ahead%20encloses%20the%20Cancha%20de%20G",
+            "excerpt": "st with the green of the jungle growth on either side. You will notice that we have just left the city, and that high board fence ahead encloses the Cancha de Gallos, which simply means cockpit. Cockfights are very popular in El. Salvador; but the excitement of the fight is not the only attraction. There is another\u2014betting. Sometimes thousands of colons are exchanged during one of these fights. Cockfights had their probable origin in Mexico and were later carried to-Europe, where they became popular in many countries, especially in England, where the Royal Cockpit enjoyed much popularity.Later Spain, helped tp spread it through the Americas, where the fighting and breeding of cocks became a very well-developed art. In Spain, in the early history of the sport, the cocks were fought with no other weapons supplied them than those given by nature; but as we shall soon sec, the Americans have devised far moire lethal means for drawing blood and insuring a mortal wound in the fighting birds. Even the ancient Greeks were cockfight enthusiasts. Records show that they had developed breeding and training io a very high degree. One practice was to feed garlic and on- ions to the fighters to enhance their natural combative instincts. The sport is cruel and is frowned upon in most countries today by the cultured people and in some countries, such as the United States, there are laws prohibiting cockfights. Well, we have finally arrived, and will you look at all of those cars lined up in front! They are mostly expensive American makes too, as you will notice, testifying to the relative wealth of the owners who spend their Sundays here. The man at the gate has given us permission to enter as visiting observers, so we need not worry about paying or showing membership cards. Now, then, once through the gate, we are just part of the crowd. Wouldn't yon judge there to be about forty or fifty men Here? Notice how this high board fence forms a square patio arrangement. It must be at\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-08",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12044",
+            "chunk_id": "1369060",
+            "chunk_index": 17,
+            "title": "The Watchtower, January 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12044/redirect?text=After%20the%20assembly%20the%20following%20letter%20was%20received%20from%20the%20city%20manager%20and%20auditorium%20superintendent%3A%20%22We%20would%20like%20to%20take%20this%20occasion%20to%20state%20that%20you",
+            "excerpt": "After the assembly the following letter was received from the city manager and auditorium superintendent: \"We would like to take this occasion to state that your convention held here in Raleigh was a well-conducted affair. During all of this time we did not have a complaint, and the director of buildings stated that your group was fine and very cooperative. We hope that as individuals and as a group you will again return to Raleigh to visit us.\" As it so frequently seems to occur, this assembly of Jehovah's witnesses in Raleigh was held about the same time as a convention of the American Legion. The Legion convention moved out of the auditorium on Tuesday; on Friday Jehovah's witnesses were holding their sessions there. As usual, the contrast was remarkable. One hotel manager observed that he holds his breath when the Legion announces its convention, but really likes the way Jehovah's witnesses conduct themselves. This shows that we are constantly on trial and being scrutinized in our actions. How important it is that our behavior be Christian at all times! On Saturday 2,659 attended, and on Sunday 3,778 more than filled the auditorium. DETROIT, PORTLAND, SPRINGFIELD Three district assemblies were held in the United States on the days July 1-4, in Detroit, Michigan; Portland, Oregon, and Springfield, Massachusetts. The program at Detroit was specially appreciated because of daily discourses by N. H. Knorr, president of the Watch Tower Bible & Tract Society. On Sunday he delivered the public talk \"It Is Later than You Think!\" to 12,402 persons, a crowd that overflowed the capacity of the state fairgrounds Coliseum. On Saturday 7,500 attended and 231 were immersed. During the course of the assembly one of the preconvention experiences was related relative to obtaining rooming accommodations. A publisher called at a nice home in an exclusive section. In response to the publisher's request for rooms the man of the house said, \"Sure, I have a room, and\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-15",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 70200,
+            "end_offset": 74578,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.571,
+            "scores": {
+              "vector": 0.646,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.571
+            },
+            "matched_terms": [
+              "attended",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12044",
+            "chunk_id": "1369063",
+            "chunk_index": 20,
+            "title": "The Watchtower, January 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12044/redirect?text=As%20soon%20as%20I%20get%20back%20home%20I'm%20breaking%20off%20from%20my%20church%20for%20good!%22%20A%20man%2C%20husband%20of%20one%20of%20Jehovah's%20witnesses%2C%20would%20never%20attend%20meetings%20before%3B%20but%20he%20d",
+            "excerpt": "As soon as I get back home I'm breaking off from my church for good!\" A man, husband of one of Jehovah's witnesses, would never attend meetings before; but he did this time. \"I can't find a stranger among them, they're all friends!\" was his comment. Nothing could keep him away after that. Many other similar experiences indicate that Sioux Falls and vicinity will provide a fertile field for backcalls and home Bible studies for the future. The fourteenth and last of the United States district assemblies was held in Baltimore, Maryland, August 26-28, and it was the second American one attended by Brother Knorr. The most unusual feature of this occasion was the appearance on television of Brothers Knorr and Larson, using about eight minutes of a program in an interview at the station's studio. A large television receiving set was placed on the auditorium stage during this time, and part of the audience was able to see and hear this unique convention addition. Closing off his public talk to the 11,668 that overflowed the armory's main auditorium, Brother Knorr stressed the lateness of the time and the importance of each one's studying his Bible. Two hundred and nine were immersed at the Baltimore assembly. On the day after each of these fourteen assemblies closed a representative from the Society's headquarters met with the district and circuit servants and their wives to discuss organizational problems and methods to assist companies and field workers. Such meetings forward better organization and enable more efficient preaching work to be done among the peoples in the various territories. Surely these district assemblies have been a blessing to Jehovah's covenant people, and they accept them as a further expression of his love for them. But also these occasions were used by the witnesses to preach to thousands of persons in those cities, calling on them at the homes and businesses, and meeting them on the streets. Thousands of these visited persons responded by c",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-15",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 81694,
+            "end_offset": 86102,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.567,
+            "scores": {
+              "vector": 0.642,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.567
+            },
+            "matched_terms": [
+              "attended",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12044",
+            "chunk_id": "1369057",
+            "chunk_index": 14,
+            "title": "The Watchtower, January 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12044/redirect?text=The%20meetings%20may%20be%20of%20only%20two%20or%20three%20gathered%20in%20His%20name%20in%20a%20private%20home%3B%20they%20may%20consist%20of%20dozens%20in%20a%20small%20community%20area%2C%20or%20hundreds%20in%20local%20King",
+            "excerpt": "The meetings may be of only two or three gathered in His name in a private home; they may consist of dozens in a small community area, or hundreds in local Kingdom Halls, or several thousand in auditoriums or stadiums serving attenders from several states. And not only do these meetings welcome into their midst any good-will persons desiring to attend, but also these meetings reach out to private homes and public streets to extend their blessings to all men. All of this was demonstrated by the district assemblies of Jehovah's witnesses recently held in the United States. The country is divided into seven districts, and in each of these districts two assemblies were held to serve those sections, to make a total of fourteen district assemblies in the United States in 1949. The program schedule was the same for all of the meetings, but since the various speakers were supplied with only outlines the detailed material of the same talk varied with each speaker. But the general information given at these district assemblies will eventually appear in The Watchtower, so space need not be given to that in this article. This article will endeavor to give some highlights from each of the district assemblies, points that make that particular assembly stand apart from the others. FT. WORTH, JACKSONVILLE Dramatic events centered around the meeting-place in the first of these district assemblies, held May 27-30 at Fort Worth, Texas. Two weeks prior to the assembly a tremendous fire devastated La Grave Field, where the convention was to be held. The stands were reduced to a mass of twisted steel, which had buckled with the intense heat, practically melting it in places. Littered over the grounds were heaps of charred debris. When one knows that this field was considered one of the most modern minor league ball parks in the country, and that along with it were destroyed expensive sound equipment and newly installed television broadcasting equipment, one can understand why the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-15",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 59212,
+            "end_offset": 63329,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.561,
+            "scores": {
+              "vector": 0.637,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.561
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2633",
+            "chunk_id": "1216231",
+            "chunk_index": 3,
+            "title": "Awake!, January 22, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2633/redirect?text=upon%20utterances%20of%20a%20number%20of%20workers%2C%20some%20of%20whom%20have%20worked%20for%20twenty%20or%20more%20years%20in%20the%20same%20works%20and%20who%20are%20now%20expected%20to%20do%20jobs%20in%20a%20time%20which%20",
+            "excerpt": "upon utterances of a number of workers, some of whom have worked for twenty or more years in the same works and who are now expected to do jobs in a time which they declare absolutely impossible. It seems that the communist taskmasters are every bit as zealous as capitalists in cracking the whip over the back of the laboring man. Contentment has not resulted. Shortage of Materials and Trade The Czechoslovakian government is said to have grave difficulties as regards providing certain important raw materials which can be supplied only in sufficient quantities or in any quantities by the United States and other countries of the Western world. The communists are inflamed about this situation and say that only a war can solve this problem, that all the raw materials of the world are the common property of the peoples and that the capitalist world must be overthrown so that 'the democratic peoples have free access to these necessary supplies\u2019. After the world has become a \u2018\u2018people\u2019s democracy\u201d there will b&'plenty for all. The problem is really a very serious one for these communist governments, and they may in the end see no other way out than to try to conquer the \u201crotten capitalist world\u201d. Czechoslovakia depends to a very great extent upon trade with the West. One can see this when visiting the International Fair at Prague. According to the Fair authorities\u2019 pwn statistics some 80 percent of the textile production goes to countries outside the communist realm. The day that the capitalist importers of these goods should decide to boycott Czechoslovakia, such action would have very grave consequences upon the national economy of this country. It seems that foreign merchants have already become less interested in Czechoslovakia as a supplier, for last spring airplanes brought but a few buyers from England, and this autumn certain hotels where foreigners were wont to stay had even far less visitors than last spring. Russia will not mean a compensation in this respect,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-22",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2633",
+            "chunk_id": "1216233",
+            "chunk_index": 5,
+            "title": "Awake!, January 22, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2633/redirect?text=the%20simplest%20make%20(there%20are%20only%20such)%20costs%202%2C000%20dinar%20(%2440)%2C%20a%20coat%20of%20average%20quality%2010%2C000%20dinar%20(%24200)%2C%20a%20shirt%20which%20in%20America%20may%20cost%20%242.50%2C%20700%20to%20",
+            "excerpt": "the simplest make (there are only such) costs 2,000 dinar ($40), a coat of average quality 10,000 dinar ($200), a shirt which in America may cost $2.50, 700 to 800 dinar ($14 to $16), a pound of fat 250 dinar ($5), etc., etc. Consider such prices (and even the normal prices) and the monthly salary of $60, and you will understand that the situation is very, very bad. Secret Police and Spying The party dictatorship, like that in Russia and in the other communist-controlled countries, calls for an omnipresent secret police armed to the teeth. Secret agents are everywhere, in hotels, trains, among the crowds on the streets, in queues, generally everywhere where people gather. The spying system covers the whole country. In the cities practically every house with several families has its communist watcher whose duty is especially to see who goes in and out of the house, particularly persons who do not live in the house* I know of examples where such communist watchers want to know with whom strangers to the house have been and what they have done there. It may happen that a few minutes after you have begun talking to somebody in the street a secret agent places himself at a yard or so beside you to listen to what you say. In such a case you quietly move on, of course. At the International Fair at Zagreb girls were stationed in the enclosures of foreign exhibitors to watch Yugoslavian visitors contacting foreign representatives. Thus before you open your mouth you have always to make sure that nobody hears you who might betray you to the secret police, for if you said anything disrespectful about the ruling party or showed your discontent with existing conditions, a few days or weeks afterward you might hear a knock at your apartment sometime after midnight and, opening, be invited to follow the men who came for you. You may not even remember that you made certain statements or where you made them, or you may not have done it in an intention to agitate against the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-22",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2633",
+            "chunk_id": "1216238",
+            "chunk_index": 10,
+            "title": "Awake!, January 22, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2633/redirect?text=s%20ordeal%2C%20C%20In%20times%20of%20water%20shortages%20these%20humble%20folks%20also%20have%20another%20problem%20besides%20getting%20water%20for%20themsdYea%20and%20their%20livestock.%20They%20have%20a%20great%20",
+            "excerpt": "s ordeal, C In times of water shortages these humble folks also have another problem besides getting water for themsdYea and their livestock. They have a great deal of self-respect (lmt demands tliat they wash themael^s and their clothing. Ro in the same trickling streams from which they endeavor to quench their thurt, they also do the family washing, turning out snow-white shirts and dressejj. C These conditions arc nothing novo! to the people of Antigua. Through the centuries of the past they have thirsted for water, hs, for example, in the fateful year of 1933, when water was hauled in from nearby islands and sold at frightful prices. Tn 1937, 5,000 cattle perished from thirst and human life was in peril before relief camp. C Until ream Uy the good people of this ' f no water\" island suffered from another type of water shortage, not \"a thirst for water, but of hearing Iho words of Jehovah\", (Amos 8: H f Am, Stan. Fer.) They eriftj to God and He ULimvvd Heir prayers and sont His faithful witnesses to this parched comer of Christendom. Tbe&e brought showers of refreshing rain from the Lord, \u201cliving waters\" that whosoever drank thereof would not thirst again. (John 4:1114) \u201cAnd the parched ground shall become a pool, and the thirsty land springs of water/\u2019 when the prophecy is ctunpieie- ly fulfilled in ths new world.\u2014Isaiah 35: 7. AWAKE! ian population and making: him incapable of waging war due to the fact that his factories have been destroyed. Such mass bombing, in the language of the militarist, is called strategic bombing as opposed to tactical bombing, which latter employment of air power has to do with giving air support to ground forces, guarding bases and supply lines from the air, and harassing the enemy by hammering < at his advance forces, communication lines and supply depots. Strategic, not tactical bombing, is \"the heart of the air offensive\" which is supposed to be the main factor toward winning the next war, according to the secretary of the air\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-01-22",
+            "publication_year": 1950,
+            "publication_month": 1,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12045",
+            "chunk_id": "1369083",
+            "chunk_index": 17,
+            "title": "The Watchtower, February 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12045/redirect?text=23%20It%20was%20the%20majority%20who%20had%20no%20time%20to%20hear%20what%20Noah%20was%20telling%20them%2C%20much%20less%20turn%20from%20their%20willfulness%20and%20join%20with%20him%20in%20what%20they%20considered%20a%20gro",
+            "excerpt": "23 It was the majority who had no time to hear what Noah was telling them, much less turn from their willfulness and join with him in what they considered a gross waste of time\u2014building a great boat and preaching that generation's doom. Whose time was most profitably spent, you can judge. Again a generation is 'too busy' to stop using its remaining time in the manner in which it is accustomed. Many will pay a high price to learn that they wasted their remaining days when their lives are snuffed out by the righteous wrath of God. 24 Each day makes the \"appointed time\" shorter. Each day presents opportunities to proclaim God's name and purpose that will never be repeated. And each day faithful ministers are buying up their opportunities, with the result that a growing throng is halting from the headlong plunge that the nations are taking toward destruction. As they halt and hear and learn they joyfully consecrate their lives to the service of Jehovah and share in the most profitable activity ever presented to man. To them the remaining time does not seem too long; rather, it is extremely short in which to accomplish the work which must yet be done. \"The harvest truly is great, but the labourers are few.\" (Luke 10:2) But though the time is short Jehovah promises, \"The little one shall become a thousand, and a small one a strong nation: I, Jehovah, will hasten it in its time.\" (Isa. 60:22, A.S.V.) A yet unnumbered multitude will heed the warning message and join their voices in praising Jehovah's name, and it can be your happy lot to help them to learn the truth. In the thousands of years ahead in which you may enjoy the blessings which Jehovah has in store for those who serve him, you will never have cause to regret that you were among those who 'did not act thoughtlessly, but, like sensible men, made the most of your opportunities in these evil, shortly-to-end times'. Why do we readers have reason to rejoice over God's patience? Since the remaining time has\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-02-01",
+            "publication_year": 1950,
+            "publication_month": 2,
+            "publication_day": 1,
+            "start_offset": 62575,
+            "end_offset": 67074,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.375,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.545,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.375
+            },
+            "matched_terms": [
+              "attended",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2634",
+            "chunk_id": "1216495",
+            "chunk_index": 3,
+            "title": "Awake!, February 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2634/redirect?text=be%20preached%20oven%20though%20it%20divide%20father%2C%20mother%2C%20son%2C%20daughter.%20(Luke%2012%3A51-53)%20They%20prefer%20blasphemy%20against%20God%20to%20error%20exposure%20that%20shocks%20vulnerable%20reli",
+            "excerpt": "be preached oven though it divide father, mother, son, daughter. (Luke 12:51-53) They prefer blasphemy against God to error exposure that shocks vulnerable religious susceptibilities, because they appreciate not that \"God must prove true, though every man be false\u2019 7 . (Romans 3:4, An Amer. Trans.) Better that mankind be divided and some right than united and all wrong. Proper to Use Sarcasm? In the name of tolerance some legislators would become intolerant of freedom of speech and worship. They would frame mischief by law. (Psalm 94:20) Last year a bill was introduced in an Australian state assembly to prevent \u201cblasphemous writings likely to incite abbot'r^niT* again st any religion or any religious denomination or sect\u201d. One of the published purposes of the bill was to halt \"the insulting and abusive slanders on all forms of organized religion in the journals of such bodies as the Communist party and the witnesses of Jehovah\u201d. Any prosecuted would have the burden of proving their literature not guilty; it would be considered guilty till proved innocent. Again, a bill introduced in the California state legislature sought to make it unlawful for anyone to distribute or prepare \"any propaganda designed to belittle, ridicule, upbraid, condemn or Sold up to scorn and contempt any religious system or denomination\" More than ten years ago the United States Supreme Court declared such gag laws unconstitutional.\u2014310 U.S, 296. Occasionally a reader of Awake! will make a similar protest against the use of sarcasm. One recently objected; \u201cIs the sarcasm necessary, that appears so consistently in the main articles of Awake!! Ca^\u2019t we have straight report- ing for a change, and leave sarcasm to the world and its writers 1 Tact should be our Theocratic weapon. Why isn\u2019t tact being used in the Awake!?\u2019 Undoubtedly these questions are asked in sincerity, and deserve respectful answering. /\u00ab Sarcasm Theocratic? First, there is a proper hhtred, Jehovah. hates\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-02-08",
+            "publication_year": 1950,
+            "publication_month": 2,
+            "publication_day": 8,
+            "start_offset": 10726,
+            "end_offset": 14882,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2634",
+            "chunk_id": "1216499",
+            "chunk_index": 7,
+            "title": "Awake!, February 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2634/redirect?text=writes%20for%20those%20who%20sigh%20and%20cry%20for%20all%20the%20abominable%20conditions%20in%20the%20land%2C%20who%20are%20not%20satisfied%20'with%20present%20conditions%20or%20imperfect%20human%20leaders%20but%20w",
+            "excerpt": "writes for those who sigh and cry for all the abominable conditions in the land, who are not satisfied 'with present conditions or imperfect human leaders but who look for something better. Ah it strives to meet this purpose it sticks to righteous principles, Bible principles, and among which is found full justification for sturdy speech. And in those righteous Bible principles nothing is found to justify evil in the name of tolerance. ________ noticeable X thing about Japan is its people. Everywhere you look there are people both old and young. Plenty of people uu the sidewalks; plenty more in the \u20ac streets. People on bicycles and people rui buses mid streetcars. Everywhere masses of people\u2014some riding, some walking, and some just stand ing around or squatting on their heels. In city or country there are people wherever one goes, and wherever there are people there are babies. Most of the women party habits on their backs, and tied to the backs of many young girls and boys are more babies. The baby-rjiiRnig business is indeed one of Japan's greatest industries, with production figures well over a million births a year. Feeding the hungry mouths of this vast population is the most serious problem. There are approximately 80,000,000 people living in 147,690 square miles, yet only 15 percent of this area can be cultivated, because the greater part of the islands is Tnoiiiitairious. During the war most of the food went to the military forces, so much so that even workers in the war industries got only two light meals a day. Since the ending of hostilities conditions have gradually improved, and this last year, the first in many, the people seemed to have gotten enough to eat. By stringent government control on both production and consumption, Japan is able to raise approximately 85 percent of her food. All basic items are rationed FEBRUARY 8, lU5ti and prices are fixed by the government, A quota system is used for all farms, one in which the kinds of",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-02-08",
+            "publication_year": 1950,
+            "publication_month": 2,
+            "publication_day": 8,
+            "start_offset": 25332,
+            "end_offset": 28970,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2634",
+            "chunk_id": "1216503",
+            "chunk_index": 11,
+            "title": "Awake!, February 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2634/redirect?text=uB%20abode%3B%20every%20burned%20Louk%20or%20house%20enlighteuB%20the%20world%3B%20every%20suppr%5Eserl%20nr%20expunged%20word%20reverberates%20through%20the%20earth%20from%20aide%20to%20side.%20The%20minds%20of%20men%20",
+            "excerpt": "uB abode; every burned Louk or house enlighteuB the world; every suppr^serl nr expunged word reverberates through the earth from aide to side. The minds of men are at last aroused; reason looks out and justifies her own and malice finds all her work ip vain. Lt is the whipper who is whipped and the tyrant who is undone. From Ralph Euiensju\u2019s essay uii \u201cCuuipejibatkni\u201d. \"c/Vffe of Trivia/ity\u201d *- The president of West Virginia\u2019s Marshall College has gone on record as believing Americana are killing time io an \u201cage of triviality\". Dr. Stewart H. Smith declared: h Some people say that we are living in the atomic age. Olteru call it the age of science. It is fsally the age of triviality. Moot of us arc using all kinds of childish esc a pc inechauuuns to avoid being serious about the thing* that really matter\u201d He continued to tell thousands of delegates attending the education association convention that Americans are \u201cwitnessing a progressive degeneration of our standards of taste, our sense of values and our judgment of what in sound Qnd true and valid. Fifteen years ago the radio programs were well filled with irally good programs\u2014the world\u2019s great rnusie, great pZays, good speakers, talented comedians, serious and effective reporting of the events of the day. But today thousands of radio stations, potential instruments of cultural and spiritual growth, are filling the air waves with blood-curdling crime stories, tmemie soap operas, time-killing breakfast elnh programs. From the lovely melodies of Stephen Faster and Victor Herbert, we went to ragtime, then to jaa f to jive and finally to the dignified title of \u2018be-bop*. I am told the current readers eunsume 20,000,000 ramie bocks weekly. This is just another effortless way to kill time.\" Mountains and O F ALL the panicky signs of a dis-astron? oil shortage during 1948, the ninst alarming appeared in the form of a price upshot that catapulted crude oil from $1.25 to $3*00 a barrel delivered on the New York market. Oil\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-02-08",
+            "publication_year": 1950,
+            "publication_month": 2,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12046",
+            "chunk_id": "1369092",
+            "chunk_index": 1,
+            "title": "The Watchtower, February 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12046/redirect?text=It%20adheres%20strictly%20to%20the%20Bible%20as%20authority%20for%20its%20utterances.%20It%20is%20entirely%20free%20and%20separate%20from%20all%20religion%2C%20parties%2C%20sects%20or%20other%20worldly%20organizati",
+            "excerpt": "It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. Notice to Subscribers: Remittances should be sent to office in your country in compliance with regulations to guarantee safe delivery of money. Remittances are accepted at Brooklyn from countries where no office is located, by international money order only. Subscription rates in different countries are stated below in local currency. Notice of expiration (with renewal blank) is sent at least two issues before subscription expires. Change of address when sent to our office may be expected effective within one month. Send your old as well as new address. Please address the Watch Tower Society in every case. Offices Yearly Subscription Rate America (U.S.), 117 Adams St., Brooklyn 1, N.Y. $1.00 Australia, 11 Beresford Rd., Strathfield, N.S.W. 6s British West Indies, 21 Taylor St., Woodbrook, Port of Spain, Trinidad $1.25 Burma, 39 Signal Pagoda Road, Rangoon Rs. 3/8 Canada, 40 Irwin Ave., Toronto 5, Ontario $1.00 England, 34 Craven Terrace, London, W. 2 5s India, 167 Love Lane, Bombay 27 Rs. 3/8 Jamaica, 151 King St., Kingston 5s Newfoundland, Post Box 521, St. John's $1.00 New Zealand, G. P.O. Box 30, Wellington, C. 1 6s Nigeria, West Africa, P.O. Box 695, Lagos 5s Philippine Republic, 104 Roosevelt Road, San Francisco del Monte, Quezon City 2 pesos South Africa, 623 Boston House, Cape Town 5s T. Hawaii, 1228 Pensacola St., Honolulu 14 $1.00 \"WATCHTOWER\" STUDIES Week of April 2: \"Stick to Your Work,\" 1-24 inclusive, The Watchtower February 15, 1950. Week of April 9: \"How to\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-02-15",
+            "publication_year": 1950,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 3648,
+            "end_offset": 7988,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2635",
+            "chunk_id": "1216536",
+            "chunk_index": 14,
+            "title": "Awake!, February 22, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2635/redirect?text=new%20AOMj%2F%2C%20and%20Am%20praise%20from%20Me%20and%20of%20the%20earth%3B%20ye%20that%20g%2C%20Jwh%20to%20ths%20sea%2C%20and%20ail%20Mat%20%C2%AB%20therein%2C%20ike%20isles%2C%20and%20the%20inhabitants%20thereof.%20Let%20the%20wilderness%20",
+            "excerpt": "new AOMj/, and Am praise from Me and of the earth; ye that g, Jwh to ths sea, and ail Mat \u00ab therein, ike isles, and the inhabitants thereof. Let the wilderness and the cities thereof lift up their voice . . . let them shout from the top of Mtf ntoun/dinj. Lei tJL?m give glory unto Jehovah t and declare his praise in the islands.\u2014 Isaiah 42; 10-12, Am. Stan. Ver. WRITING WHO INVENTED IT ? N OT so long ago people believed that Moses was the first to invent writing, doing so in order to carry out God's commandment: \u201cThe Lord said unto Moses, Write this for a memorial in a book/\u2019 (Exodus 17:14) However, many Bible critics pooh-poohed the idea that Moses wrote the Pentateuch, claiming that writing was invented long after Moses died. Archaeologists, however, have in recent years, dug up indisputable proof that both these former theories are wrong. Writing, it has been learned, was at a high state of development many centuries before Moses' day. Who, then, was the first to write: Abraham? Noah? Enoch? Seth? or Adam? Twenty-three of our alphabetic letters came from the Romans of 2,000 years ago. They had taken IS of them from the Greeks about the fourth century before Christ, The Greeks in turn had picked up 15 of them from Phoenician traders in the early part of the eighth century B.C. Where the Phoenicians got them is an unanswered question. Maybe they fabricated some of the letters themselves or maybe they drew upon Cretan, Assyrian, Babylonian or Egyptian sources, \u201cThese are questions,\u201d says 0. F. Ege, \u201cthat probably will never be answered satisfactorily. Many arguments and theories are advanced,\" (The Story of the Alphabet) A couple of years ago it was announced that \u201cthe. oldest form of characters from which the English alphabet originated\", dating back to the 15th century B.C., had been found in the Sinai peninsula. From this, let none jump to the erroneous conclusion that writing had its beginning in the Sinai peninsula or in the 15th century B.C. A century\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-02-22",
+            "publication_year": 1950,
+            "publication_month": 2,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "2635",
+            "chunk_id": "1216523",
+            "chunk_index": 1,
+            "title": "Awake!, February 22, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2635/redirect?text=ns%2C%20Snakes%2C%20Frog*%20Aviation%E2%80%99s%201949%20Record%20Fruiu%20of%20Scientific%20Research%20%22Thy%20Word%20la%20Truth%E2%80%9D%20Marriage%20or%20Singleness%2C%20Which!%20Aluminum%20from%20the%20Ground%20Up%20Watching%20th",
+            "excerpt": "ns, Snakes, Frog* Aviation\u2019s 1949 Record Fruiu of Scientific Research \"Thy Word la Truth\u201d Marriage or Singleness, Which! Aluminum from the Ground Up Watching the World XlW-AKE/ \u00ae\u2122Now it is high time to awake.\u2014 Romans 13:11 9j Volume XXXI Brooklyn, N f y., February 22, 1S50 Number 4 \u25a0 j \u25a0 1 1 ~ 2 \u25a0 _ \u2014 _\u25a0- -*\u25a0 INSIDE THE ITALIAN BOOT By \"Awake!\u201d correspondent In Italy S TILL badly bruised and bleeding* the world staggers to its feet to face another fC holy year\u201d in 1950. In Italy it is called Anno Santo and great prospects are in view. Among other things, it will bring a gOodly influx of dollars, pounds and pesos as an anticipated two million pilgrims and tourists converge upon the \u201cEternal City\u201d Rome in response to papal invitation. The pope, expressing hope that 1950 would result in \u201cthe return of humanity to God\u201d, declared it the year of \u201cthe great return\". Whether or not it will be so in a spiritual sense leaves room for conjecture. But all indications favor a substantial return in the numbers of visitors to Italy and Rome as world travel agencies gear themselves for the heavy traffic expected. However, when the travelers arrive, what will they find? Inside the water-bounded boot what is taking place ? First you must cast an approving eye over the natural beauty of the land / its scenic spots would be hard to match. Up in the north, the stolid, snow-tipped peaks of the Italian Alps reach up into the blue, making wide-eyed passengers crane their necks upward from passing trains to take in the full height of their beauty. Just to the south and following the Po river eastward spreads out the fertile Fadana plain, in whose center throbs the nation's industrial heart, IJi-lan, first in economic importance and second only to Rome in population. The curving coastline to the west delights the tourist with its unparalleled climate and seaside resorts that have made famous the Italian Riviera. But the coastline on the east offers picturesque Venice, whose streets are\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-02-22",
+            "publication_year": 1950,
+            "publication_month": 2,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2635",
+            "chunk_id": "1216529",
+            "chunk_index": 7,
+            "title": "Awake!, February 22, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2635/redirect?text=peaker%20avers%2C%20%E2%80%9Cwe%20wouldn%E2%80%99t%20have%20millions%20unemployed%2C%20nor%20would%20we%20have%20hundreds%20of%20thousands%20starving%20while%20we%20have%20plenty%20to%20eat.%20The%20influence%20of%20women%20has%20ke",
+            "excerpt": "peaker avers, \u201cwe wouldn\u2019t have millions unemployed, nor would we have hundreds of thousands starving while we have plenty to eat. The influence of women has kept men from being worse animals than they are.\u201d Lady Astor thinks women\u2019s peacemaking activities are among the future\u2019s surest hopes. \u201cJust wait another 50 years, we\u2019ve got a lot of mistakes to undo,\u201d she promises. Quoth one more : \u201cThe world is governed by cunning, selfish men, who go into politics with axes to grind, whereas women instinctively and universally are prone to place human needs first . , . After thousands of years of blundering man-rule, woman might take matters in hand and succeed where man has shamefully failed.\u201d Woman*a Rise Politically But the trend for a feminine \u201cchampion of the people\u201d has far exceeded public opinion and conversational topic. Harvard Law School, for the first time in its 132 years, has opened its portals to women applicants. Public administration is Hinong the courses now open to women applicants. Gone are the days when the Victorian Miss thought ward heelers were district shoe makers, a lobby merely-a reception room, planks just so much lumber, and the Department of the Interior existed solely to devise a \u201cnew look\u201d for her little nest. Actually, women\u2019s political appointments are appearing almost daily. Ever since Susan Anthony's fight for her underprivileged sisters won its final triumph in 1920, women have forsaken home by the range and become mayors, senators, representatives of the House, ninljnssadors, members of the cabinet, director of th\u00a3 LJ. S. mint, secretary of labor, ministers to Norway, Denmark, Luxemburg, etc. While foreign nations have long accepted woman's administrative reign, its ascent in the United States has been a slow and hard-fought process. The early crusader a for equal political rights received taunts anil jeers, and sometimes physical violence for their efforts. On duly 19, 1848, the first Women\u2019s Bight's convention was held. Many women\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-02-22",
+            "publication_year": 1950,
+            "publication_month": 2,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12047",
+            "chunk_id": "1369116",
+            "chunk_index": 0,
+            "title": "The Watchtower, March 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12047/redirect?text=The%20Watchtower%20%E2%80%94%20March%201%2C%201950%20WATCHTOWER%20Announcing%20Jehovah's%20Kingdom%20%22They%20shall%20know%20that%20I%20am%20Jehovah.%22%20-Ezekiel%2035%3A15.%20VOL.%20LXXI%20SEMIMONTHLY%20No.%205%20MARCH%201%2C",
+            "excerpt": "The Watchtower \u2014 March 1, 1950 WATCHTOWER Announcing Jehovah's Kingdom \"They shall know that I am Jehovah.\" -Ezekiel 35:15. VOL. LXXI SEMIMONTHLY No. 5 MARCH 1, 1950 CONTENTS A CALL TO PRAISE ... 67 Misdirected Eulogies ... 68 Why Know and Praise Him ... 69 UNITING OUR PRAISES UNIVERSALLY ... 70 How Do So? ... 72 In Helpful Association ... 73 Facilitating Our Praising Together ... 74 A VISIT TO CENTRAL AMERICA ... 76 LETTER [Further on Blood Transfusion] 79 FIELD EXPERIENCE ... 80 \"ANNOUNCING MESSIAH'S PRESENCE\" TESTIMONY PERIOD ... 66 \"WATCHTOWER\" STUDIES ... 66 MEMORIAL FOR 1950 ... 66 The WATCHTOWER PUBLISHED SEMIMONTHLY BY WATCH TOWER BIBLE & TRACT SOCIETY 117 Adams Street Brooklyn 1, N.Y., U.S.A. OFFICERS N. H. KNORR, President GRANT SUITER, Secretary \"And all thy children shall be taught of Jehovah; and great shall be the peace of thy children.\" - Isaiah 54:13. THE BIBLE CLEARLY TEACHES THAT JEHOVAH is the only true God, from everlasting to everlasting, and is the Maker of heaven and earth and Giver of life to his creatures; that the Word or Logos was the beginning of his creation and his active agent in creating all other things; and that a cherub son of God rebelled against Jehovah and raised the issue of His universal sovereignty; THAT GOD created the earth for man, made perfect man for the earth and placed him upon it; that man yielded to the unfaithful cherub, or Satan, and willfully disobeyed God's law and was sentenced to death; that by reason of Adam's wrong act all men are born sinners and without the right to life; THAT THE OLD WORLD of Satan began its \"time of the end\" A.D. 1914, and Christ Jesus has been placed by Jehovah upon the throne, has ousted Satan from heaven, and now proceeds to vindicate His name and establish the \"new earth\"; THAT THE LOGOS was made human as the man Jesus and suffered death in order to produce the ransom or redemptive price for obedient men; that",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-01",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 0,
+            "end_offset": 4154,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12047",
+            "chunk_id": "1369118",
+            "chunk_index": 2,
+            "title": "The Watchtower, March 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12047/redirect?text=Write%20us%2C%20should%20you%20need%20any%20assistance%20to%20that%20end.%20Each%20one's%20report%20will%20enhance%20the%20world-wide%20total.%20So%20submit%20your%20report%20on%20our%20form%20for%20such.%20Week%20of%20A",
+            "excerpt": "Write us, should you need any assistance to that end. Each one's report will enhance the world-wide total. So submit your report on our form for such. Week of April 16: \"A Call to Praise,\" 1-12 inclusive, also \"Uniting Our Praises Universally\", 1-5 inclusive, The Watchtower March 1, 1950. Week of April 23: \"Uniting Our Praises Universally,\" 6-23 inclusive, The Watchtower March 1, 1950. MEMORIAL FOR 1950 The new moon nearest the spring equinox in the north temperate zone determines the first month of the year according to Jehovah's decree. (Ex. 12:1, 2) This year the month Nisan begins at sunset of March 19, and hence the fourteenth day of Nisan would begin at sundown of Saturday, April 1, 1950. This agrees with the date nineteen years previous according to the metonic cycle. That day, after 6 p.m., Standard Time, would be the correct time for the annual observance of Christ's death according to his command. At an appointed hour that night companies, units, and groups of the consecrated people of God should assemble. After an opening song and prayer, some appointed consecrated person, preferably one of Jehovah's anointed ones, should present extemporaneously or read a discussion upon the meaning of the Memorial emblems. Then prayer should be offered over the emblems and they should be served, for any of the remnant of the anointed members of Christ's body to partake of. The emblems should be unleavened bread and red wine, to copy our Lord's example. All persons of good-will, whether consecrated or not, are cordially invited to attend this significant and blessed celebration, even though they are not authorized to partake of the emblems as members of Christ's body. After the Memorial appropriate service announcements for the group may be made, a closing song sung, and the meeting dismissed with prayer. A report should be made to the Society of the entire number attending at each gathering, and the number of those partaking of the emblems. The WATCHTOWER\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-01",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 7079,
+            "end_offset": 11459,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12047",
+            "chunk_id": "1369134",
+            "chunk_index": 18,
+            "title": "The Watchtower, March 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12047/redirect?text=In%20this%20way%20Brother%20Knorr%20would%20be%20able%20to%20handle%20important%20matters%20pertaining%20to%20the%20Kingdom%20work%2C%20check%20Branch%20offices%2C%20discuss%20problems%20of%20expansion%20and%20thos",
+            "excerpt": "In this way Brother Knorr would be able to handle important matters pertaining to the Kingdom work, check Branch offices, discuss problems of expansion and those confronting missionary homes, and address the local companies that Brother Morgan had already served; and at the same time he would not miss visiting and counseling Gilead graduates in these countries. Early in the morning of November 30 a group of brethren from Brooklyn Bethel, including Brother Knorr, who was by this time feeling quite well and working every day, accompanied Brother Morgan to the airport at Newark, New Jersey. There was a very heavy smog over the city that morning, and especially over the airfield; but promptly at 9 a.m. the airport loudspeakers announced the departure of Eastern Airline's Flight 501 to Houston, Texas. The brethren seeing Brother Morgan off wished him the Lord's blessing upon his journey, and within a few minutes the giant new-type Constellation thundered down the runway and soon disappeared in the haze on its southwesterly flight. With its pressurized cabin it cruised at an altitude of more than 11,000 feet, crossing southeastern United States at better than 300 miles per hour. Riding was smooth for the greater portion of the trip. A few minutes before 2 p.m. the captain called for seat belts to be fastened, and promptly at 2:05 the wheels touched down on the Houston runway. Reservations called for a continuance of the trip to Mexico City via Pan American World Airways at 3:30 p.m. But there was a delay of thirty minutes because of repairs being made on the Pan American DC-4. However, not many minutes after 4 p.m. the \"Clipper Archer\" was out over the Gulf of Mexico, taking a straight course for the capital city of Old Mexico. MEXICO A few minutes after 8 p.m. the lights of Mexico City began to appear in the distance. All was pitch dark in the sky above as we flew over the city and circled to the west, but the brilliance of the multicolored lights below evidenced",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-01",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 62319,
+            "end_offset": 66819,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2636",
+            "chunk_id": "1216555",
+            "chunk_index": 4,
+            "title": "Awake!, March 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2636/redirect?text=d%20many%20inside%20and%20outside%20the%20country.%20So%20much%20so%20that%2C%20in%20spite%20of%20what%20are.termed%20%E2%80%9Cprice%20controls%E2%80%9D%2C%20everyone%20along%20the%20routes%20of%20travel%20is%20doing%20a%20roaring%20big",
+            "excerpt": "d many inside and outside the country. So much so that, in spite of what are.termed \u201cprice controls\u201d, everyone along the routes of travel is doing a roaring big business. Especially is this true inside Rome. You must have \u201cescorts\u201d and \u201cguides\u201d. A bed too and a room you must have. You must eat. And for all this you must pay, even before you get to see the man from whom you buy your indulgences. \u201cA holy year is a source of exceptional revenue for Rome.\u201d (New York Times, December 17,1948) The cost for a 12-day stay is officially estimated at $96 over and above travel expenses to and from Rome, and this does not include a pilgrim badge you must buy for $3 before you leave the United States. No, the pilgrims do not buy the buildings or beds at these prices, for the United States government already advanced $15,680,000 to pay for hotel and housing facilities. So you see everyone besides Rome pays for the buildings and nobody besides Rome owns them. Other unholy problems to be contended with by \u201choly year\u201d pilgrims include Rome\u2019s 7,000 pickpockets and 1,000 female thieves. Besides these, there are 4,000 prostitutes running 722 bawdy houses, and 6,000 free-lance harlots walking the streets of this \u201ceternal city\u201d of wickedness. These too, to qnote the mistress of one Roman brothel, are praying for \u201ca prosperous holy year\u201d. The Vatican, while considering these wicked excesses as unavoidable evils that must be tolerated, endeavors to minimize and mask them over with its own display of architectural beauty, gilded glory and splendor, works of art and relics of antiquity. If the visitors to Rome, both Catholics and non-Catholics, can be awed with this temporal magnificence, if they can be .spiritually overpowered by the mystic ritual, chanting and idolatry, they may return home convinced in their minds that the Catholic Church is the greatest power on earth and, consequently # think it futile to oppose her politically or otherwise. But whether this supreme objective of the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-08",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2636",
+            "chunk_id": "1216557",
+            "chunk_index": 6,
+            "title": "Awake!, March 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2636/redirect?text=that%20they%20shall%20be%20destroyed%20for%20ever.%E2%80%9D%20Psalm%2092%3A%207.%20A%20LASKA!%20How%20differently%20this%20Indian%20name%20for%20%E2%80%9CGreat%20Land%22%20appeals%20Io%20the%20varied-interests%E2%80%94military%E2%80%99%2C%20comme",
+            "excerpt": "that they shall be destroyed for ever.\u201d Psalm 92: 7. A LASKA! How differently this Indian name for \u201cGreat Land\" appeals Io the varied-interests\u2014military\u2019, commercial, political\u2014who seek it, each for his own end. Even religion has rier stake in the coastal towns and the vast roaches of the hinterland. For these powerful interests it may well become a pawn in the international game ? , To tho peoples \u201coutside\u201d, by which term Alaskans refer to the Spates and elsewhere, it offers a \u201chist frontier**. Appealing, though dangerous and doubtless filled with hardships, it is hoped that in its uiitrammeled freshness, its vast wealth and resources, lie success and hope. To those who merely like to roam through far climes in imagination, it may bring to mind the haunting phrases of Robert W, Service: \u201cAnd iey rnoun tains hemmed you in with a silence yon 'most could hear,\u201d and upon them is the \u201cspell of tho Yukon\u201d. Alask* ia all of these things and more! Neither air executive, in a land where the people travel thirty times as many , air miles per person as in the United States: nor the businessman, who surveys practically untapped stores of forest, coal, and metallic wealth: nor the fishing magnates, who take a hundred million fish a year from Alaskan waters, dare estimate the full potentialities-of this land once derided as \u201cthe icebox\u201d of \u201cSeward\u2019s folly\u2019\u2019. Near Nome, standing on the Bering sea, one can see with the naked eye on a clear day the rugged shore of Siberia. Its Knocks on the Door of the Union proximity to Russia was further emphasized when the U. S. army delivered thousands of planes to the Russians at Ladd Field, Fairbanks, Alaska. So easily were they ferried by the Russians to their own land, many generals dmibtiess meditated that they could as easily be flown back by enemies. To Billie Mitchell, late air-minded tactician of the army who foresaw the attack on Pearl Harbor, this had occurred long before. Ho crystal ized his conviction in the now-famous summary:\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-08",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2636",
+            "chunk_id": "1216559",
+            "chunk_index": 8,
+            "title": "Awake!, March 8, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2636/redirect?text=thwestern%20Aleutian%20Islands%20(Attu)%20would%20touch%20Los%20Angeles.%20This%20vast%20northland%20empire%20of%20586%2C400%20square%20miles%20is%20about%20one-fifth%20the%20size%20of%20the%20United%20States%20a",
+            "excerpt": "thwestern Aleutian Islands (Attu) would touch Los Angeles. This vast northland empire of 586,400 square miles is about one-fifth the size of the United States and if admitted into the Union would dw-arf the state of Texas. The combined area of Norway, Sweden and Denmark, which have a \u201ccomparable climate\u201d and were supporting a population of 13,000,000 before the war, is less than that of Alaska. Former secretary of the interior, J. A. Krug, gave a comprehensive summary of Alaska\u2019s three main climatic divisions, in the New York Times Magazine a few years ago. \u201cSoutheastern Alaska,\u201d his article states, \u201cthe Panhandle strip stretching down to within 700 miles of the State of Washington, is a mountainous forest country with some of the world\u2019s best fishing grounds off shore. The southern coast, including Kenai peninsula and Kodiak island [and the Panhandle], is like southern Sweden and Norway and is not unlike parts of Maine in climate and vegetation. The central heartland of the Yukon and the Tanana river valleys is similar .to the Swedish and Finnish interior and again is not unlike the high plains country of the upper Missouri Valley. The northern and western regions are like the northern coast of the Scandinavian Peninsula.\u201d About one third of the Alaskans live in the t Panhandle strip, another third in the central heartland around Fairbanks and Anchorage and the prosperous Matanu-ska farming valley. The Indians live chiefly in the Panhandle and southern coastal area while the Aleuts live on the Alaskan peninsula MARCH 8, 1950 and the Aleutian islands. The Eskimos live in the north and west, doing much whaling and trapping along the Arctie shore. The terrain occupied by the Eski-mnuan stock is a region primarily of seacoast and tundra, largely treeless and frozen throughout most of the year. This severe environment presented a challenge which the Eskimo had to meet or die. On the headwaters of the Yukon salmon are a great source of summer food, while lake trout\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-08",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12048",
+            "chunk_id": "1369142",
+            "chunk_index": 0,
+            "title": "The Watchtower, March 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12048/redirect?text=The%20Watchtower%20%E2%80%94%20March%2015%2C%201950%20WATCHTOWER%20Announcing%20Jehovah's%20Kingdom%20Ezekiel%2035%3A15.%20VOL.%20LXXI%20SEMIMONTHLY%20No.%206%20MARCH%2015%2C1950%20CONTENTS%20FEARLESS%20AT%20THE%20WORLD'",
+            "excerpt": "The Watchtower \u2014 March 15, 1950 WATCHTOWER Announcing Jehovah's Kingdom Ezekiel 35:15. VOL. LXXI SEMIMONTHLY No. 6 MARCH 15,1950 CONTENTS FEARLESS AT THE WORLD'S END ... 83 Causes for Fear; How to Be Met ... 84 THE WAY TO REMAIN FEARLESS TO THE FINAL END ... 85 A Modern Example of Fearlessness ... 90 Rewards of Being Fearless at the World's End ... 91 EL SALVADOR AND THE HONDURAN COUNTRIES 92 LETTERS [Absence of Prayer at Public Meetings! also, Attending Funerals and Marriages\u2014Where?] 95 FIELD EXPERIENCE 96 \"Announcing Messiah's Prophecy\" \"ANNOUNCING MESSIAH'S PRESENCE\" TESTIMONY PERIOD ... 82 \"WATCHTOWER\" STUDIES ... 82 MEMORIAL FOR 1950 ... 82 CW.T.B. & T.S. The WATCHTOWER PUBLISHED SEMIMONTHLY BY WATCH TOWER BIBLE & TRACT SOCIETY 117 Adams Street Brooklyn 1, N.Y., U.S.A. OFFICERS N. H. KNORR, President GRANT SUITER, Secretary \"And all thy children shall be taught of Jehovah; and great shall be the peace of thy children.\" - Isaiah 54:13. THE BIBLE CLEARLY TEACHES THAT JEHOVAH is the only true God, from everlasting to everlasting, and is the Maker of heaven and earth and Giver of life to his creatures; that the Word or Logos was the beginning of his creation and his active agent in creating all other things; and that a cherub son of God rebelled against Jehovah and raised the issue of His universal sovereignty; THAT THE LOGOS was made human as the man Jesus and suffered death in order to produce the ransom or redemptive price for obedient men; that God raised up Christ Jesus divine and exalted him to heaven above every other creature and clothed him with all power and authority as head of God's new capital organization; THAT THE OLD WORLD of Satan began its \"time of the end\" A.D. 1914, and Christ Jesus has been placed by Jehovah upon the throne, has ousted Satan from heaven, and now proceeds to vindicate His name and establish the \"new earth\"; THAT GOD created the earth for man, made perfec",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-15",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 0,
+            "end_offset": 4486,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12048",
+            "chunk_id": "1369144",
+            "chunk_index": 2,
+            "title": "The Watchtower, March 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12048/redirect?text=ALL%20SINCERE%20STUDENTS%20OF%20THE%20BIBLE%20who%20by%20reason%20of%20infirmity%2C%20poverty%20or%20adversity%20are%20unable%20to%20pay%20the%20subscription%20price%20may%20have%20The%20Watchtower%20free%20upon%20wr",
+            "excerpt": "ALL SINCERE STUDENTS OF THE BIBLE who by reason of infirmity, poverty or adversity are unable to pay the subscription price may have The Watchtower free upon written application to the publishers made once each year, stating the reason for so requesting it. We are glad to thus aid the needy, but the written application once each year is required by the postal regulations. Printed in the United States of America Entered as second-class matter at the post office at Brooklyn, N.Y., under the Act of March 3, 1879. MEMORIAL FOR 1950 The new moon nearest the spring equinox in the north temperate zone determines the first month of the year according to Jehovah's decree. (Ex. 12:1, 2) This year the month Nisan begins at sunset of March 19, and hence the fourteenth day of Nisan would begin at sundown of Saturday, April 1, 1950. This agrees with the date nineteen years previous according to the metonic cycle. That day, after 6 p.m., Standard Time, would be the correct time for the annual observance of Christ's death according to his command. At an appointed hour that night companies, units, and groups of the consecrated people of God should assemble. After an opening song and prayer, some appointed consecrated person, preferably one of Jehovah's anointed ones, should present extemporaneously or read a discussion upon the meaning of the Memorial emblems. Then prayer should be offered over the emblems and they should be served, for any of the remnant of the anointed members of Christ's body to partake of. The emblems should be unleavened bread and red wine, to copy our Lord's example. All persons of good-will, whether consecrated or not, are cordially invited to attend this significant and blessed celebration, even though they are not authorized to partake of the emblems as members of Christ's body. After the Memorial appropriate service announcements for the group may be made, a closing song sung, and the meeting dismissed with prayer. A report should be made to the S",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-15",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 7190,
+            "end_offset": 11484,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12048",
+            "chunk_id": "1369164",
+            "chunk_index": 22,
+            "title": "The Watchtower, March 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12048/redirect?text=This%20meant%20that%20Brother%20Morgan%20missed%20seeing%20the%20missionaries%20again%20at%20San%20Pedro%20Sula%2C%20who%20were%20waiting%20at%20that%20field.%20After%20the%20plane%20had%20refueled%20it%20got%20away%20",
+            "excerpt": "This meant that Brother Morgan missed seeing the missionaries again at San Pedro Sula, who were waiting at that field. After the plane had refueled it got away to Tegucigalpa. It was indeed good to get out of that drenching rain and off the muddy field and see the sunshine when arriving in Tegucigalpa. It was here that Brother Morgan stayed overnight and then met Brother Knorr the next morning at the airport on his way to Nicaragua. The elapsed time between Brother Morgan's visits and Brother Knorr's was growing shorter. It was only a matter of days, and it seemed to the brethren as though it were a continuous convention with a little rest period in between. At Belize Brother Knorr was driven into the city by truck, enjoying the company of the brethren and the beautiful scenery along the Belize river, which is really jungle country. Some of the missionaries have gone away back into the country of British Honduras where the mahogany trees are cut and lumber floated down the river. Six small companies have been organized in various parts of British Honduras and there has been a steady growth in the number of publishers in this country. In 1946 when the first graduates of Gilead arrived there were only thirteen publishers and the one company at Belize. Now there are fifty-five publishers and six companies in different parts of the country. When the two truckloads of brethren arrived in Belize they drove right to the Kingdom Hall. Brother Knorr did not have opportunity to speak to them at the airport, so they assembled in the Kingdom Hall for a few minutes and Brother Knorr talked to them in the late afternoon. It was a great pleasure to greet some who had been there on his former visits, and also to see many new faces, and wish them well. The evening was spent in the missionary home talking over the problems, of which there were many. One of the great problems is that of impressing on the minds of the publishers their responsibilities. Many new publishers wa",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-15",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 77485,
+            "end_offset": 81777,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "2637",
+            "chunk_id": "1216583",
+            "chunk_index": 3,
+            "title": "Awake!, March 22, 1950 \u2014 Awake!\u20141950",
+            "url": "https://thewt.org/api/rag/article/2637/redirect?text=d%20stop%20the%20bloodshed%20with%20the%20laws%20that%20.it%20had%20but%20wasn%E2%80%99t%20eager%20to%20do%20so%2C%20since%20it%20was%20desirous%20of%20intimidating%20the%20Liberals%20and%20falsifying%20the%20voting.%20As%20the%20",
+            "excerpt": "d stop the bloodshed with the laws that .it had but wasn\u2019t eager to do so, since it was desirous of intimidating the Liberals and falsifying the voting. As the politicans \"wrangled, the widespread violence not only continued but mounted in intensity, with Conservative Roman Catholic and Liberal Roman Catholic slaughtering each other. Eearing that many thousands of their voters MARCH 22, 1950 had been scared out of going to the polls in the rurals, the Liberals withdrew their presidential candidate, Dario Echandia, attempting at the same time to postpone the elections. Echandia announced that they would not recognize the result of the ,f bloodv farce\u201d. The next move of the Liberals, it appeared, would be to impeach the president. (The vice-president, \"whom congress elects by a majority vote in Colombia, was a Liberal.) But on November 9, at 4 p.m,, the president suddenly placed the entire country under martial law and obliged congress to discontinue its session, El Espectadar carried headlines of the impeachment attempts being started, but few 7 copies reached the public, us the military police immediately confiscated them from the newsboys and closed the editorial offices. Complete censorship was placed on all newspapers and radio stations. Curfew \"was also put into effect as one of the emergency measures. Meetings and public gatherings would need special permission from the military authorities. What About President-Elect Gomez? As scheduled, the November 27 elections were realized, but only the Conservatives voted. It was interesting to note that, in a country whose population is only eleven millioh, where the women do not enjoy the right of suffrage and when the Liberals did not go to the polls, over one million- votes elected Laureano Gomez to the presidency. In the June congressional elections when both parties went to the polls, one out of every six persons voted. The new president, who is to take office August 7, 1950, is one of the most-hated men in\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-22",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          }
+        ],
+        "result_count": 30,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 30
+  }
+]

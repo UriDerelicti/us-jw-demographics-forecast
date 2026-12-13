@@ -1,0 +1,583 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"United States\\\" \\\"318,559\\\" OR \\\"328,648\\\" OR \\\"338,672\\\" OR \\\"359,146\\\" OR \\\"388,920\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"oldest_first\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"8311\",\"chunk_id\":\"1255159\",\"chunk_index\":0,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201967%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201967%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201966%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1967 YEARBOOK OF JEHOVAH'S WITNESSES 1967 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1966 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1966, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 . . . . . Page Ecouard L-8 132 Eire D-16 135 El Salvador J-7 136 Ethiopia K-12 306 Gambia Islands R-10 295 Faroe Islands C-16 129 Fernando\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4275,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.563,\"scores\":{\"vector\":0.604,\"phrase\":1,\"boost\":0,\"final\":1.563},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255184\",\"chunk_index\":25,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=The%20time%20must%20come%20in%20each%20one's%20life%20for%20him%20to%20make%20a%20decision%2C%20especially%20after%20reading%20and%20studying%20the%20Holy%20Scriptures.%20When%20you%20hear%20the%20call%2C%20%22Come%20after\",\"excerpt\":\"The time must come in each one's life for him to make a decision, especially after reading and studying the Holy Scriptures. When you hear the call, \\\"Come after me, and I will make you fishers of men,\\\" what will your answer be? All of Jehovah's baptized witnesses have made this decision; they want to be fishers of men, and they will be if 'they follow him.' \u2014Matt. 4:19. \\\"GOD'S SONS OF LIBERTY\\\" DISTRICT ASSEMBLY OF JEHOVAH'S WITNESSES In 1964 it was decided by the Society that Canada would be given special attention in 1966 by our arranging for a series of conventions from coast to coast. So for two years preparation was made for big Canadian assemblies, and Jehovah's witnesses were informed so that if they desired they could visit Canada during the summer of 1966. People from all parts of the United States showed they were happy that Canada was chosen as one of the principal countries in which to have international assemblies. Jehovah's witnesses came by the thousands! There was no\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":86859,\"end_offset\":90807,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.557,\"scores\":{\"vector\":0.599,\"phrase\":1,\"boost\":0,\"final\":1.557},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255190\",\"chunk_index\":31,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=The%20Watch%20Tower%20Bible%20and%20Tract%20Society%20of%20Pennsylvania%20has%20other%20Bible%20societies%20with%20which%20they%20work%20in%20full%20accord.%20There%20are%20the%20Watchtower%20Bible%20and%20Tract%20\",\"excerpt\":\"The Watch Tower Bible and Tract Society of Pennsylvania has other Bible societies with which they work in full accord. There are the Watchtower Bible and Tract Society of New York, Inc., the International Bible Students Association, established in England, and other Bible societies in other countries of Europe, South America and elsewhere throughout the earth. These corporations, religious societies, are all used by Jehovah's witnesses to direct the affairs of God's people in these various countries. The headquarters for Jehovah's witnesses worldwide is located in Brooklyn, New York, where the main offices of Jehovah's witnesses are. It is at this place that the Watchtower and Awake! magazines and various books and other printed matter are composed and Bible translations are prepared. The Watch Tower Bible and Tract Society is very much interested in each individual who claims to be one of Jehovah's witnesses, or who is interested in the work done by Jehovah's witnesses, and\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":108777,\"end_offset\":113246,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.549,\"scores\":{\"vector\":0.593,\"phrase\":1,\"boost\":0,\"final\":1.549},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255363\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201968%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201968%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201967%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1968 YEARBOOK OF JEHOVAH'S WITNESSES 1968 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1967 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1967, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 95 Afghanistan G-24 213 Alaska A-99 14 Alaska F-19 272\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4485,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.559,\"scores\":{\"vector\":0.603,\"phrase\":1,\"boost\":0,\"final\":1.559},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255369\",\"chunk_index\":6,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=the%20old%20world%2C%20under%20the%20control%20of%20Satan%2C%20has%20ended%20and%20is%20being%20rapidly%20broken%20in%20pieces%2C%20to%20make%20way%20for%20the%20everlasting%20kingdom%20of%20righteousness%20now%20being%20s\",\"excerpt\":\"the old world, under the control of Satan, has ended and is being rapidly broken in pieces, to make way for the everlasting kingdom of righteousness now being set up, and that millions of people now living on earth, if obedient to the laws of that righteous kingdom, will continue to live and never die.\\\" A few days prior to the passing of that resolution telling the nations to \\\"make way for the everlasting kingdom,\\\" J. F. Rutherford delivered a discourse on the subject \\\"The Kingdom.\\\" But even before this discourse, throughout the convention grounds in Cedar Point, Ohio, there were on display three large letters, \\\"ADV.\\\" Many conventioners were venturing guesses as to what the \\\"ADV\\\" meant. They found out when the lecture \\\"The Kingdom\\\" was delivered. As Judge Rutherford came to the climax of his talk and he was finishing, with the words, \\\"Advertise, advertise, advertise, the King and his kingdom,\\\" a large banner unfolded over the platform with the words \\\"Advertise the King and Kingdom.\\\"\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":23437,\"end_offset\":27460,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255371\",\"chunk_index\":8,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=government%20concerning%20the%20persecution%20of%20their%20fellow%20workers%20in%20Germany.%20It%20caused%20a%20terrifying%20impact%20on%20the%20Hitler%20government.%20We%20would%20like%20to%20quote%20from%20th\",\"excerpt\":\"government concerning the persecution of their fellow workers in Germany. It caused a terrifying impact on the Hitler government. We would like to quote from the book Jehovah's Witnesses in the Divine Purpose, page 142, regarding a sworn account of what actually did take place in Hitler's presence October 7, 1934, as a result of this flood of protests. Karl R. A. Wittig said: \\\"On October 7, 1934, having been previously summoned, I visited Dr. Wilhelm Frick, at that time Minister of the Interior of the Reich and Prussia, in his home office of the Reich, located in Berlin, 6 am K\u00f6nenigplatz, since I was a plenipotentiary of General Ludendorff. I was to accept communications, contents of which were an attempt to persuade General Ludendorff to discontinuance of his objection to the Nazi regime. During my discussion with Dr. Frick, Hitler and I, we had began talk regarding theversation. When our outgoing delegation dealt with the action against the International Bible Students Association\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":30796,\"end_offset\":34907,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258654\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201969%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201969%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201968%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1969 YEARBOOK OF JEHOVAH'S WITNESSES 1969 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1968 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1988, by Watch Tower Bible and Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Abu\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4466,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.555,\"scores\":{\"vector\":0.604,\"phrase\":1,\"boost\":0,\"final\":1.555},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258787\",\"chunk_index\":133,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=A%20great%20distance%20was%20separating%20these%20three%20women%2C%20but%20the%20two%20of%20them%20traveled%20this%20distance%20to%20visit%20the%20third%20woman.%20After%20a%20while%20the%20woman%20I%20was%20studying%20w\",\"excerpt\":\"A great distance was separating these three women, but the two of them traveled this distance to visit the third woman. After a while the woman I was studying with moved to the city because of her husband's employment, and this city had a congregation. She is now attending the meetings and continues to preach the 'good news.' She wrote to me expressing her gratitude for what she has learned during our studies by correspondence.\\\" OKINAWA Peak Publishers: 318 Population: 943,000 Ratio: 1 to 2,965 God's Word of truth can change lives. A young man from Yaeama spirit most of his time seeking all kinds of things for his own pleasure. When a special pioneer called on him with the \\\"good news\\\" he showed a contemptuous attitude. Seeing the special pioneer's zeal in explaining the Bible and her warm, kind manner, the man decided that perhaps he could learn something from the Bible and agreed to a study. He made steady progress and soon started changing his pattern of life, now seeking the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":481485,\"end_offset\":485841,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.549,\"scores\":{\"vector\":0.6,\"phrase\":1,\"boost\":0,\"final\":1.549},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258691\",\"chunk_index\":37,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=For%20example%20you%20have%20just%20finished%20reading%20the%20report%20for%20the%20United%20States%2C%20where%20the%20main%20offices%20of%20the%20Watch%20Tower%20Bible%20and%20Tract%20Society%20of%20Pennsylvania%20a\",\"excerpt\":\"For example you have just finished reading the report for the United States, where the main offices of the Watch Tower Bible and Tract Society of Pennsylvania are located. From here, too, oversight is given to a number of places, such as Bermuda, Guam, Palau, Ponau, Saipan and Truk. So we will set out reports on these places and then go ahead with the branch office in Alaska. BERMUDA Population: 50,000 Peak Publishers: 104 Ratio: 1 to 480 The 1968 service year certainly brought us much happiness and has been a cause for rejoicing in these islands, because we have, once more, seen an increase in the number of workers in the field, in contrast to the decreases of the two previous years. Along with this we have evidence of a greater degree of spirituality and maturity among the brothers and a stronger organizational arrangement. It was upbuilding to have a district assembly in Bermuda again, with its fine program to strengthen and stimulate us for future activity. The peak attendance of\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":133050,\"end_offset\":137448,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.543,\"scores\":{\"vector\":0.594,\"phrase\":1,\"boost\":0,\"final\":1.543},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8314\",\"chunk_id\":\"1258844\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8314/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201970%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201970%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201969%20Also%20Da\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1970 YEARBOOK OF JEHOVAH'S WITNESSES 1970 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1969 Also Daily Texts and Comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1968, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTTER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTTER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Mice-President E. C. CHAPMAN Secretary-Treasurer GRANT SUTER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page 204 Elisiphpe H-21 197\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1970\",\"publication_year\":1970,\"publication_month\":null,\"start_offset\":0,\"end_offset\":3235,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.558,\"scores\":{\"vector\":0.609,\"phrase\":1,\"boost\":0,\"final\":1.558},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8314\",\"chunk_id\":\"1259001\",\"chunk_index\":157,\"title\":\"Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8314/redirect?text=Well%2C%20we%20admit%20the%20Bible%20is%20God's%20Word%2C%20although%20there%20are%20some%20differences%20in%20Bible%20translations.%20So%20what%20you%20do%20is%20your%20decision%3B%20but%20whatever%20that%20is%2C%20don't%20\",\"excerpt\":\"Well, we admit the Bible is God's Word, although there are some differences in Bible translations. So what you do is your decision; but whatever that is, don't stop attending mass.\\\" The married daughter has severed all contacts with the church and continues to study. Her nephew also studies now, and a fine witness is being given to other relatives. CAPE VERDE ISLANDS Population: 218,000 Peak Publishers: 5 Ratio: 1 to 43,600 The \\\"sheep\\\" are hearing the voice of the Right Shepherd even in these faraway places. As a devout Catholic, a young man diligently studied his religion. Desiring more knowledge, he enrolled in a special catechism course. He became seriously disturbed at not being able to understand the \\\"holy trinity.\\\" On completing the course he returned the diploma he was given because he was not satisfied with the priest's answer about the trinity doctrine. Shortly after, he met the only person on the island with a knowledge of the truth and asked him to explain this doctrine.\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1970\",\"publication_year\":1970,\"publication_month\":null,\"start_offset\":586236,\"end_offset\":590144,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.556,\"scores\":{\"vector\":0.607,\"phrase\":1,\"boost\":0,\"final\":1.556},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8314\",\"chunk_id\":\"1258981\",\"chunk_index\":137,\"title\":\"Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8314/redirect?text=The%20mother%20felt%20that%20her%20prayer%20was%20answered%2C%20and%20she%20and%20her%20son%20have%20started%20to%20attend%20the%20meetings%20regularly%20and%20to%20witness%20to%20their%20faith.%20The%20daughter%20whom\",\"excerpt\":\"The mother felt that her prayer was answered, and she and her son have started to attend the meetings regularly and to witness to their faith. The daughter whom she met first wants to attend the meetings with her fianc\u00e9, the father is becoming more and more friendly, and the youngest daughter with her boyfriend also wants to talk with this pioneer sister now. What fine results because the sister did not let herself be discouraged in difficult territory. People and circumstances change, and this is a reason why we always should have a positive attitude as far as the prospects for Bible studies are concerned. A brother wrote this experience about his mother: Because he and his family took positive steps concerning the truth he was abandoned by his mother, who managed to have all her other children, his own fleshy brothers, turn their backs on him. His mother withdrew all the financial assistance she had given him, and this meant much to him because of being in poor circumstances.\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1970\",\"publication_year\":1970,\"publication_month\":null,\"start_offset\":512388,\"end_offset\":516717,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.544,\"scores\":{\"vector\":0.597,\"phrase\":1,\"boost\":0,\"final\":1.544},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8315\",\"chunk_id\":\"1259141\",\"chunk_index\":0,\"title\":\"Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8315/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201971%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201970%20Also%20Daily%20Texts%20and%20comments%20Corporate%20Publ\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1971 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1970 Also Daily Texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1970, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HIGHESS Vice President B. C. CHITTY Secretary-Treasurer GRANT SUTER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page Page Abu Dhabi H-23 192 Falkland Islands R-10 299 Afghanistan\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1971\",\"publication_year\":1971,\"publication_month\":null,\"start_offset\":0,\"end_offset\":3196,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.567,\"scores\":{\"vector\":0.622,\"phrase\":1,\"boost\":0,\"final\":1.567},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8315\",\"chunk_id\":\"1259169\",\"chunk_index\":28,\"title\":\"Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8315/redirect?text=If%20anyone%20desires%20to%20do%20His%20will%2C%20he%20will%20know%20concerning%20the%20teaching%20whether%20it%20is%20from%20God%20or%20I%20speak%20of%20my%20own%20originality.%22%20(John%207%3A16%2C%2017)%20One%20who%20reads%20a\",\"excerpt\":\"If anyone desires to do His will, he will know concerning the teaching whether it is from God or I speak of my own originality.\\\" (John 7:16, 17) One who reads and studies the Bible and then preaches what it teaches certainly is not going to think up ideas of his own originality, but he is going to tell others what his teacher has taught him, and Jehovah God is the teacher of Jehovah's witnesses because they use his Book, the Bible. THEOCRATIC MINISTRY SCHOOL The school is in operation one hour each week in every congregation of Jehovah's witnesses. All who are enrolled in the school are given the opportunity to attend classes and participate in speaking. They all speak on different subjects. They certainly have the best book in the world to work from, that is, the Bible. The message that Jehovah's witnesses are to declare to the ends of the earth is found in the Bible. So the more they rehearse the sayings of Jehovah God and present them logically to their hearers the better equipped\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1971\",\"publication_year\":1971,\"publication_month\":null,\"start_offset\":103710,\"end_offset\":107703,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.547,\"scores\":{\"vector\":0.601,\"phrase\":1,\"boost\":0,\"final\":1.547},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8315\",\"chunk_id\":\"1259445\",\"chunk_index\":304,\"title\":\"Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8315/redirect?text=5%206%207%2010%2011%208%209%2010%2011%20AUG%202%203%204%205%206%20S%20M%20T%20W%20T%20F%20S%20SEP%201%202%203%204%205%206%2029%2027%2028%2029%2030%20...%20OCT%204%205%206%207%208%209%20NOW%201%202%203%204%205%206%20DEC%201%202%203%204%205%206%207%208%209%2010%2011%20CHIEF%20OFFICE%20AN\",\"excerpt\":\"5 6 7 10 11 8 9 10 11 AUG 2 3 4 5 6 S M T W T F S SEP 1 2 3 4 5 6 29 27 28 29 30 ... OCT 4 5 6 7 8 9 NOW 1 2 3 4 5 6 DEC 1 2 3 4 5 6 7 8 9 10 11 CHIEF OFFICE AND OFFICIAL ADDRESS OF Watch Tower Bible & Tract Society of Pennsylvania Johns Hopkins University, Johns Hopkins International Bible Students Association 124 Columbia Heights, Brooklyn, New York 11201, U.S.A. ADDRESSES OF BRANCH OFFICES: ALASKA 99501: 1438 Medraft Street, Anchorage, ARGENTINA: Colle Hon- len BARRADOS, N.W. 1438, Alesandra Road, Alesandra Road, N.S.W. 812, Gulliver's Island, N.A.S.W. 812, Alesandra Road, B\u5c9b 1247, Nassau, N.P. BARRADOS, W.I. Fontablette B., Bridgetown, BELGIUM: d'argile 80, B-1930 Kraemnau, BOLIVIA: Casilla No. 1440, BISHITN HONDURAS: Box 257, Bolize, BURMA: P.O. Box 25, Ramson, CANADA: 259, Bridgall Street, Toronto 30, Ontario, CENTRAL AFRICAN GRILE: Castilla 261, V. Correo 21, Santiago, COLONIA: Apartado A\u00e9ros 287, Berranquilla 264, REPUBLIC OF THE: BF. 634, Birkina, Limete. CONGO REPUBLIC: BF.\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1971\",\"publication_year\":1971,\"publication_month\":null,\"start_offset\":1138401,\"end_offset\":1140211,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.541,\"scores\":{\"vector\":0.596,\"phrase\":1,\"boost\":0,\"final\":1.541},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8316\",\"chunk_id\":\"1259446\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8316/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201972%201972%20JEHOVAH'S%20WITNESSES%201972%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201971%20Also%20Daily%20Tex\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1972 1972 JEHOVAH'S WITNESSES 1972 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1971 Also Daily Texts and Comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS OFFICERS N. H. KNORR, President F. W. FRANZ, Vice-President GRANT SUITER, Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR, President A. PRYCE HUGHES, Vice-President E. C. CHITTY, Sec-Treas. GRANT SUITER, Asst. Sec-Treas. INDEX OF COUNTRIES 1971 Service Year Report, 207 Countries ... 34 Acts of Jehovah's Witnesses in Modern Times in: Argentina ... 46 Czechoslovakia ... 125\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1972\",\"publication_year\":1972,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4342,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.55,\"scores\":{\"vector\":0.604,\"phrase\":1,\"boost\":0,\"final\":1.55},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8316\",\"chunk_id\":\"1259468\",\"chunk_index\":22,\"title\":\"Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8316/redirect?text=The%20releases%20at%20the%20convention%2C%20including%20Theocratic%20Ministry%20School%20Guidebook%2C%20Listening%20to%20the%20Great%20Teacher%2C%20and%20children%20in%20the%20Great%20Teacher%2C%20Amu%20Jehovah's\",\"excerpt\":\"The releases at the convention, including Theocratic Ministry School Guidebook, Listening to the Great Teacher, and children in the Great Teacher, Amu Jehovah's Horn? were just beyond anyone's imagination. How grateful all in attendance were for these fine publications! What a vivid description they contain of the destruction that is hanging over Christendom, and of the 'marking work' in which Jehovah's witnesses today are sharing, as foretold in Ezekiel chapter nine. We were all given much to think about during this five-day assembly. Christian morals and responsibilities of overseers were discussed thoroughly. The declaration presented after the talk \\\"Has the King's Secretary Called on You Recently?\\\" was enthusiastically received. All felt the urgency of the times while listening to the talk \\\"When All Nations Collide, Head On, with God.\\\" Well over a million people heard that talk world wide. Another thing that none of us will forget is the great number of persons baptized at these\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1972\",\"publication_year\":1972,\"publication_month\":null,\"start_offset\":81711,\"end_offset\":85510,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8316\",\"chunk_id\":\"1259471\",\"chunk_index\":25,\"title\":\"Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8316/redirect?text=Such%20a%20land%2C%20with%20all%20its%20beauty%20in%20variety%2C%20could%20and%20did%20attract%20a%20multitude%20of%20immigrants%20from%20many%20countries%20of%20Europe%2C%20so%20much%20so%20that%20by%201970%20Argentina%20ha\",\"excerpt\":\"Such a land, with all its beauty in variety, could and did attract a multitude of immigrants from many countries of Europe, so much so that by 1970 Argentina had become home to 23,364,431 persons. From such a burgeoning population Jehovah God would not and did not withhold his proclamation of peace, the good news of his kingdom by Christ Jesus. In 1924 His tidings of good things in store began to be preached in this vast national territory. SMALL BEGINNINGS Juan Mufiz, a loyal Christian and active Witness, had much to do with those beginnings and was closely identified with the Kingdom interests in Argentina right up to the day of his death, September 10, 1967. Throughout those forty-three years he devoted his time, energies and means to the spread of true worship. According to his own account (see The Watetkower, 1964, pages 117-120), he first gained an appreciation of Bible truth in Philadelphia, Pennsylvania, where he had a store. That was in 1916. The following year he started\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1972\",\"publication_year\":1972,\"publication_month\":null,\"start_offset\":92583,\"end_offset\":96467,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]}],\"result_count\":18,\"has_more\":false}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"United States\" \"318,559\" OR \"328,648\" OR \"338,672\" OR \"359,146\" OR \"388,920\"",
+        "search_mode": "hybrid",
+        "sort": "oldest_first",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "8311",
+            "chunk_id": "1255159",
+            "chunk_index": 0,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201967%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201967%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201966%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1967 YEARBOOK OF JEHOVAH'S WITNESSES 1967 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1966 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1966, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 . . . . . Page Ecouard L-8 132 Eire D-16 135 El Salvador J-7 136 Ethiopia K-12 306 Gambia Islands R-10 295 Faroe Islands C-16 129 Fernando\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4275,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.563,
+            "scores": {
+              "vector": 0.604,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.563
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255184",
+            "chunk_index": 25,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=The%20time%20must%20come%20in%20each%20one's%20life%20for%20him%20to%20make%20a%20decision%2C%20especially%20after%20reading%20and%20studying%20the%20Holy%20Scriptures.%20When%20you%20hear%20the%20call%2C%20%22Come%20after",
+            "excerpt": "The time must come in each one's life for him to make a decision, especially after reading and studying the Holy Scriptures. When you hear the call, \"Come after me, and I will make you fishers of men,\" what will your answer be? All of Jehovah's baptized witnesses have made this decision; they want to be fishers of men, and they will be if 'they follow him.' \u2014Matt. 4:19. \"GOD'S SONS OF LIBERTY\" DISTRICT ASSEMBLY OF JEHOVAH'S WITNESSES In 1964 it was decided by the Society that Canada would be given special attention in 1966 by our arranging for a series of conventions from coast to coast. So for two years preparation was made for big Canadian assemblies, and Jehovah's witnesses were informed so that if they desired they could visit Canada during the summer of 1966. People from all parts of the United States showed they were happy that Canada was chosen as one of the principal countries in which to have international assemblies. Jehovah's witnesses came by the thousands! There was no\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 86859,
+            "end_offset": 90807,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.557,
+            "scores": {
+              "vector": 0.599,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.557
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255190",
+            "chunk_index": 31,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=The%20Watch%20Tower%20Bible%20and%20Tract%20Society%20of%20Pennsylvania%20has%20other%20Bible%20societies%20with%20which%20they%20work%20in%20full%20accord.%20There%20are%20the%20Watchtower%20Bible%20and%20Tract%20",
+            "excerpt": "The Watch Tower Bible and Tract Society of Pennsylvania has other Bible societies with which they work in full accord. There are the Watchtower Bible and Tract Society of New York, Inc., the International Bible Students Association, established in England, and other Bible societies in other countries of Europe, South America and elsewhere throughout the earth. These corporations, religious societies, are all used by Jehovah's witnesses to direct the affairs of God's people in these various countries. The headquarters for Jehovah's witnesses worldwide is located in Brooklyn, New York, where the main offices of Jehovah's witnesses are. It is at this place that the Watchtower and Awake! magazines and various books and other printed matter are composed and Bible translations are prepared. The Watch Tower Bible and Tract Society is very much interested in each individual who claims to be one of Jehovah's witnesses, or who is interested in the work done by Jehovah's witnesses, and\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 108777,
+            "end_offset": 113246,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.549,
+            "scores": {
+              "vector": 0.593,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.549
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255363",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201968%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201968%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201967%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1968 YEARBOOK OF JEHOVAH'S WITNESSES 1968 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1967 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1967, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 95 Afghanistan G-24 213 Alaska A-99 14 Alaska F-19 272\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4485,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.559,
+            "scores": {
+              "vector": 0.603,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.559
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255369",
+            "chunk_index": 6,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=the%20old%20world%2C%20under%20the%20control%20of%20Satan%2C%20has%20ended%20and%20is%20being%20rapidly%20broken%20in%20pieces%2C%20to%20make%20way%20for%20the%20everlasting%20kingdom%20of%20righteousness%20now%20being%20s",
+            "excerpt": "the old world, under the control of Satan, has ended and is being rapidly broken in pieces, to make way for the everlasting kingdom of righteousness now being set up, and that millions of people now living on earth, if obedient to the laws of that righteous kingdom, will continue to live and never die.\" A few days prior to the passing of that resolution telling the nations to \"make way for the everlasting kingdom,\" J. F. Rutherford delivered a discourse on the subject \"The Kingdom.\" But even before this discourse, throughout the convention grounds in Cedar Point, Ohio, there were on display three large letters, \"ADV.\" Many conventioners were venturing guesses as to what the \"ADV\" meant. They found out when the lecture \"The Kingdom\" was delivered. As Judge Rutherford came to the climax of his talk and he was finishing, with the words, \"Advertise, advertise, advertise, the King and his kingdom,\" a large banner unfolded over the platform with the words \"Advertise the King and Kingdom.\"\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 23437,
+            "end_offset": 27460,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255371",
+            "chunk_index": 8,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=government%20concerning%20the%20persecution%20of%20their%20fellow%20workers%20in%20Germany.%20It%20caused%20a%20terrifying%20impact%20on%20the%20Hitler%20government.%20We%20would%20like%20to%20quote%20from%20th",
+            "excerpt": "government concerning the persecution of their fellow workers in Germany. It caused a terrifying impact on the Hitler government. We would like to quote from the book Jehovah's Witnesses in the Divine Purpose, page 142, regarding a sworn account of what actually did take place in Hitler's presence October 7, 1934, as a result of this flood of protests. Karl R. A. Wittig said: \"On October 7, 1934, having been previously summoned, I visited Dr. Wilhelm Frick, at that time Minister of the Interior of the Reich and Prussia, in his home office of the Reich, located in Berlin, 6 am K\u00f6nenigplatz, since I was a plenipotentiary of General Ludendorff. I was to accept communications, contents of which were an attempt to persuade General Ludendorff to discontinuance of his objection to the Nazi regime. During my discussion with Dr. Frick, Hitler and I, we had began talk regarding theversation. When our outgoing delegation dealt with the action against the International Bible Students Association\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 30796,
+            "end_offset": 34907,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258654",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201969%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201969%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201968%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1969 YEARBOOK OF JEHOVAH'S WITNESSES 1969 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1968 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1988, by Watch Tower Bible and Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Abu\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4466,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.555,
+            "scores": {
+              "vector": 0.604,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.555
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258787",
+            "chunk_index": 133,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=A%20great%20distance%20was%20separating%20these%20three%20women%2C%20but%20the%20two%20of%20them%20traveled%20this%20distance%20to%20visit%20the%20third%20woman.%20After%20a%20while%20the%20woman%20I%20was%20studying%20w",
+            "excerpt": "A great distance was separating these three women, but the two of them traveled this distance to visit the third woman. After a while the woman I was studying with moved to the city because of her husband's employment, and this city had a congregation. She is now attending the meetings and continues to preach the 'good news.' She wrote to me expressing her gratitude for what she has learned during our studies by correspondence.\" OKINAWA Peak Publishers: 318 Population: 943,000 Ratio: 1 to 2,965 God's Word of truth can change lives. A young man from Yaeama spirit most of his time seeking all kinds of things for his own pleasure. When a special pioneer called on him with the \"good news\" he showed a contemptuous attitude. Seeing the special pioneer's zeal in explaining the Bible and her warm, kind manner, the man decided that perhaps he could learn something from the Bible and agreed to a study. He made steady progress and soon started changing his pattern of life, now seeking the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 481485,
+            "end_offset": 485841,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.549,
+            "scores": {
+              "vector": 0.6,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.549
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258691",
+            "chunk_index": 37,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=For%20example%20you%20have%20just%20finished%20reading%20the%20report%20for%20the%20United%20States%2C%20where%20the%20main%20offices%20of%20the%20Watch%20Tower%20Bible%20and%20Tract%20Society%20of%20Pennsylvania%20a",
+            "excerpt": "For example you have just finished reading the report for the United States, where the main offices of the Watch Tower Bible and Tract Society of Pennsylvania are located. From here, too, oversight is given to a number of places, such as Bermuda, Guam, Palau, Ponau, Saipan and Truk. So we will set out reports on these places and then go ahead with the branch office in Alaska. BERMUDA Population: 50,000 Peak Publishers: 104 Ratio: 1 to 480 The 1968 service year certainly brought us much happiness and has been a cause for rejoicing in these islands, because we have, once more, seen an increase in the number of workers in the field, in contrast to the decreases of the two previous years. Along with this we have evidence of a greater degree of spirituality and maturity among the brothers and a stronger organizational arrangement. It was upbuilding to have a district assembly in Bermuda again, with its fine program to strengthen and stimulate us for future activity. The peak attendance of\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 133050,
+            "end_offset": 137448,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.543,
+            "scores": {
+              "vector": 0.594,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.543
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8314",
+            "chunk_id": "1258844",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8314/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201970%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201970%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201969%20Also%20Da",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1970 YEARBOOK OF JEHOVAH'S WITNESSES 1970 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1969 Also Daily Texts and Comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1968, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTTER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTTER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Mice-President E. C. CHAPMAN Secretary-Treasurer GRANT SUTER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page 204 Elisiphpe H-21 197\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1970",
+            "publication_year": 1970,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 3235,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.558,
+            "scores": {
+              "vector": 0.609,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.558
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8314",
+            "chunk_id": "1259001",
+            "chunk_index": 157,
+            "title": "Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8314/redirect?text=Well%2C%20we%20admit%20the%20Bible%20is%20God's%20Word%2C%20although%20there%20are%20some%20differences%20in%20Bible%20translations.%20So%20what%20you%20do%20is%20your%20decision%3B%20but%20whatever%20that%20is%2C%20don't%20",
+            "excerpt": "Well, we admit the Bible is God's Word, although there are some differences in Bible translations. So what you do is your decision; but whatever that is, don't stop attending mass.\" The married daughter has severed all contacts with the church and continues to study. Her nephew also studies now, and a fine witness is being given to other relatives. CAPE VERDE ISLANDS Population: 218,000 Peak Publishers: 5 Ratio: 1 to 43,600 The \"sheep\" are hearing the voice of the Right Shepherd even in these faraway places. As a devout Catholic, a young man diligently studied his religion. Desiring more knowledge, he enrolled in a special catechism course. He became seriously disturbed at not being able to understand the \"holy trinity.\" On completing the course he returned the diploma he was given because he was not satisfied with the priest's answer about the trinity doctrine. Shortly after, he met the only person on the island with a knowledge of the truth and asked him to explain this doctrine.\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1970",
+            "publication_year": 1970,
+            "publication_month": null,
+            "start_offset": 586236,
+            "end_offset": 590144,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.556,
+            "scores": {
+              "vector": 0.607,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.556
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8314",
+            "chunk_id": "1258981",
+            "chunk_index": 137,
+            "title": "Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8314/redirect?text=The%20mother%20felt%20that%20her%20prayer%20was%20answered%2C%20and%20she%20and%20her%20son%20have%20started%20to%20attend%20the%20meetings%20regularly%20and%20to%20witness%20to%20their%20faith.%20The%20daughter%20whom",
+            "excerpt": "The mother felt that her prayer was answered, and she and her son have started to attend the meetings regularly and to witness to their faith. The daughter whom she met first wants to attend the meetings with her fianc\u00e9, the father is becoming more and more friendly, and the youngest daughter with her boyfriend also wants to talk with this pioneer sister now. What fine results because the sister did not let herself be discouraged in difficult territory. People and circumstances change, and this is a reason why we always should have a positive attitude as far as the prospects for Bible studies are concerned. A brother wrote this experience about his mother: Because he and his family took positive steps concerning the truth he was abandoned by his mother, who managed to have all her other children, his own fleshy brothers, turn their backs on him. His mother withdrew all the financial assistance she had given him, and this meant much to him because of being in poor circumstances.\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1970",
+            "publication_year": 1970,
+            "publication_month": null,
+            "start_offset": 512388,
+            "end_offset": 516717,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.544,
+            "scores": {
+              "vector": 0.597,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.544
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8315",
+            "chunk_id": "1259141",
+            "chunk_index": 0,
+            "title": "Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8315/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201971%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201970%20Also%20Daily%20Texts%20and%20comments%20Corporate%20Publ",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1971 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1970 Also Daily Texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1970, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HIGHESS Vice President B. C. CHITTY Secretary-Treasurer GRANT SUTER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page Page Abu Dhabi H-23 192 Falkland Islands R-10 299 Afghanistan\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1971",
+            "publication_year": 1971,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 3196,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.567,
+            "scores": {
+              "vector": 0.622,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.567
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8315",
+            "chunk_id": "1259169",
+            "chunk_index": 28,
+            "title": "Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8315/redirect?text=If%20anyone%20desires%20to%20do%20His%20will%2C%20he%20will%20know%20concerning%20the%20teaching%20whether%20it%20is%20from%20God%20or%20I%20speak%20of%20my%20own%20originality.%22%20(John%207%3A16%2C%2017)%20One%20who%20reads%20a",
+            "excerpt": "If anyone desires to do His will, he will know concerning the teaching whether it is from God or I speak of my own originality.\" (John 7:16, 17) One who reads and studies the Bible and then preaches what it teaches certainly is not going to think up ideas of his own originality, but he is going to tell others what his teacher has taught him, and Jehovah God is the teacher of Jehovah's witnesses because they use his Book, the Bible. THEOCRATIC MINISTRY SCHOOL The school is in operation one hour each week in every congregation of Jehovah's witnesses. All who are enrolled in the school are given the opportunity to attend classes and participate in speaking. They all speak on different subjects. They certainly have the best book in the world to work from, that is, the Bible. The message that Jehovah's witnesses are to declare to the ends of the earth is found in the Bible. So the more they rehearse the sayings of Jehovah God and present them logically to their hearers the better equipped\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1971",
+            "publication_year": 1971,
+            "publication_month": null,
+            "start_offset": 103710,
+            "end_offset": 107703,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.547,
+            "scores": {
+              "vector": 0.601,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.547
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8315",
+            "chunk_id": "1259445",
+            "chunk_index": 304,
+            "title": "Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8315/redirect?text=5%206%207%2010%2011%208%209%2010%2011%20AUG%202%203%204%205%206%20S%20M%20T%20W%20T%20F%20S%20SEP%201%202%203%204%205%206%2029%2027%2028%2029%2030%20...%20OCT%204%205%206%207%208%209%20NOW%201%202%203%204%205%206%20DEC%201%202%203%204%205%206%207%208%209%2010%2011%20CHIEF%20OFFICE%20AN",
+            "excerpt": "5 6 7 10 11 8 9 10 11 AUG 2 3 4 5 6 S M T W T F S SEP 1 2 3 4 5 6 29 27 28 29 30 ... OCT 4 5 6 7 8 9 NOW 1 2 3 4 5 6 DEC 1 2 3 4 5 6 7 8 9 10 11 CHIEF OFFICE AND OFFICIAL ADDRESS OF Watch Tower Bible & Tract Society of Pennsylvania Johns Hopkins University, Johns Hopkins International Bible Students Association 124 Columbia Heights, Brooklyn, New York 11201, U.S.A. ADDRESSES OF BRANCH OFFICES: ALASKA 99501: 1438 Medraft Street, Anchorage, ARGENTINA: Colle Hon- len BARRADOS, N.W. 1438, Alesandra Road, Alesandra Road, N.S.W. 812, Gulliver's Island, N.A.S.W. 812, Alesandra Road, B\u5c9b 1247, Nassau, N.P. BARRADOS, W.I. Fontablette B., Bridgetown, BELGIUM: d'argile 80, B-1930 Kraemnau, BOLIVIA: Casilla No. 1440, BISHITN HONDURAS: Box 257, Bolize, BURMA: P.O. Box 25, Ramson, CANADA: 259, Bridgall Street, Toronto 30, Ontario, CENTRAL AFRICAN GRILE: Castilla 261, V. Correo 21, Santiago, COLONIA: Apartado A\u00e9ros 287, Berranquilla 264, REPUBLIC OF THE: BF. 634, Birkina, Limete. CONGO REPUBLIC: BF.\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1971",
+            "publication_year": 1971,
+            "publication_month": null,
+            "start_offset": 1138401,
+            "end_offset": 1140211,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.541,
+            "scores": {
+              "vector": 0.596,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.541
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8316",
+            "chunk_id": "1259446",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8316/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201972%201972%20JEHOVAH'S%20WITNESSES%201972%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201971%20Also%20Daily%20Tex",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1972 1972 JEHOVAH'S WITNESSES 1972 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1971 Also Daily Texts and Comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS OFFICERS N. H. KNORR, President F. W. FRANZ, Vice-President GRANT SUITER, Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR, President A. PRYCE HUGHES, Vice-President E. C. CHITTY, Sec-Treas. GRANT SUITER, Asst. Sec-Treas. INDEX OF COUNTRIES 1971 Service Year Report, 207 Countries ... 34 Acts of Jehovah's Witnesses in Modern Times in: Argentina ... 46 Czechoslovakia ... 125\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1972",
+            "publication_year": 1972,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4342,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.55,
+            "scores": {
+              "vector": 0.604,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.55
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8316",
+            "chunk_id": "1259468",
+            "chunk_index": 22,
+            "title": "Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8316/redirect?text=The%20releases%20at%20the%20convention%2C%20including%20Theocratic%20Ministry%20School%20Guidebook%2C%20Listening%20to%20the%20Great%20Teacher%2C%20and%20children%20in%20the%20Great%20Teacher%2C%20Amu%20Jehovah's",
+            "excerpt": "The releases at the convention, including Theocratic Ministry School Guidebook, Listening to the Great Teacher, and children in the Great Teacher, Amu Jehovah's Horn? were just beyond anyone's imagination. How grateful all in attendance were for these fine publications! What a vivid description they contain of the destruction that is hanging over Christendom, and of the 'marking work' in which Jehovah's witnesses today are sharing, as foretold in Ezekiel chapter nine. We were all given much to think about during this five-day assembly. Christian morals and responsibilities of overseers were discussed thoroughly. The declaration presented after the talk \"Has the King's Secretary Called on You Recently?\" was enthusiastically received. All felt the urgency of the times while listening to the talk \"When All Nations Collide, Head On, with God.\" Well over a million people heard that talk world wide. Another thing that none of us will forget is the great number of persons baptized at these\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1972",
+            "publication_year": 1972,
+            "publication_month": null,
+            "start_offset": 81711,
+            "end_offset": 85510,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8316",
+            "chunk_id": "1259471",
+            "chunk_index": 25,
+            "title": "Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8316/redirect?text=Such%20a%20land%2C%20with%20all%20its%20beauty%20in%20variety%2C%20could%20and%20did%20attract%20a%20multitude%20of%20immigrants%20from%20many%20countries%20of%20Europe%2C%20so%20much%20so%20that%20by%201970%20Argentina%20ha",
+            "excerpt": "Such a land, with all its beauty in variety, could and did attract a multitude of immigrants from many countries of Europe, so much so that by 1970 Argentina had become home to 23,364,431 persons. From such a burgeoning population Jehovah God would not and did not withhold his proclamation of peace, the good news of his kingdom by Christ Jesus. In 1924 His tidings of good things in store began to be preached in this vast national territory. SMALL BEGINNINGS Juan Mufiz, a loyal Christian and active Witness, had much to do with those beginnings and was closely identified with the Kingdom interests in Argentina right up to the day of his death, September 10, 1967. Throughout those forty-three years he devoted his time, energies and means to the spread of true worship. According to his own account (see The Watetkower, 1964, pages 117-120), he first gained an appreciation of Bible truth in Philadelphia, Pennsylvania, where he had a store. That was in 1916. The following year he started\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1972",
+            "publication_year": 1972,
+            "publication_month": null,
+            "start_offset": 92583,
+            "end_offset": 96467,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          }
+        ],
+        "result_count": 18,
+        "has_more": false
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 40
+  }
+]

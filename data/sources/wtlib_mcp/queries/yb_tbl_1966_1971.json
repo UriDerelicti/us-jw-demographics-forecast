@@ -1,0 +1,639 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"U.S. of America\\\" \\\"Bermuda\\\" \\\"Alaska\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"8315\",\"chunk_id\":\"1259158\",\"chunk_index\":17,\"title\":\"Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8315/redirect?text=has%20numerous%20printing%20plants%20throughout%20the%20world%2C%20and%20all%20of%20them%20are%20staffed%20by%20Jehovah's%20witnesses.%20The%20main%20plant%20is%20in%20Brooklyn%2C%20New%20York.%20They%20also%20have%20p\",\"excerpt\":\"has numerous printing plants throughout the world, and all of them are staffed by Jehovah's witnesses. The main plant is in Brooklyn, New York. They also have printing plants in Canada, England, Sweden, Finland, Germany, Switzerland, South Africa and Australia, as well as smaller plants in other parts of the world. They also use Country 1969 Av. Pubs. 1970 Av. Pubs. 1975 over 1969 Peaks Pubs. No. Bptzd. Av. Pio. Pubs. U.S. of America 343,673 371,561 8 388,920 38,790 24,448 Bermuda 102 109 1 118 29 5 Alaska 677 765 14 814 194 64 Australia 15,968 17,462 13 18,763 16,751 1,259 Australia 19,838 21,474 8 22,608 2,544 1,946 Austria 8,648 9,182 8 9,218 938 451 Bahamas 353 381 8 411 49 21 Barbados 755 810 7 869 133 32 Bhilai 24 42 8* 23 2 3 Carrasco 23 13 13 29 3 3 Grenada 163 179 10 194 13 16 St. Lucia 110 138 25 167 10 19 St. Vincent 100 104 4 116 10 10 Belgium 110 12,976 11 18,741 1,762 4,640 Bolivia 840 964 15 1,168 281 201 British Honduras 539 60,138 12 64,198 8,501 2,832 British Isles\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1971\",\"publication_year\":1971,\"publication_month\":null,\"start_offset\":61151,\"end_offset\":65645,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.574,\"scores\":{\"vector\":0.621,\"phrase\":1,\"boost\":0,\"final\":1.574},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Bermuda\",\"Alaska\"]},{\"article_id\":\"8315\",\"chunk_id\":\"1259180\",\"chunk_index\":39,\"title\":\"Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8315/redirect?text=After%20the%20pioneer%20sister%20assured%20the%20receptionist%20that%20she%20is%20a%20witness%20of%20Jehovah%20God%2C%20the%20receptionist%20said%20that%2C%20to%20her%20knowledge%2C%20it%20was%20the%20first%20time%20she%20\",\"excerpt\":\"After the pioneer sister assured the receptionist that she is a witness of Jehovah God, the receptionist said that, to her knowledge, it was the first time she visited her home, for she found tracts, folders, leaflets and, occasionally, a magazine slipped under her door. The receptionist took the magazines and asked the pioneer sister to call on her. In another office, the pioneer reports, \\\"a young Korean man said he thought the Witnesses were never coming. His subscriptions for the magazines had expired and he wanted to renew them. He took several books and asked me to call again, as he knew that he had to make his decision and that he did not have much more time to do so.\\\" The pioneer was able to work all eighty-three stories and at no time was asked to leave the building. This pioneer had many fine experiences and concludes: \\\"Many people in business are not interested in how or cannot be contacted in the regular house-to-house case of younger people, in the 18-23 age group, who\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1971\",\"publication_year\":1971,\"publication_month\":null,\"start_offset\":144346,\"end_offset\":148145,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.572,\"scores\":{\"vector\":0.62,\"phrase\":1,\"boost\":0,\"final\":1.572},\"matched_terms\":[\"bermuda\"],\"matched_phrases\":[\"Bermuda\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258654\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201969%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201969%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201968%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1969 YEARBOOK OF JEHOVAH'S WITNESSES 1969 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1968 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1988, by Watch Tower Bible and Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Abu\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4466,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.568,\"scores\":{\"vector\":0.616,\"phrase\":1,\"boost\":0,\"final\":1.568},\"matched_terms\":[\"america\",\"bermuda\"],\"matched_phrases\":[\"Bermuda\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255363\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201968%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201968%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201967%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1968 YEARBOOK OF JEHOVAH'S WITNESSES 1968 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1967 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1967, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 95 Afghanistan G-24 213 Alaska A-99 14 Alaska F-19 272\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4485,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.567,\"scores\":{\"vector\":0.615,\"phrase\":1,\"boost\":0,\"final\":1.567},\"matched_terms\":[\"america\",\"bermuda\"],\"matched_phrases\":[\"Bermuda\",\"Alaska\"]},{\"article_id\":\"8314\",\"chunk_id\":\"1258844\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8314/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201970%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201970%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201969%20Also%20Da\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1970 YEARBOOK OF JEHOVAH'S WITNESSES 1970 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1969 Also Daily Texts and Comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1968, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTTER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTTER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Mice-President E. C. CHAPMAN Secretary-Treasurer GRANT SUTER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page 204 Elisiphpe H-21 197\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1970\",\"publication_year\":1970,\"publication_month\":null,\"start_offset\":0,\"end_offset\":3235,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.567,\"scores\":{\"vector\":0.612,\"phrase\":1,\"boost\":0,\"final\":1.567},\"matched_terms\":[\"america\",\"bermuda\"],\"matched_phrases\":[\"Bermuda\",\"Alaska\"]},{\"article_id\":\"8314\",\"chunk_id\":\"1258893\",\"chunk_index\":49,\"title\":\"Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8314/redirect?text=In%20order%20to%20get%20the%20most%20out%20of%20her%20study%20she%20phoned%20the%20sister%20studying%20with%20her%2C%20asking%20all%20the%20questions%20she%20had%20in%20mind%2C%20explaining%2C%20%22Then%20we%20can%20spend%20all%20\",\"excerpt\":\"In order to get the most out of her study she phoned the sister studying with her, asking all the questions she had in mind, explaining, \\\"Then we can spend all of our time studying when you come over.\\\" As she gained knowledge, she could see that her appearance was not the same as others at the Kingdom Hall and stated: \\\"I need a more clean-cut look. Do you know anyone that cuts hair?\\\" She is looking more and more like a sister as she makes her mind over. Do you witness to your employer as opportunity affords? When a sister was called in to talk with her employer, the discussion turned to the coming bank Halloween party. When she explained why she could not have any part in it, the brief business talk turned into a two-and-a-half-hour Bible discussion. A copy of a special Awake! and the Truth book were placed and by the following day the employer had read both from the cover, the headline discussions were carried to every cover. Eventually the employer talked to his wife and a home\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1970\",\"publication_year\":1970,\"publication_month\":null,\"start_offset\":181359,\"end_offset\":185256,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.566,\"scores\":{\"vector\":0.613,\"phrase\":1,\"boost\":0,\"final\":1.566},\"matched_terms\":[\"bermuda\"],\"matched_phrases\":[\"Bermuda\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255403\",\"chunk_index\":40,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=Under%20the%20branch%20office%20reports%20you%20will%20find%20islands%20or%20territories%20listed%20over%20which%20the%20branch%20office%20has%20jurisdiction.%20For%20example%2C%20you%20have%20just%20finished%20r\",\"excerpt\":\"Under the branch office reports you will find islands or territories listed over which the branch office has jurisdiction. For example, you have just finished reading the report for the United States. Under the jurisdiction of the Brooklyn branch office in the United States are Bermuda, Guam, Ponape, Saipan and Truk. Therefore, reports on these places follow the United States report. BERMUDA Population: 47,000 Peak Publishers: 97 Ratio: 1 to 484 The highlight of the year was the \\\"Disciple-making\\\" District Assembly held in Bermuda August 3-6. There were approximately 150 brothers in attendance from the United States, and one group from Long Island, New York, was assigned to put on one of the Scriptural dramas, much to the enjoyment of the brothers present for the assembly. It is quite an undertaking for one congregation, which averaged 90 publishers during the service year, to put on an entire district assembly program, so the brothers in Bermuda were glad to have some qualified\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":141459,\"end_offset\":145108,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.565,\"scores\":{\"vector\":0.611,\"phrase\":1,\"boost\":0,\"final\":1.565},\"matched_terms\":[\"bermuda\"],\"matched_phrases\":[\"Bermuda\"]},{\"article_id\":\"8315\",\"chunk_id\":\"1259445\",\"chunk_index\":304,\"title\":\"Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8315/redirect?text=5%206%207%2010%2011%208%209%2010%2011%20AUG%202%203%204%205%206%20S%20M%20T%20W%20T%20F%20S%20SEP%201%202%203%204%205%206%2029%2027%2028%2029%2030%20...%20OCT%204%205%206%207%208%209%20NOW%201%202%203%204%205%206%20DEC%201%202%203%204%205%206%207%208%209%2010%2011%20CHIEF%20OFFICE%20AN\",\"excerpt\":\"5 6 7 10 11 8 9 10 11 AUG 2 3 4 5 6 S M T W T F S SEP 1 2 3 4 5 6 29 27 28 29 30 ... OCT 4 5 6 7 8 9 NOW 1 2 3 4 5 6 DEC 1 2 3 4 5 6 7 8 9 10 11 CHIEF OFFICE AND OFFICIAL ADDRESS OF Watch Tower Bible & Tract Society of Pennsylvania Johns Hopkins University, Johns Hopkins International Bible Students Association 124 Columbia Heights, Brooklyn, New York 11201, U.S.A. ADDRESSES OF BRANCH OFFICES: ALASKA 99501: 1438 Medraft Street, Anchorage, ARGENTINA: Colle Hon- len BARRADOS, N.W. 1438, Alesandra Road, Alesandra Road, N.S.W. 812, Gulliver's Island, N.A.S.W. 812, Alesandra Road, B\u5c9b 1247, Nassau, N.P. BARRADOS, W.I. Fontablette B., Bridgetown, BELGIUM: d'argile 80, B-1930 Kraemnau, BOLIVIA: Casilla No. 1440, BISHITN HONDURAS: Box 257, Bolize, BURMA: P.O. Box 25, Ramson, CANADA: 259, Bridgall Street, Toronto 30, Ontario, CENTRAL AFRICAN GRILE: Castilla 261, V. Correo 21, Santiago, COLONIA: Apartado A\u00e9ros 287, Berranquilla 264, REPUBLIC OF THE: BF. 634, Birkina, Limete. CONGO REPUBLIC: BF.\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1971\",\"publication_year\":1971,\"publication_month\":null,\"start_offset\":1138401,\"end_offset\":1140211,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.564,\"scores\":{\"vector\":0.613,\"phrase\":1,\"boost\":0,\"final\":1.564},\"matched_terms\":[\"america\",\"alaska\"],\"matched_phrases\":[\"Alaska\"]},{\"article_id\":\"8316\",\"chunk_id\":\"1259462\",\"chunk_index\":16,\"title\":\"Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8316/redirect?text=11%20service%20year%20report%20of%20Jehovah's%20witnesses%20world%20wide.%20See%20pages%2034-4L.%20Jehovah's%20witnesses%20are%20not%20great%20in%20numbers%20when%20compared%20with%20the%20world's%20populatio\",\"excerpt\":\"11 service year report of Jehovah's witnesses world wide. See pages 34-4L. Jehovah's witnesses are not great in numbers when compared with the world's population, but they do love Jehovah God and his Word the Bible. They believe what James wrote, in the fourth chapter, the fourth verse: \\\"Do you not know that the friendship with the world is enmity with God? Whoever, therefore, wants to be a 1971 SERVICE YEAR REPORT OF Letter and number following each country's name Indicates the country's <tr><th>Country Population 1971 Population Ratio, Population to Population 1971 % Inc. Population 1970 % Inc. Population U.S. of America (G-6) 202,112,686 416,789 485 402,893 8 Bermuda (G-9) 53,000 127 417 116 6 Alaska (A-9) 320,467 855 375 823 8 Canada (M-31) 320,467 855 375 823 8 Australia (M-31) 12,794,300 23,387 193 227,212 14 Austria (F-18) 7,390,900 10,043 736 9,690 8 Bahamas (H-8) 168,838 432 381 409 7 Barbados (J-10) 260,000 891 292 852 8 Brazil (K-9) 8,000 26 292 254 8 Caribbean (K-9) 8,000\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1972\",\"publication_year\":1972,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.563,\"scores\":{\"vector\":0.607,\"phrase\":1,\"boost\":0,\"final\":1.563},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Bermuda\",\"Alaska\"]},{\"article_id\":\"8310\",\"chunk_id\":\"1254977\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8310/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201966%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201966%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201965%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1966 YEARBOOK OF JEHOVAH'S WITNESSES 1966 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1965 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1655, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page Aden K-22 85 Afghanistan G-24 216\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1966\",\"publication_year\":1966,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4316,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.563,\"scores\":{\"vector\":0.609,\"phrase\":1,\"boost\":0,\"final\":1.563},\"matched_terms\":[\"america\",\"bermuda\"],\"matched_phrases\":[\"Bermuda\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258691\",\"chunk_index\":37,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=For%20example%20you%20have%20just%20finished%20reading%20the%20report%20for%20the%20United%20States%2C%20where%20the%20main%20offices%20of%20the%20Watch%20Tower%20Bible%20and%20Tract%20Society%20of%20Pennsylvania%20a\",\"excerpt\":\"For example you have just finished reading the report for the United States, where the main offices of the Watch Tower Bible and Tract Society of Pennsylvania are located. From here, too, oversight is given to a number of places, such as Bermuda, Guam, Palau, Ponau, Saipan and Truk. So we will set out reports on these places and then go ahead with the branch office in Alaska. BERMUDA Population: 50,000 Peak Publishers: 104 Ratio: 1 to 480 The 1968 service year certainly brought us much happiness and has been a cause for rejoicing in these islands, because we have, once more, seen an increase in the number of workers in the field, in contrast to the decreases of the two previous years. Along with this we have evidence of a greater degree of spirituality and maturity among the brothers and a stronger organizational arrangement. It was upbuilding to have a district assembly in Bermuda again, with its fine program to strengthen and stimulate us for future activity. The peak attendance of\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":133050,\"end_offset\":137448,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.559,\"scores\":{\"vector\":0.606,\"phrase\":1,\"boost\":0,\"final\":1.559},\"matched_terms\":[\"bermuda\"],\"matched_phrases\":[\"Bermuda\",\"Alaska\"]},{\"article_id\":\"8310\",\"chunk_id\":\"1254992\",\"chunk_index\":15,\"title\":\"Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8310/redirect?text=Maybe%20you%20need%20to%20know%20more%20about%20his%20principles%20of%20truth%20and%20righteousness.%20That%20is%20why%20Paul%20in%20writing%20to%20the%20Philippians%20said%20this%3A%20%22This%20is%20what%20I%20continue%20\",\"excerpt\":\"Maybe you need to know more about his principles of truth and righteousness. That is why Paul in writing to the Philippians said this: \\\"This is what I continue praying, that your love may abound yet more and more with accurate knowledge and full discernment; that you may make sure of the more important things, so that you may be flawless and not be stumbling others up to the day of Christ, and may Country 1965 SERVICE YEAR REPORT OF 1964 Av. Pubs. 1965 Av. Pubs. %Inc. over 1964 Peak Pubs. Av. Pubs. Public Meet&#x27;s gels U.S. of America 292,318 302,450 3 327,588 14,680 326,703 Bermuda 93 98 5 118 7 151 Guam 39 51 38 60 2 23 Ponape 4 2 New 6 2 3 Saipan 4 3 -25* 6 2 2 Sudan 42 41 -2* 43 2 1 Truk 472 2 New 5 532 29 476 Alaska 472 508 3 532 29 476 Argentina 9,866 10,648 7 11,238 620 8,362 Australia 15,821 16,156 2 17,137 728 14,664 Austria 7,181 7,505 5 8,106 236 5,111 Bahamas 7,181 289 6 313 24 258 Bulgaria 7,185 7,505 8 313 24 258 Bolivia 539 536 -1* 614 60 699 Brazil 29,623 33,267 12\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1966\",\"publication_year\":1966,\"publication_month\":null,\"start_offset\":56077,\"end_offset\":58806,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.555,\"scores\":{\"vector\":0.596,\"phrase\":1,\"boost\":0,\"final\":1.555},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Bermuda\",\"Alaska\"]},{\"article_id\":\"8310\",\"chunk_id\":\"1255010\",\"chunk_index\":33,\"title\":\"Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8310/redirect?text=In%20most%20cases%20of%20threatened%20arrests%20the%20authorities%20withdrew%20charges%20upon%20receipt%20of%20letters%20from%20the%20Society%20or%20attorneys%20providing%20explanations%20as%20to%20the%20lega\",\"excerpt\":\"In most cases of threatened arrests the authorities withdrew charges upon receipt of letters from the Society or attorneys providing explanations as to the legal position of Jehovah's witnesses. Two Kingdom Hall permits to build were granted after court action; several cases are pending. PRINTING ACTIVITY IN BROOKLYN The Brooklyn Bethel family has enjoyed another year filled with blessings. What a pleasure it was to supply BETHEL plants for visitors around world! To do it we have to keep all the facilities of the publishing plant very busy. It was a real thrill to all of us to be working in the publishing industry, and it was a great possibility for God Loe\\\" known to would be greatly appreciated by all the publishers. In order to get a good supply for the various district assemblies and to make consignments to the congregations in the United States, we assembled and bound 1,738,063 English copies and 209,983 Spanish copies during the last four months of the service year. By the end\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1966\",\"publication_year\":1966,\"publication_month\":null,\"start_offset\":117518,\"end_offset\":121863,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.554,\"scores\":{\"vector\":0.599,\"phrase\":1,\"boost\":0,\"final\":1.554},\"matched_terms\":[\"bermuda\"],\"matched_phrases\":[\"Bermuda\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255176\",\"chunk_index\":17,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=As%20we%20analyze%20the%20report%20for%20the%20world%2C%20as%20set%20forth%20in%20the%20chart%20on%20pages%2036-43%2C%20you%20will%20see%20that%20some%20countries%20had%20no%20increase%20at%20all.%20Are%20we%20to%20believe%20tha\",\"excerpt\":\"As we analyze the report for the world, as set forth in the chart on pages 36-43, you will see that some countries had no increase at all. Are we to believe that the harvest is over in such countries? No! Because there were some persons being baptized. Even if that baptism were not the case, Jehovah's witnesses cannot stop preaching, because Christ Jesus said: \\\"This good news of the kingdom will be preached in all the inhabited Country 1966 SERVICE REPORT OF 1965 Av. Pubs. 1965 Av. Pubs. %Inc. over 1965 Peak Pubs. 1966 Av. Pio. Pubs. 1966 Av. Pio. Pubs. 1966 Public Meets ga U.S. of America 302,450 305,481 1 318,559 14,323 269,455 Amanda 59 59 1-4 107 109 145 Guan 54 50 -5* 55 45 28 Ponape 6 4 100 10 2 69 Salipan 3 4 33 6 2 39 Truk 2 6 1 3 Alaska 508 525 7 594 23 503 Argentina 10,648 11,475 8 11,951 635 735 Australia 16,156 16,588 1 17,449 758 13,406 Austria 7,505 7,762 3 8,205 230 4,806 Bahamas 280 295 5 324 23 211 Barbados 710 705 2* 753 20 389 Brazil 17 20 18 19 11 13 Caracuac 22\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":60700,\"end_offset\":63385,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.552,\"scores\":{\"vector\":0.592,\"phrase\":1,\"boost\":0,\"final\":1.552},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Alaska\"]},{\"article_id\":\"8314\",\"chunk_id\":\"1258856\",\"chunk_index\":12,\"title\":\"Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8314/redirect?text=In%20what%20features%20of%20the%20ministry%20did%20they%20spend%20this%20time%3F%20Mainly%20in%20the%20house-to-house%20ministry%2C%20back-call%20and%20Bible-study%20activity%2C%20along%20with%20magazine%20distri\",\"excerpt\":\"In what features of the ministry did they spend this time? Mainly in the house-to-house ministry, back-call and Bible-study activity, along with magazine distribution and public talks. What a joy it has been for these publishers of the Kingdom! They have indeed been striving to implant the word of the Kingdom in the minds of others. What a blessing for the people who have listened! Country 1968 Av. Pubs. 1968 Av. Pubs. 1969 %in. over 1968 Peak Pubs. 1969 No. Bpzd. 1969 Av. Pio. Pubs. U.S. of America 323,683 343,673 6 359,146 29,730 20,943 Germany 64 672 6 128 75 50 Alaska 604 672 11 728 50 45 Argentina 14,087 15,698 11 16,883 1,618 1,088 Australia 13,805 19,838 16 26,024 1,633 1,727 Austria 8,176 8,648 6 9,051 803 399 Bahamas 529 658 8 380 24 251 Barbados 765 765 3 804 35 27 Bequia 26 24 -8* 28 3 3 Caracuro 23 23 24 1 2 Grenada 158 163 3 171 9 15 St. Lucia 105 113 3 171 11 14 St. Vincent 95 100 1 116 4 15 Belgium 10,162 11,360 12 12,661 1,287 520 Bolivia 714 840 18 869 124 177 Brazil\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1970\",\"publication_year\":1970,\"publication_month\":null,\"start_offset\":43377,\"end_offset\":45985,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.547,\"scores\":{\"vector\":0.585,\"phrase\":1,\"boost\":0,\"final\":1.547},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Alaska\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255380\",\"chunk_index\":17,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=This%20is%20the%20second-highest%20number%20of%20persons%20ever%20baptized%20in%20one%20year%20by%20Jehovah's%20witnesses.%20Back%20in%201959%2C%2086%2C345%20symbolized%20by%20water%20baptism%20their%20dedication\",\"excerpt\":\"This is the second-highest number of persons ever baptized in one year by Jehovah's witnesses. Back in 1959, 86,345 symbolized by water baptism their dedication to Jehovah God, and during the past seven years the average was about 65,000 baptized each year. People are listening to the truth and making a decision! Have you? If you have not listened much to God's Word, then why not give the truth a chance to be heard by your ears and consider it in your heart and mind? Country 1967 SERVICE YEAR REPORT OF 1966 Av. Pubs. 1967 Av. Pubs. % Inc. 1966 Peak 1967 Av. Pubs. No. Pubs. Peak Meet&#x27;s U.S. of America 305,481 311,378 2 328,648 16,101 145,258 Bermuda 97 90 7-6 97 39 102 Guam 50 36-28* 39 4 102 Ponape 4 11 175 20 3 75 Saipan 4 4 4 2 1 Taiwan 2 7 250 10 28 Alaska 545 576 6 623 40 454 Argentina 11,475 12,637 10 13,317 703 7,555 Australia 16,588 17,317 4 17,989 937 14,215 Austria 7,762 7,908 2 8,254 254 5,223 Bahamas 265 306 4 330 26 292 Barbados 70 734 4 799 21 572 Bequia 20 20 4 28\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":62520,\"end_offset\":65267,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.545,\"scores\":{\"vector\":0.584,\"phrase\":1,\"boost\":0,\"final\":1.545},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Bermuda\",\"Alaska\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255201\",\"chunk_index\":42,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=Yet%20among%20such%20persons%20there%20are%20those%20who%20have%20a%20listening%20ear.%20While%20they%20are%20told%20that%20it%20is%20a%20sin%20to%20talk%20to%20Jehovah's%20witnesses%20and%20that%20no%20good%20Catholic%20w\",\"excerpt\":\"Yet among such persons there are those who have a listening ear. While they are told that it is a sin to talk to Jehovah's witnesses and that no good Catholic would do that, some do listen to the Kingdom message, doing so even though their faces reflect the fear that has been put in their hearts. But we know that, with continued patience, God's love will reach the hearts of some of these persons, blotting out that fear. TRUK ISLANDS Peak Publishers: 3 The highlight of our service year was the visit of the circuit servant and the showing of one of the Society's films. We were happy to be able to show the film in six different villages on Moen Island. We had a combined attendance of about 1,600, which is well over one-third the population of the island. Many comments of appreciation were heard afterward and the people were especially impressed with the number of Jehovah's witnesses all over the world and how they baptize by complete immersion rather than by sprinkling in a church.\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":160120,\"end_offset\":164443,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.54,\"scores\":{\"vector\":0.585,\"phrase\":1,\"boost\":0,\"final\":1.54},\"matched_terms\":[\"alaska\"],\"matched_phrases\":[\"Alaska\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258843\",\"chunk_index\":189,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=Jesus%20also%20said%20there%20would%20be%20food%20shortages.%20He%20mentioned%20that%20while%20all%20of%20these%20things%20were%20going%20on%2C%20people%20would%20lay%20their%20hands%20upon%20true%20Christians%20and%20\",\"excerpt\":\"Jesus also said there would be food shortages. He mentioned that while all of these things were going on, people would lay their hands upon true Christians and persecute them. How very true this has been during the past several decades. During World War I practically all of the work of Jehovah's witnesses was stopped, and there was only a small amount of individual preaching concerning God's kingdom that was done from 1914 to 1918. But they got under way again in 1919, and in the last fifty years they have reached the ends of the earth with the message of God's kingdom. Still later, and by the time World War II came upon the earth, tens of thousands of Jehovah's witnesses were thrown into prisons and concentration camps. But they still held their heads up and kept on preaching the good news of the Kingdom. Parents, brothers, sisters and relatives often hated those who took up the ministry. Many who became Jehovah's witnesses were cruelly treated and some were put to death. Real\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":683996,\"end_offset\":688014,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.539,\"scores\":{\"vector\":0.583,\"phrase\":1,\"boost\":0,\"final\":1.539},\"matched_terms\":[\"alaska\"],\"matched_phrases\":[\"Alaska\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255199\",\"chunk_index\":40,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=which%20we%20know%20our%20brothers%20will%20be%20using%20around%20the%20world.%20We%20are%20grateful%20to%20Jehovah%20God%20and%20thank%20him%20for%20our%20daily%20bread%20and%20all%20the%20provisions%20of%20life%20and%20e\",\"excerpt\":\"which we know our brothers will be using around the world. We are grateful to Jehovah God and thank him for our daily bread and all the provisions of life and especially for his undeserved kindness in allowing us to be here to serve our brothers world wide. PRINTING ACTIVITY IN BROOKLYN PRINTING PLANT Over the past several years we have been happy to see the large increase in magazine production year by year. However, this past year there was practically no increase in the magazine production, as you will observe in the following production chart. But it was gratifying to see the heavy demand for the bound books. Our bindery machinery was kept very busy all year under a heavy schedule, resulting in the production of 7,602,858 bound books, which was a new peak for a year's production in our Brooklyn plant. This was an increase of 1,927,243 over last year. It was good to see that these books were being used in the field and were not being stored in the Brooklyn plant, because, during\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":140973,\"end_offset\":145427,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"bermuda\"],\"matched_phrases\":[\"Bermuda\"]},{\"article_id\":\"8316\",\"chunk_id\":\"1259446\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8316/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201972%201972%20JEHOVAH'S%20WITNESSES%201972%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201971%20Also%20Daily%20Tex\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1972 1972 JEHOVAH'S WITNESSES 1972 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1971 Also Daily Texts and Comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS OFFICERS N. H. KNORR, President F. W. FRANZ, Vice-President GRANT SUITER, Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR, President A. PRYCE HUGHES, Vice-President E. C. CHITTY, Sec-Treas. GRANT SUITER, Asst. Sec-Treas. INDEX OF COUNTRIES 1971 Service Year Report, 207 Countries ... 34 Acts of Jehovah's Witnesses in Modern Times in: Argentina ... 46 Czechoslovakia ... 125\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1972\",\"publication_year\":1972,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4342,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.345,\"scores\":{\"vector\":0.607,\"boost\":0,\"final\":0.345},\"matched_terms\":[\"america\"]}],\"result_count\":20,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"U.S. of America\" \"Bermuda\" \"Alaska\"",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "8315",
+            "chunk_id": "1259158",
+            "chunk_index": 17,
+            "title": "Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8315/redirect?text=has%20numerous%20printing%20plants%20throughout%20the%20world%2C%20and%20all%20of%20them%20are%20staffed%20by%20Jehovah's%20witnesses.%20The%20main%20plant%20is%20in%20Brooklyn%2C%20New%20York.%20They%20also%20have%20p",
+            "excerpt": "has numerous printing plants throughout the world, and all of them are staffed by Jehovah's witnesses. The main plant is in Brooklyn, New York. They also have printing plants in Canada, England, Sweden, Finland, Germany, Switzerland, South Africa and Australia, as well as smaller plants in other parts of the world. They also use Country 1969 Av. Pubs. 1970 Av. Pubs. 1975 over 1969 Peaks Pubs. No. Bptzd. Av. Pio. Pubs. U.S. of America 343,673 371,561 8 388,920 38,790 24,448 Bermuda 102 109 1 118 29 5 Alaska 677 765 14 814 194 64 Australia 15,968 17,462 13 18,763 16,751 1,259 Australia 19,838 21,474 8 22,608 2,544 1,946 Austria 8,648 9,182 8 9,218 938 451 Bahamas 353 381 8 411 49 21 Barbados 755 810 7 869 133 32 Bhilai 24 42 8* 23 2 3 Carrasco 23 13 13 29 3 3 Grenada 163 179 10 194 13 16 St. Lucia 110 138 25 167 10 19 St. Vincent 100 104 4 116 10 10 Belgium 110 12,976 11 18,741 1,762 4,640 Bolivia 840 964 15 1,168 281 201 British Honduras 539 60,138 12 64,198 8,501 2,832 British Isles\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1971",
+            "publication_year": 1971,
+            "publication_month": null,
+            "start_offset": 61151,
+            "end_offset": 65645,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.574,
+            "scores": {
+              "vector": 0.621,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.574
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Bermuda",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8315",
+            "chunk_id": "1259180",
+            "chunk_index": 39,
+            "title": "Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8315/redirect?text=After%20the%20pioneer%20sister%20assured%20the%20receptionist%20that%20she%20is%20a%20witness%20of%20Jehovah%20God%2C%20the%20receptionist%20said%20that%2C%20to%20her%20knowledge%2C%20it%20was%20the%20first%20time%20she%20",
+            "excerpt": "After the pioneer sister assured the receptionist that she is a witness of Jehovah God, the receptionist said that, to her knowledge, it was the first time she visited her home, for she found tracts, folders, leaflets and, occasionally, a magazine slipped under her door. The receptionist took the magazines and asked the pioneer sister to call on her. In another office, the pioneer reports, \"a young Korean man said he thought the Witnesses were never coming. His subscriptions for the magazines had expired and he wanted to renew them. He took several books and asked me to call again, as he knew that he had to make his decision and that he did not have much more time to do so.\" The pioneer was able to work all eighty-three stories and at no time was asked to leave the building. This pioneer had many fine experiences and concludes: \"Many people in business are not interested in how or cannot be contacted in the regular house-to-house case of younger people, in the 18-23 age group, who\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1971",
+            "publication_year": 1971,
+            "publication_month": null,
+            "start_offset": 144346,
+            "end_offset": 148145,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.572,
+            "scores": {
+              "vector": 0.62,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.572
+            },
+            "matched_terms": [
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258654",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201969%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201969%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201968%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1969 YEARBOOK OF JEHOVAH'S WITNESSES 1969 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1968 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1988, by Watch Tower Bible and Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Abu\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4466,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.568,
+            "scores": {
+              "vector": 0.616,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.568
+            },
+            "matched_terms": [
+              "america",
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255363",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201968%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201968%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201967%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1968 YEARBOOK OF JEHOVAH'S WITNESSES 1968 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1967 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1967, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 95 Afghanistan G-24 213 Alaska A-99 14 Alaska F-19 272\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4485,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.567,
+            "scores": {
+              "vector": 0.615,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.567
+            },
+            "matched_terms": [
+              "america",
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8314",
+            "chunk_id": "1258844",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8314/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201970%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201970%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201969%20Also%20Da",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1970 YEARBOOK OF JEHOVAH'S WITNESSES 1970 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1969 Also Daily Texts and Comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1968, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTTER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUTTER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Mice-President E. C. CHAPMAN Secretary-Treasurer GRANT SUTER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page 204 Elisiphpe H-21 197\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1970",
+            "publication_year": 1970,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 3235,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.567,
+            "scores": {
+              "vector": 0.612,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.567
+            },
+            "matched_terms": [
+              "america",
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8314",
+            "chunk_id": "1258893",
+            "chunk_index": 49,
+            "title": "Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8314/redirect?text=In%20order%20to%20get%20the%20most%20out%20of%20her%20study%20she%20phoned%20the%20sister%20studying%20with%20her%2C%20asking%20all%20the%20questions%20she%20had%20in%20mind%2C%20explaining%2C%20%22Then%20we%20can%20spend%20all%20",
+            "excerpt": "In order to get the most out of her study she phoned the sister studying with her, asking all the questions she had in mind, explaining, \"Then we can spend all of our time studying when you come over.\" As she gained knowledge, she could see that her appearance was not the same as others at the Kingdom Hall and stated: \"I need a more clean-cut look. Do you know anyone that cuts hair?\" She is looking more and more like a sister as she makes her mind over. Do you witness to your employer as opportunity affords? When a sister was called in to talk with her employer, the discussion turned to the coming bank Halloween party. When she explained why she could not have any part in it, the brief business talk turned into a two-and-a-half-hour Bible discussion. A copy of a special Awake! and the Truth book were placed and by the following day the employer had read both from the cover, the headline discussions were carried to every cover. Eventually the employer talked to his wife and a home\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1970",
+            "publication_year": 1970,
+            "publication_month": null,
+            "start_offset": 181359,
+            "end_offset": 185256,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.566,
+            "scores": {
+              "vector": 0.613,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.566
+            },
+            "matched_terms": [
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255403",
+            "chunk_index": 40,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=Under%20the%20branch%20office%20reports%20you%20will%20find%20islands%20or%20territories%20listed%20over%20which%20the%20branch%20office%20has%20jurisdiction.%20For%20example%2C%20you%20have%20just%20finished%20r",
+            "excerpt": "Under the branch office reports you will find islands or territories listed over which the branch office has jurisdiction. For example, you have just finished reading the report for the United States. Under the jurisdiction of the Brooklyn branch office in the United States are Bermuda, Guam, Ponape, Saipan and Truk. Therefore, reports on these places follow the United States report. BERMUDA Population: 47,000 Peak Publishers: 97 Ratio: 1 to 484 The highlight of the year was the \"Disciple-making\" District Assembly held in Bermuda August 3-6. There were approximately 150 brothers in attendance from the United States, and one group from Long Island, New York, was assigned to put on one of the Scriptural dramas, much to the enjoyment of the brothers present for the assembly. It is quite an undertaking for one congregation, which averaged 90 publishers during the service year, to put on an entire district assembly program, so the brothers in Bermuda were glad to have some qualified\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 141459,
+            "end_offset": 145108,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.565,
+            "scores": {
+              "vector": 0.611,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.565
+            },
+            "matched_terms": [
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8315",
+            "chunk_id": "1259445",
+            "chunk_index": 304,
+            "title": "Of Pennsylvania \u2014 1971 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8315/redirect?text=5%206%207%2010%2011%208%209%2010%2011%20AUG%202%203%204%205%206%20S%20M%20T%20W%20T%20F%20S%20SEP%201%202%203%204%205%206%2029%2027%2028%2029%2030%20...%20OCT%204%205%206%207%208%209%20NOW%201%202%203%204%205%206%20DEC%201%202%203%204%205%206%207%208%209%2010%2011%20CHIEF%20OFFICE%20AN",
+            "excerpt": "5 6 7 10 11 8 9 10 11 AUG 2 3 4 5 6 S M T W T F S SEP 1 2 3 4 5 6 29 27 28 29 30 ... OCT 4 5 6 7 8 9 NOW 1 2 3 4 5 6 DEC 1 2 3 4 5 6 7 8 9 10 11 CHIEF OFFICE AND OFFICIAL ADDRESS OF Watch Tower Bible & Tract Society of Pennsylvania Johns Hopkins University, Johns Hopkins International Bible Students Association 124 Columbia Heights, Brooklyn, New York 11201, U.S.A. ADDRESSES OF BRANCH OFFICES: ALASKA 99501: 1438 Medraft Street, Anchorage, ARGENTINA: Colle Hon- len BARRADOS, N.W. 1438, Alesandra Road, Alesandra Road, N.S.W. 812, Gulliver's Island, N.A.S.W. 812, Alesandra Road, B\u5c9b 1247, Nassau, N.P. BARRADOS, W.I. Fontablette B., Bridgetown, BELGIUM: d'argile 80, B-1930 Kraemnau, BOLIVIA: Casilla No. 1440, BISHITN HONDURAS: Box 257, Bolize, BURMA: P.O. Box 25, Ramson, CANADA: 259, Bridgall Street, Toronto 30, Ontario, CENTRAL AFRICAN GRILE: Castilla 261, V. Correo 21, Santiago, COLONIA: Apartado A\u00e9ros 287, Berranquilla 264, REPUBLIC OF THE: BF. 634, Birkina, Limete. CONGO REPUBLIC: BF.\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1971",
+            "publication_year": 1971,
+            "publication_month": null,
+            "start_offset": 1138401,
+            "end_offset": 1140211,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.564,
+            "scores": {
+              "vector": 0.613,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.564
+            },
+            "matched_terms": [
+              "america",
+              "alaska"
+            ],
+            "matched_phrases": [
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8316",
+            "chunk_id": "1259462",
+            "chunk_index": 16,
+            "title": "Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8316/redirect?text=11%20service%20year%20report%20of%20Jehovah's%20witnesses%20world%20wide.%20See%20pages%2034-4L.%20Jehovah's%20witnesses%20are%20not%20great%20in%20numbers%20when%20compared%20with%20the%20world's%20populatio",
+            "excerpt": "11 service year report of Jehovah's witnesses world wide. See pages 34-4L. Jehovah's witnesses are not great in numbers when compared with the world's population, but they do love Jehovah God and his Word the Bible. They believe what James wrote, in the fourth chapter, the fourth verse: \"Do you not know that the friendship with the world is enmity with God? Whoever, therefore, wants to be a 1971 SERVICE YEAR REPORT OF Letter and number following each country's name Indicates the country's <tr><th>Country Population 1971 Population Ratio, Population to Population 1971 % Inc. Population 1970 % Inc. Population U.S. of America (G-6) 202,112,686 416,789 485 402,893 8 Bermuda (G-9) 53,000 127 417 116 6 Alaska (A-9) 320,467 855 375 823 8 Canada (M-31) 320,467 855 375 823 8 Australia (M-31) 12,794,300 23,387 193 227,212 14 Austria (F-18) 7,390,900 10,043 736 9,690 8 Bahamas (H-8) 168,838 432 381 409 7 Barbados (J-10) 260,000 891 292 852 8 Brazil (K-9) 8,000 26 292 254 8 Caribbean (K-9) 8,000\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1972",
+            "publication_year": 1972,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.563,
+            "scores": {
+              "vector": 0.607,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.563
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Bermuda",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8310",
+            "chunk_id": "1254977",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8310/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201966%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201966%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201965%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1966 YEARBOOK OF JEHOVAH'S WITNESSES 1966 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1965 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1655, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page Aden K-22 85 Afghanistan G-24 216\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1966",
+            "publication_year": 1966,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4316,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.563,
+            "scores": {
+              "vector": 0.609,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.563
+            },
+            "matched_terms": [
+              "america",
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258691",
+            "chunk_index": 37,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=For%20example%20you%20have%20just%20finished%20reading%20the%20report%20for%20the%20United%20States%2C%20where%20the%20main%20offices%20of%20the%20Watch%20Tower%20Bible%20and%20Tract%20Society%20of%20Pennsylvania%20a",
+            "excerpt": "For example you have just finished reading the report for the United States, where the main offices of the Watch Tower Bible and Tract Society of Pennsylvania are located. From here, too, oversight is given to a number of places, such as Bermuda, Guam, Palau, Ponau, Saipan and Truk. So we will set out reports on these places and then go ahead with the branch office in Alaska. BERMUDA Population: 50,000 Peak Publishers: 104 Ratio: 1 to 480 The 1968 service year certainly brought us much happiness and has been a cause for rejoicing in these islands, because we have, once more, seen an increase in the number of workers in the field, in contrast to the decreases of the two previous years. Along with this we have evidence of a greater degree of spirituality and maturity among the brothers and a stronger organizational arrangement. It was upbuilding to have a district assembly in Bermuda again, with its fine program to strengthen and stimulate us for future activity. The peak attendance of\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 133050,
+            "end_offset": 137448,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.559,
+            "scores": {
+              "vector": 0.606,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.559
+            },
+            "matched_terms": [
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8310",
+            "chunk_id": "1254992",
+            "chunk_index": 15,
+            "title": "Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8310/redirect?text=Maybe%20you%20need%20to%20know%20more%20about%20his%20principles%20of%20truth%20and%20righteousness.%20That%20is%20why%20Paul%20in%20writing%20to%20the%20Philippians%20said%20this%3A%20%22This%20is%20what%20I%20continue%20",
+            "excerpt": "Maybe you need to know more about his principles of truth and righteousness. That is why Paul in writing to the Philippians said this: \"This is what I continue praying, that your love may abound yet more and more with accurate knowledge and full discernment; that you may make sure of the more important things, so that you may be flawless and not be stumbling others up to the day of Christ, and may Country 1965 SERVICE YEAR REPORT OF 1964 Av. Pubs. 1965 Av. Pubs. %Inc. over 1964 Peak Pubs. Av. Pubs. Public Meet&#x27;s gels U.S. of America 292,318 302,450 3 327,588 14,680 326,703 Bermuda 93 98 5 118 7 151 Guam 39 51 38 60 2 23 Ponape 4 2 New 6 2 3 Saipan 4 3 -25* 6 2 2 Sudan 42 41 -2* 43 2 1 Truk 472 2 New 5 532 29 476 Alaska 472 508 3 532 29 476 Argentina 9,866 10,648 7 11,238 620 8,362 Australia 15,821 16,156 2 17,137 728 14,664 Austria 7,181 7,505 5 8,106 236 5,111 Bahamas 7,181 289 6 313 24 258 Bulgaria 7,185 7,505 8 313 24 258 Bolivia 539 536 -1* 614 60 699 Brazil 29,623 33,267 12\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1966",
+            "publication_year": 1966,
+            "publication_month": null,
+            "start_offset": 56077,
+            "end_offset": 58806,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.555,
+            "scores": {
+              "vector": 0.596,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.555
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Bermuda",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8310",
+            "chunk_id": "1255010",
+            "chunk_index": 33,
+            "title": "Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8310/redirect?text=In%20most%20cases%20of%20threatened%20arrests%20the%20authorities%20withdrew%20charges%20upon%20receipt%20of%20letters%20from%20the%20Society%20or%20attorneys%20providing%20explanations%20as%20to%20the%20lega",
+            "excerpt": "In most cases of threatened arrests the authorities withdrew charges upon receipt of letters from the Society or attorneys providing explanations as to the legal position of Jehovah's witnesses. Two Kingdom Hall permits to build were granted after court action; several cases are pending. PRINTING ACTIVITY IN BROOKLYN The Brooklyn Bethel family has enjoyed another year filled with blessings. What a pleasure it was to supply BETHEL plants for visitors around world! To do it we have to keep all the facilities of the publishing plant very busy. It was a real thrill to all of us to be working in the publishing industry, and it was a great possibility for God Loe\" known to would be greatly appreciated by all the publishers. In order to get a good supply for the various district assemblies and to make consignments to the congregations in the United States, we assembled and bound 1,738,063 English copies and 209,983 Spanish copies during the last four months of the service year. By the end\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1966",
+            "publication_year": 1966,
+            "publication_month": null,
+            "start_offset": 117518,
+            "end_offset": 121863,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.554,
+            "scores": {
+              "vector": 0.599,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.554
+            },
+            "matched_terms": [
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255176",
+            "chunk_index": 17,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=As%20we%20analyze%20the%20report%20for%20the%20world%2C%20as%20set%20forth%20in%20the%20chart%20on%20pages%2036-43%2C%20you%20will%20see%20that%20some%20countries%20had%20no%20increase%20at%20all.%20Are%20we%20to%20believe%20tha",
+            "excerpt": "As we analyze the report for the world, as set forth in the chart on pages 36-43, you will see that some countries had no increase at all. Are we to believe that the harvest is over in such countries? No! Because there were some persons being baptized. Even if that baptism were not the case, Jehovah's witnesses cannot stop preaching, because Christ Jesus said: \"This good news of the kingdom will be preached in all the inhabited Country 1966 SERVICE REPORT OF 1965 Av. Pubs. 1965 Av. Pubs. %Inc. over 1965 Peak Pubs. 1966 Av. Pio. Pubs. 1966 Av. Pio. Pubs. 1966 Public Meets ga U.S. of America 302,450 305,481 1 318,559 14,323 269,455 Amanda 59 59 1-4 107 109 145 Guan 54 50 -5* 55 45 28 Ponape 6 4 100 10 2 69 Salipan 3 4 33 6 2 39 Truk 2 6 1 3 Alaska 508 525 7 594 23 503 Argentina 10,648 11,475 8 11,951 635 735 Australia 16,156 16,588 1 17,449 758 13,406 Austria 7,505 7,762 3 8,205 230 4,806 Bahamas 280 295 5 324 23 211 Barbados 710 705 2* 753 20 389 Brazil 17 20 18 19 11 13 Caracuac 22\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 60700,
+            "end_offset": 63385,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.552,
+            "scores": {
+              "vector": 0.592,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.552
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8314",
+            "chunk_id": "1258856",
+            "chunk_index": 12,
+            "title": "Jehovah'S Witnesses \u2014 1970 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8314/redirect?text=In%20what%20features%20of%20the%20ministry%20did%20they%20spend%20this%20time%3F%20Mainly%20in%20the%20house-to-house%20ministry%2C%20back-call%20and%20Bible-study%20activity%2C%20along%20with%20magazine%20distri",
+            "excerpt": "In what features of the ministry did they spend this time? Mainly in the house-to-house ministry, back-call and Bible-study activity, along with magazine distribution and public talks. What a joy it has been for these publishers of the Kingdom! They have indeed been striving to implant the word of the Kingdom in the minds of others. What a blessing for the people who have listened! Country 1968 Av. Pubs. 1968 Av. Pubs. 1969 %in. over 1968 Peak Pubs. 1969 No. Bpzd. 1969 Av. Pio. Pubs. U.S. of America 323,683 343,673 6 359,146 29,730 20,943 Germany 64 672 6 128 75 50 Alaska 604 672 11 728 50 45 Argentina 14,087 15,698 11 16,883 1,618 1,088 Australia 13,805 19,838 16 26,024 1,633 1,727 Austria 8,176 8,648 6 9,051 803 399 Bahamas 529 658 8 380 24 251 Barbados 765 765 3 804 35 27 Bequia 26 24 -8* 28 3 3 Caracuro 23 23 24 1 2 Grenada 158 163 3 171 9 15 St. Lucia 105 113 3 171 11 14 St. Vincent 95 100 1 116 4 15 Belgium 10,162 11,360 12 12,661 1,287 520 Bolivia 714 840 18 869 124 177 Brazil\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1970",
+            "publication_year": 1970,
+            "publication_month": null,
+            "start_offset": 43377,
+            "end_offset": 45985,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.547,
+            "scores": {
+              "vector": 0.585,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.547
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255380",
+            "chunk_index": 17,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=This%20is%20the%20second-highest%20number%20of%20persons%20ever%20baptized%20in%20one%20year%20by%20Jehovah's%20witnesses.%20Back%20in%201959%2C%2086%2C345%20symbolized%20by%20water%20baptism%20their%20dedication",
+            "excerpt": "This is the second-highest number of persons ever baptized in one year by Jehovah's witnesses. Back in 1959, 86,345 symbolized by water baptism their dedication to Jehovah God, and during the past seven years the average was about 65,000 baptized each year. People are listening to the truth and making a decision! Have you? If you have not listened much to God's Word, then why not give the truth a chance to be heard by your ears and consider it in your heart and mind? Country 1967 SERVICE YEAR REPORT OF 1966 Av. Pubs. 1967 Av. Pubs. % Inc. 1966 Peak 1967 Av. Pubs. No. Pubs. Peak Meet&#x27;s U.S. of America 305,481 311,378 2 328,648 16,101 145,258 Bermuda 97 90 7-6 97 39 102 Guam 50 36-28* 39 4 102 Ponape 4 11 175 20 3 75 Saipan 4 4 4 2 1 Taiwan 2 7 250 10 28 Alaska 545 576 6 623 40 454 Argentina 11,475 12,637 10 13,317 703 7,555 Australia 16,588 17,317 4 17,989 937 14,215 Austria 7,762 7,908 2 8,254 254 5,223 Bahamas 265 306 4 330 26 292 Barbados 70 734 4 799 21 572 Bequia 20 20 4 28\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 62520,
+            "end_offset": 65267,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.545,
+            "scores": {
+              "vector": 0.584,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.545
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Bermuda",
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255201",
+            "chunk_index": 42,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=Yet%20among%20such%20persons%20there%20are%20those%20who%20have%20a%20listening%20ear.%20While%20they%20are%20told%20that%20it%20is%20a%20sin%20to%20talk%20to%20Jehovah's%20witnesses%20and%20that%20no%20good%20Catholic%20w",
+            "excerpt": "Yet among such persons there are those who have a listening ear. While they are told that it is a sin to talk to Jehovah's witnesses and that no good Catholic would do that, some do listen to the Kingdom message, doing so even though their faces reflect the fear that has been put in their hearts. But we know that, with continued patience, God's love will reach the hearts of some of these persons, blotting out that fear. TRUK ISLANDS Peak Publishers: 3 The highlight of our service year was the visit of the circuit servant and the showing of one of the Society's films. We were happy to be able to show the film in six different villages on Moen Island. We had a combined attendance of about 1,600, which is well over one-third the population of the island. Many comments of appreciation were heard afterward and the people were especially impressed with the number of Jehovah's witnesses all over the world and how they baptize by complete immersion rather than by sprinkling in a church.\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 160120,
+            "end_offset": 164443,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.54,
+            "scores": {
+              "vector": 0.585,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.54
+            },
+            "matched_terms": [
+              "alaska"
+            ],
+            "matched_phrases": [
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258843",
+            "chunk_index": 189,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=Jesus%20also%20said%20there%20would%20be%20food%20shortages.%20He%20mentioned%20that%20while%20all%20of%20these%20things%20were%20going%20on%2C%20people%20would%20lay%20their%20hands%20upon%20true%20Christians%20and%20",
+            "excerpt": "Jesus also said there would be food shortages. He mentioned that while all of these things were going on, people would lay their hands upon true Christians and persecute them. How very true this has been during the past several decades. During World War I practically all of the work of Jehovah's witnesses was stopped, and there was only a small amount of individual preaching concerning God's kingdom that was done from 1914 to 1918. But they got under way again in 1919, and in the last fifty years they have reached the ends of the earth with the message of God's kingdom. Still later, and by the time World War II came upon the earth, tens of thousands of Jehovah's witnesses were thrown into prisons and concentration camps. But they still held their heads up and kept on preaching the good news of the Kingdom. Parents, brothers, sisters and relatives often hated those who took up the ministry. Many who became Jehovah's witnesses were cruelly treated and some were put to death. Real\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 683996,
+            "end_offset": 688014,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.539,
+            "scores": {
+              "vector": 0.583,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.539
+            },
+            "matched_terms": [
+              "alaska"
+            ],
+            "matched_phrases": [
+              "Alaska"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255199",
+            "chunk_index": 40,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=which%20we%20know%20our%20brothers%20will%20be%20using%20around%20the%20world.%20We%20are%20grateful%20to%20Jehovah%20God%20and%20thank%20him%20for%20our%20daily%20bread%20and%20all%20the%20provisions%20of%20life%20and%20e",
+            "excerpt": "which we know our brothers will be using around the world. We are grateful to Jehovah God and thank him for our daily bread and all the provisions of life and especially for his undeserved kindness in allowing us to be here to serve our brothers world wide. PRINTING ACTIVITY IN BROOKLYN PRINTING PLANT Over the past several years we have been happy to see the large increase in magazine production year by year. However, this past year there was practically no increase in the magazine production, as you will observe in the following production chart. But it was gratifying to see the heavy demand for the bound books. Our bindery machinery was kept very busy all year under a heavy schedule, resulting in the production of 7,602,858 bound books, which was a new peak for a year's production in our Brooklyn plant. This was an increase of 1,927,243 over last year. It was good to see that these books were being used in the field and were not being stored in the Brooklyn plant, because, during\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 140973,
+            "end_offset": 145427,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "bermuda"
+            ],
+            "matched_phrases": [
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8316",
+            "chunk_id": "1259446",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1972 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8316/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201972%201972%20JEHOVAH'S%20WITNESSES%201972%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201971%20Also%20Daily%20Tex",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1972 1972 JEHOVAH'S WITNESSES 1972 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1971 Also Daily Texts and Comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS OFFICERS N. H. KNORR, President F. W. FRANZ, Vice-President GRANT SUITER, Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR, President A. PRYCE HUGHES, Vice-President E. C. CHITTY, Sec-Treas. GRANT SUITER, Asst. Sec-Treas. INDEX OF COUNTRIES 1971 Service Year Report, 207 Countries ... 34 Acts of Jehovah's Witnesses in Modern Times in: Argentina ... 46 Czechoslovakia ... 125\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1972",
+            "publication_year": 1972,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4342,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.345,
+            "scores": {
+              "vector": 0.607,
+              "boost": 0,
+              "final": 0.345
+            },
+            "matched_terms": [
+              "america"
+            ]
+          }
+        ],
+        "result_count": 20,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

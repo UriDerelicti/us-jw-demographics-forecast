@@ -1,0 +1,805 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"Memorial\\\" \\\"partakers\\\" \\\"United States\\\" OR \\\"Memorial attendance\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"12122\",\"chunk_id\":\"1371258\",\"chunk_index\":12,\"title\":\"The Watchtower, April 15, 1953 \u2014 The Watchtower\u20141953\",\"url\":\"https://thewt.org/api/rag/article/12122/redirect?text=13%2C%20page%20413)%20Which%20calls%20to%20mind%20the%20time%20that%20the%20king%20of%20Babylon%2C%20when%20endeavoring%20to%20ascertain%20what%20course%20to%20take%2C%20among%20other%20forms%20of%20divination%20%22looked%20\",\"excerpt\":\"13, page 413) Which calls to mind the time that the king of Babylon, when endeavoring to ascertain what course to take, among other forms of divination \\\"looked in the liver\\\".\u2014Ezek. 21:21. The seer, whose chief task was to interpret signs, dreams and omens, was second only to the general in the armies of ancient Greece. He was held to be inspired by the gods and his gift was supposed to run in families. In later times his office gained added importance because his presence implied sanction by the gods of the war being waged. In addition to the arts of divination and the interpretations by seers, the Greeks consulted oracles; the term coming from a Latin word meaning \\\"to speak, utter, pray\\\". The oracle was the \\\"medium by which a god reveals hidden knowledge or makes known the divine purpose\\\", and represented the most lucrative feature of the ancient Greek religion. The oldest oracular center was that of their chief god Zeus, situated at Dodona, where messages from Zeus were received from the rustling of the leaves of the sacred oak. The most famous and profitable of all oracular centers was that of Apollo (the Greek god of foreknowledge and wisdom), situated at Delphi, and which was consulted not only by Greeks from every part of the land but also by foreigners; kings and other rulers being among its foremost patrons. At Delphi 'the oracles were given forth by a priestess, the Pythia, who seated herself on a golden tripod above a chasm whence issued foul and poisonous vapors. Inspired by these, she, while in a state of religious frenzy, uttered words which were then arranged by prophets especially educated for the purpose, and given to the enquirers'. Many of the answers received were vague and sometimes susceptible to opposite interpretations. Those consulting the oracles paid handsomely for the vague, equivocal and even absolutely wrong information they received, thereby not only filling the temple of Apollo with treasures but necessitating the erection of\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1953-04-15\",\"publication_year\":1953,\"publication_month\":4,\"publication_day\":15,\"start_offset\":45482,\"end_offset\":49806,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.569,\"scores\":{\"vector\":0.633,\"phrase\":1,\"boost\":0,\"final\":1.569},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12114\",\"chunk_id\":\"1371052\",\"chunk_index\":25,\"title\":\"The Watchtower, December 15, 1952 \u2014 The Watchtower\u20141952\",\"url\":\"https://thewt.org/api/rag/article/12114/redirect?text=Jehovah's%20Merciful%20Provision%20...%20617%20Jehovah's%20Theocratic%20Organization%20Today%20...%2076%20Jehovah's%20Witnesses%20Stand%20Firm%20in%20Albania%20...%20525%20Jubilee%20Trumpet%2C%20The%20...%202\",\"excerpt\":\"Jehovah's Merciful Provision ... 617 Jehovah's Theocratic Organization Today ... 76 Jehovah's Witnesses Stand Firm in Albania ... 525 Jubilee Trumpet, The ... 208 Keeping Christ's Mental Attitude ... 661 'Keeping Strict Watch on How We Walk' ... 429 Keeping the Organization Clean ... 131 Legal Papers in Cookie Jar ... 652 'Let Each One Watch How He Builds' ... 425 \\\"Let Your Kingdom Come!\\\" ... 476 Lost Sheep Finds the Right Shepherd, A ... 115 Loyalty the Test ... 565 Luke, the Beloved Physician ... 493 Mark and His Gospel ... 585 Marking Those Who Sigh and Cry ... 677 Marriage Ceremony, The ... 355 Matthew, from Publican to Apostle ... 393 Mature View of Dedication, A ... 504 Maturity Essential to Increase ... 533 Memorial\u2014Are You Entitled to Partake? The ... 101 Ministers of Good News at Your Door ... 323 Miracle of the Transfiguration, The ... 461 Missionary Activity in the Gold Coast ... 424 Missionary Work Spreads Liberty and Love ... 291 Modern Idolatry Foreshadowed ... 713 Name of Jehovah a Strong Tower, The ... 589 Need to Awake, The ... 579 New \\\"Bible\\\" Omits God ... 638 1914 a Marked Year! ... 260 No Division in the Mosaic Law ... 149 \\\"Not the Kind That Shrink Back\\\"' ... 612 Obedience Leads to Life ... 557 Only One Catholic Church? ... 453 Opposed Pure Worship Flourishes in Eastern Mediterranean Lands ... 237 Organizing for the Ministry ... 12 \\\"Out of the Mouth of Babes\\\" ... 83 Paganism Routed ... 48 Palestine in Spring 1952 ... 553 Papal Unity versus Communism ... 35 Patriarchal Society ... 432 Paul, Apostle to the Nations ... 520 Pharisees Past and Present ... 148 Pinning the Blame on the One Responsible ... 201 Power and Presence of Our Lord Jesus Christ ... 467 Preaching Effectively at the Doors ... 324 Preaching in West Africa ... 664 Princes' Just Rule ... 588 Propriety of Disfellowshiping ... 137 Publish Uplift and Comfort for the Poor ... 157\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1952-12-15\",\"publication_year\":1952,\"publication_month\":12,\"publication_day\":15,\"start_offset\":117320,\"end_offset\":121740,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.561,\"scores\":{\"vector\":0.625,\"phrase\":1,\"boost\":0,\"final\":1.561},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12139\",\"chunk_id\":\"1371755\",\"chunk_index\":25,\"title\":\"The Watchtower, January 1, 1954 \u2014 The Watchtower\u20141954\",\"url\":\"https://thewt.org/api/rag/article/12139/redirect?text=When%20the%20group%20was%20asked%20by%20Jehovah's%20witnesses%20if%20they%20would%20like%20to%20hear%20more%2C%20the%20owner%20of%20the%20hall%20offered%20the%20use%20of%20the%20hall%20free%20and%20volunteered%20to%20assis\",\"excerpt\":\"When the group was asked by Jehovah's witnesses if they would like to hear more, the owner of the hall offered the use of the hall free and volunteered to assist in getting chairs. A Bible study was arranged for that soon became the talk of the district. For the first six months an average of forty attended the study, and eleven different ones already were sharing in telling others the good things they had learned. Individually Choosing the Destiny of Eternal Life ATALL times Jehovah's attributes of wisdom, love and power square with his justice. His love provided the ransom sacrifice of his Son so that he could be righteous in \\\"declaring righteous the man that has faith in Jesus.\\\" (Rom. 3:26, NW) Since he is never partial he would not arbitrarily bestow everlasting life on some regardless of their course of action and deny it to others regardless of their course. Deut.10:17;2 Chron.19:7, AT; Rom. 2:11; 6:23, NW.* Yet such an arbitrary course of action those attribute to Jehovah who hold to the teaching of predestination, quoting Paul at Romans 8:29,30, which states: \\\"For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, . . . Moreover whom he did predestinate, them he also called.\\\" According to them Jehovah predestinates the destiny of individuals without regard to their faith and works. But, in view of the plain testimony of the rest of the Scriptures showing that individuals may, yes, must choose life or death for themselves, we are forced to the conclusion that, since the Bible does not contradict itself, Paul was here referring to a class and not to individuals. For example, note how plainly Moses put the choice of life or death up to the Israelites: \\\"I have put life and death before you, the blessing and the malediction, and you must choose life in order that you may keep alive, you and your offspring, by loving Jehovah your God, by listening to his voice and by sticking to him, for he is your life and the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1954-01-01\",\"publication_year\":1954,\"publication_month\":1,\"publication_day\":1,\"start_offset\":92219,\"end_offset\":96277,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.557,\"scores\":{\"vector\":0.623,\"phrase\":1,\"boost\":0,\"final\":1.557},\"matched_terms\":[\"partakers\"],\"matched_phrases\":[\"partakers\"]},{\"article_id\":\"12075\",\"chunk_id\":\"1369893\",\"chunk_index\":10,\"title\":\"The Watchtower, May 1, 1951 \u2014 The Watchtower\u20141951\",\"url\":\"https://thewt.org/api/rag/article/12075/redirect?text=THE%20disciple%20James%20speaks%20about%20the%20prayer%20of%20faith%20for%20the%20sick.%20Does%20he%20not%20contradict%20what%20has%20been%20said%20above%3F%20Let%20us%20examine%20his%20words%20on%20this%3A%20%22Is%20there%20a\",\"excerpt\":\"THE disciple James speaks about the prayer of faith for the sick. Does he not contradict what has been said above? Let us examine his words on this: \\\"Is there anyone suffering evil among you? Let him carry on prayer. Is there anyone in good spirits? Let him sing psalms. Is there anyone sick among you? Let him call the older men of the congregation to him, and let them pray over him, rubbing him with oil in the name of Jehovah. And the prayer of faith will make the indisposed one well, and Jehovah will raise him up. Also if he has committed sins, it will be forgiven him.\\\"\u2014Jas. 5:13-15, NW. 2 The context makes it clear that James is here talking, not of physical, but of spiritual sickness. He first mentions suffering evil. That refers to \\\"suffering evil for the good news according to the power of God\\\". It means enduring some hardships for serving as a Christian witness of God and keeping one's integrity toward God. (2 Tim. 1:8, NW) So, if one is suffering thus, let him carry on prayer so as to be helped to continue faithful, advises James. But, James, what if anyone is in good spirits? \\\"Let him sing psalms.\\\" Doing so, he edifies himself and those hearing him. But what if anyone is not in good spirits? In other words, what if one is sick spiritually? The fact that James contrasts being sick with being in good spirits plainly indicates he is dealing with spiritual and not physical sickness. The course of treatment he now recommends also argues it is spiritual sickness. The older men of the congregation, who are full-grown in the faith and full of wisdom from above and acquainted with God's instructions, are the proper ones for the spiritually sick one to call in. If he were ailing physically, he would call in a doctor, if he could afford it, or would resort to some medicinal remedy. What are the older men of the congregation to do with the one sick spiritually? They are to pray over him, so that he can hear what they pray and can show he agrees, with his\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1951-05-01\",\"publication_year\":1951,\"publication_month\":5,\"publication_day\":1,\"start_offset\":38088,\"end_offset\":42350,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.552,\"scores\":{\"vector\":0.617,\"phrase\":1,\"boost\":0,\"final\":1.552},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12076\",\"chunk_id\":\"1369932\",\"chunk_index\":20,\"title\":\"The Watchtower, May 15, 1951 \u2014 The Watchtower\u20141951\",\"url\":\"https://thewt.org/api/rag/article/12076/redirect?text=It%20is%20good%20from%20time%20to%20time%20for%20someone%20from%20the%20Society's%20headquarters%20at%20Brooklyn%20to%20visit%20these%20outlying%20congregations%2C%20missionary%20homes%20and%20branch%20offices%20\",\"excerpt\":\"It is good from time to time for someone from the Society's headquarters at Brooklyn to visit these outlying congregations, missionary homes and branch offices to help them with their problems. So N. H. Knorr, president of the Society, and M. G. Henschel arranged another trip to visit those in distant fields engaging in the great harvest work of gathering together some of the \\\"other sheep\\\". In the course of the trip Brother Knorr sent reports of his experiences, which The Watchtower is pleased to publish here. Friday, February 23, was a bright, sunny, clear morning in New York. We had breakfast with the Bethel family and then Brother Henschel and I were taken to LaGuardia field by some of our fellow workers of the headquarters, to begin our trip to the Far East. We boarded a TWA Constellation at the airfield and took off at 10 a.m. There was a good breeze blowing and that helped the plane take off quickly. It also blew away much of the haze and smoke which is common to New York city, and this gave us an exceptionally fine view of the New York metropolitan area. The captain flew westward until he had crossed the Hudson river, then he banked to the south and flew over Jersey City. We could see all of the famous skyscrapers of the city, as well as the harbor and rivers and the bridges across the rivers. Cars and trains were visible though we were several thousand feet up. We saw the Bethel home clearly and then the radio towers of the Society's station, WBBR, rising into the sky on Staten Island. After this special fare\u2014a huge feast for the eyes\u2014we started west toward Chicago. We flew over Sunbury, Pennsylvania, en route and saw no clouds until we reached Ohio. Pennsylvania's rugged brown terrain of the winter season was dotted here and there with patches of snow, while here and there a frozen lake sparkled in the bright sunlight. Rivers and streams followed their serpentine courses through the valleys. A few coal mines came to view, with their huge piles of\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1951-05-15\",\"publication_year\":1951,\"publication_month\":5,\"publication_day\":15,\"start_offset\":74866,\"end_offset\":78595,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.552,\"scores\":{\"vector\":0.62,\"phrase\":1,\"boost\":0,\"final\":1.552},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12117\",\"chunk_id\":\"1371130\",\"chunk_index\":19,\"title\":\"The Watchtower, February 1, 1953 \u2014 The Watchtower\u20141953\",\"url\":\"https://thewt.org/api/rag/article/12117/redirect?text=The%20Scriptures%20were%20long%20ago%20written%20%22for%20a%20warning%20to%20us%20upon%20whom%20the%20accomplished%20ends%20of%20the%20systems%20of%20things%20have%20arrived%22.%20(1%20Cor.%2010%3A11%2C%20NW)%20In%20the%20Bibl\",\"excerpt\":\"The Scriptures were long ago written \\\"for a warning to us upon whom the accomplished ends of the systems of things have arrived\\\". (1 Cor. 10:11, NW) In the Bible the obedient ones are strongly contrasted with the disobedient ones, and a record preserved of the results to each, thus aiding those who now seek deliverance. It is noteworthy that deliverance came, never to disobedient ones, but only to those who sought Jehovah and heeded his Word, and who conformed to his organization. 24 To be obedient means to have knowledge of the will of God and then to diligently do his will. Following the fall of man Jehovah announced his purpose to bring forth a \\\"seed\\\", the Messiah, who by providing a redemptive price and then setting up a government of righteousness would open the way for deliverance of righteously disposed men. The Devil denied God's ability to accomplish such a deliverance, and to this day Satan attempts to prevent the deliverance of any men. But the man who believes that God is the Supreme One and can accomplish his purpose of deliverance according to his will begins to have faith. (Heb. 11:6) At the eleventh chapter of Hebrews appear the names of faithful men of old who had unshakable trust in God's power for deliverance and in his ability to carry out his announced purpose; and they were diligent to obey his commandments. By faith they looked down to this day when God would set up his kingdom, thus creating a righteous world, and they desired to live under that perfect government. They looked for the \\\"new heavens\\\" as their governing power. They would not by compromise accept any temporary deliverance by the Devil's hand from the things they suffered for righteousness' sake.\u2014Heb. 11:14-16, 35-38. 25 What will be the final result to such faithful men? They maintained their integrity and obedience toward God and they had his approval, yet many of them died by violence and sealed their testimony to God's supremacy with their own blood. Did Jehovah's\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1953-02-01\",\"publication_year\":1953,\"publication_month\":2,\"publication_day\":1,\"start_offset\":72960,\"end_offset\":77331,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.55,\"scores\":{\"vector\":0.617,\"phrase\":1,\"boost\":0,\"final\":1.55},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12070\",\"chunk_id\":\"1369767\",\"chunk_index\":26,\"title\":\"The Watchtower, February 15, 1951 \u2014 The Watchtower\u20141951\",\"url\":\"https://thewt.org/api/rag/article/12070/redirect?text=All%20companies%2C%20units%20and%20other%20groups%20of%20consecrated%20persons%20and%20those%20of%20good%20will%20should%20assemble.%20After%20having%20a%20Kingdom%20song%20and%20the%20opening%20prayer%2C%20some%20co\",\"excerpt\":\"All companies, units and other groups of consecrated persons and those of good will should assemble. After having a Kingdom song and the opening prayer, some consecrated person, preferably one of Jehovah's anointed ones, should deliver a talk on the Lord's evening meal. The emblems should be unleavened bread and red wine, to copy our Lord's example. The cordial welcome is here extended to all persons of good will, whether consecrated or not, to attend this significant and blessed event. What are the privileges to be gained by attending? Who participate? Must I? The answers to these questions and others will be satisfactorily answered at these gatherings. All in attendance will gain peace of mind and the unity of Jehovah's people will increase world-wide as they acquire a full understanding and appreciation of this occasion. Last year over a half million persons attended. Why not be one of these this year and accept the invitation that is being extended to many more in The Watchtower through the medium of 35 languages? After the Memorial appropriate service announcements for those assembled may be made, a closing song sung, and the meeting dismissed with prayer. A report should be made to the Society of the entire number attending each gathering, and the number of those partaking of the emblems. saw mabA osfA evl nort tarr hortot kaw to esse odt immagnanta odt to mobilw odt ton nort fart come mnm odT evE bna mabA abnemomoe ton was mnm odT oALA mnmow odt evE brow wen odt ni notlostruze a even \\\"WATCHTOWER\\\" STUDIES Week of March 25: The Poor Lifted Up and Comforted. Week of April 1: Beggar and Rich Man Experience a Change.\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1951-02-15\",\"publication_year\":1951,\"publication_month\":2,\"publication_day\":15,\"start_offset\":108249,\"end_offset\":109886,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12069\",\"chunk_id\":\"1369740\",\"chunk_index\":29,\"title\":\"The Watchtower, February 1, 1951 \u2014 The Watchtower\u20141951\",\"url\":\"https://thewt.org/api/rag/article/12069/redirect?text=Nisan%2014%20is%20the%20proper%20time%20to%20observe%20the%20Lord's%20evening%20meal%2C%20and%20in%20this%20year%2C%201951%2C%20it%20is%20after%20sunset%20(or%20after%206%20p.m.)%20of%20Friday%2C%20March%2023.%20All%20companies%2C\",\"excerpt\":\"Nisan 14 is the proper time to observe the Lord's evening meal, and in this year, 1951, it is after sunset (or after 6 p.m.) of Friday, March 23. All companies, units and other groups of consecrated persons and those of good will should assemble. After having a Kingdom song and the opening prayer, some consecrated person, preferably one of Jehovah's anointed ones, should deliver a talk on the Lord's evening meal. The emblems should be unleavened bread and red wine, to copy our Lord's example. The cordial welcome is here extended to all persons of good will, whether consecrated or not, to attend this significant and blessed event. What are the privileges to be gained by attending? Who participate? Must I? The answers to these questions and others will be satisfactorily answered at these gatherings. All in attendance will gain peace of mind and the unity of Jehovah's people will increase world-wide as they acquire a full understanding and appreciation of this occasion. Last year over a half million persons attended. Why not be one of these this year and accept the invitation that is being extended to many more in The Watchtower through the medium of 35 languages? After the Memorial appropriate service announcements for those assembled may be made, a closing song sung, and the meeting dismissed with prayer. A report should be made to the Society of the entire number attending each gathering, and the number of those partaking of the emblems. baldness gritter or even not determined by the determination of the baldness of the hair to sham \\\"WATCHTOWER\\\" STUDIES Week of March 11: Why Jehovah's Witnesses Are Not Pacifists, \\\\parallel 1-20; and Pacifism and Conscientious Objection\u2014Is There a Difference? \\\\parallel 1-5. Week of March 18: Pacifism and Conscientious Objection\u2014Is There a Difference? 6-25.\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1951-02-01\",\"publication_year\":1951,\"publication_month\":2,\"publication_day\":1,\"start_offset\":109161,\"end_offset\":110952,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12133\",\"chunk_id\":\"1371590\",\"chunk_index\":25,\"title\":\"The Watchtower, October 1, 1953 \u2014 The Watchtower\u20141953\",\"url\":\"https://thewt.org/api/rag/article/12133/redirect?text=obiw-notteoro%20as%20evroe%20mus%20vtooa%20blroW%20wsM%20ort%20airdt%20The%20valley%20of%20central%20will%20be%20called%20The%20Vale%20by%20Cog's%20Mod%20and%20the%20symbolic%20city%20already%20will%20be%20called%20Hem\",\"excerpt\":\"obiw-notteoro as evroe mus vtooa blroW wsM ort airdt The valley of central will be called The Vale by Cog's Mod and the symbolic city already will be called Hemondri (that is, Mod) as a memorial to Todoyard's victory over Cog's mod.\u2014Excellent 80:11-10, AT, AB. an everlasting witness to Godovorss vital cation victory by relating it to all the add- ition born in the new world, yes, to all those who will be brought forth to life so central by the resurrection of the dead. We here, in the face of gathering enemies, we stand today in this land of restored bristle nasty. God grant us to maintain our stand a basal activity by consoleless victory vigilant grunt until this endtimeagog. the proclaiming of the good news of the kingdom by Christ, we have no need to fear, neither from the formation of Jesus of God nor from the awesome air of Jerusalem's supreme display of faith battle might, for Jesus will never convert daily night could. But God will never histology we from our God-given land. De- \\\"WATCHTOWER\\\" STUDIES Week of November 8: The Attack by Gog of Magog, 1-21. CHECK YOUR MEMORY After reading this issue of \\\"The Watchtower\\\", do you remember\u2014 How some who think they are awake are actually asleep? P. 579, 3. When war broke out in heaven, between whom, and with what result? P. 582, 12. How the Bible pictured and foretold the League of Nations and the United Nations? P. 582,14. What is pictured by Gog? P. 583, 17. What release has special significance relative to the name Jehovah? P. 588, \\\\textcircled{3} . How many attended the public lecture on the closing day of the assembly? P. 595, \\\\textcircled{1} . What fact blasts the false charge that Jehovah's witnesses are Communists? P. 595, \\\\textcircled{6} . In Ezekiel's prophecy, what Magog pictures? P. 596, \\\\textcircled{10} . What is represented by Masheeh and How widespread is the preaching work of Jehovah's witnesses? P. 584, 11. How many new publications were released\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1953-10-01\",\"publication_year\":1953,\"publication_month\":10,\"publication_day\":1,\"start_offset\":94770,\"end_offset\":97363,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12094\",\"chunk_id\":\"1370469\",\"chunk_index\":29,\"title\":\"The Watchtower, February 15, 1952 \u2014 The Watchtower\u20141952\",\"url\":\"https://thewt.org/api/rag/article/12094/redirect?text=So%20when%20Moffatt%20refers%20to%20Wisdom%20as%20Jehovah's%20foster%20child%20he%20means%20that%20this%20Son%20is%20a%20favorite%20child%2C%20nursed%2C%20nourished%2C%20cherished%2C%20guarded.%20Moffatt%20is%20not%20mea\",\"excerpt\":\"So when Moffatt refers to Wisdom as Jehovah's foster child he means that this Son is a favorite child, nursed, nourished, cherished, guarded. Moffatt is not meaning to say Wisdom is an adopted child in the modern legal sense of foster child. How could he mean this, when in the preceding verses Moffatt's translation shows Wisdom was created by Jehovah, formed and fashioned by Him as the \\\"first of his creation\\\"? for wilt in aming thir on al ororit anima FAITHFUL TO DEATH Friends of the truth throughout the earth will be interested to learn of the death of one who played a prominent part in the affairs of the Watch Tower Bible & Tract Society for many years, Clayton J. Woodworth. An editor and textbook writer before coming into the Society's service, he first became a member of the Brooklyn Bethel family in 1912, renewing this membership after a necessary interruption August 1, 1919. He was the writer of the commentary on The Revelation contained in the noted The Finished Mystery which the Society published in 1917. For his part in this and other Society matters he was one of the seven brothers, including the Society's then president, J. F. Rutherford, who were sent to Atlanta Federal Penitentiary on false charges at the climax of World War I in 1918 but were released in 1919 and exonerated thereafter. Following his release in 1919 Brother Woodworth was made editor of the Society's newly introduced magazine The Golden Age. He remained editor when the magazine's name was changed to Consolation in 1937, to carry on as such until 1946. Because of advancing years he was relieved of this when the magazine was given a new change of name to Awake! For years he served as a member and director of the New York Corporation, People's Pulpit Association and Watchtower Bible and Tract Society, Inc. He continued joyfully active at other duties assigned to him till his illness made this recently impossible. He died at the ripe old age of 81, loyal to the faith and\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1952-02-15\",\"publication_year\":1952,\"publication_month\":2,\"publication_day\":15,\"start_offset\":108615,\"end_offset\":111329,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12092\",\"chunk_id\":\"1370409\",\"chunk_index\":28,\"title\":\"The Watchtower, January 15, 1952 \u2014 The Watchtower\u20141952\",\"url\":\"https://thewt.org/api/rag/article/12092/redirect?text=That%20is%20what%20they%20love%2C%20and%20they%20are%20looking%20forward%20to%20enjoying%20those%20things.%20Oh%2C%20they%20understand%20their%20Bible.%20They%20have%20a%20very%20advanced%20comprehension%20of%20the%20d\",\"excerpt\":\"That is what they love, and they are looking forward to enjoying those things. Oh, they understand their Bible. They have a very advanced comprehension of the doctrines and truths of the Bible. But when you talk to them, that is the way they express themselves. They have no desire for the heavenly things at all. They do not want to be like an angel, or even see God face to face, beholding him in his supernal glory. That would be wonderful, they admit, more so than any possible earthly blessings; but they just do not have such desires or hopes in them. So, it seems that after you have inspected the matter of time, the possession of God's spirit, his dealings with you, then you have to take into consideration, \\\"What are my real, sincere, heartfelt hopes in this matter?\\\" Then you decide your position; no one else can decide for you. Decide whether you have the consuming spiritual aspirations. If so, then follow through with those. That is in your system and you cannot get it out, so act accordingly. Participate in the Memorial emblems. Whereas, if you do not have that hope, if you are divided and uncertain, then it appears that you are of the earthly class, and hence should not partake of the emblems at Memorial time. worid seasions and 8 Phillips amans chapel \\\"the quiet most beautiful witness with our spirit that we are Dobbs's children and nobly vinesed in the heavenly Kingdom and good people who have a love of us\\\": \\\"For we love you all so much that it is soothing, does the thing, does the good for us.\\\" If he concludes in your life availible of going to some confidence that he will be well aware and you are just good and wise as one gnificent you tarit to going to qoof tarit the hope or going to qoof tarit you It will now answer how good it \\\"bworo tessg\\\" do consonance by the heaviest dots. Some of the consonants are very pronounced in the work and have an important role in it but not all that noy when you talk to them. The following are the results\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1952-01-15\",\"publication_year\":1952,\"publication_month\":1,\"publication_day\":15,\"start_offset\":106736,\"end_offset\":109514,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12095\",\"chunk_id\":\"1370498\",\"chunk_index\":28,\"title\":\"The Watchtower, March 1, 1952 \u2014 The Watchtower\u20141952\",\"url\":\"https://thewt.org/api/rag/article/12095/redirect?text=On%20page%20211%20it%20is%20showing%20how%20the%20Buddhist%20system%20taught%20a%20doctrine%20of%20purgatory%20many%20centuries%20before%20the%20organizing%20of%20the%20Roman%20Catholic%20system%20in%20the%20fourth\",\"excerpt\":\"On page 211 it is showing how the Buddhist system taught a doctrine of purgatory many centuries before the organizing of the Roman Catholic system in the fourth century A.D. But on page 274, and the preceding pages, it is showing how various pagan doctrines were incorporated into the Roman Catholic religion. As far as Catholic doctrine is concerned, Pope Gregory the Great did (to use his own language) discover purgatory. He claimed to do so by means of apparitions and visions. He was the first one to introduce it as a \\\"Christian\\\" doctrine, incorporating it into Roman Catholic Church teaching, which was and is apostate Christianity. So the setting supplies a limitation to the scope of the statement on page 274, which is discussing popes and their innovations, whereas on page 211 the statement is more general, unlimited by its setting, and denying Pope Gregory's claim. Hence when viewed in their proper settings, the statements are not contradictory. The book Which the Designer Will Wear No matter for anyone thinks that the designer will bearvoo got Dr. Stats in Ms. eq no nor T.\\\" (C.A 100 300 vignimess those who \\\"votating history statements vrotolb York on page SA and the previous word gnwords conjugated into Roman Catteliae nomen edt oral betrothogico people born once in Cattelia as tel BA 1952 MEMORIAL ANNOUNCEMENT Thursday, April 10, 1952, at sunset, or at 6 p.m., Standard Time, is the beginning of Nisan 14. That evening is the time for observing the memorial of the Lord's evening meal. All companies, units and other groups of persons dedicated to Jehovah's service should assemble together, along with those persons of good will, and observe the occasion. Keeping the memorial of the Lord's evening meal is the privilege of all true followers of the Lord Jesus. (1 Cor. 11:20-26, NW) In joyful and thankful commemoration, these true worshipers will assemble at the appropriate time, opening their meeting with song and prayer. A dedicated and baptized serva\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1952-03-01\",\"publication_year\":1952,\"publication_month\":3,\"publication_day\":1,\"start_offset\":108512,\"end_offset\":111452,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"3950\",\"chunk_id\":\"1219690\",\"chunk_index\":28,\"title\":\"Awake!, July 22, 1955 \u2014 Awake!\u20141955\",\"url\":\"https://thewt.org/api/rag/article/3950/redirect?text=By%20December%2C%201957%2C%20it%20expecte%20to%20have%20ready%20for%20flight%20testing%20the%20DCS%2C%20a%20swept-back-wing%20jet%20with%20four%20Pratt%20%26%20Whitney%20J-57%20engines.%20It%20will%20be%20capable%20of%20carr\",\"excerpt\":\"By December, 1957, it expecte to have ready for flight testing the DCS, a swept-back-wing jet with four Pratt & Whitney J-57 engines. It will be capable of carrying from 80 to 125 passengers at speeds up to 550 miles an hour. Despite its speed, the plane win operate from major air terminals \u201cat costs even lower than current passenger models.\u201d Flying time from Los Angeles to New York would be four and a half hours, from New York to Paris six and a half hours. U.S.: \u201cA Highway Epidemic\u201d During the Memorial Day holiday week end. an estimated 40,900.000 cars were whizzing across American highways, With so many cars on the roads, the National Safety Council forecast that 360 persons would die on the highways before the week end was over. When the Associated Press compiled the figures, it found that deaths exceeded the prediction and even set a new record for U.S, highway deaths; 368 jiersons lost their lives because of auto accidents. The former high for the same holiday week end was set in 1952 with 363 deaths. N. H. Dearborn, president of the National Safety Council, commented on the new record fcr highway deaths: \u201cIf that many people had died v.'ct the weekend In a nationwide epidemic, you can bet that the whole country\u2019 would be taking frantic steps to see that it would never happen again. Well, these people did dte from an. epidemic\u2014a highway epidemic. We might call it the three l's \u2014incompetence, indifference and irresponsibility.\u201d ^T'HIS GOOD NEWS OF THE KINGDOM,\u201d said Jesus, \u201cwill 'J- be preached in all the inhabited earth for the purpose of a witness to all the nations, and then the accomplished end will come.\u201d (Matthew 24:14, New World Trans.) The publication of the booklet by the title />\\\"This Good News of the Kingdom\u201d is playing its part in making this prophetic utterance an accomplished fact. Obedience to the instructions of Jesus prompts its distribution. Read what the Kingdom will mean to people of good will toward God in all nations. A copy\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1955-07-22\",\"publication_year\":1955,\"publication_month\":7,\"publication_day\":22,\"start_offset\":45702,\"end_offset\":48868,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12080\",\"chunk_id\":\"1370053\",\"chunk_index\":25,\"title\":\"The Watchtower, July 15, 1951 \u2014 The Watchtower\u20141951\",\"url\":\"https://thewt.org/api/rag/article/12080/redirect?text=That%20is%20why%20criminals%20considered%20unworthy%20of%20a%20resurrection%20were%20unceremoniously%20tossed%20into%20the%20Valley%20of%20Hinnom%2C%20or%20Gehenna%2C%20where%20their%20bodies%20were%20consumed%2C\",\"excerpt\":\"That is why criminals considered unworthy of a resurrection were unceremoniously tossed into the Valley of Hinnom, or Gehenna, where their bodies were consumed, unlamented, unburied, without any tomb to remind of or memorialize their former existence. So those not \\\"in the memorial tombs\\\", or not thus symbolized as being in God's memory, will not be remembered at resurrection time. What this means to us today is that those now living in this time of judgment and who fail for one reason or another to take a stand for Jehovah, and are therefore slain by him at the battle of Armageddon, will not be retained in his memory for a resurrection. That this group will include the majority of humans now living on earth is shown by Jeremiah 25:33: \\\"The slain of the Lord shall be at that day from one end of the earth even unto the other end of the earth: they shall not be lamented, neither gathered, nor buried; they shall be dung upon the ground.\\\" These vast numbers slain by Jehovah and likened to dung strewn over the earth could hardly be considered as being \\\"in the memorial tombs\\\" for Christ to remember and call forth during the Millennium. Why did Jesus tell healed ones to tell no one of the miracles performed on them, and why did he tell his disciples to tell no one that he was the Christ?\u2014M. C., Ohio. After two blind men had received sight from Jesus, he \\\"sternly charged them, saying: 'See that nobody gets to know it.'\\\" (Matt. 9:30, NW) After cleansing a leper Jesus \\\"gave him strict orders and at once sent him away, and said to him: 'See you tell nobody a thing, but go show yourself to the priest and offer in behalf of your cleansing the things Moses directed, for the purpose of a witness to them.'\\\" But the man spread abroad the account of the miracle \\\"so that Jesus was no longer able to enter openly into a city\\\" because of the throngs that hindered his movements. (Mark 1:40-45, NW) After curing a man that was deaf and afflicted with a speech impediment Jesus\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1951-07-15\",\"publication_year\":1951,\"publication_month\":7,\"publication_day\":15,\"start_offset\":100769,\"end_offset\":104109,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12048\",\"chunk_id\":\"1369143\",\"chunk_index\":1,\"title\":\"The Watchtower, March 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12048/redirect?text=We%20should%20like%20this%20twelfth%20Watchtower%20campaign%20to%20realize%20a%20peak%20of%20subscriptions.%20If%20you%20are%20in%20favor%20of%20that%2C%20join%20us%20in%20the%20campaign.%20Write%20us%2C%20should%20you%20n\",\"excerpt\":\"We should like this twelfth Watchtower campaign to realize a peak of subscriptions. If you are in favor of that, join us in the campaign. Write us, should you need any assistance to that end. Each one's report will enhance the world-wide total. So submit your report on our form for such. \\\"WATCHTOWER\\\" STUDIES Week of April 30: \\\"Fearless at the World's End,\\\" 1-13 inclusive, also \\\"The Way to Remain Fearless to the Final End\\\". 1-9 inclusive, The Watchtower March 15, 1950. Week of May 7: \\\"The Way to Remain Fearless to the Final End,\\\" 10-30 inclusive, The Watchtower March 15, 1950. ITS MISSION THIS journal is published for the purpose of enabling the people to know Jehovah God and his purposes as expressed in the Bible. It publishes Bible instruction specifically designed to aid Jehovah's witnesses and all people of good-will. It arranges systematic Bible study for its readers and the Society supplies other literature to aid in such studies. It publishes suitable material for radio broadcasting and for other means of public instruction in the Scriptures. It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. Notice to Subscribers: Remittances should be sent to office in your country in compliance with regulations to guarantee safe delivery of money. Remittances are accepted at Brooklyn from countries where no office is located, by international money order only. Subscription rates in different countries are stated below in local currency. Notice of expiration (with renewal blank) is sent at least two issues before subscription expires. Change of address when\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-15\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":15,\"start_offset\":4086,\"end_offset\":7588,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"12094\",\"chunk_id\":\"1370445\",\"chunk_index\":5,\"title\":\"The Watchtower, February 15, 1952 \u2014 The Watchtower\u20141952\",\"url\":\"https://thewt.org/api/rag/article/12094/redirect?text=cruelties%20been%20perpetrated.%20All%20this%20is%20a%20proof%20of%20very%20poor%20spiritual%20health%20owing%20to%20a%20failure%20to%20discern%20the%20Lord's%20body.%20The%20great%20dispute%20over%20what%20words%20m\",\"excerpt\":\"cruelties been perpetrated. All this is a proof of very poor spiritual health owing to a failure to discern the Lord's body. The great dispute over what words mean has led to all kinds of ungodliness. That we may have before us the account of Jesus' words and of the privileges he conferred upon his followers, we here quote the account of his introducing the Memorial evening meal to his true disciples: \\\"And the disciples did as Jesus ordered them, and they got things ready for the passover. When, now, it had become evening, he was reclining at the table with the twelve disciples. . . As they continued eating, Jesus took a loaf and, after saying a blessing, he broke it and, giving it to the disciples, he said: 'Take, eat. This means my body.' Also he took a cup and, having given thanks, he gave it to them, saying: 'Drink out of it, all of you; for this means my \\\"blood of the covenant\\\" which is to be poured out in behalf of many for forgiveness of sins. But I tell you, I will by no means drink henceforth any of this product of the vine until that day when I drink it new with you in the kingdom of my Father.'\\\"\u2014Matt. 26:19-29, NW; Mark 14:22-25, Mo. Many are sure to object to the translation above quoted from. Why? Because it reads, \\\"This means my body,\\\" \\\"This means my blood.\\\" This, although Moffatt's translation reads, \\\"It means my body,\\\" \\\"This means my blood\\\"; and Chas. B. Williams' translation reads, \\\"It represents my body,\\\" \\\"This represents my blood.\\\" (See also the footnote of Weymouth's translation on Matthew 26:26.) The objectors will claim this is interpretation or exposition, and not translation. They insist on the reading of the Catholic Douay Version or the Protestant King James Version or Luther's Version, all of which read: \\\"This is my body,\\\" \\\"This is my blood.\\\" They claim that by Jesus' pronouncing these words some change was brought about materially or essentially in the unleavened bread and wine which he then handled. 10 Catholic clergy teach the doc\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1952-02-15\",\"publication_year\":1952,\"publication_month\":2,\"publication_day\":15,\"start_offset\":19174,\"end_offset\":22661,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12083\",\"chunk_id\":\"1370130\",\"chunk_index\":12,\"title\":\"The Watchtower, September 1, 1951 \u2014 The Watchtower\u20141951\",\"url\":\"https://thewt.org/api/rag/article/12083/redirect?text=To%20get%20a%20room%20requires%20payment%20of%20exorbitant%20fees%20of%20%22key%20money%22.%20Educated%20and%20wealthy%20businessmen%20from%20the%20cities%20of%20China%20may%20be%20found%20in%20Hong%20Kong.%20They%20fled\",\"excerpt\":\"To get a room requires payment of exorbitant fees of \\\"key money\\\". Educated and wealthy businessmen from the cities of China may be found in Hong Kong. They fled and left behind their business and wealth, preferring to hold onto life and not be accused by communist agents and penalized. Their stories were only of troubles for the people of China, the stories that always go with Communism. MESSAGE FROM SHANGHAI We had a message from our brothers in Shanghai to confirm that things are not good for the people there. It is especially difficult for the foreigners to do anything. They are often insulted or they may have their face slapped and there is no recourse to the police. It is just a matter of bearing it. The missionaries there are sticking with the local Chinese publishers and they want to help them as much as they can to grow mature in the truth and keep going in the service. In 1947 there were 9 publishers in China, and the report for 1951 shows 46; so there has been an increase. One hundred five attended the Memorial in Shanghai this year. There are also a few publishers in other cities. We pray that the good work will continue in China and that the suffering people may have some opportunity to hear the truth. Perhaps some day there will be a large organization of publishers in Hong Kong and they may have an opportunity to go into China and tell the people the truth. The progress made in Hong Kong is very encouraging and we hope it will continue. More missionaries could well be used there now, for great is the interest in Jehovah's new world. It is truly a privilege to know of Jehovah's blessed provision for those who love righteousness and that that new system of things is going into operation under the reigning King, Christ Jesus. That is the knowledge the people of China and all the world need and it is happifying to see that there are prospects for some of the Chinese people to share in the blessed new world of righteousness. Will the Stones\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1951-09-01\",\"publication_year\":1951,\"publication_month\":9,\"publication_day\":1,\"start_offset\":46666,\"end_offset\":50173,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12068\",\"chunk_id\":\"1369697\",\"chunk_index\":15,\"title\":\"The Watchtower, January 15, 1951 \u2014 The Watchtower\u20141951\",\"url\":\"https://thewt.org/api/rag/article/12068/redirect?text=Spencer%3B%20Verkuyl%2C%20Anderson%3B%20Torres%20Amat%2C%20D'Almelda%3B%20the%20Portuguese%20Brazilian%20Bible%3B%20Elberfelder%20German%3B%20Centenary%20Version%3B%20Basic%20English%3B%20Westminster%20Version%3B%20t\",\"excerpt\":\"Spencer; Verkuyl, Anderson; Torres Amat, D'Almelda; the Portuguese Brazilian Bible; Elberfelder German; Centenary Version; Basic English; Westminster Version; the Latin Vulgate; and Douay Version. Were the bread and wine transubstantiated? So how were they used? To what was Jesus referring by his words \\\"my body\\\"? What scriptures bear this out? What is Paul's commentary on their meaning at 1 Corinthians 10? So what does partaking of the loaf mean? Whom does this debar? 22 The body of Christ was represented by the \\\"one loaf\\\", and the members of that spiritual body \\\"are all partaking of that one loaf\\\". For that reason there must be complete unity among them, for \\\"we, although many, are one body\\\". (1 Cor. 10:17, NW) Our unity must be not merely with one another, but particularly with the Head Jesus Christ. He is the Principal One. We must remember him. We must keep \\\"holding fast to the head, to the one from whom all the body, being supplied and harmoniously joined together by means of its joints and ligaments, goes on growing with the growth which God gives\\\". (Col. 2:19, What must therefore exist between partakers of the loaf? How? NW) It was because of arguing this vital matter of unity in his first letter to the Corinthians that the apostle suddenly made reference in the tenth chapter to the Lord's evening meal, or the Memorial. He held before them as a warning example the Israelites in the wilderness who fell away from Jehovah God to the worship of idols representing demons, so committing spiritual as well as physical fornication. He then warned his fellow Christians to \\\"flee from idolatry\\\". As an argument for them to do this he told them to consider what he had to say about the Lord's evening meal. The basic thought of that meal was oneness with Christ. PARTICIPATION WITH DEMONS FORBIDDEN THE apostle Paul followed up his explanation of the Lord's evening meal saying: \\\"Because there is one loaf, we, although many, are one body, for we\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1951-01-15\",\"publication_year\":1951,\"publication_month\":1,\"publication_day\":15,\"start_offset\":57304,\"end_offset\":60893,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"partakers\"]},{\"article_id\":\"12049\",\"chunk_id\":\"1369169\",\"chunk_index\":1,\"title\":\"The Watchtower, April 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12049/redirect?text=THIS%20journal%20is%20published%20for%20the%20purpose%20of%20enabling%20the%20people%20to%20know%20Jehovah%20God%20and%20his%20purposes%20as%20expressed%20in%20the%20Bible.%20It%20publishes%20Bible%20instruction%20\",\"excerpt\":\"THIS journal is published for the purpose of enabling the people to know Jehovah God and his purposes as expressed in the Bible. It publishes Bible instruction specifically designed to aid Jehovah's witnesses and all people of good-will. It arranges systematic Bible study for its readers and the Society supplies other literature to aid in such studies. It publishes suitable material for radio broadcasting and for other means of public instruction in the Scriptures. It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. \\\"WATCHTOWER\\\" STUDY Week of May 14: \\\"Divine Education Bears Good Fruit,\\\" 1-22 inclusive, The Watchtower April 1, 1950. (See also page 103) Offices Yearly Subscription Rate America (U.S.), 117 Adams St., Brooklyn 1, N.Y. $1.00 Australia, 11 Beresford Rd., Strathfield, N.S.W. 6s British West Indies, 21 Taylor St., Woodbrook, Port of Spain, Trinidad $1.25 Burma, 39 Signal Pagoda Road, Rangoon Rs. 3/8 Canada, 40 Irwin Ave., Toronto 5, Ontario $1.00 England, 34 Craven Terrace, London, W. 2 5s India, 167 Love Lane, Bombay 27 Rs. 3/8 Jamaica, 151 King St., Kingston 5s Newfoundland, Post Box 521, St. John's $1.00 New Zealand, G.P.O. Box 30, Wellington, C. 1 6s Nigeria, West Africa, P.O. Box 695, Lagos 5s Philippine Republic, 104 Roosevelt Road, San Francisco del Monte, Quezon City 2 pesos South Africa, 623 Boston House, Cape Town 5s T. Hawaii, 1228 Pensacola St., Honolulu 14 $1.00 ALL SINCERE STUDENTS OF THE BIBLE who by reason of infirmity, poverty or adversity are unable to pay the subscription price may have The Watcht\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-04-01\",\"publication_year\":1950,\"publication_month\":4,\"publication_day\":1,\"start_offset\":3862,\"end_offset\":7454,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"12180\",\"chunk_id\":\"1372938\",\"chunk_index\":10,\"title\":\"The Watchtower, September 15, 1955 \u2014 The Watchtower\u20141955\",\"url\":\"https://thewt.org/api/rag/article/12180/redirect?text=These%20refugees%20had%20become%20pioneers%20in%20Britain%2C%20but%20later%2C%20when%20the%20war%20intensified%2C%20the%20government%20interned%20them%20in%20a%20camp%20on%20the%20Isle%20of%20Man%20for%20the%20duration%20o\",\"excerpt\":\"These refugees had become pioneers in Britain, but later, when the war intensified, the government interned them in a camp on the Isle of Man for the duration of the war. Also American and Swiss nationals of the witnesses were deported from the British Isles. So, despite heavy restrictions and war limitations, Jehovah's witnesses in Britain maintained their neutrality, keeping their integrity to their God. The fight for freedom to worship Jehovah did not subside or die out in Britain. Rather it was waged more intensively than ever before. In Canada, too, the story of the exploits of Jehovah's witnesses became truly thrilling. In earlier years of the Society the work in Canada developed under the Brooklyn office along with the American congregations. Eventually, in 1918, a separate branch office was established in Winnipeg. c Then after the close of World War I, and shortly after removal of the ban against the witnesses in Canada January 1, 1920, the Society's Canadian office was transferred to Toronto. d In 1925 the charitable corporation named INTERNATIONAL BIBLE STUDENTS ASSOCIATION OF CANADA was organized, it becoming the owner of the branch headquarters property. e The work advanced fairly well through the years but, due to the deflection of some, administrative changes were necessary in 1936. Better spiritual conditions resulted, with a greater forward movement in the witness work. f All along, in Catholic Quebec strong opposition was encountered, including continued arrests. However, the real \\\"Battle of Quebec\\\" came to be reserved for oncoming postwar years, as we shall later see. On July 4,1940, at the peak of Hitler's European conquests, the then Canadian minister of justice Ernest la Pointe, a Quebec Catholic, passed an order in council that placed a total ban on the activities of Jehovah's witnesses and their Canadian corporation, the I.B.S.A. of Canada. With war reversals at their peak for the democracies, Jehovah's witnesses were\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1955-09-15\",\"publication_year\":1955,\"publication_month\":9,\"publication_day\":15,\"start_offset\":37908,\"end_offset\":41508,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12121\",\"chunk_id\":\"1371232\",\"chunk_index\":12,\"title\":\"The Watchtower, April 1, 1953 \u2014 The Watchtower\u20141953\",\"url\":\"https://thewt.org/api/rag/article/12121/redirect?text=3%3A13%2C%20NW)%20And%2C%20since%20most%20of%20Adam's%20offspring%20lie%20sleeping%20in%20the%20grave%2C%20the%20ransom%20assures%20that%20all%20such%20as%20are%20in%20the%20memory%20of%20God%20will%20have%20a%20resurrection%3A%20\",\"excerpt\":\"3:13, NW) And, since most of Adam's offspring lie sleeping in the grave, the ransom assures that all such as are in the memory of God will have a resurrection: \\\"Do not marvel at this, because the hour is coming in which all those in the memorial tombs will hear his voice and come out, those who did good things to a resurrection of life, those who practiced vile things to a resurrection of judgment.\\\" John 5:28, 29, NW. Bible prophecy shows that the new world is at the door and God's Word holds out the hope that many now living will pass through the period of transition from this old system of things to the new system of things, just as did Noah and his family. And, since in that new world all sin, sickness and death will be done away with, it can be confidently stated that some now living will never see death, because of surviving into the new world. Toward them apply the words of Jesus recorded at John 8:51 and John 11:26 (NW): \\\"Most truly I say to you, If anyone observes my word, he will never see death at all.\\\" \\\"He that exercises faith in me, even though he dies, will come to life, and everyone that is living and exercises faith in me will never die at all.\\\" Thus by means of the ransom the effects of Adam's transgression will be wiped out as regards all those who love truth and righteousness and who avail themselves of the opportunity for life that God presents to them. By it God will be shown to be, not only a God of perfect justice, but also a God of perfect wisdom, almighty power and, above all, a God of love. Additionally, by the ransom God vindicates his supremacy. He demonstrates that regardless of what his creatures, spirit or human, may or may not do, his purposes will be accomplished; his word will not return to him void. (Isa. 55:11) And finally thereby he is able to reward all those of Adam's offspring who prove the Devil a liar by maintaining their integrity in spite of all that the Devil can bring against them in the way of temptation and\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1953-04-01\",\"publication_year\":1953,\"publication_month\":4,\"publication_day\":1,\"start_offset\":46384,\"end_offset\":50016,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"4260\",\"chunk_id\":\"1220113\",\"chunk_index\":25,\"title\":\"Awake!, March 22, 1956 \u2014 Awake!\u20141956\",\"url\":\"https://thewt.org/api/rag/article/4260/redirect?text=ier%2C%20though%20voted%20In%20with%20an%20impressive%20majority%2C%20can%20count%20with%20certainty%20on%20about%20only%20170%20votes%20of%20his%20own%20coalition%20in%20future%20tests.%20Did%20this%20mean%20the%20gover\",\"excerpt\":\"ier, though voted In with an impressive majority, can count with certainty on about only 170 votes of his own coalition in future tests. Did this mean the government would collapse in a month or two? Observers did not think so. They pointed out that in the past French minority governments have lasted about as long as ministries claiming majority support\u2014about six months. \\\"Algeria Is French!\u201d <\u2022> Algeria is France's huge North African territory (four times as large as France). More than 80 percent of its 9,500,000 population are Moslems. For 16 months Moslem nationalists have been waging a campaign of terror that has turned Algeria into one of the most strife-ridden areas in the world. To bring peace to Algeria new French Premier Guy Mollet worked out a program. It provided for (1) free elections for a representative Algerian government and for <2) negotiations between Algerian leaders and Paris for Algerian home rule. In February Premier Mollet went to Algeria to set the program in\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1956-03-22\",\"publication_year\":1956,\"publication_month\":3,\"publication_day\":22,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12068\",\"chunk_id\":\"1369703\",\"chunk_index\":21,\"title\":\"The Watchtower, January 15, 1951 \u2014 The Watchtower\u20141951\",\"url\":\"https://thewt.org/api/rag/article/12068/redirect?text=This%20is%20the%20bread%20that%20comes%20down%20from%20heaven%2C%20so%20that%20anyone%20may%20eat%20of%20it%20and%20not%20die.%22%20So%20he%20explained%20that%20the%20bread%20he%20gave%20for%20the%20life%20of%20the%20world%20was%20h\",\"excerpt\":\"This is the bread that comes down from heaven, so that anyone may eat of it and not die.\\\" So he explained that the bread he gave for the life of the world was his flesh. (John In whose remembrance is it drunk, and why? Why, then, is the Memorial cup not for the \\\"other sheep\\\" to drink? Does not John 6:51 indicate all believers should partake? What discussion led up to that statement, and how does bread correspond to the flesh Jesus gives for the world's life? 6:48-51, NW) However, those Israelites in the wilderness did not drink blood of any kind, for they were forbidden to do so, not only by the divine covenant with Noah their ancestor but also by the stated terms of the Law covenant through their mediator Moses. The manna from heaven which they ate was bloodless, and in this sense it was like Jesus' flesh. Flesh could not be eaten unless drained of its blood. Hence what obedient mankind of the new world will partake of for everlasting life will be like bloodless flesh, which Jesus provided by coming down from heaven. 24 So Jesus spoke of something more than the manna for the life of the world when he said: \\\"Most truly I say to you, Unless you eat the flesh of the Son of man and drink his blood, you have no life in you. He that feeds on my flesh and drinks my blood has everlasting life, and I shall resurrect him at the last day; for my flesh is true food, and my blood is true drink. He that feeds on my flesh and drinks my blood remains in union with me, and I in union with him. Just as the living Father sent me forth and I live because of the Father, he also that feeds on me, even that one will live because of me. This is the bread that came down from heaven. It is not as when your forefathers ate and yet died. He that feeds on this bread will live forever.\\\" John 6:53-58, NW. 25 Note that Jesus here said that those drinking his blood as well as eating his flesh remain in union with him and he in union with them. This means that they are made m\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1951-01-15\",\"publication_year\":1951,\"publication_month\":1,\"publication_day\":15,\"start_offset\":78869,\"end_offset\":82537,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12142\",\"chunk_id\":\"1371836\",\"chunk_index\":16,\"title\":\"The Watchtower, February 15, 1954 \u2014 The Watchtower\u20141954\",\"url\":\"https://thewt.org/api/rag/article/12142/redirect?text=having%20the%20same%20faith%20in%20the%20one%20true%20God%2C%20who%20exists%20ever%2C%20and%20in%20that%20grand%20reward%20promised%20in%20the%20full%20outworking%20of%20that%20original%20promise.%20True%2C%20an%20addition\",\"excerpt\":\"having the same faith in the one true God, who exists ever, and in that grand reward promised in the full outworking of that original promise. True, an additional theme of a \\\"city\\\" was worked into the pattern as time went on, but the harmony is easily seen, for the King of that city, symbolizing God's ruling organization and government, is none other than the promised \\\"seed,\\\" the Son to whom God's not made according to chance, but according to a certain end in view. Then, in every step of the way and in every procedure involved, looking toward the ultimate attainment of that desired end, there must be strict conformity with the original pattern. Additions and enlargements may be brought in, but all must be in harmony with the initial pattern and the purpose connected therewith. See how true this is regarding those things we have just been discussing. In this case, the original pattern was not some tangible, material thing, but it was a word of promise given in Eden, the promise of a seed. That was the only promise Abel had as a foundation for faith, yet it was sufficient. woman gives birth, the King, Christ Jesus. 11 Also notice that that continuous chain does not end with those men of faith who lived and died before Christ came, but it is linked with those who follow after Christ, with Christ himself as the center and pivot of the whole group of witnesses. This is where we realize, as was mentioned earlier, how this study helps us to appreciate the need in this day of decision to pattern our lives after the right example, \\\"as we look intently at the leader and perfecter of our faith, Jesus,\\\" besides all the encouragement and admonition derived from that chain and \\\"cloud of witnesses surrounding us.\\\" (Heb. 12:1, 2, NW) Yes, we must have the same faith as they had, demonstrated in the same way, and looking to the same city. Like Abraham, Isaac and Jacob, we must prove ourselves to be \\\"strangers and temporary (a) What does a pattern always imply? (b) How\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1954-02-15\",\"publication_year\":1954,\"publication_month\":2,\"publication_day\":15,\"start_offset\":63736,\"end_offset\":67442,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"12047\",\"chunk_id\":\"1369117\",\"chunk_index\":1,\"title\":\"The Watchtower, March 1, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12047/redirect?text=It%20adheres%20strictly%20to%20the%20Bible%20as%20authority%20for%20its%20utterances.%20It%20is%20entirely%20free%20and%20separate%20from%20all%20religion%2C%20parties%2C%20sects%20or%20other%20worldly%20organizati\",\"excerpt\":\"It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. THIS journal is published for the purpose of enabling the people to know Jehovah God and his purposes as expressed in the Bible. It publishes Bible instruction specifically designed to aid Jehovah's witnesses and all people of good-will. It arranges systematic Bible study for its readers and the Society supplies other literature to aid in such studies. It publishes suitable material for radio broadcasting and for other means of public instruction in the Scriptures. Offices Yearly Subscription Rate America (U.S.), 117 Adams St., Brooklyn 1, N.Y. $1.00 Australia, 11 Beresford Rd., Strathfield, N.S.W. 6s British West Indies, 21 Taylor St., Woodbrook, Port of Spain, Trinidad $1.25 Burma, 39 Signal Pagoda Road, Rangoon Rs. 3/8 Canada, 40 Irwin Ave., Toronto 5, Ontario $1.00 England, 34 Craven Terrace, London, W. 2 5s India, 167 Love Lane, Bombay 27 Rs. 3/8 Jamaica, 151 King St., Kingston 5s Newfoundland, Post Box 521, St. John's $1.00 New Zealand, G. P.O. Box 30, Wellington, C. 1 6s Nigeria, West Africa, P.O. Box 695, Lagos 5s Philippine Republic, 104 Roosevelt Road, San Francisco del Monte, Quezon City 2 pesos South Africa, 623 Boston House, Cape Town 5s T. Hawaii, 1228 Pensacola St., Honolulu 14 $1.00 \\\"WATCHTOWER\\\" STUDIES Translations of this journal appear in many languages. ALL SINCERE STUDENTS OF THE BIBLE who by reason of infirmity, poverty or adversity are unable to pay the subscription price may have The Watchtower free upon written application to the publishers, made\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-03-01\",\"publication_year\":1950,\"publication_month\":3,\"publication_day\":1,\"start_offset\":3754,\"end_offset\":7477,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]}],\"result_count\":25,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"Memorial\" \"partakers\" \"United States\" OR \"Memorial attendance\"",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "12122",
+            "chunk_id": "1371258",
+            "chunk_index": 12,
+            "title": "The Watchtower, April 15, 1953 \u2014 The Watchtower\u20141953",
+            "url": "https://thewt.org/api/rag/article/12122/redirect?text=13%2C%20page%20413)%20Which%20calls%20to%20mind%20the%20time%20that%20the%20king%20of%20Babylon%2C%20when%20endeavoring%20to%20ascertain%20what%20course%20to%20take%2C%20among%20other%20forms%20of%20divination%20%22looked%20",
+            "excerpt": "13, page 413) Which calls to mind the time that the king of Babylon, when endeavoring to ascertain what course to take, among other forms of divination \"looked in the liver\".\u2014Ezek. 21:21. The seer, whose chief task was to interpret signs, dreams and omens, was second only to the general in the armies of ancient Greece. He was held to be inspired by the gods and his gift was supposed to run in families. In later times his office gained added importance because his presence implied sanction by the gods of the war being waged. In addition to the arts of divination and the interpretations by seers, the Greeks consulted oracles; the term coming from a Latin word meaning \"to speak, utter, pray\". The oracle was the \"medium by which a god reveals hidden knowledge or makes known the divine purpose\", and represented the most lucrative feature of the ancient Greek religion. The oldest oracular center was that of their chief god Zeus, situated at Dodona, where messages from Zeus were received from the rustling of the leaves of the sacred oak. The most famous and profitable of all oracular centers was that of Apollo (the Greek god of foreknowledge and wisdom), situated at Delphi, and which was consulted not only by Greeks from every part of the land but also by foreigners; kings and other rulers being among its foremost patrons. At Delphi 'the oracles were given forth by a priestess, the Pythia, who seated herself on a golden tripod above a chasm whence issued foul and poisonous vapors. Inspired by these, she, while in a state of religious frenzy, uttered words which were then arranged by prophets especially educated for the purpose, and given to the enquirers'. Many of the answers received were vague and sometimes susceptible to opposite interpretations. Those consulting the oracles paid handsomely for the vague, equivocal and even absolutely wrong information they received, thereby not only filling the temple of Apollo with treasures but necessitating the erection of\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1953-04-15",
+            "publication_year": 1953,
+            "publication_month": 4,
+            "publication_day": 15,
+            "start_offset": 45482,
+            "end_offset": 49806,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.569,
+            "scores": {
+              "vector": 0.633,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.569
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12114",
+            "chunk_id": "1371052",
+            "chunk_index": 25,
+            "title": "The Watchtower, December 15, 1952 \u2014 The Watchtower\u20141952",
+            "url": "https://thewt.org/api/rag/article/12114/redirect?text=Jehovah's%20Merciful%20Provision%20...%20617%20Jehovah's%20Theocratic%20Organization%20Today%20...%2076%20Jehovah's%20Witnesses%20Stand%20Firm%20in%20Albania%20...%20525%20Jubilee%20Trumpet%2C%20The%20...%202",
+            "excerpt": "Jehovah's Merciful Provision ... 617 Jehovah's Theocratic Organization Today ... 76 Jehovah's Witnesses Stand Firm in Albania ... 525 Jubilee Trumpet, The ... 208 Keeping Christ's Mental Attitude ... 661 'Keeping Strict Watch on How We Walk' ... 429 Keeping the Organization Clean ... 131 Legal Papers in Cookie Jar ... 652 'Let Each One Watch How He Builds' ... 425 \"Let Your Kingdom Come!\" ... 476 Lost Sheep Finds the Right Shepherd, A ... 115 Loyalty the Test ... 565 Luke, the Beloved Physician ... 493 Mark and His Gospel ... 585 Marking Those Who Sigh and Cry ... 677 Marriage Ceremony, The ... 355 Matthew, from Publican to Apostle ... 393 Mature View of Dedication, A ... 504 Maturity Essential to Increase ... 533 Memorial\u2014Are You Entitled to Partake? The ... 101 Ministers of Good News at Your Door ... 323 Miracle of the Transfiguration, The ... 461 Missionary Activity in the Gold Coast ... 424 Missionary Work Spreads Liberty and Love ... 291 Modern Idolatry Foreshadowed ... 713 Name of Jehovah a Strong Tower, The ... 589 Need to Awake, The ... 579 New \"Bible\" Omits God ... 638 1914 a Marked Year! ... 260 No Division in the Mosaic Law ... 149 \"Not the Kind That Shrink Back\"' ... 612 Obedience Leads to Life ... 557 Only One Catholic Church? ... 453 Opposed Pure Worship Flourishes in Eastern Mediterranean Lands ... 237 Organizing for the Ministry ... 12 \"Out of the Mouth of Babes\" ... 83 Paganism Routed ... 48 Palestine in Spring 1952 ... 553 Papal Unity versus Communism ... 35 Patriarchal Society ... 432 Paul, Apostle to the Nations ... 520 Pharisees Past and Present ... 148 Pinning the Blame on the One Responsible ... 201 Power and Presence of Our Lord Jesus Christ ... 467 Preaching Effectively at the Doors ... 324 Preaching in West Africa ... 664 Princes' Just Rule ... 588 Propriety of Disfellowshiping ... 137 Publish Uplift and Comfort for the Poor ... 157\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1952-12-15",
+            "publication_year": 1952,
+            "publication_month": 12,
+            "publication_day": 15,
+            "start_offset": 117320,
+            "end_offset": 121740,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.561,
+            "scores": {
+              "vector": 0.625,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.561
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12139",
+            "chunk_id": "1371755",
+            "chunk_index": 25,
+            "title": "The Watchtower, January 1, 1954 \u2014 The Watchtower\u20141954",
+            "url": "https://thewt.org/api/rag/article/12139/redirect?text=When%20the%20group%20was%20asked%20by%20Jehovah's%20witnesses%20if%20they%20would%20like%20to%20hear%20more%2C%20the%20owner%20of%20the%20hall%20offered%20the%20use%20of%20the%20hall%20free%20and%20volunteered%20to%20assis",
+            "excerpt": "When the group was asked by Jehovah's witnesses if they would like to hear more, the owner of the hall offered the use of the hall free and volunteered to assist in getting chairs. A Bible study was arranged for that soon became the talk of the district. For the first six months an average of forty attended the study, and eleven different ones already were sharing in telling others the good things they had learned. Individually Choosing the Destiny of Eternal Life ATALL times Jehovah's attributes of wisdom, love and power square with his justice. His love provided the ransom sacrifice of his Son so that he could be righteous in \"declaring righteous the man that has faith in Jesus.\" (Rom. 3:26, NW) Since he is never partial he would not arbitrarily bestow everlasting life on some regardless of their course of action and deny it to others regardless of their course. Deut.10:17;2 Chron.19:7, AT; Rom. 2:11; 6:23, NW.* Yet such an arbitrary course of action those attribute to Jehovah who hold to the teaching of predestination, quoting Paul at Romans 8:29,30, which states: \"For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, . . . Moreover whom he did predestinate, them he also called.\" According to them Jehovah predestinates the destiny of individuals without regard to their faith and works. But, in view of the plain testimony of the rest of the Scriptures showing that individuals may, yes, must choose life or death for themselves, we are forced to the conclusion that, since the Bible does not contradict itself, Paul was here referring to a class and not to individuals. For example, note how plainly Moses put the choice of life or death up to the Israelites: \"I have put life and death before you, the blessing and the malediction, and you must choose life in order that you may keep alive, you and your offspring, by loving Jehovah your God, by listening to his voice and by sticking to him, for he is your life and the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1954-01-01",
+            "publication_year": 1954,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 92219,
+            "end_offset": 96277,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.557,
+            "scores": {
+              "vector": 0.623,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.557
+            },
+            "matched_terms": [
+              "partakers"
+            ],
+            "matched_phrases": [
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "12075",
+            "chunk_id": "1369893",
+            "chunk_index": 10,
+            "title": "The Watchtower, May 1, 1951 \u2014 The Watchtower\u20141951",
+            "url": "https://thewt.org/api/rag/article/12075/redirect?text=THE%20disciple%20James%20speaks%20about%20the%20prayer%20of%20faith%20for%20the%20sick.%20Does%20he%20not%20contradict%20what%20has%20been%20said%20above%3F%20Let%20us%20examine%20his%20words%20on%20this%3A%20%22Is%20there%20a",
+            "excerpt": "THE disciple James speaks about the prayer of faith for the sick. Does he not contradict what has been said above? Let us examine his words on this: \"Is there anyone suffering evil among you? Let him carry on prayer. Is there anyone in good spirits? Let him sing psalms. Is there anyone sick among you? Let him call the older men of the congregation to him, and let them pray over him, rubbing him with oil in the name of Jehovah. And the prayer of faith will make the indisposed one well, and Jehovah will raise him up. Also if he has committed sins, it will be forgiven him.\"\u2014Jas. 5:13-15, NW. 2 The context makes it clear that James is here talking, not of physical, but of spiritual sickness. He first mentions suffering evil. That refers to \"suffering evil for the good news according to the power of God\". It means enduring some hardships for serving as a Christian witness of God and keeping one's integrity toward God. (2 Tim. 1:8, NW) So, if one is suffering thus, let him carry on prayer so as to be helped to continue faithful, advises James. But, James, what if anyone is in good spirits? \"Let him sing psalms.\" Doing so, he edifies himself and those hearing him. But what if anyone is not in good spirits? In other words, what if one is sick spiritually? The fact that James contrasts being sick with being in good spirits plainly indicates he is dealing with spiritual and not physical sickness. The course of treatment he now recommends also argues it is spiritual sickness. The older men of the congregation, who are full-grown in the faith and full of wisdom from above and acquainted with God's instructions, are the proper ones for the spiritually sick one to call in. If he were ailing physically, he would call in a doctor, if he could afford it, or would resort to some medicinal remedy. What are the older men of the congregation to do with the one sick spiritually? They are to pray over him, so that he can hear what they pray and can show he agrees, with his\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1951-05-01",
+            "publication_year": 1951,
+            "publication_month": 5,
+            "publication_day": 1,
+            "start_offset": 38088,
+            "end_offset": 42350,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.552,
+            "scores": {
+              "vector": 0.617,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.552
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12076",
+            "chunk_id": "1369932",
+            "chunk_index": 20,
+            "title": "The Watchtower, May 15, 1951 \u2014 The Watchtower\u20141951",
+            "url": "https://thewt.org/api/rag/article/12076/redirect?text=It%20is%20good%20from%20time%20to%20time%20for%20someone%20from%20the%20Society's%20headquarters%20at%20Brooklyn%20to%20visit%20these%20outlying%20congregations%2C%20missionary%20homes%20and%20branch%20offices%20",
+            "excerpt": "It is good from time to time for someone from the Society's headquarters at Brooklyn to visit these outlying congregations, missionary homes and branch offices to help them with their problems. So N. H. Knorr, president of the Society, and M. G. Henschel arranged another trip to visit those in distant fields engaging in the great harvest work of gathering together some of the \"other sheep\". In the course of the trip Brother Knorr sent reports of his experiences, which The Watchtower is pleased to publish here. Friday, February 23, was a bright, sunny, clear morning in New York. We had breakfast with the Bethel family and then Brother Henschel and I were taken to LaGuardia field by some of our fellow workers of the headquarters, to begin our trip to the Far East. We boarded a TWA Constellation at the airfield and took off at 10 a.m. There was a good breeze blowing and that helped the plane take off quickly. It also blew away much of the haze and smoke which is common to New York city, and this gave us an exceptionally fine view of the New York metropolitan area. The captain flew westward until he had crossed the Hudson river, then he banked to the south and flew over Jersey City. We could see all of the famous skyscrapers of the city, as well as the harbor and rivers and the bridges across the rivers. Cars and trains were visible though we were several thousand feet up. We saw the Bethel home clearly and then the radio towers of the Society's station, WBBR, rising into the sky on Staten Island. After this special fare\u2014a huge feast for the eyes\u2014we started west toward Chicago. We flew over Sunbury, Pennsylvania, en route and saw no clouds until we reached Ohio. Pennsylvania's rugged brown terrain of the winter season was dotted here and there with patches of snow, while here and there a frozen lake sparkled in the bright sunlight. Rivers and streams followed their serpentine courses through the valleys. A few coal mines came to view, with their huge piles of\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1951-05-15",
+            "publication_year": 1951,
+            "publication_month": 5,
+            "publication_day": 15,
+            "start_offset": 74866,
+            "end_offset": 78595,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.552,
+            "scores": {
+              "vector": 0.62,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.552
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12117",
+            "chunk_id": "1371130",
+            "chunk_index": 19,
+            "title": "The Watchtower, February 1, 1953 \u2014 The Watchtower\u20141953",
+            "url": "https://thewt.org/api/rag/article/12117/redirect?text=The%20Scriptures%20were%20long%20ago%20written%20%22for%20a%20warning%20to%20us%20upon%20whom%20the%20accomplished%20ends%20of%20the%20systems%20of%20things%20have%20arrived%22.%20(1%20Cor.%2010%3A11%2C%20NW)%20In%20the%20Bibl",
+            "excerpt": "The Scriptures were long ago written \"for a warning to us upon whom the accomplished ends of the systems of things have arrived\". (1 Cor. 10:11, NW) In the Bible the obedient ones are strongly contrasted with the disobedient ones, and a record preserved of the results to each, thus aiding those who now seek deliverance. It is noteworthy that deliverance came, never to disobedient ones, but only to those who sought Jehovah and heeded his Word, and who conformed to his organization. 24 To be obedient means to have knowledge of the will of God and then to diligently do his will. Following the fall of man Jehovah announced his purpose to bring forth a \"seed\", the Messiah, who by providing a redemptive price and then setting up a government of righteousness would open the way for deliverance of righteously disposed men. The Devil denied God's ability to accomplish such a deliverance, and to this day Satan attempts to prevent the deliverance of any men. But the man who believes that God is the Supreme One and can accomplish his purpose of deliverance according to his will begins to have faith. (Heb. 11:6) At the eleventh chapter of Hebrews appear the names of faithful men of old who had unshakable trust in God's power for deliverance and in his ability to carry out his announced purpose; and they were diligent to obey his commandments. By faith they looked down to this day when God would set up his kingdom, thus creating a righteous world, and they desired to live under that perfect government. They looked for the \"new heavens\" as their governing power. They would not by compromise accept any temporary deliverance by the Devil's hand from the things they suffered for righteousness' sake.\u2014Heb. 11:14-16, 35-38. 25 What will be the final result to such faithful men? They maintained their integrity and obedience toward God and they had his approval, yet many of them died by violence and sealed their testimony to God's supremacy with their own blood. Did Jehovah's\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1953-02-01",
+            "publication_year": 1953,
+            "publication_month": 2,
+            "publication_day": 1,
+            "start_offset": 72960,
+            "end_offset": 77331,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.55,
+            "scores": {
+              "vector": 0.617,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.55
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12070",
+            "chunk_id": "1369767",
+            "chunk_index": 26,
+            "title": "The Watchtower, February 15, 1951 \u2014 The Watchtower\u20141951",
+            "url": "https://thewt.org/api/rag/article/12070/redirect?text=All%20companies%2C%20units%20and%20other%20groups%20of%20consecrated%20persons%20and%20those%20of%20good%20will%20should%20assemble.%20After%20having%20a%20Kingdom%20song%20and%20the%20opening%20prayer%2C%20some%20co",
+            "excerpt": "All companies, units and other groups of consecrated persons and those of good will should assemble. After having a Kingdom song and the opening prayer, some consecrated person, preferably one of Jehovah's anointed ones, should deliver a talk on the Lord's evening meal. The emblems should be unleavened bread and red wine, to copy our Lord's example. The cordial welcome is here extended to all persons of good will, whether consecrated or not, to attend this significant and blessed event. What are the privileges to be gained by attending? Who participate? Must I? The answers to these questions and others will be satisfactorily answered at these gatherings. All in attendance will gain peace of mind and the unity of Jehovah's people will increase world-wide as they acquire a full understanding and appreciation of this occasion. Last year over a half million persons attended. Why not be one of these this year and accept the invitation that is being extended to many more in The Watchtower through the medium of 35 languages? After the Memorial appropriate service announcements for those assembled may be made, a closing song sung, and the meeting dismissed with prayer. A report should be made to the Society of the entire number attending each gathering, and the number of those partaking of the emblems. saw mabA osfA evl nort tarr hortot kaw to esse odt immagnanta odt to mobilw odt ton nort fart come mnm odT evE bna mabA abnemomoe ton was mnm odT oALA mnmow odt evE brow wen odt ni notlostruze a even \"WATCHTOWER\" STUDIES Week of March 25: The Poor Lifted Up and Comforted. Week of April 1: Beggar and Rich Man Experience a Change.",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1951-02-15",
+            "publication_year": 1951,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 108249,
+            "end_offset": 109886,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12069",
+            "chunk_id": "1369740",
+            "chunk_index": 29,
+            "title": "The Watchtower, February 1, 1951 \u2014 The Watchtower\u20141951",
+            "url": "https://thewt.org/api/rag/article/12069/redirect?text=Nisan%2014%20is%20the%20proper%20time%20to%20observe%20the%20Lord's%20evening%20meal%2C%20and%20in%20this%20year%2C%201951%2C%20it%20is%20after%20sunset%20(or%20after%206%20p.m.)%20of%20Friday%2C%20March%2023.%20All%20companies%2C",
+            "excerpt": "Nisan 14 is the proper time to observe the Lord's evening meal, and in this year, 1951, it is after sunset (or after 6 p.m.) of Friday, March 23. All companies, units and other groups of consecrated persons and those of good will should assemble. After having a Kingdom song and the opening prayer, some consecrated person, preferably one of Jehovah's anointed ones, should deliver a talk on the Lord's evening meal. The emblems should be unleavened bread and red wine, to copy our Lord's example. The cordial welcome is here extended to all persons of good will, whether consecrated or not, to attend this significant and blessed event. What are the privileges to be gained by attending? Who participate? Must I? The answers to these questions and others will be satisfactorily answered at these gatherings. All in attendance will gain peace of mind and the unity of Jehovah's people will increase world-wide as they acquire a full understanding and appreciation of this occasion. Last year over a half million persons attended. Why not be one of these this year and accept the invitation that is being extended to many more in The Watchtower through the medium of 35 languages? After the Memorial appropriate service announcements for those assembled may be made, a closing song sung, and the meeting dismissed with prayer. A report should be made to the Society of the entire number attending each gathering, and the number of those partaking of the emblems. baldness gritter or even not determined by the determination of the baldness of the hair to sham \"WATCHTOWER\" STUDIES Week of March 11: Why Jehovah's Witnesses Are Not Pacifists, \\parallel 1-20; and Pacifism and Conscientious Objection\u2014Is There a Difference? \\parallel 1-5. Week of March 18: Pacifism and Conscientious Objection\u2014Is There a Difference? 6-25.",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1951-02-01",
+            "publication_year": 1951,
+            "publication_month": 2,
+            "publication_day": 1,
+            "start_offset": 109161,
+            "end_offset": 110952,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12133",
+            "chunk_id": "1371590",
+            "chunk_index": 25,
+            "title": "The Watchtower, October 1, 1953 \u2014 The Watchtower\u20141953",
+            "url": "https://thewt.org/api/rag/article/12133/redirect?text=obiw-notteoro%20as%20evroe%20mus%20vtooa%20blroW%20wsM%20ort%20airdt%20The%20valley%20of%20central%20will%20be%20called%20The%20Vale%20by%20Cog's%20Mod%20and%20the%20symbolic%20city%20already%20will%20be%20called%20Hem",
+            "excerpt": "obiw-notteoro as evroe mus vtooa blroW wsM ort airdt The valley of central will be called The Vale by Cog's Mod and the symbolic city already will be called Hemondri (that is, Mod) as a memorial to Todoyard's victory over Cog's mod.\u2014Excellent 80:11-10, AT, AB. an everlasting witness to Godovorss vital cation victory by relating it to all the add- ition born in the new world, yes, to all those who will be brought forth to life so central by the resurrection of the dead. We here, in the face of gathering enemies, we stand today in this land of restored bristle nasty. God grant us to maintain our stand a basal activity by consoleless victory vigilant grunt until this endtimeagog. the proclaiming of the good news of the kingdom by Christ, we have no need to fear, neither from the formation of Jesus of God nor from the awesome air of Jerusalem's supreme display of faith battle might, for Jesus will never convert daily night could. But God will never histology we from our God-given land. De- \"WATCHTOWER\" STUDIES Week of November 8: The Attack by Gog of Magog, 1-21. CHECK YOUR MEMORY After reading this issue of \"The Watchtower\", do you remember\u2014 How some who think they are awake are actually asleep? P. 579, 3. When war broke out in heaven, between whom, and with what result? P. 582, 12. How the Bible pictured and foretold the League of Nations and the United Nations? P. 582,14. What is pictured by Gog? P. 583, 17. What release has special significance relative to the name Jehovah? P. 588, \\textcircled{3} . How many attended the public lecture on the closing day of the assembly? P. 595, \\textcircled{1} . What fact blasts the false charge that Jehovah's witnesses are Communists? P. 595, \\textcircled{6} . In Ezekiel's prophecy, what Magog pictures? P. 596, \\textcircled{10} . What is represented by Masheeh and How widespread is the preaching work of Jehovah's witnesses? P. 584, 11. How many new publications were released\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1953-10-01",
+            "publication_year": 1953,
+            "publication_month": 10,
+            "publication_day": 1,
+            "start_offset": 94770,
+            "end_offset": 97363,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12094",
+            "chunk_id": "1370469",
+            "chunk_index": 29,
+            "title": "The Watchtower, February 15, 1952 \u2014 The Watchtower\u20141952",
+            "url": "https://thewt.org/api/rag/article/12094/redirect?text=So%20when%20Moffatt%20refers%20to%20Wisdom%20as%20Jehovah's%20foster%20child%20he%20means%20that%20this%20Son%20is%20a%20favorite%20child%2C%20nursed%2C%20nourished%2C%20cherished%2C%20guarded.%20Moffatt%20is%20not%20mea",
+            "excerpt": "So when Moffatt refers to Wisdom as Jehovah's foster child he means that this Son is a favorite child, nursed, nourished, cherished, guarded. Moffatt is not meaning to say Wisdom is an adopted child in the modern legal sense of foster child. How could he mean this, when in the preceding verses Moffatt's translation shows Wisdom was created by Jehovah, formed and fashioned by Him as the \"first of his creation\"? for wilt in aming thir on al ororit anima FAITHFUL TO DEATH Friends of the truth throughout the earth will be interested to learn of the death of one who played a prominent part in the affairs of the Watch Tower Bible & Tract Society for many years, Clayton J. Woodworth. An editor and textbook writer before coming into the Society's service, he first became a member of the Brooklyn Bethel family in 1912, renewing this membership after a necessary interruption August 1, 1919. He was the writer of the commentary on The Revelation contained in the noted The Finished Mystery which the Society published in 1917. For his part in this and other Society matters he was one of the seven brothers, including the Society's then president, J. F. Rutherford, who were sent to Atlanta Federal Penitentiary on false charges at the climax of World War I in 1918 but were released in 1919 and exonerated thereafter. Following his release in 1919 Brother Woodworth was made editor of the Society's newly introduced magazine The Golden Age. He remained editor when the magazine's name was changed to Consolation in 1937, to carry on as such until 1946. Because of advancing years he was relieved of this when the magazine was given a new change of name to Awake! For years he served as a member and director of the New York Corporation, People's Pulpit Association and Watchtower Bible and Tract Society, Inc. He continued joyfully active at other duties assigned to him till his illness made this recently impossible. He died at the ripe old age of 81, loyal to the faith and\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1952-02-15",
+            "publication_year": 1952,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 108615,
+            "end_offset": 111329,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12092",
+            "chunk_id": "1370409",
+            "chunk_index": 28,
+            "title": "The Watchtower, January 15, 1952 \u2014 The Watchtower\u20141952",
+            "url": "https://thewt.org/api/rag/article/12092/redirect?text=That%20is%20what%20they%20love%2C%20and%20they%20are%20looking%20forward%20to%20enjoying%20those%20things.%20Oh%2C%20they%20understand%20their%20Bible.%20They%20have%20a%20very%20advanced%20comprehension%20of%20the%20d",
+            "excerpt": "That is what they love, and they are looking forward to enjoying those things. Oh, they understand their Bible. They have a very advanced comprehension of the doctrines and truths of the Bible. But when you talk to them, that is the way they express themselves. They have no desire for the heavenly things at all. They do not want to be like an angel, or even see God face to face, beholding him in his supernal glory. That would be wonderful, they admit, more so than any possible earthly blessings; but they just do not have such desires or hopes in them. So, it seems that after you have inspected the matter of time, the possession of God's spirit, his dealings with you, then you have to take into consideration, \"What are my real, sincere, heartfelt hopes in this matter?\" Then you decide your position; no one else can decide for you. Decide whether you have the consuming spiritual aspirations. If so, then follow through with those. That is in your system and you cannot get it out, so act accordingly. Participate in the Memorial emblems. Whereas, if you do not have that hope, if you are divided and uncertain, then it appears that you are of the earthly class, and hence should not partake of the emblems at Memorial time. worid seasions and 8 Phillips amans chapel \"the quiet most beautiful witness with our spirit that we are Dobbs's children and nobly vinesed in the heavenly Kingdom and good people who have a love of us\": \"For we love you all so much that it is soothing, does the thing, does the good for us.\" If he concludes in your life availible of going to some confidence that he will be well aware and you are just good and wise as one gnificent you tarit to going to qoof tarit the hope or going to qoof tarit you It will now answer how good it \"bworo tessg\" do consonance by the heaviest dots. Some of the consonants are very pronounced in the work and have an important role in it but not all that noy when you talk to them. The following are the results\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1952-01-15",
+            "publication_year": 1952,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 106736,
+            "end_offset": 109514,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12095",
+            "chunk_id": "1370498",
+            "chunk_index": 28,
+            "title": "The Watchtower, March 1, 1952 \u2014 The Watchtower\u20141952",
+            "url": "https://thewt.org/api/rag/article/12095/redirect?text=On%20page%20211%20it%20is%20showing%20how%20the%20Buddhist%20system%20taught%20a%20doctrine%20of%20purgatory%20many%20centuries%20before%20the%20organizing%20of%20the%20Roman%20Catholic%20system%20in%20the%20fourth",
+            "excerpt": "On page 211 it is showing how the Buddhist system taught a doctrine of purgatory many centuries before the organizing of the Roman Catholic system in the fourth century A.D. But on page 274, and the preceding pages, it is showing how various pagan doctrines were incorporated into the Roman Catholic religion. As far as Catholic doctrine is concerned, Pope Gregory the Great did (to use his own language) discover purgatory. He claimed to do so by means of apparitions and visions. He was the first one to introduce it as a \"Christian\" doctrine, incorporating it into Roman Catholic Church teaching, which was and is apostate Christianity. So the setting supplies a limitation to the scope of the statement on page 274, which is discussing popes and their innovations, whereas on page 211 the statement is more general, unlimited by its setting, and denying Pope Gregory's claim. Hence when viewed in their proper settings, the statements are not contradictory. The book Which the Designer Will Wear No matter for anyone thinks that the designer will bearvoo got Dr. Stats in Ms. eq no nor T.\" (C.A 100 300 vignimess those who \"votating history statements vrotolb York on page SA and the previous word gnwords conjugated into Roman Catteliae nomen edt oral betrothogico people born once in Cattelia as tel BA 1952 MEMORIAL ANNOUNCEMENT Thursday, April 10, 1952, at sunset, or at 6 p.m., Standard Time, is the beginning of Nisan 14. That evening is the time for observing the memorial of the Lord's evening meal. All companies, units and other groups of persons dedicated to Jehovah's service should assemble together, along with those persons of good will, and observe the occasion. Keeping the memorial of the Lord's evening meal is the privilege of all true followers of the Lord Jesus. (1 Cor. 11:20-26, NW) In joyful and thankful commemoration, these true worshipers will assemble at the appropriate time, opening their meeting with song and prayer. A dedicated and baptized serva",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1952-03-01",
+            "publication_year": 1952,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 108512,
+            "end_offset": 111452,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "3950",
+            "chunk_id": "1219690",
+            "chunk_index": 28,
+            "title": "Awake!, July 22, 1955 \u2014 Awake!\u20141955",
+            "url": "https://thewt.org/api/rag/article/3950/redirect?text=By%20December%2C%201957%2C%20it%20expecte%20to%20have%20ready%20for%20flight%20testing%20the%20DCS%2C%20a%20swept-back-wing%20jet%20with%20four%20Pratt%20%26%20Whitney%20J-57%20engines.%20It%20will%20be%20capable%20of%20carr",
+            "excerpt": "By December, 1957, it expecte to have ready for flight testing the DCS, a swept-back-wing jet with four Pratt & Whitney J-57 engines. It will be capable of carrying from 80 to 125 passengers at speeds up to 550 miles an hour. Despite its speed, the plane win operate from major air terminals \u201cat costs even lower than current passenger models.\u201d Flying time from Los Angeles to New York would be four and a half hours, from New York to Paris six and a half hours. U.S.: \u201cA Highway Epidemic\u201d During the Memorial Day holiday week end. an estimated 40,900.000 cars were whizzing across American highways, With so many cars on the roads, the National Safety Council forecast that 360 persons would die on the highways before the week end was over. When the Associated Press compiled the figures, it found that deaths exceeded the prediction and even set a new record for U.S, highway deaths; 368 jiersons lost their lives because of auto accidents. The former high for the same holiday week end was set in 1952 with 363 deaths. N. H. Dearborn, president of the National Safety Council, commented on the new record fcr highway deaths: \u201cIf that many people had died v.'ct the weekend In a nationwide epidemic, you can bet that the whole country\u2019 would be taking frantic steps to see that it would never happen again. Well, these people did dte from an. epidemic\u2014a highway epidemic. We might call it the three l's \u2014incompetence, indifference and irresponsibility.\u201d ^T'HIS GOOD NEWS OF THE KINGDOM,\u201d said Jesus, \u201cwill 'J- be preached in all the inhabited earth for the purpose of a witness to all the nations, and then the accomplished end will come.\u201d (Matthew 24:14, New World Trans.) The publication of the booklet by the title />\"This Good News of the Kingdom\u201d is playing its part in making this prophetic utterance an accomplished fact. Obedience to the instructions of Jesus prompts its distribution. Read what the Kingdom will mean to people of good will toward God in all nations. A copy\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1955-07-22",
+            "publication_year": 1955,
+            "publication_month": 7,
+            "publication_day": 22,
+            "start_offset": 45702,
+            "end_offset": 48868,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12080",
+            "chunk_id": "1370053",
+            "chunk_index": 25,
+            "title": "The Watchtower, July 15, 1951 \u2014 The Watchtower\u20141951",
+            "url": "https://thewt.org/api/rag/article/12080/redirect?text=That%20is%20why%20criminals%20considered%20unworthy%20of%20a%20resurrection%20were%20unceremoniously%20tossed%20into%20the%20Valley%20of%20Hinnom%2C%20or%20Gehenna%2C%20where%20their%20bodies%20were%20consumed%2C",
+            "excerpt": "That is why criminals considered unworthy of a resurrection were unceremoniously tossed into the Valley of Hinnom, or Gehenna, where their bodies were consumed, unlamented, unburied, without any tomb to remind of or memorialize their former existence. So those not \"in the memorial tombs\", or not thus symbolized as being in God's memory, will not be remembered at resurrection time. What this means to us today is that those now living in this time of judgment and who fail for one reason or another to take a stand for Jehovah, and are therefore slain by him at the battle of Armageddon, will not be retained in his memory for a resurrection. That this group will include the majority of humans now living on earth is shown by Jeremiah 25:33: \"The slain of the Lord shall be at that day from one end of the earth even unto the other end of the earth: they shall not be lamented, neither gathered, nor buried; they shall be dung upon the ground.\" These vast numbers slain by Jehovah and likened to dung strewn over the earth could hardly be considered as being \"in the memorial tombs\" for Christ to remember and call forth during the Millennium. Why did Jesus tell healed ones to tell no one of the miracles performed on them, and why did he tell his disciples to tell no one that he was the Christ?\u2014M. C., Ohio. After two blind men had received sight from Jesus, he \"sternly charged them, saying: 'See that nobody gets to know it.'\" (Matt. 9:30, NW) After cleansing a leper Jesus \"gave him strict orders and at once sent him away, and said to him: 'See you tell nobody a thing, but go show yourself to the priest and offer in behalf of your cleansing the things Moses directed, for the purpose of a witness to them.'\" But the man spread abroad the account of the miracle \"so that Jesus was no longer able to enter openly into a city\" because of the throngs that hindered his movements. (Mark 1:40-45, NW) After curing a man that was deaf and afflicted with a speech impediment Jesus\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1951-07-15",
+            "publication_year": 1951,
+            "publication_month": 7,
+            "publication_day": 15,
+            "start_offset": 100769,
+            "end_offset": 104109,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12048",
+            "chunk_id": "1369143",
+            "chunk_index": 1,
+            "title": "The Watchtower, March 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12048/redirect?text=We%20should%20like%20this%20twelfth%20Watchtower%20campaign%20to%20realize%20a%20peak%20of%20subscriptions.%20If%20you%20are%20in%20favor%20of%20that%2C%20join%20us%20in%20the%20campaign.%20Write%20us%2C%20should%20you%20n",
+            "excerpt": "We should like this twelfth Watchtower campaign to realize a peak of subscriptions. If you are in favor of that, join us in the campaign. Write us, should you need any assistance to that end. Each one's report will enhance the world-wide total. So submit your report on our form for such. \"WATCHTOWER\" STUDIES Week of April 30: \"Fearless at the World's End,\" 1-13 inclusive, also \"The Way to Remain Fearless to the Final End\". 1-9 inclusive, The Watchtower March 15, 1950. Week of May 7: \"The Way to Remain Fearless to the Final End,\" 10-30 inclusive, The Watchtower March 15, 1950. ITS MISSION THIS journal is published for the purpose of enabling the people to know Jehovah God and his purposes as expressed in the Bible. It publishes Bible instruction specifically designed to aid Jehovah's witnesses and all people of good-will. It arranges systematic Bible study for its readers and the Society supplies other literature to aid in such studies. It publishes suitable material for radio broadcasting and for other means of public instruction in the Scriptures. It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. Notice to Subscribers: Remittances should be sent to office in your country in compliance with regulations to guarantee safe delivery of money. Remittances are accepted at Brooklyn from countries where no office is located, by international money order only. Subscription rates in different countries are stated below in local currency. Notice of expiration (with renewal blank) is sent at least two issues before subscription expires. Change of address when\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-15",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 4086,
+            "end_offset": 7588,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12094",
+            "chunk_id": "1370445",
+            "chunk_index": 5,
+            "title": "The Watchtower, February 15, 1952 \u2014 The Watchtower\u20141952",
+            "url": "https://thewt.org/api/rag/article/12094/redirect?text=cruelties%20been%20perpetrated.%20All%20this%20is%20a%20proof%20of%20very%20poor%20spiritual%20health%20owing%20to%20a%20failure%20to%20discern%20the%20Lord's%20body.%20The%20great%20dispute%20over%20what%20words%20m",
+            "excerpt": "cruelties been perpetrated. All this is a proof of very poor spiritual health owing to a failure to discern the Lord's body. The great dispute over what words mean has led to all kinds of ungodliness. That we may have before us the account of Jesus' words and of the privileges he conferred upon his followers, we here quote the account of his introducing the Memorial evening meal to his true disciples: \"And the disciples did as Jesus ordered them, and they got things ready for the passover. When, now, it had become evening, he was reclining at the table with the twelve disciples. . . As they continued eating, Jesus took a loaf and, after saying a blessing, he broke it and, giving it to the disciples, he said: 'Take, eat. This means my body.' Also he took a cup and, having given thanks, he gave it to them, saying: 'Drink out of it, all of you; for this means my \"blood of the covenant\" which is to be poured out in behalf of many for forgiveness of sins. But I tell you, I will by no means drink henceforth any of this product of the vine until that day when I drink it new with you in the kingdom of my Father.'\"\u2014Matt. 26:19-29, NW; Mark 14:22-25, Mo. Many are sure to object to the translation above quoted from. Why? Because it reads, \"This means my body,\" \"This means my blood.\" This, although Moffatt's translation reads, \"It means my body,\" \"This means my blood\"; and Chas. B. Williams' translation reads, \"It represents my body,\" \"This represents my blood.\" (See also the footnote of Weymouth's translation on Matthew 26:26.) The objectors will claim this is interpretation or exposition, and not translation. They insist on the reading of the Catholic Douay Version or the Protestant King James Version or Luther's Version, all of which read: \"This is my body,\" \"This is my blood.\" They claim that by Jesus' pronouncing these words some change was brought about materially or essentially in the unleavened bread and wine which he then handled. 10 Catholic clergy teach the doc",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1952-02-15",
+            "publication_year": 1952,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 19174,
+            "end_offset": 22661,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12083",
+            "chunk_id": "1370130",
+            "chunk_index": 12,
+            "title": "The Watchtower, September 1, 1951 \u2014 The Watchtower\u20141951",
+            "url": "https://thewt.org/api/rag/article/12083/redirect?text=To%20get%20a%20room%20requires%20payment%20of%20exorbitant%20fees%20of%20%22key%20money%22.%20Educated%20and%20wealthy%20businessmen%20from%20the%20cities%20of%20China%20may%20be%20found%20in%20Hong%20Kong.%20They%20fled",
+            "excerpt": "To get a room requires payment of exorbitant fees of \"key money\". Educated and wealthy businessmen from the cities of China may be found in Hong Kong. They fled and left behind their business and wealth, preferring to hold onto life and not be accused by communist agents and penalized. Their stories were only of troubles for the people of China, the stories that always go with Communism. MESSAGE FROM SHANGHAI We had a message from our brothers in Shanghai to confirm that things are not good for the people there. It is especially difficult for the foreigners to do anything. They are often insulted or they may have their face slapped and there is no recourse to the police. It is just a matter of bearing it. The missionaries there are sticking with the local Chinese publishers and they want to help them as much as they can to grow mature in the truth and keep going in the service. In 1947 there were 9 publishers in China, and the report for 1951 shows 46; so there has been an increase. One hundred five attended the Memorial in Shanghai this year. There are also a few publishers in other cities. We pray that the good work will continue in China and that the suffering people may have some opportunity to hear the truth. Perhaps some day there will be a large organization of publishers in Hong Kong and they may have an opportunity to go into China and tell the people the truth. The progress made in Hong Kong is very encouraging and we hope it will continue. More missionaries could well be used there now, for great is the interest in Jehovah's new world. It is truly a privilege to know of Jehovah's blessed provision for those who love righteousness and that that new system of things is going into operation under the reigning King, Christ Jesus. That is the knowledge the people of China and all the world need and it is happifying to see that there are prospects for some of the Chinese people to share in the blessed new world of righteousness. Will the Stones\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1951-09-01",
+            "publication_year": 1951,
+            "publication_month": 9,
+            "publication_day": 1,
+            "start_offset": 46666,
+            "end_offset": 50173,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12068",
+            "chunk_id": "1369697",
+            "chunk_index": 15,
+            "title": "The Watchtower, January 15, 1951 \u2014 The Watchtower\u20141951",
+            "url": "https://thewt.org/api/rag/article/12068/redirect?text=Spencer%3B%20Verkuyl%2C%20Anderson%3B%20Torres%20Amat%2C%20D'Almelda%3B%20the%20Portuguese%20Brazilian%20Bible%3B%20Elberfelder%20German%3B%20Centenary%20Version%3B%20Basic%20English%3B%20Westminster%20Version%3B%20t",
+            "excerpt": "Spencer; Verkuyl, Anderson; Torres Amat, D'Almelda; the Portuguese Brazilian Bible; Elberfelder German; Centenary Version; Basic English; Westminster Version; the Latin Vulgate; and Douay Version. Were the bread and wine transubstantiated? So how were they used? To what was Jesus referring by his words \"my body\"? What scriptures bear this out? What is Paul's commentary on their meaning at 1 Corinthians 10? So what does partaking of the loaf mean? Whom does this debar? 22 The body of Christ was represented by the \"one loaf\", and the members of that spiritual body \"are all partaking of that one loaf\". For that reason there must be complete unity among them, for \"we, although many, are one body\". (1 Cor. 10:17, NW) Our unity must be not merely with one another, but particularly with the Head Jesus Christ. He is the Principal One. We must remember him. We must keep \"holding fast to the head, to the one from whom all the body, being supplied and harmoniously joined together by means of its joints and ligaments, goes on growing with the growth which God gives\". (Col. 2:19, What must therefore exist between partakers of the loaf? How? NW) It was because of arguing this vital matter of unity in his first letter to the Corinthians that the apostle suddenly made reference in the tenth chapter to the Lord's evening meal, or the Memorial. He held before them as a warning example the Israelites in the wilderness who fell away from Jehovah God to the worship of idols representing demons, so committing spiritual as well as physical fornication. He then warned his fellow Christians to \"flee from idolatry\". As an argument for them to do this he told them to consider what he had to say about the Lord's evening meal. The basic thought of that meal was oneness with Christ. PARTICIPATION WITH DEMONS FORBIDDEN THE apostle Paul followed up his explanation of the Lord's evening meal saying: \"Because there is one loaf, we, although many, are one body, for we\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1951-01-15",
+            "publication_year": 1951,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 57304,
+            "end_offset": 60893,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "12049",
+            "chunk_id": "1369169",
+            "chunk_index": 1,
+            "title": "The Watchtower, April 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12049/redirect?text=THIS%20journal%20is%20published%20for%20the%20purpose%20of%20enabling%20the%20people%20to%20know%20Jehovah%20God%20and%20his%20purposes%20as%20expressed%20in%20the%20Bible.%20It%20publishes%20Bible%20instruction%20",
+            "excerpt": "THIS journal is published for the purpose of enabling the people to know Jehovah God and his purposes as expressed in the Bible. It publishes Bible instruction specifically designed to aid Jehovah's witnesses and all people of good-will. It arranges systematic Bible study for its readers and the Society supplies other literature to aid in such studies. It publishes suitable material for radio broadcasting and for other means of public instruction in the Scriptures. It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. \"WATCHTOWER\" STUDY Week of May 14: \"Divine Education Bears Good Fruit,\" 1-22 inclusive, The Watchtower April 1, 1950. (See also page 103) Offices Yearly Subscription Rate America (U.S.), 117 Adams St., Brooklyn 1, N.Y. $1.00 Australia, 11 Beresford Rd., Strathfield, N.S.W. 6s British West Indies, 21 Taylor St., Woodbrook, Port of Spain, Trinidad $1.25 Burma, 39 Signal Pagoda Road, Rangoon Rs. 3/8 Canada, 40 Irwin Ave., Toronto 5, Ontario $1.00 England, 34 Craven Terrace, London, W. 2 5s India, 167 Love Lane, Bombay 27 Rs. 3/8 Jamaica, 151 King St., Kingston 5s Newfoundland, Post Box 521, St. John's $1.00 New Zealand, G.P.O. Box 30, Wellington, C. 1 6s Nigeria, West Africa, P.O. Box 695, Lagos 5s Philippine Republic, 104 Roosevelt Road, San Francisco del Monte, Quezon City 2 pesos South Africa, 623 Boston House, Cape Town 5s T. Hawaii, 1228 Pensacola St., Honolulu 14 $1.00 ALL SINCERE STUDENTS OF THE BIBLE who by reason of infirmity, poverty or adversity are unable to pay the subscription price may have The Watcht",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-04-01",
+            "publication_year": 1950,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 3862,
+            "end_offset": 7454,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12180",
+            "chunk_id": "1372938",
+            "chunk_index": 10,
+            "title": "The Watchtower, September 15, 1955 \u2014 The Watchtower\u20141955",
+            "url": "https://thewt.org/api/rag/article/12180/redirect?text=These%20refugees%20had%20become%20pioneers%20in%20Britain%2C%20but%20later%2C%20when%20the%20war%20intensified%2C%20the%20government%20interned%20them%20in%20a%20camp%20on%20the%20Isle%20of%20Man%20for%20the%20duration%20o",
+            "excerpt": "These refugees had become pioneers in Britain, but later, when the war intensified, the government interned them in a camp on the Isle of Man for the duration of the war. Also American and Swiss nationals of the witnesses were deported from the British Isles. So, despite heavy restrictions and war limitations, Jehovah's witnesses in Britain maintained their neutrality, keeping their integrity to their God. The fight for freedom to worship Jehovah did not subside or die out in Britain. Rather it was waged more intensively than ever before. In Canada, too, the story of the exploits of Jehovah's witnesses became truly thrilling. In earlier years of the Society the work in Canada developed under the Brooklyn office along with the American congregations. Eventually, in 1918, a separate branch office was established in Winnipeg. c Then after the close of World War I, and shortly after removal of the ban against the witnesses in Canada January 1, 1920, the Society's Canadian office was transferred to Toronto. d In 1925 the charitable corporation named INTERNATIONAL BIBLE STUDENTS ASSOCIATION OF CANADA was organized, it becoming the owner of the branch headquarters property. e The work advanced fairly well through the years but, due to the deflection of some, administrative changes were necessary in 1936. Better spiritual conditions resulted, with a greater forward movement in the witness work. f All along, in Catholic Quebec strong opposition was encountered, including continued arrests. However, the real \"Battle of Quebec\" came to be reserved for oncoming postwar years, as we shall later see. On July 4,1940, at the peak of Hitler's European conquests, the then Canadian minister of justice Ernest la Pointe, a Quebec Catholic, passed an order in council that placed a total ban on the activities of Jehovah's witnesses and their Canadian corporation, the I.B.S.A. of Canada. With war reversals at their peak for the democracies, Jehovah's witnesses were\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1955-09-15",
+            "publication_year": 1955,
+            "publication_month": 9,
+            "publication_day": 15,
+            "start_offset": 37908,
+            "end_offset": 41508,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12121",
+            "chunk_id": "1371232",
+            "chunk_index": 12,
+            "title": "The Watchtower, April 1, 1953 \u2014 The Watchtower\u20141953",
+            "url": "https://thewt.org/api/rag/article/12121/redirect?text=3%3A13%2C%20NW)%20And%2C%20since%20most%20of%20Adam's%20offspring%20lie%20sleeping%20in%20the%20grave%2C%20the%20ransom%20assures%20that%20all%20such%20as%20are%20in%20the%20memory%20of%20God%20will%20have%20a%20resurrection%3A%20",
+            "excerpt": "3:13, NW) And, since most of Adam's offspring lie sleeping in the grave, the ransom assures that all such as are in the memory of God will have a resurrection: \"Do not marvel at this, because the hour is coming in which all those in the memorial tombs will hear his voice and come out, those who did good things to a resurrection of life, those who practiced vile things to a resurrection of judgment.\" John 5:28, 29, NW. Bible prophecy shows that the new world is at the door and God's Word holds out the hope that many now living will pass through the period of transition from this old system of things to the new system of things, just as did Noah and his family. And, since in that new world all sin, sickness and death will be done away with, it can be confidently stated that some now living will never see death, because of surviving into the new world. Toward them apply the words of Jesus recorded at John 8:51 and John 11:26 (NW): \"Most truly I say to you, If anyone observes my word, he will never see death at all.\" \"He that exercises faith in me, even though he dies, will come to life, and everyone that is living and exercises faith in me will never die at all.\" Thus by means of the ransom the effects of Adam's transgression will be wiped out as regards all those who love truth and righteousness and who avail themselves of the opportunity for life that God presents to them. By it God will be shown to be, not only a God of perfect justice, but also a God of perfect wisdom, almighty power and, above all, a God of love. Additionally, by the ransom God vindicates his supremacy. He demonstrates that regardless of what his creatures, spirit or human, may or may not do, his purposes will be accomplished; his word will not return to him void. (Isa. 55:11) And finally thereby he is able to reward all those of Adam's offspring who prove the Devil a liar by maintaining their integrity in spite of all that the Devil can bring against them in the way of temptation and\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1953-04-01",
+            "publication_year": 1953,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 46384,
+            "end_offset": 50016,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "4260",
+            "chunk_id": "1220113",
+            "chunk_index": 25,
+            "title": "Awake!, March 22, 1956 \u2014 Awake!\u20141956",
+            "url": "https://thewt.org/api/rag/article/4260/redirect?text=ier%2C%20though%20voted%20In%20with%20an%20impressive%20majority%2C%20can%20count%20with%20certainty%20on%20about%20only%20170%20votes%20of%20his%20own%20coalition%20in%20future%20tests.%20Did%20this%20mean%20the%20gover",
+            "excerpt": "ier, though voted In with an impressive majority, can count with certainty on about only 170 votes of his own coalition in future tests. Did this mean the government would collapse in a month or two? Observers did not think so. They pointed out that in the past French minority governments have lasted about as long as ministries claiming majority support\u2014about six months. \"Algeria Is French!\u201d <\u2022> Algeria is France's huge North African territory (four times as large as France). More than 80 percent of its 9,500,000 population are Moslems. For 16 months Moslem nationalists have been waging a campaign of terror that has turned Algeria into one of the most strife-ridden areas in the world. To bring peace to Algeria new French Premier Guy Mollet worked out a program. It provided for (1) free elections for a representative Algerian government and for <2) negotiations between Algerian leaders and Paris for Algerian home rule. In February Premier Mollet went to Algeria to set the program in\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1956-03-22",
+            "publication_year": 1956,
+            "publication_month": 3,
+            "publication_day": 22,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12068",
+            "chunk_id": "1369703",
+            "chunk_index": 21,
+            "title": "The Watchtower, January 15, 1951 \u2014 The Watchtower\u20141951",
+            "url": "https://thewt.org/api/rag/article/12068/redirect?text=This%20is%20the%20bread%20that%20comes%20down%20from%20heaven%2C%20so%20that%20anyone%20may%20eat%20of%20it%20and%20not%20die.%22%20So%20he%20explained%20that%20the%20bread%20he%20gave%20for%20the%20life%20of%20the%20world%20was%20h",
+            "excerpt": "This is the bread that comes down from heaven, so that anyone may eat of it and not die.\" So he explained that the bread he gave for the life of the world was his flesh. (John In whose remembrance is it drunk, and why? Why, then, is the Memorial cup not for the \"other sheep\" to drink? Does not John 6:51 indicate all believers should partake? What discussion led up to that statement, and how does bread correspond to the flesh Jesus gives for the world's life? 6:48-51, NW) However, those Israelites in the wilderness did not drink blood of any kind, for they were forbidden to do so, not only by the divine covenant with Noah their ancestor but also by the stated terms of the Law covenant through their mediator Moses. The manna from heaven which they ate was bloodless, and in this sense it was like Jesus' flesh. Flesh could not be eaten unless drained of its blood. Hence what obedient mankind of the new world will partake of for everlasting life will be like bloodless flesh, which Jesus provided by coming down from heaven. 24 So Jesus spoke of something more than the manna for the life of the world when he said: \"Most truly I say to you, Unless you eat the flesh of the Son of man and drink his blood, you have no life in you. He that feeds on my flesh and drinks my blood has everlasting life, and I shall resurrect him at the last day; for my flesh is true food, and my blood is true drink. He that feeds on my flesh and drinks my blood remains in union with me, and I in union with him. Just as the living Father sent me forth and I live because of the Father, he also that feeds on me, even that one will live because of me. This is the bread that came down from heaven. It is not as when your forefathers ate and yet died. He that feeds on this bread will live forever.\" John 6:53-58, NW. 25 Note that Jesus here said that those drinking his blood as well as eating his flesh remain in union with him and he in union with them. This means that they are made m",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1951-01-15",
+            "publication_year": 1951,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 78869,
+            "end_offset": 82537,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12142",
+            "chunk_id": "1371836",
+            "chunk_index": 16,
+            "title": "The Watchtower, February 15, 1954 \u2014 The Watchtower\u20141954",
+            "url": "https://thewt.org/api/rag/article/12142/redirect?text=having%20the%20same%20faith%20in%20the%20one%20true%20God%2C%20who%20exists%20ever%2C%20and%20in%20that%20grand%20reward%20promised%20in%20the%20full%20outworking%20of%20that%20original%20promise.%20True%2C%20an%20addition",
+            "excerpt": "having the same faith in the one true God, who exists ever, and in that grand reward promised in the full outworking of that original promise. True, an additional theme of a \"city\" was worked into the pattern as time went on, but the harmony is easily seen, for the King of that city, symbolizing God's ruling organization and government, is none other than the promised \"seed,\" the Son to whom God's not made according to chance, but according to a certain end in view. Then, in every step of the way and in every procedure involved, looking toward the ultimate attainment of that desired end, there must be strict conformity with the original pattern. Additions and enlargements may be brought in, but all must be in harmony with the initial pattern and the purpose connected therewith. See how true this is regarding those things we have just been discussing. In this case, the original pattern was not some tangible, material thing, but it was a word of promise given in Eden, the promise of a seed. That was the only promise Abel had as a foundation for faith, yet it was sufficient. woman gives birth, the King, Christ Jesus. 11 Also notice that that continuous chain does not end with those men of faith who lived and died before Christ came, but it is linked with those who follow after Christ, with Christ himself as the center and pivot of the whole group of witnesses. This is where we realize, as was mentioned earlier, how this study helps us to appreciate the need in this day of decision to pattern our lives after the right example, \"as we look intently at the leader and perfecter of our faith, Jesus,\" besides all the encouragement and admonition derived from that chain and \"cloud of witnesses surrounding us.\" (Heb. 12:1, 2, NW) Yes, we must have the same faith as they had, demonstrated in the same way, and looking to the same city. Like Abraham, Isaac and Jacob, we must prove ourselves to be \"strangers and temporary (a) What does a pattern always imply? (b) How\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1954-02-15",
+            "publication_year": 1954,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 63736,
+            "end_offset": 67442,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "12047",
+            "chunk_id": "1369117",
+            "chunk_index": 1,
+            "title": "The Watchtower, March 1, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12047/redirect?text=It%20adheres%20strictly%20to%20the%20Bible%20as%20authority%20for%20its%20utterances.%20It%20is%20entirely%20free%20and%20separate%20from%20all%20religion%2C%20parties%2C%20sects%20or%20other%20worldly%20organizati",
+            "excerpt": "It adheres strictly to the Bible as authority for its utterances. It is entirely free and separate from all religion, parties, sects or other worldly organizations. It is wholly and without reservation for the kingdom of Jehovah God under Christ his beloved King. It is not dogmatic, but invites careful and critical examination of its contents in the light of the Scriptures. It does not indulge in controversy, and its columns are not open to personalities. THIS journal is published for the purpose of enabling the people to know Jehovah God and his purposes as expressed in the Bible. It publishes Bible instruction specifically designed to aid Jehovah's witnesses and all people of good-will. It arranges systematic Bible study for its readers and the Society supplies other literature to aid in such studies. It publishes suitable material for radio broadcasting and for other means of public instruction in the Scriptures. Offices Yearly Subscription Rate America (U.S.), 117 Adams St., Brooklyn 1, N.Y. $1.00 Australia, 11 Beresford Rd., Strathfield, N.S.W. 6s British West Indies, 21 Taylor St., Woodbrook, Port of Spain, Trinidad $1.25 Burma, 39 Signal Pagoda Road, Rangoon Rs. 3/8 Canada, 40 Irwin Ave., Toronto 5, Ontario $1.00 England, 34 Craven Terrace, London, W. 2 5s India, 167 Love Lane, Bombay 27 Rs. 3/8 Jamaica, 151 King St., Kingston 5s Newfoundland, Post Box 521, St. John's $1.00 New Zealand, G. P.O. Box 30, Wellington, C. 1 6s Nigeria, West Africa, P.O. Box 695, Lagos 5s Philippine Republic, 104 Roosevelt Road, San Francisco del Monte, Quezon City 2 pesos South Africa, 623 Boston House, Cape Town 5s T. Hawaii, 1228 Pensacola St., Honolulu 14 $1.00 \"WATCHTOWER\" STUDIES Translations of this journal appear in many languages. ALL SINCERE STUDENTS OF THE BIBLE who by reason of infirmity, poverty or adversity are unable to pay the subscription price may have The Watchtower free upon written application to the publishers, made\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-03-01",
+            "publication_year": 1950,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 3754,
+            "end_offset": 7477,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          }
+        ],
+        "result_count": 25,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

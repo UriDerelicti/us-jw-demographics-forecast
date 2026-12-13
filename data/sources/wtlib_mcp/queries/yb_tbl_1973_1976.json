@@ -1,0 +1,418 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"U.S. of America\\\" \\\"Bermuda\\\" OR \\\"539,262\\\" OR \\\"560,897\\\" OR \\\"577,362\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"8321\",\"chunk_id\":\"1260756\",\"chunk_index\":14,\"title\":\"1977 1977 Yearbook Of Book Jehovah'S Witnesses \u2014 1977 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8321/redirect?text=151%20664%20229%2064%208%208%2042%2C554%20212%20747%201%2C058%2069%2088%2035%20218%2C704%20501%202%2C064%20462%2026%2056%2023%20118%2C984%20441%201%2C706%2028%205%201%203%207%2C199%2060%20116%2050%202%206%204%2012%2C061%20121%20116%206%2C551%20500%20354%2011\",\"excerpt\":\"151 664 229 64 8 8 42,554 212 747 1,058 69 88 35 218,704 501 2,064 462 26 56 23 118,984 441 1,706 28 5 1 3 7,199 60 116 50 2 6 4 12,061 121 116 6,551 500 354 114 1,168,763 3,373 15,055 2,903 438 204 164 9,349 9,349 824 51 4 18 2,056 24,666 101 92 105,686 11,066 6,651 1,056 21,103,063 80,336 237,769 9 3 903 12 85 24 6 7 1 11,174 53 110 7,551 164 251 165 964,945 121 110 794 85 165 21 327,090 1,108 2,008 14 13 28 5 57,715 191 488 24 13 13 1 21,563 109 107 2,086 346 202 67 599,877 3,286 9,292 622 53 54 35 133,612 673 3,217 3,257 156 157 48 135,612 1,399 2,127 10,946 2,199 1,107 234 2,842,366 12,178 37,699 76,862 5,279 7,232 1,885 139,903,245 31,174 170,651 88 2 13 2 23,666 79 160 14,837 3,041 570 301 2,599,614 14,795 45,221 14,776 2,200 458 214 2,414,724 16,055 127 719 47 27 10 2,142,943 405 1451 12,079 593 593 524 2,175,513 8,267 29,477 11 1 613 4 577 25 23 13 4 25,096 67 178 93 17 2 9,011 32 191 143 20 9 2 23,653 327 357 240 45 17 4 47,744 265 742 42 5 2 1 5,054 35 183 2 2 1 3,449 14\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1977\",\"publication_year\":1977,\"publication_month\":null,\"start_offset\":51934,\"end_offset\":55912,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.547,\"scores\":{\"vector\":0.588,\"phrase\":1,\"boost\":0,\"final\":1.547},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"577,362\"]},{\"article_id\":\"8317\",\"chunk_id\":\"1259716\",\"chunk_index\":11,\"title\":\"1973 Yearbook Of Jehovah'S Witnesses \u2014 1973 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8317/redirect?text=447%20return%20visits%20and%20conducted%201%2C269%2C277%20home%20Bible%20studies.%20Generally%2C%20these%20are%20conducted%20weekly%20with%20the%20same%20people%20for%20about%20six%20months%20and%20then%20new%20studi\",\"excerpt\":\"447 return visits and conducted 1,269,277 home Bible studies. Generally, these are conducted weekly with the same people for about six months and then new studies are started. So this figure is merely an average. Probably the number of persons in the homes in which such Bible studies were conducted by Jehovah's witnesses is well over two and a half million. The 1972 SERVICE YEAR REPORT OF Letter and number following each country's name indicates the country's <tr><th>Country Population 1972 Peak Population Ratio, One Publisher to 1972 % Inc. Av. over U.S. of America (G-4) 205,154,000 431,178 476 48,289 4 Bermuda (G-4) 53,000 10,000 431 11-5 Alaska (A-9) 320,467 892 359 860 4 Argentina (A-9) 23,634,431 21,643 1,080 21,264 6 Makai Islands (R-10) 2,058 6,000 350 15-7 Australia (N-34) 12,966,000 23,760 574 23,363 9 Austria (D-18) 7,508,901 10,077 574 9,867 7 Bahamas (H-8) 180,000 434 415 420 3 Barbados (J-10) 238,000 891 267 860 1 Bequia (J-10) 6,000 28 214 26 13 Caracau (K-9) 8,000 27\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1973\",\"publication_year\":1973,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Bermuda\"]},{\"article_id\":\"8320\",\"chunk_id\":\"1260500\",\"chunk_index\":14,\"title\":\"Watch Tower Bible And Tract Society \u2014 1976 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8320/redirect?text=h's%20witnesses%20at%20their%20Kingdom%20Halls%20world%20wide.%20On%20March%2027%2C%201975%2C%20after%20six%20o'clock%20in%20the%20evening%2C%204%2C925%2C643%20persons%20gathered%20together%20to%20commemorate%20the%20dea\",\"excerpt\":\"h's witnesses at their Kingdom Halls world wide. On March 27, 1975, after six o'clock in the evening, 4,925,643 persons gathered together to commemorate the death of the Lord Jesus Christ. This means something to them. Jesus' death upon the torture stake can mean everlasting life for them, if they exercise unfailing faith in Jehovah, his Son, and the kingdom by 1975 SERVICE YEAR REPORT OF Letter and number following each country's name Indicates the country's <tr><th>Country Population 1975 Peak Pools Ratio, One Publisher to: 1975 % Inc. Pubs. 1975 % Inc. Pubs. U.S. of America (G-6) 211,900,000 600,897 276 534,765 64 Bermuda (G-8) 50,000 125,616 363 71,610 28 Alaska (A-9) 404,388 1,310 309 1,200 7 Argentina (P-9) 25,050,000 31,140 834 29,180 15 Malvinas Islands (R-10) 2,098 3 639 2 -33* Australia (M-13) 13,542,100 28,813 470 27,610 6 Bahamas (H-8) 747,000 125,616 363 71,610 28 Turks Caicos Isls. (H-9) 200,000 524 382 475 Barbados (J-10) 6,000 18 333 14 40 Bequia (J-10) 5,200 26 208\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1976\",\"publication_year\":1976,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Bermuda\"]},{\"article_id\":\"8319\",\"chunk_id\":\"1260237\",\"chunk_index\":15,\"title\":\"Yearbook Of Jehovah'S Witnesses \u2014 1975 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8319/redirect?text=On%20pages%2024-31%20of%20this%20book%20you%20will%20find%20listed%20all%20the%20countries%20and%20islands%20where%20Jehovah's%20witnesses%20are%20active%20and%20it%20will%20give%20you%20a%20good%20idea%20of%20what%20is%20\",\"excerpt\":\"On pages 24-31 of this book you will find listed all the countries and islands where Jehovah's witnesses are active and it will give you a good idea of what is being done in the way of preaching the Bible in the world. In the Bible studies conducted, the number of congregations functioning and the number baptized in each country. This is of real interest especially to mothers and fathers who have sons and daughters in the missionary work in other parts of the world, also to those who have relatives who have gone to work where the Letter and number following each country's name indicates the country's location on Population Population Pubs. 1974 Ratio 1974 % Inc. Open to In to U.S. of America (G-6) 211,255,000 539,262 392 506,367 Bermuda (G-9) 60,000 167 359 147 Alaska (A-9) 348,753 1,204 290 1,224 Malaysian Islands (R-10) 25,000,000 27,800 190 25,294 2,308 3 769 3 Australia (M-31) 13,288,600 27,943 475 26,012 Austria (E-18) 7,479,000 11,408 656 10,972 Bahamas (H-8) 200,000 583 343\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1975\",\"publication_year\":1975,\"publication_month\":null,\"start_offset\":52524,\"end_offset\":55878,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Bermuda\",\"539,262\"]},{\"article_id\":\"8318\",\"chunk_id\":\"1259975\",\"chunk_index\":14,\"title\":\"Jehovah'S Witnesses \u2014 1974 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8318/redirect?text=They%20certainly%20have%20enjoyed%20a%20rich%20feast%20of%20fat%20things%20during%20the%20past%20year%20at%20their%20%22Divine%20Victory%22%20assemblies%20throughout%20the%20earth%2C%20and%20this%20international%20se\",\"excerpt\":\"They certainly have enjoyed a rich feast of fat things during the past year at their \\\"Divine Victory\\\" assemblies throughout the earth, and this international series still continues in the southern hemisphere during the latter part of 1973 and the early part of 1974. Briefly, now, let us look at the overall picture of the accomplishments of Jehovah's witnesses world wide. 1973 WORLDWIDE REPORT Probably it can best be summed up by saying that around the world 193,990 individuals dedicated their lives to serve Jehovah and were baptized. This in itself tells a tremendous story. Compared with last year, when there were 163,123 persons baptized, it is seen that the work moved ahead at a greatly accelerated pace, all to the honor of Jehovah's name. To get the overall picture of what Jehovah's witnesses did during the 1973 service year, it is suggested that you turn to the chart beginning on page 24. If you wish, you can analyze each country and see what increases or decreases were made in\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1974\",\"publication_year\":1974,\"publication_month\":null,\"start_offset\":51388,\"end_offset\":55443,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\"]},{\"article_id\":\"8319\",\"chunk_id\":\"1260386\",\"chunk_index\":164,\"title\":\"Yearbook Of Jehovah'S Witnesses \u2014 1975 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8319/redirect?text=It%20was%20shown%20that%20the%20divine%20force%20of%20unclean%20inspired%20expressions%20the%20%22kings%20of%20the%20entire%20inhabited%20earth%22%20are%20being%20gathered%20to%20a%20war%20against%20God%20over%20rulers\",\"excerpt\":\"It was shown that the divine force of unclean inspired expressions the \\\"kings of the entire inhabited earth\\\" are being gathered to a war against God over rulership of the earth. (Rev. 16:13:16) Hence, one must take a stand on one side of the issue or the other. Only those siding with Jesus Christ, the King of kings, will be spared. They alone will be witnesses of the divine victory and will join in the celebration that follows it. At the nineteen \\\"Divine Victory\\\" International Assemblies held during June and July 1973 throughout the continental United States, 15,851 symbolized their dedication to Jehovah God by submitting to water baptism. In all, at these gatherings 665,945 met to enjoy the rich spiritual blessings provided by Jehovah for his people. World wide, 140 conventions were held, at which 81,183 persons were baptized and there was a total attendance of 2,594,305. What a cause to express gratitude to the Divine Victor! SPECIAL WORK SPURS INCREASE There was, however, another\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1975\",\"publication_year\":1975,\"publication_month\":null,\"start_offset\":614683,\"end_offset\":618721,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"539\",\"262\"],\"matched_phrases\":[\"539,262\"]},{\"article_id\":\"8317\",\"chunk_id\":\"1259951\",\"chunk_index\":246,\"title\":\"1973 Yearbook Of Jehovah'S Witnesses \u2014 1973 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8317/redirect?text=826.827.%20828.829.%20830.831.%20832.833.%20834.835.%20836.837.%20838.839.%20840.841.%20842.843.%20844.845.%20846.847.%20848.849.%20850.851.%20852.853.%20854.855.%20856.857.%20858.859.%20860.861\",\"excerpt\":\"826.827. 828.829. 830.831. 832.833. 834.835. 836.837. 838.839. 840.841. 842.843. 844.845. 846.847. 848.849. 850.851. 852.853. 854.855. 856.857. 858.859. 860.861. 862.863. 864.865. 866.867. 868.869. 870.871. 872.873. 874.875. 876.877. 878.879. 880.881. 882.883. 884.885. 886.887. 888.889. 890.891. 892.893. 894.895. 896.897. 898.899. 900.901. 902.903. 904.905. 906.907. 908.909. 910.911. 912.913. 914.915. 916.917. 918.919. 920.921. 922.923. 924.925. 926.927. 928.929. 930.931. 932.933. 934.935. 936.937. 938.939. 940.941. 942.943. 944.945. 946.947. 948.949. 950.951. 952.953. 953.954. 954.955. 955.956. 956.957. 957.958. 958.959. 959.960. 960.961. 961.962. 961.963. 961.964. 961.965. 961.966. 961.967. 961.968. 961.969. 962.963. 962.964. 962.965. 962.966. 962.967. 962.968. 962.969. 963.964. 963.965. 963.966. 963.967. 963.968. 963.969. 964.965. 964.966. 964.967. 964.968. 964.969. 965.964. 965.965. 965.966. 965.967. 965.968. 965.969. 966.964. 966.965. 966.966. 966.967. 966.968. 966.969. 967.964.\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1973\",\"publication_year\":1973,\"publication_month\":null,\"start_offset\":934929,\"end_offset\":938710,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.366,\"scores\":{\"vector\":0.636,\"boost\":0,\"final\":0.366}},{\"article_id\":\"8317\",\"chunk_id\":\"1259718\",\"chunk_index\":13,\"title\":\"1973 Yearbook Of Jehovah'S Witnesses \u2014 1973 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8317/redirect?text=24%2018%2C234%2C583%20983%2C954%2031%2C967%2022%202%207%2C340%2C583%20388%2C954%2031%2C967%2037%201%2C454%201%2C327%2019%2087%2C976%204%203%2C640%202%2C044%2023%205%2C412%20279%203272%201%2C140%2013%2C611%2C686%206%2C938%2C152%2038%2C245%205%2C412%20279%20\",\"excerpt\":\"24 18,234,583 983,954 31,967 22 2 7,340,583 388,954 31,967 37 1,454 1,327 19 87,976 4 3,640 2,044 23 5,412 279 3272 1,140 13,611,686 6,938,152 38,245 5,412 279 3272 1,140 13,611,686 6,938,152 38,245 15,371 712 731 416 3,573,983 1,693,769 8,074 1,585 712 731 416 3,573,983 1,693,769 8,074 Country Population 1972 Peak Pubs. Ratio, One Pub, lister to: 1972 % Inc. over Pubs. 1972 % Inc. over Pubs. French Guiana (K-11) 45,000 74 324 12 13 Martinique (K-11) 330,000 784 421 12 13 Guatemala (J-7) 5,603,840 3,004 1,865 2,805 16 Guyana (J-7) 714,233 1,101 649 1,047 16 Guatemala (J-7) 124,232 1,101 649 1,047 16 Guatemala (J-7) 124,232 1,101 649 1,047 16 Hawaii (K-45) 769,913 3,639 178 30,977 17 Guam (K-45) 96,580 130 758 13 13 Marsshall I (J-39) 23,156 98 236 83 14 Pahua (J-39) 12,686 16 793 13 14 Papua (J-39) 12,423 77 278 58 13-14 Sapaian (F-38) 10,783 21 193 17 13 Truk (H-36) 29,343 13 2,266 11 22 Yap (F-34) 7,369 1,053 6 1 22 Honduras (K-7) 2,686,500 1,512 1,777 1,464 1 Hong Kong (C-31)\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1973\",\"publication_year\":1973,\"publication_month\":null,\"start_offset\":46845,\"end_offset\":51343,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.356,\"scores\":{\"vector\":0.618,\"boost\":0,\"final\":0.356}},{\"article_id\":\"8318\",\"chunk_id\":\"1259978\",\"chunk_index\":17,\"title\":\"Jehovah'S Witnesses \u2014 1974 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8318/redirect?text=133%2C222%201%2C255%20711%20322%2065%2014%2015%2C708%2010%2C101%2029%2014%2C795%204%2C177%202%2C243%20320%20171%2C785%2099%2C368%201%2C158%201%2C374%2080%2065%2033%2015%2C150%201%2C745%2C365%20102%206%201%202%201%202%2C534%201%2C494%2022%2019%2016%2012%201%202\",\"excerpt\":\"133,222 1,255 711 322 65 14 15,708 10,101 29 14,795 4,177 2,243 320 171,785 99,368 1,158 1,374 80 65 33 15,150 1,745,365 102 6 1 2 1 2,534 1,494 22 19 16 12 1 25,238 10,024 90 1,266 65 115 59 362,127 125,500 1,212 346 16 15 7 35,297 29,502 263 14,795 4,177 2,243 320 4,888,338 1,745,365 100 1,374 80 65 33 271,681 125,945 1,072 6 1 2 1 453 424 4 19 2 5 1 41 33 2 4 4 2 1 7,694 3,244 24 30 4 2 1 517 284 4 9 1 2 1 5,157 2,455 25 1 1 1 1 583 364 5 148 11 16 5 92 50 12 141 15 13 5 5,626 2,031 1 15 13 1 5 188 2 16 7 20 1 5 1 Country Population 1973 Peak Pubs. Ratio, One Pub. Isher to: 1973 % Inc. over Pubs. 1972 Newls (J-10) 11,230 37 304 33 6 St. Kitts (J-10) 34,227 113 303 103 14 Marlin (J-10) 9,144 88 165 42 34* Libbon (J-10) 1,100,000 858 1,282 831 9 Luxembourg (B-17) 413,200 628 638 604 5 Malaysia Rep. (N-22) 7,928,863 464 17,088 403 6 Malaysia (E-28) 10,452,306 272 38,428 254 19 Brunei (J-10) 112,000 2 55,000 100 100 Mauritius (N-23) 658,000 233 52,828 831 9 Reunion (O-23) 460,000 306\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1974\",\"publication_year\":1974,\"publication_month\":null,\"start_offset\":61426,\"end_offset\":65906,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":0.354,\"scores\":{\"vector\":0.615,\"boost\":0,\"final\":0.354}},{\"article_id\":\"8320\",\"chunk_id\":\"1260503\",\"chunk_index\":17,\"title\":\"Watch Tower Bible And Tract Society \u2014 1976 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8320/redirect?text=16%201%2018%2015%20387%2C943%20219%2C399%201%2C494%206%2012%2018%2023%2033%2C870%2012%2C026%20109%204%2C046%20551%20472%20294%201%2C065%2C830%20364%2C862%203%2C133%203%2099%2065%201%208%204%201%205%2C047%201%2C967%2023%203%2C471%201%2C099%20689%20135%201%2C323\",\"excerpt\":\"16 1 18 15 387,943 219,399 1,494 6 12 18 23 33,870 12,026 109 4,046 551 472 294 1,065,830 364,862 3,133 3 99 65 1 8 4 1 5,047 1,967 23 3,471 1,099 689 135 1,323,960 429,179 4,178 1,321 150 131 57 387,943 219,399 1,494 207 41 22 57 55,851 20,824 185 36,965 10,308 2,712 1,031 10,191,426 4,648,533 39,763 38 5 2 1 10,191,426 19 18 760 247 103 14 8,388 2,724 21 29 11 18 34 290,023 165,962 1,637 5,712 730 248 171 31,965 15,302 129 22 88 7,662 767 929,173 356,477 4,239 1,394 733 726 767 14,012,913 5,842,026 60,325 69 88 1 1 548,290 176,118 1,394 1,183 370 155 44 25,298 14,304 11,309 16 7 9 1 483,432 219,341 2,309 15 13 12 1 17,512 5,668 25 38 15 12 2 32,919 11,147 25 1,376 254 143 70 383,542 135,844 1,328 118 46 26 11 58,043 28,654 118 22,861 8,120 4,122 470 8,598,106 2,903,837 32,567 1,618 166 82 46 325,694 143,383 1,218 6 3 618 538 1 2 7 1 8 12 20 2 7 1 9,066 3,675 26 29 4 1 1 1,951 295 26 31 4 1 1 4,045 1,835 26 17 1 1 1 1,453 749 26 1 105 62 Country Population 1975 Peak Pubs Ratio, One\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1976\",\"publication_year\":1976,\"publication_month\":null,\"start_offset\":60465,\"end_offset\":64964,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.352,\"scores\":{\"vector\":0.613,\"boost\":0,\"final\":0.352}},{\"article_id\":\"8318\",\"chunk_id\":\"1260163\",\"chunk_index\":202,\"title\":\"Jehovah'S Witnesses \u2014 1974 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8318/redirect?text=When%20you%2C%20therefore%2C%20are%20confronted%20with%20temptations%20that%20may%20appear%20as%20small%20things%20to%20you%2C%20color%20what%20bad%20in%20God's%20eyes%2C%20you%20will%20want%20to%20remember%20this%20test%20o\",\"excerpt\":\"When you, therefore, are confronted with temptations that may appear as small things to you, color what bad in God's eyes, you will want to remember this test on the plains of Moab. Choose the course of the loyal ones, and keep in mind the words of the psalmist. W 10/1 24, 25 Saturday, May 11 Let us pursue the things making for peace and the things that are upbuilding to one another.-Rom. 14:19. Personal peace does not come automatically simply because a person has come within Jehovah's peaceful organization. Each one must do his part, even as Paul counsels. If we are to enjoy the peace of Jehovah's organization, peace must be a working reality on our part. It must not be just a broad organizational quality. Words alone will not suffice; deeds and truth are needed. In our relations with others in the congregation, do we pursue the things that make for peace? We can tell by asking ourselves whether our tongue is causing strained relations with anyone, any quarrels, or whether we are\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1974\",\"publication_year\":1974,\"publication_month\":null,\"start_offset\":766106,\"end_offset\":770431,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.346,\"scores\":{\"vector\":0.605,\"boost\":0,\"final\":0.346}},{\"article_id\":\"8321\",\"chunk_id\":\"1260754\",\"chunk_index\":12,\"title\":\"1977 1977 Yearbook Of Book Jehovah'S Witnesses \u2014 1977 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8321/redirect?text=148%204%2C400%20638%20182%20107%20735%2C480%203%2C765%2012%2C870%20585%2069%2033%207%20135%2C693%20846%201%2C800%2014%2C027%20553%2035%2014%20119%2C339%20259%20149%20205%2017%2016%20235%201%2C919%2C535%204%2C254%2023%2C491%205%2C975%20620%20520%20113\",\"excerpt\":\"148 4,400 638 182 107 735,480 3,765 12,870 585 69 33 7 135,693 846 1,800 14,027 553 35 14 119,339 259 149 205 17 16 235 1,919,535 4,254 23,491 5,975 620 520 113 40,092 97 558 1,426,052 8,117 21,679 5,254 758 457 103 1,268,723 325 3 1,514 984 345 113 1,268,723 6,130 21,067 1,537 350 144 49 1,478,887 2,719 10 69 15 5 15,173 30 127 Country Population 1976 Peak Pubs. Ratio, One Pub, Isher to: 1976 Av. Pubs. % Inc. over 1975 Fiji (K-38) 524,000 640 926 594 19 10 Finland (B-20) 414,000 14,902 828 10,296 6 France (E-17) 52,683,258 65,827 800 63,428 6 French Guiana (K-11) 45,000 200 225 194 10 Gabon (L-18) 975,000 344 2,834 305 9 Gambia (K-15) 433,000 9 54,778 6 -40\u00b0 Germany (West E-18) 59,967,000 102,044 586 99,648 7 Germany (K-15) 41,920,000 22,361 358 21,776 7 Gibraltar (G-15) 31,000 87 366 2,470 5 Gibert Islands (L-39) 54,500 27 27,250 2 -60\u00b0 Greece (F-19) 9,000,000 18,711 481 18,571 4 Greenland (A-12) 49,666 34 528 883 7 Grenada (K-10) 99,000 324 306 283 7 Grenada (J-10) 23,900 2190 185\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1977\",\"publication_year\":1977,\"publication_month\":null,\"start_offset\":43708,\"end_offset\":48189,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":0.345,\"scores\":{\"vector\":0.603,\"boost\":0,\"final\":0.345}},{\"article_id\":\"8319\",\"chunk_id\":\"1260302\",\"chunk_index\":80,\"title\":\"Yearbook Of Jehovah'S Witnesses \u2014 1975 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8319/redirect?text=The%20conversation%20went%20like%20this%3A%20%22Go%20and%20see%20whether%20it%20is%20the%20Lord's%20will%20for%20us%20to%20return%20back%20to%20Brooklyn.%22%20%22How%20will%20I%20determine%20as%20to%20whether%20it%20is%20the%20Lor\",\"excerpt\":\"The conversation went like this: \\\"Go and see whether it is the Lord's will for us to return back to Brooklyn.\\\" \\\"How will I determine as to whether it is the Lord's will for us to go back or not?\\\" \\\"It was a failure to get coal supplies in 1918 that drove us from Brooklyn back to Pittsburgh. Let's make coal the test. You go and order some coal.\\\" [In New York coal was still being rationed at the end of the war.] \\\"How many tons do you think I should order to make the test?\\\" \\\"Well, make it a good test; order five hundred tons.\\\" That is just what Brother Wise did. And upon making application to the authorities, he was granted a certificate to get five hundred tons of coal. Immediately he wired J. F. Rutherford. That much coal would ensure operations for a number of years. But where could they put it all? Large sections of the Bethel home's basement were converted into coal storage space. This successful test was taken as an unmistakable indication that it was God's will that the move to\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1975\",\"publication_year\":1975,\"publication_month\":null,\"start_offset\":293985,\"end_offset\":298273,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.339,\"scores\":{\"vector\":0.597,\"boost\":0,\"final\":0.339}},{\"article_id\":\"8320\",\"chunk_id\":\"1260701\",\"chunk_index\":215,\"title\":\"Watch Tower Bible And Tract Society \u2014 1976 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8320/redirect?text=namely%2C%20sex%20and%20violection%2C%20and%20Christian%20family%20are%20going%20to%20turn%20occasionally%20to%20motion%20pictures%20or%20the%20stage%20for%20some%20entertainment%2C%20a%20responsibility%20rests%20u\",\"excerpt\":\"namely, sex and violection, and Christian family are going to turn occasionally to motion pictures or the stage for some entertainment, a responsibility rests upon them to exercise careful selectivity. But, de- er you are zealous for fine works. Can your support of the preaching activity be described as ardent, wholesouled? Have you been moved by a sincere desire to do all you can to help others to learn about Jehovah's purpose? Or, have you been content just to participate, displaying a bare minimum of interest and effort? Your atti- against the wicked he appeals warmly to all to forsake their bad ways. He is like a loving father who takes no delight in having to punish disobedient children but finds pleasure in their doing what is right. Jeremiah recorded the way Jehovah felt about the destruction he permitted to come upon Jerusalem in 607 B.C.E. W 5/1 1, 4a concern can be reflected in our persistence in prayers for them. It is apparent that God permits the petitioners to display\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1976\",\"publication_year\":1976,\"publication_month\":null,\"start_offset\":820144,\"end_offset\":824616,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.339,\"scores\":{\"vector\":0.597,\"boost\":0,\"final\":0.339}},{\"article_id\":\"8321\",\"chunk_id\":\"1260884\",\"chunk_index\":142,\"title\":\"1977 1977 Yearbook Of Book Jehovah'S Witnesses \u2014 1977 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8321/redirect?text=There%20were%20still%20places%20where%20the%20Kingdom%20message%20had%20hardly%20been%20proclaimed.%20Groups%20of%20two%2C%20four%20or%20more%20pioneers%20moved%20to%20densely%20populated%20areas%2C%20trying%20to%20e\",\"excerpt\":\"There were still places where the Kingdom message had hardly been proclaimed. Groups of two, four or more pioneers moved to densely populated areas, trying to establish congregations, and quite a few congregation publishers moved to places where the need was greater. Besides, the Society encouraged all brothers to go to unassigned territory in the summer months. The result was that large areas of the country were covered each year and many Bible studies were started. To help the publishers to conduct these studies by correspondence, the branch office in Oslo worked out a small pamphlet with special questions on the book \\\"Things in Which It Is Impossible for God to Lie.\\\" The best thing, however, is that the interest in caring for these territories is still alive. All the time, there are publishers who are moving to places where the need is greater, or they are witnessing there in the summer months. Thus, during the years, all unassigned territory in the rural areas has been covered in\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1977\",\"publication_year\":1977,\"publication_month\":null,\"start_offset\":543076,\"end_offset\":547141,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.339,\"scores\":{\"vector\":0.597,\"boost\":0,\"final\":0.339}}],\"result_count\":15,\"has_more\":false}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"U.S. of America\" \"Bermuda\" OR \"539,262\" OR \"560,897\" OR \"577,362\"",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "8321",
+            "chunk_id": "1260756",
+            "chunk_index": 14,
+            "title": "1977 1977 Yearbook Of Book Jehovah'S Witnesses \u2014 1977 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8321/redirect?text=151%20664%20229%2064%208%208%2042%2C554%20212%20747%201%2C058%2069%2088%2035%20218%2C704%20501%202%2C064%20462%2026%2056%2023%20118%2C984%20441%201%2C706%2028%205%201%203%207%2C199%2060%20116%2050%202%206%204%2012%2C061%20121%20116%206%2C551%20500%20354%2011",
+            "excerpt": "151 664 229 64 8 8 42,554 212 747 1,058 69 88 35 218,704 501 2,064 462 26 56 23 118,984 441 1,706 28 5 1 3 7,199 60 116 50 2 6 4 12,061 121 116 6,551 500 354 114 1,168,763 3,373 15,055 2,903 438 204 164 9,349 9,349 824 51 4 18 2,056 24,666 101 92 105,686 11,066 6,651 1,056 21,103,063 80,336 237,769 9 3 903 12 85 24 6 7 1 11,174 53 110 7,551 164 251 165 964,945 121 110 794 85 165 21 327,090 1,108 2,008 14 13 28 5 57,715 191 488 24 13 13 1 21,563 109 107 2,086 346 202 67 599,877 3,286 9,292 622 53 54 35 133,612 673 3,217 3,257 156 157 48 135,612 1,399 2,127 10,946 2,199 1,107 234 2,842,366 12,178 37,699 76,862 5,279 7,232 1,885 139,903,245 31,174 170,651 88 2 13 2 23,666 79 160 14,837 3,041 570 301 2,599,614 14,795 45,221 14,776 2,200 458 214 2,414,724 16,055 127 719 47 27 10 2,142,943 405 1451 12,079 593 593 524 2,175,513 8,267 29,477 11 1 613 4 577 25 23 13 4 25,096 67 178 93 17 2 9,011 32 191 143 20 9 2 23,653 327 357 240 45 17 4 47,744 265 742 42 5 2 1 5,054 35 183 2 2 1 3,449 14\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1977",
+            "publication_year": 1977,
+            "publication_month": null,
+            "start_offset": 51934,
+            "end_offset": 55912,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.547,
+            "scores": {
+              "vector": 0.588,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.547
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "577,362"
+            ]
+          },
+          {
+            "article_id": "8317",
+            "chunk_id": "1259716",
+            "chunk_index": 11,
+            "title": "1973 Yearbook Of Jehovah'S Witnesses \u2014 1973 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8317/redirect?text=447%20return%20visits%20and%20conducted%201%2C269%2C277%20home%20Bible%20studies.%20Generally%2C%20these%20are%20conducted%20weekly%20with%20the%20same%20people%20for%20about%20six%20months%20and%20then%20new%20studi",
+            "excerpt": "447 return visits and conducted 1,269,277 home Bible studies. Generally, these are conducted weekly with the same people for about six months and then new studies are started. So this figure is merely an average. Probably the number of persons in the homes in which such Bible studies were conducted by Jehovah's witnesses is well over two and a half million. The 1972 SERVICE YEAR REPORT OF Letter and number following each country's name indicates the country's <tr><th>Country Population 1972 Peak Population Ratio, One Publisher to 1972 % Inc. Av. over U.S. of America (G-4) 205,154,000 431,178 476 48,289 4 Bermuda (G-4) 53,000 10,000 431 11-5 Alaska (A-9) 320,467 892 359 860 4 Argentina (A-9) 23,634,431 21,643 1,080 21,264 6 Makai Islands (R-10) 2,058 6,000 350 15-7 Australia (N-34) 12,966,000 23,760 574 23,363 9 Austria (D-18) 7,508,901 10,077 574 9,867 7 Bahamas (H-8) 180,000 434 415 420 3 Barbados (J-10) 238,000 891 267 860 1 Bequia (J-10) 6,000 28 214 26 13 Caracau (K-9) 8,000 27\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1973",
+            "publication_year": 1973,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8320",
+            "chunk_id": "1260500",
+            "chunk_index": 14,
+            "title": "Watch Tower Bible And Tract Society \u2014 1976 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8320/redirect?text=h's%20witnesses%20at%20their%20Kingdom%20Halls%20world%20wide.%20On%20March%2027%2C%201975%2C%20after%20six%20o'clock%20in%20the%20evening%2C%204%2C925%2C643%20persons%20gathered%20together%20to%20commemorate%20the%20dea",
+            "excerpt": "h's witnesses at their Kingdom Halls world wide. On March 27, 1975, after six o'clock in the evening, 4,925,643 persons gathered together to commemorate the death of the Lord Jesus Christ. This means something to them. Jesus' death upon the torture stake can mean everlasting life for them, if they exercise unfailing faith in Jehovah, his Son, and the kingdom by 1975 SERVICE YEAR REPORT OF Letter and number following each country's name Indicates the country's <tr><th>Country Population 1975 Peak Pools Ratio, One Publisher to: 1975 % Inc. Pubs. 1975 % Inc. Pubs. U.S. of America (G-6) 211,900,000 600,897 276 534,765 64 Bermuda (G-8) 50,000 125,616 363 71,610 28 Alaska (A-9) 404,388 1,310 309 1,200 7 Argentina (P-9) 25,050,000 31,140 834 29,180 15 Malvinas Islands (R-10) 2,098 3 639 2 -33* Australia (M-13) 13,542,100 28,813 470 27,610 6 Bahamas (H-8) 747,000 125,616 363 71,610 28 Turks Caicos Isls. (H-9) 200,000 524 382 475 Barbados (J-10) 6,000 18 333 14 40 Bequia (J-10) 5,200 26 208\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1976",
+            "publication_year": 1976,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Bermuda"
+            ]
+          },
+          {
+            "article_id": "8319",
+            "chunk_id": "1260237",
+            "chunk_index": 15,
+            "title": "Yearbook Of Jehovah'S Witnesses \u2014 1975 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8319/redirect?text=On%20pages%2024-31%20of%20this%20book%20you%20will%20find%20listed%20all%20the%20countries%20and%20islands%20where%20Jehovah's%20witnesses%20are%20active%20and%20it%20will%20give%20you%20a%20good%20idea%20of%20what%20is%20",
+            "excerpt": "On pages 24-31 of this book you will find listed all the countries and islands where Jehovah's witnesses are active and it will give you a good idea of what is being done in the way of preaching the Bible in the world. In the Bible studies conducted, the number of congregations functioning and the number baptized in each country. This is of real interest especially to mothers and fathers who have sons and daughters in the missionary work in other parts of the world, also to those who have relatives who have gone to work where the Letter and number following each country's name indicates the country's location on Population Population Pubs. 1974 Ratio 1974 % Inc. Open to In to U.S. of America (G-6) 211,255,000 539,262 392 506,367 Bermuda (G-9) 60,000 167 359 147 Alaska (A-9) 348,753 1,204 290 1,224 Malaysian Islands (R-10) 25,000,000 27,800 190 25,294 2,308 3 769 3 Australia (M-31) 13,288,600 27,943 475 26,012 Austria (E-18) 7,479,000 11,408 656 10,972 Bahamas (H-8) 200,000 583 343\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1975",
+            "publication_year": 1975,
+            "publication_month": null,
+            "start_offset": 52524,
+            "end_offset": 55878,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Bermuda",
+              "539,262"
+            ]
+          },
+          {
+            "article_id": "8318",
+            "chunk_id": "1259975",
+            "chunk_index": 14,
+            "title": "Jehovah'S Witnesses \u2014 1974 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8318/redirect?text=They%20certainly%20have%20enjoyed%20a%20rich%20feast%20of%20fat%20things%20during%20the%20past%20year%20at%20their%20%22Divine%20Victory%22%20assemblies%20throughout%20the%20earth%2C%20and%20this%20international%20se",
+            "excerpt": "They certainly have enjoyed a rich feast of fat things during the past year at their \"Divine Victory\" assemblies throughout the earth, and this international series still continues in the southern hemisphere during the latter part of 1973 and the early part of 1974. Briefly, now, let us look at the overall picture of the accomplishments of Jehovah's witnesses world wide. 1973 WORLDWIDE REPORT Probably it can best be summed up by saying that around the world 193,990 individuals dedicated their lives to serve Jehovah and were baptized. This in itself tells a tremendous story. Compared with last year, when there were 163,123 persons baptized, it is seen that the work moved ahead at a greatly accelerated pace, all to the honor of Jehovah's name. To get the overall picture of what Jehovah's witnesses did during the 1973 service year, it is suggested that you turn to the chart beginning on page 24. If you wish, you can analyze each country and see what increases or decreases were made in\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1974",
+            "publication_year": 1974,
+            "publication_month": null,
+            "start_offset": 51388,
+            "end_offset": 55443,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America"
+            ]
+          },
+          {
+            "article_id": "8319",
+            "chunk_id": "1260386",
+            "chunk_index": 164,
+            "title": "Yearbook Of Jehovah'S Witnesses \u2014 1975 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8319/redirect?text=It%20was%20shown%20that%20the%20divine%20force%20of%20unclean%20inspired%20expressions%20the%20%22kings%20of%20the%20entire%20inhabited%20earth%22%20are%20being%20gathered%20to%20a%20war%20against%20God%20over%20rulers",
+            "excerpt": "It was shown that the divine force of unclean inspired expressions the \"kings of the entire inhabited earth\" are being gathered to a war against God over rulership of the earth. (Rev. 16:13:16) Hence, one must take a stand on one side of the issue or the other. Only those siding with Jesus Christ, the King of kings, will be spared. They alone will be witnesses of the divine victory and will join in the celebration that follows it. At the nineteen \"Divine Victory\" International Assemblies held during June and July 1973 throughout the continental United States, 15,851 symbolized their dedication to Jehovah God by submitting to water baptism. In all, at these gatherings 665,945 met to enjoy the rich spiritual blessings provided by Jehovah for his people. World wide, 140 conventions were held, at which 81,183 persons were baptized and there was a total attendance of 2,594,305. What a cause to express gratitude to the Divine Victor! SPECIAL WORK SPURS INCREASE There was, however, another\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1975",
+            "publication_year": 1975,
+            "publication_month": null,
+            "start_offset": 614683,
+            "end_offset": 618721,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "539",
+              "262"
+            ],
+            "matched_phrases": [
+              "539,262"
+            ]
+          },
+          {
+            "article_id": "8317",
+            "chunk_id": "1259951",
+            "chunk_index": 246,
+            "title": "1973 Yearbook Of Jehovah'S Witnesses \u2014 1973 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8317/redirect?text=826.827.%20828.829.%20830.831.%20832.833.%20834.835.%20836.837.%20838.839.%20840.841.%20842.843.%20844.845.%20846.847.%20848.849.%20850.851.%20852.853.%20854.855.%20856.857.%20858.859.%20860.861",
+            "excerpt": "826.827. 828.829. 830.831. 832.833. 834.835. 836.837. 838.839. 840.841. 842.843. 844.845. 846.847. 848.849. 850.851. 852.853. 854.855. 856.857. 858.859. 860.861. 862.863. 864.865. 866.867. 868.869. 870.871. 872.873. 874.875. 876.877. 878.879. 880.881. 882.883. 884.885. 886.887. 888.889. 890.891. 892.893. 894.895. 896.897. 898.899. 900.901. 902.903. 904.905. 906.907. 908.909. 910.911. 912.913. 914.915. 916.917. 918.919. 920.921. 922.923. 924.925. 926.927. 928.929. 930.931. 932.933. 934.935. 936.937. 938.939. 940.941. 942.943. 944.945. 946.947. 948.949. 950.951. 952.953. 953.954. 954.955. 955.956. 956.957. 957.958. 958.959. 959.960. 960.961. 961.962. 961.963. 961.964. 961.965. 961.966. 961.967. 961.968. 961.969. 962.963. 962.964. 962.965. 962.966. 962.967. 962.968. 962.969. 963.964. 963.965. 963.966. 963.967. 963.968. 963.969. 964.965. 964.966. 964.967. 964.968. 964.969. 965.964. 965.965. 965.966. 965.967. 965.968. 965.969. 966.964. 966.965. 966.966. 966.967. 966.968. 966.969. 967.964.\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1973",
+            "publication_year": 1973,
+            "publication_month": null,
+            "start_offset": 934929,
+            "end_offset": 938710,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.366,
+            "scores": {
+              "vector": 0.636,
+              "boost": 0,
+              "final": 0.366
+            }
+          },
+          {
+            "article_id": "8317",
+            "chunk_id": "1259718",
+            "chunk_index": 13,
+            "title": "1973 Yearbook Of Jehovah'S Witnesses \u2014 1973 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8317/redirect?text=24%2018%2C234%2C583%20983%2C954%2031%2C967%2022%202%207%2C340%2C583%20388%2C954%2031%2C967%2037%201%2C454%201%2C327%2019%2087%2C976%204%203%2C640%202%2C044%2023%205%2C412%20279%203272%201%2C140%2013%2C611%2C686%206%2C938%2C152%2038%2C245%205%2C412%20279%20",
+            "excerpt": "24 18,234,583 983,954 31,967 22 2 7,340,583 388,954 31,967 37 1,454 1,327 19 87,976 4 3,640 2,044 23 5,412 279 3272 1,140 13,611,686 6,938,152 38,245 5,412 279 3272 1,140 13,611,686 6,938,152 38,245 15,371 712 731 416 3,573,983 1,693,769 8,074 1,585 712 731 416 3,573,983 1,693,769 8,074 Country Population 1972 Peak Pubs. Ratio, One Pub, lister to: 1972 % Inc. over Pubs. 1972 % Inc. over Pubs. French Guiana (K-11) 45,000 74 324 12 13 Martinique (K-11) 330,000 784 421 12 13 Guatemala (J-7) 5,603,840 3,004 1,865 2,805 16 Guyana (J-7) 714,233 1,101 649 1,047 16 Guatemala (J-7) 124,232 1,101 649 1,047 16 Guatemala (J-7) 124,232 1,101 649 1,047 16 Hawaii (K-45) 769,913 3,639 178 30,977 17 Guam (K-45) 96,580 130 758 13 13 Marsshall I (J-39) 23,156 98 236 83 14 Pahua (J-39) 12,686 16 793 13 14 Papua (J-39) 12,423 77 278 58 13-14 Sapaian (F-38) 10,783 21 193 17 13 Truk (H-36) 29,343 13 2,266 11 22 Yap (F-34) 7,369 1,053 6 1 22 Honduras (K-7) 2,686,500 1,512 1,777 1,464 1 Hong Kong (C-31)\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1973",
+            "publication_year": 1973,
+            "publication_month": null,
+            "start_offset": 46845,
+            "end_offset": 51343,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.356,
+            "scores": {
+              "vector": 0.618,
+              "boost": 0,
+              "final": 0.356
+            }
+          },
+          {
+            "article_id": "8318",
+            "chunk_id": "1259978",
+            "chunk_index": 17,
+            "title": "Jehovah'S Witnesses \u2014 1974 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8318/redirect?text=133%2C222%201%2C255%20711%20322%2065%2014%2015%2C708%2010%2C101%2029%2014%2C795%204%2C177%202%2C243%20320%20171%2C785%2099%2C368%201%2C158%201%2C374%2080%2065%2033%2015%2C150%201%2C745%2C365%20102%206%201%202%201%202%2C534%201%2C494%2022%2019%2016%2012%201%202",
+            "excerpt": "133,222 1,255 711 322 65 14 15,708 10,101 29 14,795 4,177 2,243 320 171,785 99,368 1,158 1,374 80 65 33 15,150 1,745,365 102 6 1 2 1 2,534 1,494 22 19 16 12 1 25,238 10,024 90 1,266 65 115 59 362,127 125,500 1,212 346 16 15 7 35,297 29,502 263 14,795 4,177 2,243 320 4,888,338 1,745,365 100 1,374 80 65 33 271,681 125,945 1,072 6 1 2 1 453 424 4 19 2 5 1 41 33 2 4 4 2 1 7,694 3,244 24 30 4 2 1 517 284 4 9 1 2 1 5,157 2,455 25 1 1 1 1 583 364 5 148 11 16 5 92 50 12 141 15 13 5 5,626 2,031 1 15 13 1 5 188 2 16 7 20 1 5 1 Country Population 1973 Peak Pubs. Ratio, One Pub. Isher to: 1973 % Inc. over Pubs. 1972 Newls (J-10) 11,230 37 304 33 6 St. Kitts (J-10) 34,227 113 303 103 14 Marlin (J-10) 9,144 88 165 42 34* Libbon (J-10) 1,100,000 858 1,282 831 9 Luxembourg (B-17) 413,200 628 638 604 5 Malaysia Rep. (N-22) 7,928,863 464 17,088 403 6 Malaysia (E-28) 10,452,306 272 38,428 254 19 Brunei (J-10) 112,000 2 55,000 100 100 Mauritius (N-23) 658,000 233 52,828 831 9 Reunion (O-23) 460,000 306\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1974",
+            "publication_year": 1974,
+            "publication_month": null,
+            "start_offset": 61426,
+            "end_offset": 65906,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 0.354,
+            "scores": {
+              "vector": 0.615,
+              "boost": 0,
+              "final": 0.354
+            }
+          },
+          {
+            "article_id": "8320",
+            "chunk_id": "1260503",
+            "chunk_index": 17,
+            "title": "Watch Tower Bible And Tract Society \u2014 1976 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8320/redirect?text=16%201%2018%2015%20387%2C943%20219%2C399%201%2C494%206%2012%2018%2023%2033%2C870%2012%2C026%20109%204%2C046%20551%20472%20294%201%2C065%2C830%20364%2C862%203%2C133%203%2099%2065%201%208%204%201%205%2C047%201%2C967%2023%203%2C471%201%2C099%20689%20135%201%2C323",
+            "excerpt": "16 1 18 15 387,943 219,399 1,494 6 12 18 23 33,870 12,026 109 4,046 551 472 294 1,065,830 364,862 3,133 3 99 65 1 8 4 1 5,047 1,967 23 3,471 1,099 689 135 1,323,960 429,179 4,178 1,321 150 131 57 387,943 219,399 1,494 207 41 22 57 55,851 20,824 185 36,965 10,308 2,712 1,031 10,191,426 4,648,533 39,763 38 5 2 1 10,191,426 19 18 760 247 103 14 8,388 2,724 21 29 11 18 34 290,023 165,962 1,637 5,712 730 248 171 31,965 15,302 129 22 88 7,662 767 929,173 356,477 4,239 1,394 733 726 767 14,012,913 5,842,026 60,325 69 88 1 1 548,290 176,118 1,394 1,183 370 155 44 25,298 14,304 11,309 16 7 9 1 483,432 219,341 2,309 15 13 12 1 17,512 5,668 25 38 15 12 2 32,919 11,147 25 1,376 254 143 70 383,542 135,844 1,328 118 46 26 11 58,043 28,654 118 22,861 8,120 4,122 470 8,598,106 2,903,837 32,567 1,618 166 82 46 325,694 143,383 1,218 6 3 618 538 1 2 7 1 8 12 20 2 7 1 9,066 3,675 26 29 4 1 1 1,951 295 26 31 4 1 1 4,045 1,835 26 17 1 1 1 1,453 749 26 1 105 62 Country Population 1975 Peak Pubs Ratio, One\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1976",
+            "publication_year": 1976,
+            "publication_month": null,
+            "start_offset": 60465,
+            "end_offset": 64964,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.352,
+            "scores": {
+              "vector": 0.613,
+              "boost": 0,
+              "final": 0.352
+            }
+          },
+          {
+            "article_id": "8318",
+            "chunk_id": "1260163",
+            "chunk_index": 202,
+            "title": "Jehovah'S Witnesses \u2014 1974 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8318/redirect?text=When%20you%2C%20therefore%2C%20are%20confronted%20with%20temptations%20that%20may%20appear%20as%20small%20things%20to%20you%2C%20color%20what%20bad%20in%20God's%20eyes%2C%20you%20will%20want%20to%20remember%20this%20test%20o",
+            "excerpt": "When you, therefore, are confronted with temptations that may appear as small things to you, color what bad in God's eyes, you will want to remember this test on the plains of Moab. Choose the course of the loyal ones, and keep in mind the words of the psalmist. W 10/1 24, 25 Saturday, May 11 Let us pursue the things making for peace and the things that are upbuilding to one another.-Rom. 14:19. Personal peace does not come automatically simply because a person has come within Jehovah's peaceful organization. Each one must do his part, even as Paul counsels. If we are to enjoy the peace of Jehovah's organization, peace must be a working reality on our part. It must not be just a broad organizational quality. Words alone will not suffice; deeds and truth are needed. In our relations with others in the congregation, do we pursue the things that make for peace? We can tell by asking ourselves whether our tongue is causing strained relations with anyone, any quarrels, or whether we are\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1974",
+            "publication_year": 1974,
+            "publication_month": null,
+            "start_offset": 766106,
+            "end_offset": 770431,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.346,
+            "scores": {
+              "vector": 0.605,
+              "boost": 0,
+              "final": 0.346
+            }
+          },
+          {
+            "article_id": "8321",
+            "chunk_id": "1260754",
+            "chunk_index": 12,
+            "title": "1977 1977 Yearbook Of Book Jehovah'S Witnesses \u2014 1977 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8321/redirect?text=148%204%2C400%20638%20182%20107%20735%2C480%203%2C765%2012%2C870%20585%2069%2033%207%20135%2C693%20846%201%2C800%2014%2C027%20553%2035%2014%20119%2C339%20259%20149%20205%2017%2016%20235%201%2C919%2C535%204%2C254%2023%2C491%205%2C975%20620%20520%20113",
+            "excerpt": "148 4,400 638 182 107 735,480 3,765 12,870 585 69 33 7 135,693 846 1,800 14,027 553 35 14 119,339 259 149 205 17 16 235 1,919,535 4,254 23,491 5,975 620 520 113 40,092 97 558 1,426,052 8,117 21,679 5,254 758 457 103 1,268,723 325 3 1,514 984 345 113 1,268,723 6,130 21,067 1,537 350 144 49 1,478,887 2,719 10 69 15 5 15,173 30 127 Country Population 1976 Peak Pubs. Ratio, One Pub, Isher to: 1976 Av. Pubs. % Inc. over 1975 Fiji (K-38) 524,000 640 926 594 19 10 Finland (B-20) 414,000 14,902 828 10,296 6 France (E-17) 52,683,258 65,827 800 63,428 6 French Guiana (K-11) 45,000 200 225 194 10 Gabon (L-18) 975,000 344 2,834 305 9 Gambia (K-15) 433,000 9 54,778 6 -40\u00b0 Germany (West E-18) 59,967,000 102,044 586 99,648 7 Germany (K-15) 41,920,000 22,361 358 21,776 7 Gibraltar (G-15) 31,000 87 366 2,470 5 Gibert Islands (L-39) 54,500 27 27,250 2 -60\u00b0 Greece (F-19) 9,000,000 18,711 481 18,571 4 Greenland (A-12) 49,666 34 528 883 7 Grenada (K-10) 99,000 324 306 283 7 Grenada (J-10) 23,900 2190 185\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1977",
+            "publication_year": 1977,
+            "publication_month": null,
+            "start_offset": 43708,
+            "end_offset": 48189,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 0.345,
+            "scores": {
+              "vector": 0.603,
+              "boost": 0,
+              "final": 0.345
+            }
+          },
+          {
+            "article_id": "8319",
+            "chunk_id": "1260302",
+            "chunk_index": 80,
+            "title": "Yearbook Of Jehovah'S Witnesses \u2014 1975 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8319/redirect?text=The%20conversation%20went%20like%20this%3A%20%22Go%20and%20see%20whether%20it%20is%20the%20Lord's%20will%20for%20us%20to%20return%20back%20to%20Brooklyn.%22%20%22How%20will%20I%20determine%20as%20to%20whether%20it%20is%20the%20Lor",
+            "excerpt": "The conversation went like this: \"Go and see whether it is the Lord's will for us to return back to Brooklyn.\" \"How will I determine as to whether it is the Lord's will for us to go back or not?\" \"It was a failure to get coal supplies in 1918 that drove us from Brooklyn back to Pittsburgh. Let's make coal the test. You go and order some coal.\" [In New York coal was still being rationed at the end of the war.] \"How many tons do you think I should order to make the test?\" \"Well, make it a good test; order five hundred tons.\" That is just what Brother Wise did. And upon making application to the authorities, he was granted a certificate to get five hundred tons of coal. Immediately he wired J. F. Rutherford. That much coal would ensure operations for a number of years. But where could they put it all? Large sections of the Bethel home's basement were converted into coal storage space. This successful test was taken as an unmistakable indication that it was God's will that the move to\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1975",
+            "publication_year": 1975,
+            "publication_month": null,
+            "start_offset": 293985,
+            "end_offset": 298273,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.339,
+            "scores": {
+              "vector": 0.597,
+              "boost": 0,
+              "final": 0.339
+            }
+          },
+          {
+            "article_id": "8320",
+            "chunk_id": "1260701",
+            "chunk_index": 215,
+            "title": "Watch Tower Bible And Tract Society \u2014 1976 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8320/redirect?text=namely%2C%20sex%20and%20violection%2C%20and%20Christian%20family%20are%20going%20to%20turn%20occasionally%20to%20motion%20pictures%20or%20the%20stage%20for%20some%20entertainment%2C%20a%20responsibility%20rests%20u",
+            "excerpt": "namely, sex and violection, and Christian family are going to turn occasionally to motion pictures or the stage for some entertainment, a responsibility rests upon them to exercise careful selectivity. But, de- er you are zealous for fine works. Can your support of the preaching activity be described as ardent, wholesouled? Have you been moved by a sincere desire to do all you can to help others to learn about Jehovah's purpose? Or, have you been content just to participate, displaying a bare minimum of interest and effort? Your atti- against the wicked he appeals warmly to all to forsake their bad ways. He is like a loving father who takes no delight in having to punish disobedient children but finds pleasure in their doing what is right. Jeremiah recorded the way Jehovah felt about the destruction he permitted to come upon Jerusalem in 607 B.C.E. W 5/1 1, 4a concern can be reflected in our persistence in prayers for them. It is apparent that God permits the petitioners to display\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1976",
+            "publication_year": 1976,
+            "publication_month": null,
+            "start_offset": 820144,
+            "end_offset": 824616,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.339,
+            "scores": {
+              "vector": 0.597,
+              "boost": 0,
+              "final": 0.339
+            }
+          },
+          {
+            "article_id": "8321",
+            "chunk_id": "1260884",
+            "chunk_index": 142,
+            "title": "1977 1977 Yearbook Of Book Jehovah'S Witnesses \u2014 1977 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8321/redirect?text=There%20were%20still%20places%20where%20the%20Kingdom%20message%20had%20hardly%20been%20proclaimed.%20Groups%20of%20two%2C%20four%20or%20more%20pioneers%20moved%20to%20densely%20populated%20areas%2C%20trying%20to%20e",
+            "excerpt": "There were still places where the Kingdom message had hardly been proclaimed. Groups of two, four or more pioneers moved to densely populated areas, trying to establish congregations, and quite a few congregation publishers moved to places where the need was greater. Besides, the Society encouraged all brothers to go to unassigned territory in the summer months. The result was that large areas of the country were covered each year and many Bible studies were started. To help the publishers to conduct these studies by correspondence, the branch office in Oslo worked out a small pamphlet with special questions on the book \"Things in Which It Is Impossible for God to Lie.\" The best thing, however, is that the interest in caring for these territories is still alive. All the time, there are publishers who are moving to places where the need is greater, or they are witnessing there in the summer months. Thus, during the years, all unassigned territory in the rural areas has been covered in\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1977",
+            "publication_year": 1977,
+            "publication_month": null,
+            "start_offset": 543076,
+            "end_offset": 547141,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.339,
+            "scores": {
+              "vector": 0.597,
+              "boost": 0,
+              "final": 0.339
+            }
+          }
+        ],
+        "result_count": 15,
+        "has_more": false
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

@@ -1,0 +1,976 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"Memorial\\\" attendance \\\"partakers\\\" OR \\\"United States\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"oldest_first\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"7783\",\"chunk_id\":\"1227693\",\"chunk_index\":15,\"title\":\"What Is Your Religious Custom? \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7783/redirect?text=(John%203%3A16)%20With%20regard%20to%20faith%2C%20Jesus%20said%20to%20Martha%20at%20the%20time%20her%20brother%20Lazarus%20died%3A%20%22Your%20brother%20will%20rise.'%20Martha%20said%20to%20him%3A%20'I%20know%20he%20will%20rise%20\",\"excerpt\":\"(John 3:16) With regard to faith, Jesus said to Martha at the time her brother Lazarus died: \\\"Your brother will rise.' Martha said to him: 'I know he will rise in the resurrection on the last day.' Jesus said to her: 'I am the resurrection and the life. He that exercises faith in me, even though he dies, will come to life; and everyone that is living and exercises faith in me will never die at all. Do you believe this?'\\\"\u2014John 11: 23-26. Lazarus was raised from the dead, and Jesus accomplished this wonderful miracle by the power of God before a great crowd. Jesus said to Martha at Lazarus' tomb: \\\"Did I not tell you that if you would believe you would see the glory of God?\\\" \\\"Therefore they took the stone away. Now Jesus raised his eyes heavenward and said: 'Father, I thank you that you have heard me. True, I knew that you always hear me; but on account of the crowd standing around I spoke, in order that they might believe that you sent me forth.' And when he had said these things, he\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-01\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":1,\"start_offset\":51815,\"end_offset\":55628,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7783\",\"chunk_id\":\"1227701\",\"chunk_index\":23,\"title\":\"What Is Your Religious Custom? \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7783/redirect?text=23%20Jehovah's%20witnesses%20will%20continue%20to%20do%20this%20work%2C%20because%20they%20love%20God%2C%20they%20love%20their%20fellowman%2C%20they%20love%20their%20enemies%20and%20those%20who%20persecute%20them.%20Ev\",\"excerpt\":\"23 Jehovah's witnesses will continue to do this work, because they love God, they love their fellowman, they love their enemies and those who persecute them. Even though persecution may go so far as to result in the death of some of Jehovah's people, those remaining alive will keep on preaching the good news of God's kingdom. 24 To show you the interest that people have in the work that Jehovah's witnesses are doing, on April 16, 1965, there were tian, Hindu, Buddhist, Moslem or any other\u2014done for you? Has it brought out in you true love, love for neighbor, love for your enemies, love for those who persecute you? Has it made you go and disciple people of all nations and teach them the love of God and the love of his Son Christ Jesus? Has your religion developed in you a new personality with love for all mankind? If it has not done so, then do not neglect the worship of Jehovah God with Jehovah's witnesses in their Kingdom Halls and learn how to love God and 1,933,089 persons who\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-01\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":1,\"start_offset\":80569,\"end_offset\":85020,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7783\",\"chunk_id\":\"1227703\",\"chunk_index\":25,\"title\":\"What Is Your Religious Custom? \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7783/redirect?text=Thirty%20years%20after%20the%20apostle%20Peter%20died%2C%20the%20resurrected%20Jesus%20said%20to%20the%20apostle%20John%20on%20the%20penal%20isle%20of%20Patmos%3A%20%22I%20am%20the%20First%20and%20the%20Last%2C%20and%20the%20liv\",\"excerpt\":\"Thirty years after the apostle Peter died, the resurrected Jesus said to the apostle John on the penal isle of Patmos: \\\"I am the First and the Last, and the living one; and I became dead, but, look! I am living forever and ever, and I have the keys of death and of Hades [inferni, Latin Vulgate; hell, Dy; AV].\\\" (Rev. 1:17,18) Jesus had spoken of this same authority when he was a man on earth. He said: \\\"Just as the Father has life in himself, so he has granted also to the Son to have life in himself. And he has given him authority to do judging, because Son of man he is. Do not marvel at this, because the hour is coming in which all those in the memorial tombs will hear his voice and come out, those who did good things to a resurrection of life, those who practiced vile things to a resurrection of judgment.\\\" \\\"He that feeds on my flesh and drinks my blood has everlasting life, and I shall resurrect him at the last day.\\\"\u2014John 5:26-29; 6:54. Since Jesus was to be given the \\\"keys of death\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-01\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":1,\"start_offset\":88294,\"end_offset\":92790,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7759\",\"chunk_id\":\"1226958\",\"chunk_index\":0,\"title\":\"January 8, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7759/redirect?text=Awake!%20%E2%80%94%20January%208%2C%201966%20Flight%20That%20Is%20Lifesaving%20PAGE%205%20What%20Can%20You%20Do%20About%20Asthma%3F%20PAGE%209%20Prospecting%20for%20the%20Treasures%20of%20the%20Earth%20PAGE%2013%20Stretching%20You\",\"excerpt\":\"Awake! \u2014 January 8, 1966 Flight That Is Lifesaving PAGE 5 What Can You Do About Asthma? PAGE 9 Prospecting for the Treasures of the Earth PAGE 13 Stretching Your Gasoline Dollar PAGE 25 JANUARY 8, 1966 THE REASON FOR THIS MAGAZINE News sources that are able to keep you awake to the vital issues of our times must be unfettered by censorship and selfish interests. \\\"Awakel!\\\" has no fetters. It recognizes facts, faces facts, is free to publish facts. It is not bound by political ties; it is unhampered by traditional creeds. This magazine keeps itself free, that it may speak freely to you. But it does not abuse its freedom. It maintains integrity to truth. The viewpoint of \\\"Awake!\\\" is not narrow, but is international. \\\"Awake!\\\" has its own correspondents in scores of nations. Its articles are read in many lands, in many languages, by millions of persons. In every issue \\\"Awake!\\\" presents vital topics on which you should be informed. It features penetrating articles on social conditions and\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-08\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":8,\"start_offset\":0,\"end_offset\":4288,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7759\",\"chunk_id\":\"1226962\",\"chunk_index\":4,\"title\":\"January 8, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7759/redirect?text=The%20Roman%20Catholic%20Church%2C%20in%20particular%2C%20has%20taken%20the%20lead%20in%20cultivating%20adulterous%20relations%20with%20political%20rulers.%20She%20even%20signed%20concordats%20with%20the%20Ital\",\"excerpt\":\"The Roman Catholic Church, in particular, has taken the lead in cultivating adulterous relations with political rulers. She even signed concordats with the Italian dictator Mussolini in 1929 and with Adolf Hitler in 1933, in order to gain concessions and to further her aims. And just this past October the pope of Rome visited the United Nations headquarters in New York City and spoke before its General Assembly, offering his services to that political organization. There can be no question that the world empire of false religion is accurately represented as committing fornication with the kings of the earth. This religious empire is also materially rich, and the tremendous wealth that she has accumulated over the centuries has been shamelessly acquired at the expense of the poor and oppressed. Why, the Roman Catholic Church is said by some sources to be the world's largest stockholder, and to rank behind only the United States and the Soviet Union as the world's largest financial\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-08\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":8,\"start_offset\":15833,\"end_offset\":20334,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7759\",\"chunk_id\":\"1226964\",\"chunk_index\":6,\"title\":\"January 8, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7759/redirect?text=If%20you%20suffer%20from%20asthmatic%20attacks%20you%20know%20it%20is%20no%20laughing%20matter.%20Usually%20after%20several%20hours%20of%20sleep%20you%20suddenly%20awake%20because%20of%20your%20great%20difficulty\",\"excerpt\":\"If you suffer from asthmatic attacks you know it is no laughing matter. Usually after several hours of sleep you suddenly awake because of your great difficulty in breathing. You cough and wheeze. Seeking relief, you quickly get out of bed and try to find some comfortable position on a chair or in front of an open window. It is as if you were fighting for your life; your eyes may bulge, your face becomes pale and a cold clammy perspiration covers your body. Gradually the attack lessens; the coughing brings up considerable heavy mucus, after which you breathe a sigh of relief. Your eyes and face become normal again, and now you go to bed, hoping to get a little more sleep. The name asthma means \\\"panting\\\" or \\\"gasping,\\\" and that certainly describes it. It has plagued humankind for millenniums and is no respecter of persons. Infants and the aged, rich and poor, educated and illiterate, all races and nationalities are likely to suffer from it\u2014most severely from autumn through spring. It\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-08\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":8,\"start_offset\":24007,\"end_offset\":28463,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7784\",\"chunk_id\":\"1227542\",\"chunk_index\":21,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7784/redirect?text=Upon%20examining%20Jesus%2C%20Pilate%20found%20no%20cause%20for%20death%20in%20him%20and%20offered%20to%20release%20him%2C%20as%20it%20was%20the%20custom%20for%20one%20person%20to%20be%20released%20from%20the%20death%20sente\",\"excerpt\":\"Upon examining Jesus, Pilate found no cause for death in him and offered to release him, as it was the custom for one person to be released from the death sentence at Passover time. Insistently the Jewish religious authorities cried out for the release, not of Jesus, but of a murderer and robber, Barabbas. (Acts 3:13-15; 13:28) They demanded that Jesus be hung on a stake and differently from Pilate kingdom of the heavens had indeed drawn near, but the people under the influence of their leaders would not accept him as King. The next day he returned to Jerusalem. \\\"There he entered into the temple and started to throw out those selling and buying in the temple, and he overturned the tables of the money-changers and the benches of those selling doves; and he would not let anyone carry a utensil through the temple, but he kept teaching and saying: 'Is it not written, \\\"My house will be called a house of prayer for all the nations\\\"? But you have made it a cave who wanted to be free of\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-15\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":15,\"start_offset\":78105,\"end_offset\":82163,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7784\",\"chunk_id\":\"1227547\",\"chunk_index\":26,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7784/redirect?text=The%20New%20World%20Translation%20is%20not%20alone%20in%20omitting%20Matthew%2017%3A21%2C%20or%20in%20showing%20its%20questionable%20nature%20in%20an%20explanatory%20footnote.%20Among%20other%20translations%20doi\",\"excerpt\":\"The New World Translation is not alone in omitting Matthew 17:21, or in showing its questionable nature in an explanatory footnote. Among other translations doing so are the American Standard Version, An American Translation, Revised Standard Version and The New English Bible. Evidently, then, copyists made some additions to the Greek text of the Bible at times, being more prone to do this than to omit material. However, careful Biblical research has resulted in uncovering such scribal elaborations. Consequently, the most dependable Greek texts are found to be the most condensed. From this we should not take the view that the text of the Christian Greek Scriptures has suffered measurably in transmission. Scholar Jack Finegan has stated: \\\"The total number of New Testament manuscripts is very impressive. . . . No other Greek book has anything like this amount of testimony to its text. It is true that there are numerous textual variations among these different New Testament manuscripts,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-15\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":15,\"start_offset\":101049,\"end_offset\":104766,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7760\",\"chunk_id\":\"1226984\",\"chunk_index\":0,\"title\":\"January 22, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7760/redirect?text=Awake!%20%E2%80%94%20January%2022%2C%201966%20Christianity's%20Unique%20Requirements%20Tire%20Care%20May%20Save%20Your%20Life%20Worldwide%20Lawlessness%20of%20Youths%E2%80%94Why%3F%20Fertile%20Soil%E2%80%94A%20Miracle%20or%20Creatio\",\"excerpt\":\"Awake! \u2014 January 22, 1966 Christianity's Unique Requirements Tire Care May Save Your Life Worldwide Lawlessness of Youths\u2014Why? Fertile Soil\u2014A Miracle or Creation JANUARY 22, 1966 THE REASON FOR THIS MAGAZINE News sources that are able to keep you awake to the vital issues of our times must be unfettered by censorship and selfish interests. \\\"Awakel\\\" has no feiters. It recognizes facts, faces facts, is free to publish facts. It is not bound by political ties; it is unhampered by traditional creeds. This magazine keeps itself free, that it may speak freely to you. But it does not abuse its freedom. It maintains integrity to truth. The viewpoint of \\\"Awake!\\\" is not narrow, but is international. \\\"Awake!\\\" has its own correspondents in scores of nations. Its articles are read in many lands, in many languages, by millions of persons. In every issue \\\"Awake!\\\" presents vital topics on which you should be informed. It features penetrating articles on social conditions and offers sound counsel for\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-22\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":22,\"start_offset\":0,\"end_offset\":4342,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7760\",\"chunk_id\":\"1226986\",\"chunk_index\":2,\"title\":\"January 22, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7760/redirect?text=Then%20again%2C%20it%20does%20not%20necessarily%20follow%20that%20when%20a%20shabbily%20dressed%20man%20asks%20for%20money%20he%20should%20be%20given%20a%20coin.%20His%20pitilable%20appearance%20may%20be%20purposely%20\",\"excerpt\":\"Then again, it does not necessarily follow that when a shabbily dressed man asks for money he should be given a coin. His pitilable appearance may be purposely assumed for the sake of appealing to people's sympathy, or his appearance may be due to laziness or indifference. He may be asking money for food or carfare but just as likely he may be wanting money for liquor or tobacco. So the merits of each appeal have to be appraised so as not to reject the worthy and not to be taken in by the unworthy. That the same principle applies to contributing, showing generosity to organizations claiming to be philanthropic, is also apparent from an article that appeared on the front page of the New York Times, December 13, 1964. It told, among other things, that the giving to philanthropies in the United States had increased in the last thirty years from 1 billion a year to 10 billion, about half of this sum going to religious organizations, making philanthropy one of America's ten top\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-22\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":22,\"start_offset\":7494,\"end_offset\":11940,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7760\",\"chunk_id\":\"1226990\",\"chunk_index\":6,\"title\":\"January 22, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7760/redirect?text=Known%20as%20the%20Christian%20witnesses%20of%20Jehovah%2C%20they%20stand%20ready%20to%20help%20all%20others%20who%20are%20interested%20in%20meeting%20the%20unique%20requirements%20of%20Christianity%2C%20and%20this\",\"excerpt\":\"Known as the Christian witnesses of Jehovah, they stand ready to help all others who are interested in meeting the unique requirements of Christianity, and this they do by conducting Bible studies in the homes of interested persons free of charge. If you would appreciate such help, then the next time one of the witnesses of Jehovah calls at your door, welcome him in so that he can begin to give you this help; or write to the publishers of this journal, requesting to have someone call for that purpose. HELPING OTHERS TO LEARN THE TEACHINGS OF CHRIST \u2666 In the past year, in 197 different lands, Jehovah's witnesses conducted, on an average, 770,595 Bible studies in the homes of interested persons, free of charge. Under the direction of 92 branch organizations of the Watch Tower Bible and Tract Society, they also made 59,165,475 return visits during the year to help others learn the teachings of Christ. EVERYONE helps to load the automobile, the family piles in, and you nose the car out\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-22\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":22,\"start_offset\":23114,\"end_offset\":27556,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7590\",\"chunk_id\":\"1227551\",\"chunk_index\":3,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7590/redirect?text=If%20that%20teaching%20were%20correct%2C%20we%20would%20be%20obliged%20to%20say%20that%20Christ%20is%20leaving%20rather%20than%20returning%2C%20since%2C%20not%20only%20is%20the%20world%20becoming%20less%20Christian%20in%20\",\"excerpt\":\"If that teaching were correct, we would be obliged to say that Christ is leaving rather than returning, since, not only is the world becoming less Christian in proportion to world population figures, but even the nominal Christian sectors are steadily drifting farther away from his teachings and example. Jesus' own answer to his apostles' question about his return shows that he did not believe such world conversion would take place.\u2014See Matthew 24:3-14. Does that leave us with only one other alternative; a literal return of Christ Jesus to our planet Earth? Not at all. Again Jesus' words rule out such idea. At John 6:51 he says: \\\"I am the living bread that came down from heaven; if anyone eats of this bread he will live forever; and, for a fact, the bread that I shall give is my flesh in behalf of the life of the world.\\\" Jesus thus gave up his fleshy body in sacrifice for mankind. For how long was that sacrifice to be in effect? The apostle Paul answers: \\\"We have been sanctified\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-02-01\",\"publication_year\":1966,\"publication_month\":2,\"publication_day\":1,\"start_offset\":10836,\"end_offset\":14922,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7761\",\"chunk_id\":\"1227012\",\"chunk_index\":1,\"title\":\"February 8, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7761/redirect?text=Bible%20Yourself%205%20Your%20Body's%20Fight%20Against%20Infection%208%20Second%20Vatican%20Council%20%E2%80%94How%20Great%20the%20Renewal%3F%2012%20Spurious%20Text%2019%20What%20to%20Do%20When%20Entertaining%20Guests%2020\",\"excerpt\":\"Bible Yourself 5 Your Body's Fight Against Infection 8 Second Vatican Council \u2014How Great the Renewal? 12 Spurious Text 19 What to Do When Entertaining Guests 20 \\\"Td Rather Walk, Thank You\\\" 24 Benefiting from Bible-Study Aids 26 \\\"Your Word Is Truth\\\" Does Man Go Through a Series of Rebirths? 27 Watching the World 29 ARE YOU Gathering WITH CHRIST? IT IS one thing to I claim to be a Christian and another thing really to be one. That is why the expression \\\"professed Christians\\\" has a slightly unfavorable connotation, for it implies that such may only profess to be and not actually be Christians. An even stronger term is \\\"nominal Christians,\\\" meaning Christians in name only, the word \\\"nominal\\\" meaning \\\"existing in name only, not actual or real.\\\"\u2014Webster. Such expressions do indeed have weight when we consider how many persons claim to be Christians. Have you any idea how many? According to the 1965 World Almanac, there are presently almost a thousand million persons professing to be\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-02-08\",\"publication_year\":1966,\"publication_month\":2,\"publication_day\":8,\"start_offset\":3722,\"end_offset\":7769,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.551,\"scores\":{\"vector\":0.622,\"phrase\":1,\"boost\":0,\"final\":1.551},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7761\",\"chunk_id\":\"1227034\",\"chunk_index\":23,\"title\":\"February 8, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7761/redirect?text=Not%20necessarily%2C%20for%20God%20had%20warned%20that%20the%20sin%20of%20disobedience%20would%20be%20punishable%20with%20death%2C%20the%20opposite%20of%20life.%20Did%20that%20mean%20that%20only%20the%20body%20would%20di\",\"excerpt\":\"Not necessarily, for God had warned that the sin of disobedience would be punishable with death, the opposite of life. Did that mean that only the body would die? No; God's decree on the subject is: \\\"The soul that is sinning\u2014it itself will die.\\\" (Ezek. 18:4) But is there hope that some of the dead will live again? Yes, but not by way of a series of rebirths. Since the soul dies, it cannot migrate anywhere. The Bible is most explicit about the condition of dead ones: \\\"The living are conscious that they will die; but as for the dead, they are conscious of nothing at all.\\\" \\\"[Man's] spirit goes out, he goes back to his ground; in that day his thoughts do perish.\\\" \\\"There is an eventuality as respects the sons of mankind and an eventuality as respects the beast, and they have the same eventuality. As the one dies, so the other dies; and they all have but one spirit, so that there is no superiority of the man over the beast.\\\"\u2014Eccl. 9:5; Ps. 146: 4; Eccl. 3:19. While there is no superiority\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-02-08\",\"publication_year\":1966,\"publication_month\":2,\"publication_day\":8,\"start_offset\":88221,\"end_offset\":92627,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7785\",\"chunk_id\":\"1227592\",\"chunk_index\":20,\"title\":\"The Real Parties To The New Covenant \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7785/redirect?text=Then%20Peter%20will%20sit%20on%20a%20heavenly%20throne%20as%20one%20of%20144%2C000%20associate%20kings%2C%20members%20of%20the%20body%20of%20Christ%2C%20who%20share%20with%20him%20in%20his%20kingly%20and%20priestly%20rule.%20%E2%80%94\",\"excerpt\":\"Then Peter will sit on a heavenly throne as one of 144,000 associate kings, members of the body of Christ, who share with him in his kingly and priestly rule. \u2014Rev. 14:1-3; 20:6; Luke 22:28-30. The questions therefore arise, What does Jesus mean when he says to Peter: \\\"I will give you the keys of the kingdom of the heavens\\\"? (Matt. 16:19) What are the keys? How many are there? When were they used and for what? Who benefits from the use of the keys? Jesus gave us a clue to what the keys open up when he said to the Jewish Pharisees: \\\"Woe to you who are versed in the Law, because you took away the key of knowledge; you yourselves did not go in, and those going in you hindered!\\\" (Luke 11:52) The keys, then, would have something to do with unlocking knowledge. They would unlock something that had been previously locked up for centuries. They would have to do with the sacred secret of God, his administration of the universe by his heavenly kingdom. (Rom. 16:25; Col. 1:26, 27) While\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-02-15\",\"publication_year\":1966,\"publication_month\":2,\"publication_day\":15,\"start_offset\":82620,\"end_offset\":86657,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"partakers\"],\"matched_phrases\":[\"partakers\"]},{\"article_id\":\"7762\",\"chunk_id\":\"1227058\",\"chunk_index\":20,\"title\":\"February 22.1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7762/redirect?text=The%20police%20confiscated%20all%20Bibles%20of%20those%20present%20as%20well%20as%20other%20religious%20literature%20and%20then%20decided%20to%20remove%20all%20equipment%20in%20the%20room.%20The%20G.N.R.%20(Repub\",\"excerpt\":\"The police confiscated all Bibles of those present as well as other religious literature and then decided to remove all equipment in the room. The G.N.R. (Republican National Guard) undertook this, and curious onlookers were invited by the police to lend a hand. This invitation from the police let loose an outburst of ridicule and defamatory language against the Witnesses. Quickly the crowd began to assume mob characteristics. Over twenty-five chairs were finally removed along with a table. After the police identified all who were present, Mr. Cordelro, a full-time pioneer minister, was taken prisoner to the P.S.P. Post and the others were ordered to appear at 7 p.m. for questioning. The group obediently conformed to this request. They were then transferred to the P.I.D.E. headquarters, where the authorities demanded 2.000 00 Escudos bail (about 70 U.S.A. currency) for each of the eleven men detained. The following day all the women were called to the police station to post ball to\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-02-22\",\"publication_year\":1966,\"publication_month\":2,\"publication_day\":22,\"start_offset\":76738,\"end_offset\":80427,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7763\",\"chunk_id\":\"1227071\",\"chunk_index\":4,\"title\":\"March 8, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7763/redirect?text=In%20contrast%20with%20the%20teaching%20of%20the%20world's%20major%20religions%2C%20the%20Holy%20Bible%20does%20not%20teach%20that%20man%20has%20an%20immortal%20soul%20that%20continues%20to%20live%20on%20in%20a%20spirit%20\",\"excerpt\":\"In contrast with the teaching of the world's major religions, the Holy Bible does not teach that man has an immortal soul that continues to live on in a spirit realm at the death of the body. Plainly the Bible says: \\\"The soul that is sinning\u2014it itself will die.\\\" (Ezek. 18:4) While not once are the words immortal, everlasting or never-dying used in connection with the word soul in the Bible, there are literally scores of instances showing that man himself is a soul, and that with the death of a person, the soul dies. Then why did God create man? As was noted earlier, the Roman Catholic catechism answers: \\\"So that after death man might, by possession of God in the beatific vision, be happy with Him for ever in Paradise.\\\" However, the Bible does not teach that God created man to die, and then enter a heavenly paradise to be with Him. God put man in an earthly paradise to live there, enjoying forever the grand blessings He had prepared for him. God specifically stated that only if\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-03-08\",\"publication_year\":1966,\"publication_month\":3,\"publication_day\":8,\"start_offset\":15275,\"end_offset\":19751,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7787\",\"chunk_id\":\"1227713\",\"chunk_index\":5,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7787/redirect?text=It%20will%20get%20at%20the%20very%20root%20of%20all%20man's%20ills%20and%20troubles%20by%20removing%20their%20source%3A%20sin%2C%20which%20is%20the%20failure%20to%20reach%20and%20comply%20with%20God's%20perfect%20standards\",\"excerpt\":\"It will get at the very root of all man's ills and troubles by removing their source: sin, which is the failure to reach and comply with God's perfect standards and which is every man's inheritance. Thus, whereas today in some countries one-third of all hospital facilities are occupied by mental patients, those living under Kingdom rule will all be happy individuals, free from guilt and free from harmful thoughts, anxieties and selfish emotions that upset and block the proper functioning of the human organism.\u2014Rom. 5:12, 21; 6:21-23; Prov. 14:30. On that same basis of the ransom, Christ as King will do what no man or human government could dare to offer. He will restore to life earth's dead millions whose bodies have long since returned to the dusty elements. What prospect could be more thrilling or more heartwarming than that of seeing the fulfillment of the King's promise that \\\"all those in the memorial tombs will hear his voice and come out\\\"? (John 5:28, 29) What could be more\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-03-15\",\"publication_year\":1966,\"publication_month\":3,\"publication_day\":15,\"start_offset\":19318,\"end_offset\":23313,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7787\",\"chunk_id\":\"1227723\",\"chunk_index\":15,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7787/redirect?text=18%20Reading%20the%20Bible%20in%20this%20way%2C%20that%20is%2C%20relating%20ideas%20and%20events%20to%20one%20another%2C%20is%20how%20to%20increase%20accurate%20knowledge.%20It%20becomes%20increasingly%20enjoyable%2C%20b\",\"excerpt\":\"18 Reading the Bible in this way, that is, relating ideas and events to one another, is how to increase accurate knowledge. It becomes increasingly enjoyable, because it is understandable. Indeed, it becomes an exciting adventure as we piece our growing wealth of information together according to the pattern of truth, and we grow in our comprehension of the marvelous and expansive revelation of God's grand purpose. Only by such meditation and reasoning can we come to appreciate the oneness and unity of the inspired Word of God. THE \\\"KINGDOM SEED\\\" THEME IN THE BIBLE 10 Most important to our understanding this latter point is our clearly identifying and understanding the great themes that tie the Bible together. Foremost of these is the theme of the vindication of Jehovah's name by means of the Kingdom Seed. So many things in the Bible relate directly or indirectly to this theme that failure to appreciate it fully prevents one from grasping the significance of many of the prophecies\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-03-15\",\"publication_year\":1966,\"publication_month\":3,\"publication_day\":15,\"start_offset\":57193,\"end_offset\":61222,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"partakers\"],\"matched_phrases\":[\"partakers\"]},{\"article_id\":\"7764\",\"chunk_id\":\"1227099\",\"chunk_index\":6,\"title\":\"March 22,1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7764/redirect?text=In%20these%20three%20things%20Jesus%20taught%20us%20to%20examine%20the%20inner%20man%2C%20namely%2C%20our%20motive%20in%20giving%2C%20our%20motive%20when%20praying%2C%20our%20motive%20when%20fasting.%20Thus%20he%20impresse\",\"excerpt\":\"In these three things Jesus taught us to examine the inner man, namely, our motive in giving, our motive when praying, our motive when fasting. Thus he impresses upon our minds the greatness of God, who cannot be deceived by subtle pretentions. Jesus calls for genuineness in worship, for honesty and truth from our very core, our very being, for pure motive in all our worship. \\\"True worshipers will worship the Father with spirit and truth, for, indeed, the Father is looking for suchlike ones to worship him.\\\"\u2014John 4:23. WHAT EMPLOYERS LOOK FOR THROUGHOUT the world each year millions of youths flood the labor market. Out of these millions, hundreds of thousands may still be looking for work the following year. And, perhaps, even a greater number will be unhappy in jobs for which they neither trained nor yearned. Since the world is not so neatly packaged that you can go out and get any job you want, it would be wise for both youths and adults to learn what employers look for in job\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-03-22\",\"publication_year\":1966,\"publication_month\":3,\"publication_day\":22,\"start_offset\":23018,\"end_offset\":27159,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.55,\"scores\":{\"vector\":0.621,\"phrase\":1,\"boost\":0,\"final\":1.55},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7788\",\"chunk_id\":\"1227760\",\"chunk_index\":25,\"title\":\"Completing The Work Of Making Disciples \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7788/redirect?text=4%3A3)%20Since%20Paul%20wrote%20under%20divine%20inspiration%2C%20there%20is%20no%20reason%20to%20conclude%20that%20he%20erred%20in%20giving%20the%20number%20of%20those%20who%20fell%20because%20of%20their%20wrongdoing%20\",\"excerpt\":\"4:3) Since Paul wrote under divine inspiration, there is no reason to conclude that he erred in giving the number of those who fell because of their wrongdoing in the incident involving the Baal of Peor. Who was the father of Zerubbabel? The Bible seems to indicate both Pedaiah and Shealtiel.\u2014J.B., U.S.A. Pedalia was the fleshly father of Zerubbabel. This is indicated by 1 Chronicle: 31:17-19, which states: \\\"And the sons of Jeconiah [Jeholachin] as prisoner [in Babylon] were Shealtl his son and Malchiram and Pedalia . . . And the sons of Pedalia were Zerubbabel and Shimei.\\\" However, Zerubbabel is called the son of Sheatiel elsewhere in the Bible, as at Ezra 3:2, 8 and in the genealogies of Jesus Christ at Matthew 1:12 and Luke 3:27. Why is this so? According to First Chronicles, chapter three, Pedalah was Zerubbabel's father, whereas Shealtiel was his uncle, his father's brother. Yet, for some reason that is not disclosed in the Bible, Zerubbabel was reckoned as the son of Shealtiel.\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-04-01\",\"publication_year\":1966,\"publication_month\":4,\"publication_day\":1,\"start_offset\":97664,\"end_offset\":101097,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7789\",\"chunk_id\":\"1227786\",\"chunk_index\":25,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7789/redirect?text=people%20Israel.%22%20As%20a%20result%20of%20Christ's%20ministry%2C%20people%20of%20Naphtali%20and%20Zebulun%2C%20in%20the%20region%20of%20Galilee%2C%20for%20example%2C%20saw%20%22a%20great%20light%22%20in%20fulfillment%20of%20I\",\"excerpt\":\"people Israel.\\\" As a result of Christ's ministry, people of Naphtali and Zebulun, in the region of Galilee, for example, saw \\\"a great light\\\" in fulfillment of Isaiah 9:1, 2. (Matt. 4:13-16) Interesting, too, is the fact that Jesus Christ himself declared: \\\"I am the light of the world. He that follows me will by no means walk in darkness, but will possess the light of life.\\\" \u2014John 8:12; Isa. 42:5; 49:6. However, Simeon also declared: \\\"Look! This one is laid for the fall and the rising again of many in Israel and for a sign to be talked against . . . in order that the reasonings of many hearts may be uncovered.\\\" (Luke 2:34, 35) These words indicated that some would accept Christ and be lifted up from their already fallen state, whereas others would reject him; they would stumble over him and fall. Jesus did indeed prove to be a stone of stumbling to many Jews. (Rom. 9:30-33; Isa. 8:14; 28:16) Simeon's words do not mean that individual Israelites would experience both things, first fall\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-04-15\",\"publication_year\":1966,\"publication_month\":4,\"publication_day\":15,\"start_offset\":95888,\"end_offset\":100230,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.289,\"scores\":{\"vector\":0,\"keyword\":0.273,\"phrase\":1,\"boost\":0,\"final\":1.289},\"matched_terms\":[\"attendance\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7766\",\"chunk_id\":\"1227171\",\"chunk_index\":24,\"title\":\"April 22, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7766/redirect?text=Over%20the%20last%20decade%20crime%20has%20grown%20two%20to%20three%20times%20as%20fast%20as%20the%20population%20in%20West%20Germany.%20In%201964%2C%201%2C747-580%20crimes%20were%20investigated%20by%20the%20West%20Germa\",\"excerpt\":\"Over the last decade crime has grown two to three times as fast as the population in West Germany. In 1964, 1,747-580 crimes were investigated by the West German police. A little more than half were solved. The biggest increases have been in theft and burglary and in sex crimes, including rape. Police voice concern because a growing number of teen-agers were taking part in crimes. Car thefts and prostitution are spreading rapidly. According to President Johnson, crime in the United States is turning that nation into a country of captives. He noted that the \\\"unrelenting pace of crime\\\" rose last year by 5 percent nationally, while crime in suburbs jumped by 8 percent. A condition of continuing fear and uneasiness is creeping over the nation. A Look at Taxes Every time the government says it will give to the people, it must first take it away from them, usually in taxes. According to analyst Henry J. Taylor, the Tax Foundation Inc. has found that this year the average American wage\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-04-22\",\"publication_year\":1966,\"publication_month\":4,\"publication_day\":22,\"start_offset\":95936,\"end_offset\":100360,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.318,\"scores\":{\"vector\":0,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.318},\"matched_terms\":[\"attendance\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7766\",\"chunk_id\":\"1227166\",\"chunk_index\":19,\"title\":\"April 22, 1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7766/redirect?text=16%3A14%2C%2016%3B%2019%3A11-21.%20Is%20not%20such%20good%20news%3F%20More%20than%20that%2C%20we%20are%20given%20the%20assurance%20that%20this%20Son%20of%20David%20%22must%20rule%20as%20king%20until%20God%20has%20put%20all%20enemies%20u\",\"excerpt\":\"16:14, 16; 19:11-21. Is not such good news? More than that, we are given the assurance that this Son of David \\\"must rule as king until God has put all enemies under his feet. As the last enemy, death is to be brought to nothing.\\\" Under his rule men will have 'every tear wiped from their eyes, death will be no more, neither mourning nor outcry nor pain will be any more.'\u20141 Cor. 15:25, 26; Rev. 21:4. In fact, at that time it will not be necessary for you ever to go down into death; rather, loved ones that have gone down into death will be restored to life, even as this Messianic Liberator himself foretold: \\\"The hour is coming in which all those in the memorial tombs will hear his voice and come out, those who did good things to a resurrection of life, those who practiced vile things to a resurrection of judgment.\\\" Yes, 'the sea, death and Hades will give up their dead.'\u2014John 5:28, 29; Rev. 20:13. And to crown all of his mighty achievements God will use this Liberator to destroy for all\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-04-22\",\"publication_year\":1966,\"publication_month\":4,\"publication_day\":22,\"start_offset\":76903,\"end_offset\":81049,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7790\",\"chunk_id\":\"1109856\",\"chunk_index\":27,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7790/redirect?text=Does%20the%20apostle%20Peter%20now%20use%20the%20keys%20of%20the%20Kingdom%3F%20No.%20He%20used%20them%20to%20open%20the%20door%20of%20Kingdom%20opportunity%20to%20the%20Jews%20at%20Pentecost%20and%20to%20the%20Gentiles%20wh\",\"excerpt\":\"Does the apostle Peter now use the keys of the Kingdom? No. He used them to open the door of Kingdom opportunity to the Jews at Pentecost and to the Gentiles when preaching to Cornelius. There is no further need for him to use these keys.\u2014Pp. 124-126. Is it proper to expose falsehood and corruption? Yes. Jesus Christ did this and was thus performing a loving service. People needed the truth because false teachings and practices were leading persons to destruction. \u2014Pp. 131, 132. What were the 'willing' performance and the \\\"reward\\\" the apostle Paul mentioned at 1 Corinthians 9:17? preaching work at his own expense. The \\\"reward\\\" was, not eternal life, but his right to boast of something he did without obligation.\u2014Pp. 138, 139. Why are the sixty-six books of the Bible referred to as a \\\"canon\\\"? Because they constitute a measuring rule for determining right faith, doctrine and conduct.\u2014P. 171. What are some factors to bear in mind if one would gain an accurate understanding of what he\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-05-01\",\"publication_year\":1966,\"publication_month\":5,\"publication_day\":1,\"start_offset\":101260,\"end_offset\":105631,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.332,\"scores\":{\"vector\":0,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.332},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7790\",\"chunk_id\":\"1109833\",\"chunk_index\":4,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7790/redirect?text=Note%2C%20for%20instance%2C%20the%20words%20they%20used%20when%20asking%20Jesus%20about%20his%20kingdom%3A%20%22Lord%2C%20are%20you%20restoring%20the%20kingdom%20to%20Israel%20at%20this%20time%3F%22%20(Acts%201%3A6)%20Manifestly\",\"excerpt\":\"Note, for instance, the words they used when asking Jesus about his kingdom: \\\"Lord, are you restoring the kingdom to Israel at this time?\\\" (Acts 1:6) Manifestly, they were expecting an earthly kingdom, one that would restore to this earth paradisaic conditions of peace and happiness in harmony with the prayer Jesus taught them, \\\"Let your kingdom come. Let your will take place, as in heaven, also upon earth.\\\"\u2014Matt. 6:10. When Jesus and that evildoer died that day, they both went to Sheol, mankind's common grave. On the third day Jesus was raised from the dead, but not so the evildoer. In fact, to this day he remains in the death state, not to be aroused from that prolonged sleep until the time spoken of by Jesus: \\\"The hour is coming in which all those in the memorial tombs will hear [the Son of man's] voice and come out.\\\" \u2014John 5:28, 29. When that former evildoer steps out of the grave in response to the command of Christ the King, the earth will already have become a place of peace\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-05-01\",\"publication_year\":1966,\"publication_month\":5,\"publication_day\":1,\"start_offset\":15421,\"end_offset\":19426,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7791\",\"chunk_id\":\"1227808\",\"chunk_index\":20,\"title\":\"Keeping Your Balance With Many Responsibilities \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7791/redirect?text=Proverbs%204%3A18%20tells%20us%20that%20%22the%20path%20of%20the%20righteous%20ones%20is%20like%20the%20bright%20light%20that%20is%20getting%20lighter%20and%20lighter%20More%20progress%20was%20made%20by%20the%20Kingdom%20S\",\"excerpt\":\"Proverbs 4:18 tells us that \\\"the path of the righteous ones is like the bright light that is getting lighter and lighter More progress was made by the Kingdom Service Song Book published in 1944. Uniquely it gave no credits to authors and composers; for which reason it did not contain any songs for which permission to use had to be obtained and acknowledged. Of its sixty-two songs, more than a third were original with Jehovah's witnesses. night that is getting lighter and lighter until the day is firmly established.\\\" This Scriptural principle has made it advisable to publish a new songbook, for with the ever-increasing light there are new truths, new themes, clearer understanding and change of emphasis. And so now again, in 1966, after sixteen years, the publishing agency of Jehovah's people, the Watch Tower Bible and Tract Society, has produced a new songbook entitled \\\"Singing and Accompanying Yourselves with Music in Your Hearts.\\\" The songbook's title is taken from the words of the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-05-15\",\"publication_year\":1966,\"publication_month\":5,\"publication_day\":15,\"start_offset\":77059,\"end_offset\":81258,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7768\",\"chunk_id\":\"1227204\",\"chunk_index\":5,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7768/redirect?text=Hence%2C%20in%20answer%20he%20said%20to%20the%20two%3A%20'Go%20your%20way%2C%20report%20to%20John%20what%20you%20saw%20and%20heard%3A%20the%20blind%20are%20receiving%20sight%2C%20the%20lame%20are%20walking%2C%20the%20lepers%20are%20be\",\"excerpt\":\"Hence, in answer he said to the two: 'Go your way, report to John what you saw and heard: the blind are receiving sight, the lame are walking, the lepers are being cleansed and the deaf are hearing, the dead are being raised up, the poor are being told the good news. And happy is he who has not stumbled over me.'\\\" \u2014Luke 7:21-23. Certainly this was an encouraging report to John. It was confirmative proof that Jesus was indeed performing the remarkable works that would usungusn God's promised prophet. Never before had there been such a demonstration of miraculous powers by a man! Throughout Galilee the sick were being healed, and now even the dead were being raised! John could be confident that the report spreading \\\"out into all Judea and all the surrounding country\\\" about the restoring to life of the widow's son was indeed true. Confidence Today Although there is no miracle-working prophet of God on earth today who can resurrect the dead, yet we can be absolutely confident that soon\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-05-22\",\"publication_year\":1966,\"publication_month\":5,\"publication_day\":22,\"start_offset\":19367,\"end_offset\":23836,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7768\",\"chunk_id\":\"1227225\",\"chunk_index\":26,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7768/redirect?text=Post%20Town%20Street%20and%20Number%20or%20Route%20and%20Box%20Postal%20District%20No.%20County%20%22GOD'S%20SONS%20OF%20LIBERTY%22%20DISTRICT%20ASSEMBLIES%20of%20Jehovah's%20Witnesses%20Once%20again%20a%20period%20o\",\"excerpt\":\"Post Town Street and Number or Route and Box Postal District No. County \\\"GOD'S SONS OF LIBERTY\\\" DISTRICT ASSEMBLIES of Jehovah's Witnesses Once again a period of spiritual refreshment is scheduled for Jehovah's witnesses and all their friends who enjoy and appreciate happy fellowship and stimulating up-to-date Bible discussions concerning God's will for man on earth. Have you selected the location where you plan to attend? See the list below for the time and place you prefer. The same special public talk will be featured at all assemblies: \\\"What Has God's Kingdom Been Doing Since 1914?\\\" Does that question stir anticipation? So will the rest of the program. Write now for assistance in obtaining your rooming accommodations and spend the entire assembly in profitable, upbuilding association with thousands of other God-fearing persons like yourself. You are certain to receive a rich blessing. June 8-12: Blackpool, Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W.,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-05-22\",\"publication_year\":1966,\"publication_month\":5,\"publication_day\":22,\"start_offset\":100996,\"end_offset\":104446,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7591\",\"chunk_id\":\"1227841\",\"chunk_index\":26,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7591/redirect?text=and%20Preach%20a%20Release%20to%20the%20Captives.%20Then%20too%2C%20there%20will%20be%20the%20widely%20advertised%20public%20talk%2C%20%22What%20Has%20God's%20Kingdom%20Been%20Doing%20Since%201914%3F%22%20Be%20sure%20to%20come\",\"excerpt\":\"and Preach a Release to the Captives. Then too, there will be the widely advertised public talk, \\\"What Has God's Kingdom Been Doing Since 1914?\\\" Be sure to come early and reap the benefit of each day's full and informative program. BRITISH ISLES JUNE 8-12: Blackpool. Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W., Cleveland, Blackpool. JULY 5-16: Cardiff. Football Ground, Ninian Park. Rooming: Kingdom Hall, York Street, Canton, Cardiff. JULY 27-31: Glasgow. The Ice Rink, off Glasgow Rd.. Paisley. Rooming: Kingdom Hall, 21 School Wynd, Paisley, Glasgow. AUGUST 24-28: London. Rugby Union Football Ground, Whitton Rd., Twickenham, Middx. Rooming 1357 St. Catherine St. W., Montreal 25, Que. JULY 27-31: Honolulu, Hawaii. McKinley High School Auditorium. Rooming: 3840 Kalmuki Ave., Honolulu, Hawaii 96816. Winnipeg, Man. Winnipeg Arena, Empress St. & Rapele Ave. Rooming: 1338 Main St., Winnipeg 4, Man. AUGUST 3-7: Dallas, Tex. (English & Spanish) Market Hall, 2200\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-06-01\",\"publication_year\":1966,\"publication_month\":6,\"publication_day\":1,\"start_offset\":98690,\"end_offset\":101985,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]}],\"result_count\":30,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"Memorial\" attendance \"partakers\" OR \"United States\"",
+        "search_mode": "hybrid",
+        "sort": "oldest_first",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "7783",
+            "chunk_id": "1227693",
+            "chunk_index": 15,
+            "title": "What Is Your Religious Custom? \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7783/redirect?text=(John%203%3A16)%20With%20regard%20to%20faith%2C%20Jesus%20said%20to%20Martha%20at%20the%20time%20her%20brother%20Lazarus%20died%3A%20%22Your%20brother%20will%20rise.'%20Martha%20said%20to%20him%3A%20'I%20know%20he%20will%20rise%20",
+            "excerpt": "(John 3:16) With regard to faith, Jesus said to Martha at the time her brother Lazarus died: \"Your brother will rise.' Martha said to him: 'I know he will rise in the resurrection on the last day.' Jesus said to her: 'I am the resurrection and the life. He that exercises faith in me, even though he dies, will come to life; and everyone that is living and exercises faith in me will never die at all. Do you believe this?'\"\u2014John 11: 23-26. Lazarus was raised from the dead, and Jesus accomplished this wonderful miracle by the power of God before a great crowd. Jesus said to Martha at Lazarus' tomb: \"Did I not tell you that if you would believe you would see the glory of God?\" \"Therefore they took the stone away. Now Jesus raised his eyes heavenward and said: 'Father, I thank you that you have heard me. True, I knew that you always hear me; but on account of the crowd standing around I spoke, in order that they might believe that you sent me forth.' And when he had said these things, he\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-01",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 51815,
+            "end_offset": 55628,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7783",
+            "chunk_id": "1227701",
+            "chunk_index": 23,
+            "title": "What Is Your Religious Custom? \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7783/redirect?text=23%20Jehovah's%20witnesses%20will%20continue%20to%20do%20this%20work%2C%20because%20they%20love%20God%2C%20they%20love%20their%20fellowman%2C%20they%20love%20their%20enemies%20and%20those%20who%20persecute%20them.%20Ev",
+            "excerpt": "23 Jehovah's witnesses will continue to do this work, because they love God, they love their fellowman, they love their enemies and those who persecute them. Even though persecution may go so far as to result in the death of some of Jehovah's people, those remaining alive will keep on preaching the good news of God's kingdom. 24 To show you the interest that people have in the work that Jehovah's witnesses are doing, on April 16, 1965, there were tian, Hindu, Buddhist, Moslem or any other\u2014done for you? Has it brought out in you true love, love for neighbor, love for your enemies, love for those who persecute you? Has it made you go and disciple people of all nations and teach them the love of God and the love of his Son Christ Jesus? Has your religion developed in you a new personality with love for all mankind? If it has not done so, then do not neglect the worship of Jehovah God with Jehovah's witnesses in their Kingdom Halls and learn how to love God and 1,933,089 persons who\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-01",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 80569,
+            "end_offset": 85020,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7783",
+            "chunk_id": "1227703",
+            "chunk_index": 25,
+            "title": "What Is Your Religious Custom? \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7783/redirect?text=Thirty%20years%20after%20the%20apostle%20Peter%20died%2C%20the%20resurrected%20Jesus%20said%20to%20the%20apostle%20John%20on%20the%20penal%20isle%20of%20Patmos%3A%20%22I%20am%20the%20First%20and%20the%20Last%2C%20and%20the%20liv",
+            "excerpt": "Thirty years after the apostle Peter died, the resurrected Jesus said to the apostle John on the penal isle of Patmos: \"I am the First and the Last, and the living one; and I became dead, but, look! I am living forever and ever, and I have the keys of death and of Hades [inferni, Latin Vulgate; hell, Dy; AV].\" (Rev. 1:17,18) Jesus had spoken of this same authority when he was a man on earth. He said: \"Just as the Father has life in himself, so he has granted also to the Son to have life in himself. And he has given him authority to do judging, because Son of man he is. Do not marvel at this, because the hour is coming in which all those in the memorial tombs will hear his voice and come out, those who did good things to a resurrection of life, those who practiced vile things to a resurrection of judgment.\" \"He that feeds on my flesh and drinks my blood has everlasting life, and I shall resurrect him at the last day.\"\u2014John 5:26-29; 6:54. Since Jesus was to be given the \"keys of death\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-01",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 88294,
+            "end_offset": 92790,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7759",
+            "chunk_id": "1226958",
+            "chunk_index": 0,
+            "title": "January 8, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7759/redirect?text=Awake!%20%E2%80%94%20January%208%2C%201966%20Flight%20That%20Is%20Lifesaving%20PAGE%205%20What%20Can%20You%20Do%20About%20Asthma%3F%20PAGE%209%20Prospecting%20for%20the%20Treasures%20of%20the%20Earth%20PAGE%2013%20Stretching%20You",
+            "excerpt": "Awake! \u2014 January 8, 1966 Flight That Is Lifesaving PAGE 5 What Can You Do About Asthma? PAGE 9 Prospecting for the Treasures of the Earth PAGE 13 Stretching Your Gasoline Dollar PAGE 25 JANUARY 8, 1966 THE REASON FOR THIS MAGAZINE News sources that are able to keep you awake to the vital issues of our times must be unfettered by censorship and selfish interests. \"Awakel!\" has no fetters. It recognizes facts, faces facts, is free to publish facts. It is not bound by political ties; it is unhampered by traditional creeds. This magazine keeps itself free, that it may speak freely to you. But it does not abuse its freedom. It maintains integrity to truth. The viewpoint of \"Awake!\" is not narrow, but is international. \"Awake!\" has its own correspondents in scores of nations. Its articles are read in many lands, in many languages, by millions of persons. In every issue \"Awake!\" presents vital topics on which you should be informed. It features penetrating articles on social conditions and\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-08",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 8,
+            "start_offset": 0,
+            "end_offset": 4288,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7759",
+            "chunk_id": "1226962",
+            "chunk_index": 4,
+            "title": "January 8, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7759/redirect?text=The%20Roman%20Catholic%20Church%2C%20in%20particular%2C%20has%20taken%20the%20lead%20in%20cultivating%20adulterous%20relations%20with%20political%20rulers.%20She%20even%20signed%20concordats%20with%20the%20Ital",
+            "excerpt": "The Roman Catholic Church, in particular, has taken the lead in cultivating adulterous relations with political rulers. She even signed concordats with the Italian dictator Mussolini in 1929 and with Adolf Hitler in 1933, in order to gain concessions and to further her aims. And just this past October the pope of Rome visited the United Nations headquarters in New York City and spoke before its General Assembly, offering his services to that political organization. There can be no question that the world empire of false religion is accurately represented as committing fornication with the kings of the earth. This religious empire is also materially rich, and the tremendous wealth that she has accumulated over the centuries has been shamelessly acquired at the expense of the poor and oppressed. Why, the Roman Catholic Church is said by some sources to be the world's largest stockholder, and to rank behind only the United States and the Soviet Union as the world's largest financial\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-08",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 8,
+            "start_offset": 15833,
+            "end_offset": 20334,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7759",
+            "chunk_id": "1226964",
+            "chunk_index": 6,
+            "title": "January 8, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7759/redirect?text=If%20you%20suffer%20from%20asthmatic%20attacks%20you%20know%20it%20is%20no%20laughing%20matter.%20Usually%20after%20several%20hours%20of%20sleep%20you%20suddenly%20awake%20because%20of%20your%20great%20difficulty",
+            "excerpt": "If you suffer from asthmatic attacks you know it is no laughing matter. Usually after several hours of sleep you suddenly awake because of your great difficulty in breathing. You cough and wheeze. Seeking relief, you quickly get out of bed and try to find some comfortable position on a chair or in front of an open window. It is as if you were fighting for your life; your eyes may bulge, your face becomes pale and a cold clammy perspiration covers your body. Gradually the attack lessens; the coughing brings up considerable heavy mucus, after which you breathe a sigh of relief. Your eyes and face become normal again, and now you go to bed, hoping to get a little more sleep. The name asthma means \"panting\" or \"gasping,\" and that certainly describes it. It has plagued humankind for millenniums and is no respecter of persons. Infants and the aged, rich and poor, educated and illiterate, all races and nationalities are likely to suffer from it\u2014most severely from autumn through spring. It\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-08",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 8,
+            "start_offset": 24007,
+            "end_offset": 28463,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7784",
+            "chunk_id": "1227542",
+            "chunk_index": 21,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7784/redirect?text=Upon%20examining%20Jesus%2C%20Pilate%20found%20no%20cause%20for%20death%20in%20him%20and%20offered%20to%20release%20him%2C%20as%20it%20was%20the%20custom%20for%20one%20person%20to%20be%20released%20from%20the%20death%20sente",
+            "excerpt": "Upon examining Jesus, Pilate found no cause for death in him and offered to release him, as it was the custom for one person to be released from the death sentence at Passover time. Insistently the Jewish religious authorities cried out for the release, not of Jesus, but of a murderer and robber, Barabbas. (Acts 3:13-15; 13:28) They demanded that Jesus be hung on a stake and differently from Pilate kingdom of the heavens had indeed drawn near, but the people under the influence of their leaders would not accept him as King. The next day he returned to Jerusalem. \"There he entered into the temple and started to throw out those selling and buying in the temple, and he overturned the tables of the money-changers and the benches of those selling doves; and he would not let anyone carry a utensil through the temple, but he kept teaching and saying: 'Is it not written, \"My house will be called a house of prayer for all the nations\"? But you have made it a cave who wanted to be free of\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-15",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 78105,
+            "end_offset": 82163,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7784",
+            "chunk_id": "1227547",
+            "chunk_index": 26,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7784/redirect?text=The%20New%20World%20Translation%20is%20not%20alone%20in%20omitting%20Matthew%2017%3A21%2C%20or%20in%20showing%20its%20questionable%20nature%20in%20an%20explanatory%20footnote.%20Among%20other%20translations%20doi",
+            "excerpt": "The New World Translation is not alone in omitting Matthew 17:21, or in showing its questionable nature in an explanatory footnote. Among other translations doing so are the American Standard Version, An American Translation, Revised Standard Version and The New English Bible. Evidently, then, copyists made some additions to the Greek text of the Bible at times, being more prone to do this than to omit material. However, careful Biblical research has resulted in uncovering such scribal elaborations. Consequently, the most dependable Greek texts are found to be the most condensed. From this we should not take the view that the text of the Christian Greek Scriptures has suffered measurably in transmission. Scholar Jack Finegan has stated: \"The total number of New Testament manuscripts is very impressive. . . . No other Greek book has anything like this amount of testimony to its text. It is true that there are numerous textual variations among these different New Testament manuscripts,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-15",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 101049,
+            "end_offset": 104766,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7760",
+            "chunk_id": "1226984",
+            "chunk_index": 0,
+            "title": "January 22, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7760/redirect?text=Awake!%20%E2%80%94%20January%2022%2C%201966%20Christianity's%20Unique%20Requirements%20Tire%20Care%20May%20Save%20Your%20Life%20Worldwide%20Lawlessness%20of%20Youths%E2%80%94Why%3F%20Fertile%20Soil%E2%80%94A%20Miracle%20or%20Creatio",
+            "excerpt": "Awake! \u2014 January 22, 1966 Christianity's Unique Requirements Tire Care May Save Your Life Worldwide Lawlessness of Youths\u2014Why? Fertile Soil\u2014A Miracle or Creation JANUARY 22, 1966 THE REASON FOR THIS MAGAZINE News sources that are able to keep you awake to the vital issues of our times must be unfettered by censorship and selfish interests. \"Awakel\" has no feiters. It recognizes facts, faces facts, is free to publish facts. It is not bound by political ties; it is unhampered by traditional creeds. This magazine keeps itself free, that it may speak freely to you. But it does not abuse its freedom. It maintains integrity to truth. The viewpoint of \"Awake!\" is not narrow, but is international. \"Awake!\" has its own correspondents in scores of nations. Its articles are read in many lands, in many languages, by millions of persons. In every issue \"Awake!\" presents vital topics on which you should be informed. It features penetrating articles on social conditions and offers sound counsel for\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-22",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 22,
+            "start_offset": 0,
+            "end_offset": 4342,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7760",
+            "chunk_id": "1226986",
+            "chunk_index": 2,
+            "title": "January 22, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7760/redirect?text=Then%20again%2C%20it%20does%20not%20necessarily%20follow%20that%20when%20a%20shabbily%20dressed%20man%20asks%20for%20money%20he%20should%20be%20given%20a%20coin.%20His%20pitilable%20appearance%20may%20be%20purposely%20",
+            "excerpt": "Then again, it does not necessarily follow that when a shabbily dressed man asks for money he should be given a coin. His pitilable appearance may be purposely assumed for the sake of appealing to people's sympathy, or his appearance may be due to laziness or indifference. He may be asking money for food or carfare but just as likely he may be wanting money for liquor or tobacco. So the merits of each appeal have to be appraised so as not to reject the worthy and not to be taken in by the unworthy. That the same principle applies to contributing, showing generosity to organizations claiming to be philanthropic, is also apparent from an article that appeared on the front page of the New York Times, December 13, 1964. It told, among other things, that the giving to philanthropies in the United States had increased in the last thirty years from 1 billion a year to 10 billion, about half of this sum going to religious organizations, making philanthropy one of America's ten top\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-22",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 22,
+            "start_offset": 7494,
+            "end_offset": 11940,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7760",
+            "chunk_id": "1226990",
+            "chunk_index": 6,
+            "title": "January 22, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7760/redirect?text=Known%20as%20the%20Christian%20witnesses%20of%20Jehovah%2C%20they%20stand%20ready%20to%20help%20all%20others%20who%20are%20interested%20in%20meeting%20the%20unique%20requirements%20of%20Christianity%2C%20and%20this",
+            "excerpt": "Known as the Christian witnesses of Jehovah, they stand ready to help all others who are interested in meeting the unique requirements of Christianity, and this they do by conducting Bible studies in the homes of interested persons free of charge. If you would appreciate such help, then the next time one of the witnesses of Jehovah calls at your door, welcome him in so that he can begin to give you this help; or write to the publishers of this journal, requesting to have someone call for that purpose. HELPING OTHERS TO LEARN THE TEACHINGS OF CHRIST \u2666 In the past year, in 197 different lands, Jehovah's witnesses conducted, on an average, 770,595 Bible studies in the homes of interested persons, free of charge. Under the direction of 92 branch organizations of the Watch Tower Bible and Tract Society, they also made 59,165,475 return visits during the year to help others learn the teachings of Christ. EVERYONE helps to load the automobile, the family piles in, and you nose the car out\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-22",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 22,
+            "start_offset": 23114,
+            "end_offset": 27556,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7590",
+            "chunk_id": "1227551",
+            "chunk_index": 3,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7590/redirect?text=If%20that%20teaching%20were%20correct%2C%20we%20would%20be%20obliged%20to%20say%20that%20Christ%20is%20leaving%20rather%20than%20returning%2C%20since%2C%20not%20only%20is%20the%20world%20becoming%20less%20Christian%20in%20",
+            "excerpt": "If that teaching were correct, we would be obliged to say that Christ is leaving rather than returning, since, not only is the world becoming less Christian in proportion to world population figures, but even the nominal Christian sectors are steadily drifting farther away from his teachings and example. Jesus' own answer to his apostles' question about his return shows that he did not believe such world conversion would take place.\u2014See Matthew 24:3-14. Does that leave us with only one other alternative; a literal return of Christ Jesus to our planet Earth? Not at all. Again Jesus' words rule out such idea. At John 6:51 he says: \"I am the living bread that came down from heaven; if anyone eats of this bread he will live forever; and, for a fact, the bread that I shall give is my flesh in behalf of the life of the world.\" Jesus thus gave up his fleshy body in sacrifice for mankind. For how long was that sacrifice to be in effect? The apostle Paul answers: \"We have been sanctified\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-02-01",
+            "publication_year": 1966,
+            "publication_month": 2,
+            "publication_day": 1,
+            "start_offset": 10836,
+            "end_offset": 14922,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7761",
+            "chunk_id": "1227012",
+            "chunk_index": 1,
+            "title": "February 8, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7761/redirect?text=Bible%20Yourself%205%20Your%20Body's%20Fight%20Against%20Infection%208%20Second%20Vatican%20Council%20%E2%80%94How%20Great%20the%20Renewal%3F%2012%20Spurious%20Text%2019%20What%20to%20Do%20When%20Entertaining%20Guests%2020",
+            "excerpt": "Bible Yourself 5 Your Body's Fight Against Infection 8 Second Vatican Council \u2014How Great the Renewal? 12 Spurious Text 19 What to Do When Entertaining Guests 20 \"Td Rather Walk, Thank You\" 24 Benefiting from Bible-Study Aids 26 \"Your Word Is Truth\" Does Man Go Through a Series of Rebirths? 27 Watching the World 29 ARE YOU Gathering WITH CHRIST? IT IS one thing to I claim to be a Christian and another thing really to be one. That is why the expression \"professed Christians\" has a slightly unfavorable connotation, for it implies that such may only profess to be and not actually be Christians. An even stronger term is \"nominal Christians,\" meaning Christians in name only, the word \"nominal\" meaning \"existing in name only, not actual or real.\"\u2014Webster. Such expressions do indeed have weight when we consider how many persons claim to be Christians. Have you any idea how many? According to the 1965 World Almanac, there are presently almost a thousand million persons professing to be\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-02-08",
+            "publication_year": 1966,
+            "publication_month": 2,
+            "publication_day": 8,
+            "start_offset": 3722,
+            "end_offset": 7769,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.551,
+            "scores": {
+              "vector": 0.622,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.551
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7761",
+            "chunk_id": "1227034",
+            "chunk_index": 23,
+            "title": "February 8, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7761/redirect?text=Not%20necessarily%2C%20for%20God%20had%20warned%20that%20the%20sin%20of%20disobedience%20would%20be%20punishable%20with%20death%2C%20the%20opposite%20of%20life.%20Did%20that%20mean%20that%20only%20the%20body%20would%20di",
+            "excerpt": "Not necessarily, for God had warned that the sin of disobedience would be punishable with death, the opposite of life. Did that mean that only the body would die? No; God's decree on the subject is: \"The soul that is sinning\u2014it itself will die.\" (Ezek. 18:4) But is there hope that some of the dead will live again? Yes, but not by way of a series of rebirths. Since the soul dies, it cannot migrate anywhere. The Bible is most explicit about the condition of dead ones: \"The living are conscious that they will die; but as for the dead, they are conscious of nothing at all.\" \"[Man's] spirit goes out, he goes back to his ground; in that day his thoughts do perish.\" \"There is an eventuality as respects the sons of mankind and an eventuality as respects the beast, and they have the same eventuality. As the one dies, so the other dies; and they all have but one spirit, so that there is no superiority of the man over the beast.\"\u2014Eccl. 9:5; Ps. 146: 4; Eccl. 3:19. While there is no superiority\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-02-08",
+            "publication_year": 1966,
+            "publication_month": 2,
+            "publication_day": 8,
+            "start_offset": 88221,
+            "end_offset": 92627,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7785",
+            "chunk_id": "1227592",
+            "chunk_index": 20,
+            "title": "The Real Parties To The New Covenant \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7785/redirect?text=Then%20Peter%20will%20sit%20on%20a%20heavenly%20throne%20as%20one%20of%20144%2C000%20associate%20kings%2C%20members%20of%20the%20body%20of%20Christ%2C%20who%20share%20with%20him%20in%20his%20kingly%20and%20priestly%20rule.%20%E2%80%94",
+            "excerpt": "Then Peter will sit on a heavenly throne as one of 144,000 associate kings, members of the body of Christ, who share with him in his kingly and priestly rule. \u2014Rev. 14:1-3; 20:6; Luke 22:28-30. The questions therefore arise, What does Jesus mean when he says to Peter: \"I will give you the keys of the kingdom of the heavens\"? (Matt. 16:19) What are the keys? How many are there? When were they used and for what? Who benefits from the use of the keys? Jesus gave us a clue to what the keys open up when he said to the Jewish Pharisees: \"Woe to you who are versed in the Law, because you took away the key of knowledge; you yourselves did not go in, and those going in you hindered!\" (Luke 11:52) The keys, then, would have something to do with unlocking knowledge. They would unlock something that had been previously locked up for centuries. They would have to do with the sacred secret of God, his administration of the universe by his heavenly kingdom. (Rom. 16:25; Col. 1:26, 27) While\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-02-15",
+            "publication_year": 1966,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 82620,
+            "end_offset": 86657,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "partakers"
+            ],
+            "matched_phrases": [
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "7762",
+            "chunk_id": "1227058",
+            "chunk_index": 20,
+            "title": "February 22.1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7762/redirect?text=The%20police%20confiscated%20all%20Bibles%20of%20those%20present%20as%20well%20as%20other%20religious%20literature%20and%20then%20decided%20to%20remove%20all%20equipment%20in%20the%20room.%20The%20G.N.R.%20(Repub",
+            "excerpt": "The police confiscated all Bibles of those present as well as other religious literature and then decided to remove all equipment in the room. The G.N.R. (Republican National Guard) undertook this, and curious onlookers were invited by the police to lend a hand. This invitation from the police let loose an outburst of ridicule and defamatory language against the Witnesses. Quickly the crowd began to assume mob characteristics. Over twenty-five chairs were finally removed along with a table. After the police identified all who were present, Mr. Cordelro, a full-time pioneer minister, was taken prisoner to the P.S.P. Post and the others were ordered to appear at 7 p.m. for questioning. The group obediently conformed to this request. They were then transferred to the P.I.D.E. headquarters, where the authorities demanded 2.000 00 Escudos bail (about 70 U.S.A. currency) for each of the eleven men detained. The following day all the women were called to the police station to post ball to\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-02-22",
+            "publication_year": 1966,
+            "publication_month": 2,
+            "publication_day": 22,
+            "start_offset": 76738,
+            "end_offset": 80427,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7763",
+            "chunk_id": "1227071",
+            "chunk_index": 4,
+            "title": "March 8, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7763/redirect?text=In%20contrast%20with%20the%20teaching%20of%20the%20world's%20major%20religions%2C%20the%20Holy%20Bible%20does%20not%20teach%20that%20man%20has%20an%20immortal%20soul%20that%20continues%20to%20live%20on%20in%20a%20spirit%20",
+            "excerpt": "In contrast with the teaching of the world's major religions, the Holy Bible does not teach that man has an immortal soul that continues to live on in a spirit realm at the death of the body. Plainly the Bible says: \"The soul that is sinning\u2014it itself will die.\" (Ezek. 18:4) While not once are the words immortal, everlasting or never-dying used in connection with the word soul in the Bible, there are literally scores of instances showing that man himself is a soul, and that with the death of a person, the soul dies. Then why did God create man? As was noted earlier, the Roman Catholic catechism answers: \"So that after death man might, by possession of God in the beatific vision, be happy with Him for ever in Paradise.\" However, the Bible does not teach that God created man to die, and then enter a heavenly paradise to be with Him. God put man in an earthly paradise to live there, enjoying forever the grand blessings He had prepared for him. God specifically stated that only if\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-03-08",
+            "publication_year": 1966,
+            "publication_month": 3,
+            "publication_day": 8,
+            "start_offset": 15275,
+            "end_offset": 19751,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7787",
+            "chunk_id": "1227713",
+            "chunk_index": 5,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7787/redirect?text=It%20will%20get%20at%20the%20very%20root%20of%20all%20man's%20ills%20and%20troubles%20by%20removing%20their%20source%3A%20sin%2C%20which%20is%20the%20failure%20to%20reach%20and%20comply%20with%20God's%20perfect%20standards",
+            "excerpt": "It will get at the very root of all man's ills and troubles by removing their source: sin, which is the failure to reach and comply with God's perfect standards and which is every man's inheritance. Thus, whereas today in some countries one-third of all hospital facilities are occupied by mental patients, those living under Kingdom rule will all be happy individuals, free from guilt and free from harmful thoughts, anxieties and selfish emotions that upset and block the proper functioning of the human organism.\u2014Rom. 5:12, 21; 6:21-23; Prov. 14:30. On that same basis of the ransom, Christ as King will do what no man or human government could dare to offer. He will restore to life earth's dead millions whose bodies have long since returned to the dusty elements. What prospect could be more thrilling or more heartwarming than that of seeing the fulfillment of the King's promise that \"all those in the memorial tombs will hear his voice and come out\"? (John 5:28, 29) What could be more\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-03-15",
+            "publication_year": 1966,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 19318,
+            "end_offset": 23313,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7787",
+            "chunk_id": "1227723",
+            "chunk_index": 15,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7787/redirect?text=18%20Reading%20the%20Bible%20in%20this%20way%2C%20that%20is%2C%20relating%20ideas%20and%20events%20to%20one%20another%2C%20is%20how%20to%20increase%20accurate%20knowledge.%20It%20becomes%20increasingly%20enjoyable%2C%20b",
+            "excerpt": "18 Reading the Bible in this way, that is, relating ideas and events to one another, is how to increase accurate knowledge. It becomes increasingly enjoyable, because it is understandable. Indeed, it becomes an exciting adventure as we piece our growing wealth of information together according to the pattern of truth, and we grow in our comprehension of the marvelous and expansive revelation of God's grand purpose. Only by such meditation and reasoning can we come to appreciate the oneness and unity of the inspired Word of God. THE \"KINGDOM SEED\" THEME IN THE BIBLE 10 Most important to our understanding this latter point is our clearly identifying and understanding the great themes that tie the Bible together. Foremost of these is the theme of the vindication of Jehovah's name by means of the Kingdom Seed. So many things in the Bible relate directly or indirectly to this theme that failure to appreciate it fully prevents one from grasping the significance of many of the prophecies\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-03-15",
+            "publication_year": 1966,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 57193,
+            "end_offset": 61222,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "partakers"
+            ],
+            "matched_phrases": [
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "7764",
+            "chunk_id": "1227099",
+            "chunk_index": 6,
+            "title": "March 22,1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7764/redirect?text=In%20these%20three%20things%20Jesus%20taught%20us%20to%20examine%20the%20inner%20man%2C%20namely%2C%20our%20motive%20in%20giving%2C%20our%20motive%20when%20praying%2C%20our%20motive%20when%20fasting.%20Thus%20he%20impresse",
+            "excerpt": "In these three things Jesus taught us to examine the inner man, namely, our motive in giving, our motive when praying, our motive when fasting. Thus he impresses upon our minds the greatness of God, who cannot be deceived by subtle pretentions. Jesus calls for genuineness in worship, for honesty and truth from our very core, our very being, for pure motive in all our worship. \"True worshipers will worship the Father with spirit and truth, for, indeed, the Father is looking for suchlike ones to worship him.\"\u2014John 4:23. WHAT EMPLOYERS LOOK FOR THROUGHOUT the world each year millions of youths flood the labor market. Out of these millions, hundreds of thousands may still be looking for work the following year. And, perhaps, even a greater number will be unhappy in jobs for which they neither trained nor yearned. Since the world is not so neatly packaged that you can go out and get any job you want, it would be wise for both youths and adults to learn what employers look for in job\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-03-22",
+            "publication_year": 1966,
+            "publication_month": 3,
+            "publication_day": 22,
+            "start_offset": 23018,
+            "end_offset": 27159,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.55,
+            "scores": {
+              "vector": 0.621,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.55
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7788",
+            "chunk_id": "1227760",
+            "chunk_index": 25,
+            "title": "Completing The Work Of Making Disciples \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7788/redirect?text=4%3A3)%20Since%20Paul%20wrote%20under%20divine%20inspiration%2C%20there%20is%20no%20reason%20to%20conclude%20that%20he%20erred%20in%20giving%20the%20number%20of%20those%20who%20fell%20because%20of%20their%20wrongdoing%20",
+            "excerpt": "4:3) Since Paul wrote under divine inspiration, there is no reason to conclude that he erred in giving the number of those who fell because of their wrongdoing in the incident involving the Baal of Peor. Who was the father of Zerubbabel? The Bible seems to indicate both Pedaiah and Shealtiel.\u2014J.B., U.S.A. Pedalia was the fleshly father of Zerubbabel. This is indicated by 1 Chronicle: 31:17-19, which states: \"And the sons of Jeconiah [Jeholachin] as prisoner [in Babylon] were Shealtl his son and Malchiram and Pedalia . . . And the sons of Pedalia were Zerubbabel and Shimei.\" However, Zerubbabel is called the son of Sheatiel elsewhere in the Bible, as at Ezra 3:2, 8 and in the genealogies of Jesus Christ at Matthew 1:12 and Luke 3:27. Why is this so? According to First Chronicles, chapter three, Pedalah was Zerubbabel's father, whereas Shealtiel was his uncle, his father's brother. Yet, for some reason that is not disclosed in the Bible, Zerubbabel was reckoned as the son of Shealtiel.\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-04-01",
+            "publication_year": 1966,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 97664,
+            "end_offset": 101097,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7789",
+            "chunk_id": "1227786",
+            "chunk_index": 25,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7789/redirect?text=people%20Israel.%22%20As%20a%20result%20of%20Christ's%20ministry%2C%20people%20of%20Naphtali%20and%20Zebulun%2C%20in%20the%20region%20of%20Galilee%2C%20for%20example%2C%20saw%20%22a%20great%20light%22%20in%20fulfillment%20of%20I",
+            "excerpt": "people Israel.\" As a result of Christ's ministry, people of Naphtali and Zebulun, in the region of Galilee, for example, saw \"a great light\" in fulfillment of Isaiah 9:1, 2. (Matt. 4:13-16) Interesting, too, is the fact that Jesus Christ himself declared: \"I am the light of the world. He that follows me will by no means walk in darkness, but will possess the light of life.\" \u2014John 8:12; Isa. 42:5; 49:6. However, Simeon also declared: \"Look! This one is laid for the fall and the rising again of many in Israel and for a sign to be talked against . . . in order that the reasonings of many hearts may be uncovered.\" (Luke 2:34, 35) These words indicated that some would accept Christ and be lifted up from their already fallen state, whereas others would reject him; they would stumble over him and fall. Jesus did indeed prove to be a stone of stumbling to many Jews. (Rom. 9:30-33; Isa. 8:14; 28:16) Simeon's words do not mean that individual Israelites would experience both things, first fall\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-04-15",
+            "publication_year": 1966,
+            "publication_month": 4,
+            "publication_day": 15,
+            "start_offset": 95888,
+            "end_offset": 100230,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.289,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.273,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.289
+            },
+            "matched_terms": [
+              "attendance",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7766",
+            "chunk_id": "1227171",
+            "chunk_index": 24,
+            "title": "April 22, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7766/redirect?text=Over%20the%20last%20decade%20crime%20has%20grown%20two%20to%20three%20times%20as%20fast%20as%20the%20population%20in%20West%20Germany.%20In%201964%2C%201%2C747-580%20crimes%20were%20investigated%20by%20the%20West%20Germa",
+            "excerpt": "Over the last decade crime has grown two to three times as fast as the population in West Germany. In 1964, 1,747-580 crimes were investigated by the West German police. A little more than half were solved. The biggest increases have been in theft and burglary and in sex crimes, including rape. Police voice concern because a growing number of teen-agers were taking part in crimes. Car thefts and prostitution are spreading rapidly. According to President Johnson, crime in the United States is turning that nation into a country of captives. He noted that the \"unrelenting pace of crime\" rose last year by 5 percent nationally, while crime in suburbs jumped by 8 percent. A condition of continuing fear and uneasiness is creeping over the nation. A Look at Taxes Every time the government says it will give to the people, it must first take it away from them, usually in taxes. According to analyst Henry J. Taylor, the Tax Foundation Inc. has found that this year the average American wage\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-04-22",
+            "publication_year": 1966,
+            "publication_month": 4,
+            "publication_day": 22,
+            "start_offset": 95936,
+            "end_offset": 100360,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.318,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.318
+            },
+            "matched_terms": [
+              "attendance",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7766",
+            "chunk_id": "1227166",
+            "chunk_index": 19,
+            "title": "April 22, 1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7766/redirect?text=16%3A14%2C%2016%3B%2019%3A11-21.%20Is%20not%20such%20good%20news%3F%20More%20than%20that%2C%20we%20are%20given%20the%20assurance%20that%20this%20Son%20of%20David%20%22must%20rule%20as%20king%20until%20God%20has%20put%20all%20enemies%20u",
+            "excerpt": "16:14, 16; 19:11-21. Is not such good news? More than that, we are given the assurance that this Son of David \"must rule as king until God has put all enemies under his feet. As the last enemy, death is to be brought to nothing.\" Under his rule men will have 'every tear wiped from their eyes, death will be no more, neither mourning nor outcry nor pain will be any more.'\u20141 Cor. 15:25, 26; Rev. 21:4. In fact, at that time it will not be necessary for you ever to go down into death; rather, loved ones that have gone down into death will be restored to life, even as this Messianic Liberator himself foretold: \"The hour is coming in which all those in the memorial tombs will hear his voice and come out, those who did good things to a resurrection of life, those who practiced vile things to a resurrection of judgment.\" Yes, 'the sea, death and Hades will give up their dead.'\u2014John 5:28, 29; Rev. 20:13. And to crown all of his mighty achievements God will use this Liberator to destroy for all\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-04-22",
+            "publication_year": 1966,
+            "publication_month": 4,
+            "publication_day": 22,
+            "start_offset": 76903,
+            "end_offset": 81049,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7790",
+            "chunk_id": "1109856",
+            "chunk_index": 27,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7790/redirect?text=Does%20the%20apostle%20Peter%20now%20use%20the%20keys%20of%20the%20Kingdom%3F%20No.%20He%20used%20them%20to%20open%20the%20door%20of%20Kingdom%20opportunity%20to%20the%20Jews%20at%20Pentecost%20and%20to%20the%20Gentiles%20wh",
+            "excerpt": "Does the apostle Peter now use the keys of the Kingdom? No. He used them to open the door of Kingdom opportunity to the Jews at Pentecost and to the Gentiles when preaching to Cornelius. There is no further need for him to use these keys.\u2014Pp. 124-126. Is it proper to expose falsehood and corruption? Yes. Jesus Christ did this and was thus performing a loving service. People needed the truth because false teachings and practices were leading persons to destruction. \u2014Pp. 131, 132. What were the 'willing' performance and the \"reward\" the apostle Paul mentioned at 1 Corinthians 9:17? preaching work at his own expense. The \"reward\" was, not eternal life, but his right to boast of something he did without obligation.\u2014Pp. 138, 139. Why are the sixty-six books of the Bible referred to as a \"canon\"? Because they constitute a measuring rule for determining right faith, doctrine and conduct.\u2014P. 171. What are some factors to bear in mind if one would gain an accurate understanding of what he\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-05-01",
+            "publication_year": 1966,
+            "publication_month": 5,
+            "publication_day": 1,
+            "start_offset": 101260,
+            "end_offset": 105631,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.332,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.332
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7790",
+            "chunk_id": "1109833",
+            "chunk_index": 4,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7790/redirect?text=Note%2C%20for%20instance%2C%20the%20words%20they%20used%20when%20asking%20Jesus%20about%20his%20kingdom%3A%20%22Lord%2C%20are%20you%20restoring%20the%20kingdom%20to%20Israel%20at%20this%20time%3F%22%20(Acts%201%3A6)%20Manifestly",
+            "excerpt": "Note, for instance, the words they used when asking Jesus about his kingdom: \"Lord, are you restoring the kingdom to Israel at this time?\" (Acts 1:6) Manifestly, they were expecting an earthly kingdom, one that would restore to this earth paradisaic conditions of peace and happiness in harmony with the prayer Jesus taught them, \"Let your kingdom come. Let your will take place, as in heaven, also upon earth.\"\u2014Matt. 6:10. When Jesus and that evildoer died that day, they both went to Sheol, mankind's common grave. On the third day Jesus was raised from the dead, but not so the evildoer. In fact, to this day he remains in the death state, not to be aroused from that prolonged sleep until the time spoken of by Jesus: \"The hour is coming in which all those in the memorial tombs will hear [the Son of man's] voice and come out.\" \u2014John 5:28, 29. When that former evildoer steps out of the grave in response to the command of Christ the King, the earth will already have become a place of peace\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-05-01",
+            "publication_year": 1966,
+            "publication_month": 5,
+            "publication_day": 1,
+            "start_offset": 15421,
+            "end_offset": 19426,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7791",
+            "chunk_id": "1227808",
+            "chunk_index": 20,
+            "title": "Keeping Your Balance With Many Responsibilities \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7791/redirect?text=Proverbs%204%3A18%20tells%20us%20that%20%22the%20path%20of%20the%20righteous%20ones%20is%20like%20the%20bright%20light%20that%20is%20getting%20lighter%20and%20lighter%20More%20progress%20was%20made%20by%20the%20Kingdom%20S",
+            "excerpt": "Proverbs 4:18 tells us that \"the path of the righteous ones is like the bright light that is getting lighter and lighter More progress was made by the Kingdom Service Song Book published in 1944. Uniquely it gave no credits to authors and composers; for which reason it did not contain any songs for which permission to use had to be obtained and acknowledged. Of its sixty-two songs, more than a third were original with Jehovah's witnesses. night that is getting lighter and lighter until the day is firmly established.\" This Scriptural principle has made it advisable to publish a new songbook, for with the ever-increasing light there are new truths, new themes, clearer understanding and change of emphasis. And so now again, in 1966, after sixteen years, the publishing agency of Jehovah's people, the Watch Tower Bible and Tract Society, has produced a new songbook entitled \"Singing and Accompanying Yourselves with Music in Your Hearts.\" The songbook's title is taken from the words of the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-05-15",
+            "publication_year": 1966,
+            "publication_month": 5,
+            "publication_day": 15,
+            "start_offset": 77059,
+            "end_offset": 81258,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7768",
+            "chunk_id": "1227204",
+            "chunk_index": 5,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7768/redirect?text=Hence%2C%20in%20answer%20he%20said%20to%20the%20two%3A%20'Go%20your%20way%2C%20report%20to%20John%20what%20you%20saw%20and%20heard%3A%20the%20blind%20are%20receiving%20sight%2C%20the%20lame%20are%20walking%2C%20the%20lepers%20are%20be",
+            "excerpt": "Hence, in answer he said to the two: 'Go your way, report to John what you saw and heard: the blind are receiving sight, the lame are walking, the lepers are being cleansed and the deaf are hearing, the dead are being raised up, the poor are being told the good news. And happy is he who has not stumbled over me.'\" \u2014Luke 7:21-23. Certainly this was an encouraging report to John. It was confirmative proof that Jesus was indeed performing the remarkable works that would usungusn God's promised prophet. Never before had there been such a demonstration of miraculous powers by a man! Throughout Galilee the sick were being healed, and now even the dead were being raised! John could be confident that the report spreading \"out into all Judea and all the surrounding country\" about the restoring to life of the widow's son was indeed true. Confidence Today Although there is no miracle-working prophet of God on earth today who can resurrect the dead, yet we can be absolutely confident that soon\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-05-22",
+            "publication_year": 1966,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": 19367,
+            "end_offset": 23836,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7768",
+            "chunk_id": "1227225",
+            "chunk_index": 26,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7768/redirect?text=Post%20Town%20Street%20and%20Number%20or%20Route%20and%20Box%20Postal%20District%20No.%20County%20%22GOD'S%20SONS%20OF%20LIBERTY%22%20DISTRICT%20ASSEMBLIES%20of%20Jehovah's%20Witnesses%20Once%20again%20a%20period%20o",
+            "excerpt": "Post Town Street and Number or Route and Box Postal District No. County \"GOD'S SONS OF LIBERTY\" DISTRICT ASSEMBLIES of Jehovah's Witnesses Once again a period of spiritual refreshment is scheduled for Jehovah's witnesses and all their friends who enjoy and appreciate happy fellowship and stimulating up-to-date Bible discussions concerning God's will for man on earth. Have you selected the location where you plan to attend? See the list below for the time and place you prefer. The same special public talk will be featured at all assemblies: \"What Has God's Kingdom Been Doing Since 1914?\" Does that question stir anticipation? So will the rest of the program. Write now for assistance in obtaining your rooming accommodations and spend the entire assembly in profitable, upbuilding association with thousands of other God-fearing persons like yourself. You are certain to receive a rich blessing. June 8-12: Blackpool, Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W.,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-05-22",
+            "publication_year": 1966,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": 100996,
+            "end_offset": 104446,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7591",
+            "chunk_id": "1227841",
+            "chunk_index": 26,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7591/redirect?text=and%20Preach%20a%20Release%20to%20the%20Captives.%20Then%20too%2C%20there%20will%20be%20the%20widely%20advertised%20public%20talk%2C%20%22What%20Has%20God's%20Kingdom%20Been%20Doing%20Since%201914%3F%22%20Be%20sure%20to%20come",
+            "excerpt": "and Preach a Release to the Captives. Then too, there will be the widely advertised public talk, \"What Has God's Kingdom Been Doing Since 1914?\" Be sure to come early and reap the benefit of each day's full and informative program. BRITISH ISLES JUNE 8-12: Blackpool. Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W., Cleveland, Blackpool. JULY 5-16: Cardiff. Football Ground, Ninian Park. Rooming: Kingdom Hall, York Street, Canton, Cardiff. JULY 27-31: Glasgow. The Ice Rink, off Glasgow Rd.. Paisley. Rooming: Kingdom Hall, 21 School Wynd, Paisley, Glasgow. AUGUST 24-28: London. Rugby Union Football Ground, Whitton Rd., Twickenham, Middx. Rooming 1357 St. Catherine St. W., Montreal 25, Que. JULY 27-31: Honolulu, Hawaii. McKinley High School Auditorium. Rooming: 3840 Kalmuki Ave., Honolulu, Hawaii 96816. Winnipeg, Man. Winnipeg Arena, Empress St. & Rapele Ave. Rooming: 1338 Main St., Winnipeg 4, Man. AUGUST 3-7: Dallas, Tex. (English & Spanish) Market Hall, 2200\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-06-01",
+            "publication_year": 1966,
+            "publication_month": 6,
+            "publication_day": 1,
+            "start_offset": 98690,
+            "end_offset": 101985,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          }
+        ],
+        "result_count": 30,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 20
+  }
+]

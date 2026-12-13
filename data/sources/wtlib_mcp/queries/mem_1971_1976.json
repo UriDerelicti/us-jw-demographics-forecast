@@ -1,0 +1,833 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"Memorial\\\" \\\"partakers\\\" \\\"United States\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"8149\",\"chunk_id\":\"1236513\",\"chunk_index\":6,\"title\":\"Is It Impossible? \u2014 The Watchtower\u20141976\",\"url\":\"https://thewt.org/api/rag/article/8149/redirect?text=How%20is%20this%20important%20date%20determined%3F%20In%20the%20first%20century%20Jesus%20and%20the%20early%20Christians%20accepted%20the%20determination%20of%20the%20date%20Nisan%2014%20(which%20commenced%20at%20s\",\"excerpt\":\"How is this important date determined? In the first century Jesus and the early Christians accepted the determination of the date Nisan 14 (which commenced at sundown) as set by the Jewish temple priesthood in Jerusalem. It is noteworthy that Jesus celebrated the Passover meal on Nisan 14, as directed in the law of Moses. (Ex. 12:6-8; Lev. 23:5; Matt. 26:18-20) He did not eat the Passover meal on Nisan 15, as most Jews do today. After the destruction of the temple in 70 C.E., Christians had to determine the Nisan 14 Passover date themselves. At the time when Roman Emperor Constantine made apostate Christianity the state religion (325 C.E.), the Council of Nicaea ordained that the celebration of Easter should always take place on the Sunday that immediately follows the full moon that happens upon, or next after, the day of the spring (vernal) equinox. Usually this equinox date is March 21. Should the fourteenth day from the new moon, which they regarded as the day of the full moon,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1976-02-01\",\"publication_year\":1976,\"publication_month\":2,\"publication_day\":1,\"start_offset\":22299,\"end_offset\":26451,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.733,\"scores\":{\"vector\":0.647,\"keyword\":0.467,\"phrase\":1,\"boost\":0,\"final\":1.733},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8114\",\"chunk_id\":\"1235844\",\"chunk_index\":7,\"title\":\"February 15, 1975 \u2014 The Watchtower\u20141975\",\"url\":\"https://thewt.org/api/rag/article/8114/redirect?text=They%20should%20surely%20manifest%20the%20fruitage%20of%20God's%20spirit%2C%20which%20includes%20%22self-control.%22%20(Gal.%205%3A22%2C%2023%3B%201%20Cor.%2014%3A33)%20Those%20anointed%20have%20as%20their%20model%20God's%20\",\"excerpt\":\"They should surely manifest the fruitage of God's spirit, which includes \\\"self-control.\\\" (Gal. 5:22, 23; 1 Cor. 14:33) Those anointed have as their model God's Chief Son, Christ Jesus, and should also reflect his spirit or dominant expression of himself. To give in to practices that smack of fleshy tribal customs or of religious sects that encourage uncontrolled emotionalism would not give evidence of genuine spiritual sonship. As the inspired apostle states: \\\"However, you are in harmony, not with the flesh, but with the spirit, if God's spirit truly dwells in you. But if anyone does not have Christ's spirit, this one does not belong to him.\\\"\u2014Rom. 8:9. At the annual celebration of the Memorial of Christ's death, then, the conduct of one who is truly of the anointed joint heirs of Christ should be above reproach or question. The apostle Paul had to reprove certain ones in the Corinthian congregation because their conduct at the Lord's Evening Meal was 'unworthy' of the occasion. Some\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1975-02-15\",\"publication_year\":1975,\"publication_month\":2,\"publication_day\":15,\"start_offset\":27489,\"end_offset\":31135,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.682,\"scores\":{\"vector\":0.655,\"keyword\":0.267,\"phrase\":1,\"boost\":0,\"final\":1.682},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8048\",\"chunk_id\":\"1234192\",\"chunk_index\":4,\"title\":\"Why Was It Written In That Way? \u2014 The Watchtower\u20141973\",\"url\":\"https://thewt.org/api/rag/article/8048/redirect?text=%22He%20%5BJesus%5D%20took%20a%20loaf%2C%20gave%20thanks%2C%20broke%20it%2C%20and%20gave%20it%20to%20them%2C%20saying%3A%20'This%20means%20my%20body%20which%20is%20to%20be%20given%20in%20your%20behalf.%20Keep%20doing%20this%20in%20remembr\",\"excerpt\":\"\\\"He [Jesus] took a loaf, gave thanks, broke it, and gave it to them, saying: 'This means my body which is to be given in your behalf. Keep doing this in remembrance of me.' Also, the cup in the same way after they had the evening meal, he saying: 'This cup means the new covenant by virtue of my blood, which is to be poured out in your behalf.'\\\"\u2014Luke 22:19, 20; Matt. 26:26-30; Mark 14:22-26; 1 Cor. 11:23-26. Jesus' words, \\\"keep doing this,\\\" are a command to all Christians in the new covenant to come together for this observance. However, this memorial is also of interest to others, to all persons who love justice and right and who desire to live in peace and unity with others. By understanding the meaning of the Memorial celebration, you can get the answers to the primary questions of life. You may have asked some of them: Why do all people die? Is there hope of a resurrection for the dead? Will the earth ever be ruled in peace and justice? Do all good persons go to heaven, or will\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1973-04-01\",\"publication_year\":1973,\"publication_month\":4,\"publication_day\":1,\"start_offset\":15295,\"end_offset\":19333,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.681,\"scores\":{\"vector\":0.692,\"keyword\":0.2,\"phrase\":1,\"boost\":0,\"final\":1.681},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8350\",\"chunk_id\":\"1231948\",\"chunk_index\":25,\"title\":\"March 22,1971 \u2014 Awake!\u20141971\",\"url\":\"https://thewt.org/api/rag/article/8350/redirect?text=Nearly%20every%20one%20of%20Christendom's%20churches%20in%20the%20United%20States%20is%20having%20a%20severe%20financial%20squeeze.%20Declining%20donations%20are%20blamed%20not%20only%20on%20the%20economic%20re\",\"excerpt\":\"Nearly every one of Christendom's churches in the United States is having a severe financial squeeze. Declining donations are blamed not only on the economic recession, but on the growing hostility of church members toward what the clergy are teaching and doing. Said U.S. News & World Report: \\\"The concept that a dollar given to the church collection was a dollar given to God is rapidly losing ground with an increasing number of discontented people.\\\" Parochial-School Crisis The Roman Catholic parochial-school system is in deep trouble. In the last five years nearly 1,400 of its schools in the United States have closed or consolidated. The main trouble? Money. It is simply not coming in large enough quantities from the Catholic population. Last year revenue fell 265 million short of the 14 thousand million needed. Enrollment has dropped from 5.5 million to 4.5 million in the five-year period. A Massachusetts school official predicted a \\\"deluge\\\" of other parochial closings in the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1971-03-22\",\"publication_year\":1971,\"publication_month\":3,\"publication_day\":22,\"start_offset\":97594,\"end_offset\":100647,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.676,\"scores\":{\"vector\":0.644,\"keyword\":0.267,\"phrase\":1,\"boost\":0,\"final\":1.676},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7976\",\"chunk_id\":\"1114710\",\"chunk_index\":1,\"title\":\"Uniting The Divided Household \u2014 The Watchtower\u20141971\",\"url\":\"https://thewt.org/api/rag/article/7976/redirect?text=Second-class%20postpaid%E5%B8%96%E7%99%BB%20at%20Brooklyn%2C%20N.Y.%20Printed%20in%20U.S.A.%20Number%207%20Will%20You%20Be%20Present%20FRIDAY%20EVENING%2C%20APRIL%209%3F%20PRESENT%20where%3F%20At%20the%20local%20Kingdom%20Hall%20of%20Je\",\"excerpt\":\"Second-class postpaid\u5e16\u767b at Brooklyn, N.Y. Printed in U.S.A. Number 7 Will You Be Present FRIDAY EVENING, APRIL 9? PRESENT where? At the local Kingdom Hall of Jehovah's Christian witnesses, after 6 p.m., Standard Time. For what purpose? To celebrate the Lord's evening meal or \\\"Lord's Supper.\\\" This was commanded by our Lord Jesus Christ, the Son of God, on the last evening before his death. Last year more than 3,225,000 persons attended this celebration that was held in upward of 26,000 congregations throughout the world. Will you be among those in attendance this year? Has your interest in religious subjects been limited to your perusing this magazine or other publications of Jehovah's witnesses? Why not widen out by attending the celebration of the Lord's evening meal at the local Kingdom Hall of Jehovah's Witnesses? You will doubtless be impressed with the sincerity of the presentation as well as the simplicity and the reasonableness of what is said on that occasion. But that is\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1971-04-01\",\"publication_year\":1971,\"publication_month\":4,\"publication_day\":1,\"start_offset\":4063,\"end_offset\":8310,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.668,\"scores\":{\"vector\":0.643,\"keyword\":0.267,\"phrase\":1,\"boost\":0,\"final\":1.668},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7628\",\"chunk_id\":\"1235044\",\"chunk_index\":4,\"title\":\"April 1, 1974 \u2014 The Watchtower\u20141974\",\"url\":\"https://thewt.org/api/rag/article/7628/redirect?text=Is%20it%20any%20wonder%20that%20science%2C%20hailed%20as%20a%20savior%20a%20few%20years%20back%2C%20is%20now%20viewed%20by%20many%20with%20disenchantment%3F%20Why%20has%20it%20turned%20out%20this%20way%3F%20Well%2C%20scientific%20\",\"excerpt\":\"Is it any wonder that science, hailed as a savior a few years back, is now viewed by many with disenchantment? Why has it turned out this way? Well, scientific accomplishments obviously require a certain degree of wisdom. Yet the apostle Paul says: \\\"The wisdom of this world is foolishness with God.\\\" The current situation shows that such \\\"wisdom\\\" cannot bring a lastingly \\\"good life.\\\" That requires the wisdom spurned by the scientific world, namely, \\\"God's wisdom.\\\"\u20141 Cor. 2:6-8; 3:19. The Roman Catholic Church is making changes in the confessional. The screen that separates the penitent from a listening priest is scheduled Changing the Confessional to disappear.New \\\"penance\\\" rites call for a \\\"conference room\\\" conversation between a few or many persons and a priest. Why the changes? For one thing, the popularity of confession, never great, has been declining for some time. It is hoped that current moves will revive interest in the practice. But why has popularity waned in this\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1974-04-01\",\"publication_year\":1974,\"publication_month\":4,\"publication_day\":1,\"start_offset\":15792,\"end_offset\":20076,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.665,\"scores\":{\"vector\":0.641,\"keyword\":0.267,\"phrase\":1,\"boost\":0,\"final\":1.665},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8048\",\"chunk_id\":\"1234194\",\"chunk_index\":6,\"title\":\"Why Was It Written In That Way? \u2014 The Watchtower\u20141973\",\"url\":\"https://thewt.org/api/rag/article/8048/redirect?text=And%20all%20the%20nations%20will%20be%20gathered%20before%20him%2C%20and%20he%20will%20separate%20people%20one%20from%20another%2C%20just%20as%20a%20shepherd%20separates%20the%20sheep%20from%20the%20goats.%22%20(Matt.%2025\",\"excerpt\":\"And all the nations will be gathered before him, and he will separate people one from another, just as a shepherd separates the sheep from the goats.\\\" (Matt. 25:31, 32) He said that the \\\"sheep\\\" would do good to his brothers. Since the year 1935, more than a million and a half of these \\\"sheep\\\" have associated with the spiritual brothers of Christ and have been of great help to them in getting the good news preached world wide, aiding others, in turn, to learn of God's provisions for life.\u2014Matt. 25:34-40; compare Zechariah 8:23. The Memorial is therefore not an occasion for sadness, but is, rather, one of happiness at the things Christ's death accomplished. At this commemoration meal, as celebrated by Jehovah's witnesses, a speaker will explain the meaning and significance of the Memorial. Then the emblems, the bread and the wine, will be served. The simple procedure set by Jesus Christ on that evening 1,940 years ago will be followed. You are cordially invited to come as an observer,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1973-04-01\",\"publication_year\":1973,\"publication_month\":4,\"publication_day\":1,\"start_offset\":22932,\"end_offset\":27172,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.663,\"scores\":{\"vector\":0.668,\"keyword\":0.2,\"phrase\":1,\"boost\":0,\"final\":1.663},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8116\",\"chunk_id\":\"1235866\",\"chunk_index\":2,\"title\":\"March 15,1975 \u2014 The Watchtower\u20141975\",\"url\":\"https://thewt.org/api/rag/article/8116/redirect?text=26%3A%2026-30)%20For%20mankind's%20benefit%2C%20Jesus%20Christ%20gave%20his%20perfect%20body%2C%20represented%20by%20the%20bread%2C%20and%20poured%20out%20his%20blood%2C%20symbolized%20by%20the%20wine.%20Only%20those%20to%20\",\"excerpt\":\"26: 26-30) For mankind's benefit, Jesus Christ gave his perfect body, represented by the bread, and poured out his blood, symbolized by the wine. Only those to whom Christ holds out the hope of being kings and priests with him in the heavenly kingdom partake of these Memorial emblems. (Luke 22:28-30; Rev. 20:6) But by attending, you will learn much more about these significant matters. THE WATCHTOWER MARCH 15,1975 WHAT WILL BE EXPECTED OF ME? As at all meetings of Jehovah's witnesses, seats will be free. No collection plate will be passed and you will not be asked for a donation. Nor will you be required to participate in any religious ritual. Instead, you can merely be an observer and enjoy a spiritually rewarding Bible discourse of about an hour's length. WHY ATTEND? Your presence at the Memorial this year will enable you to \\\"consider closely\\\" the part Jesus Christ plays in Jehovah God's purposes. (Heb. 12:1:3) Through Jesus, God has made possible the solution of mankind's greatest\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1975-03-15\",\"publication_year\":1975,\"publication_month\":3,\"publication_day\":15,\"start_offset\":12100,\"end_offset\":16431,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.654,\"scores\":{\"vector\":0.656,\"keyword\":0.2,\"phrase\":1,\"boost\":0,\"final\":1.654},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8357\",\"chunk_id\":\"1127834\",\"chunk_index\":25,\"title\":\"March 22,1972 \u2014 Awake!\u20141972\",\"url\":\"https://thewt.org/api/rag/article/8357/redirect?text=This%20was%20similar%20to%20the%20damage%20found%20in%20humans%20who%20died%20from%20strokes.%20Drugs%20and%20Strokes%20Strokes%20are%20circulation%20stop-%20have%20almost%20completely%20replaced%20the%20domest\",\"excerpt\":\"This was similar to the damage found in humans who died from strokes. Drugs and Strokes Strokes are circulation stop- have almost completely replaced the domestic bees in Brazil. They are well established also in Argentina, Uruguay, Paraguay, Bolivia and parts of Peru and are spreading rapidly to the north at about 200 miles a year. They are blamed for having killed thousands of animals, and some humans. Spread of Aggressive Bees In 1956 a small group of the number of abortions in Britain. A recent report shows that one in every six pregnancies is now being legally terminated. But the true ratio is higher because the number of illegal abortions is not known. Abortions for girls in 15 years old and under are 60 percent higher than in the previous year. OBSERVE THE MEMORIAL OF THE DEATH OF JESUS CHRIST On the last night of his earthly life Jesus Christ said: \\\"No one has love greater than this, that someone should surrender his soul in behalf of his friends.\\\" This is what he did when he\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1972-03-22\",\"publication_year\":1972,\"publication_month\":3,\"publication_day\":22,\"start_offset\":98640,\"end_offset\":100432,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.647,\"scores\":{\"vector\":0.661,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.647},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8045\",\"chunk_id\":\"1234103\",\"chunk_index\":17,\"title\":\"January 1, 1973 \u2014 The Watchtower\u20141973\",\"url\":\"https://thewt.org/api/rag/article/8045/redirect?text=770%2C567%209%2C456%20Virginia%20Is.%20(Brit.)%2010%2C500%2069%20152%2064%2014%2056%208%201%201%208%2C486%2065%20152%20Virginia%20Is.%20(U.S.)%2075%2C260%20337%20223%20324%2011%20291%20921%20670%207%2053%2C083%2025%2C775%20333%20Rhodesia%20\",\"excerpt\":\"770,567 9,456 Virginia Is. (Brit.) 10,500 69 152 64 14 56 8 1 1 8,486 65 152 Virginia Is. (U.S.) 75,260 337 223 324 11 291 921 670 7 53,083 25,775 333 Rhodesia 5,961,600 12,055 495 11,535 11 11,530 429 680 3,217,132 894,234 9,817 8,817 Rhodesia 4,944,600 23,384 194 22,255 11 11,530 1,617 1,143 1,894,234 18,536 18,536 18,536 Mozambique 6,650,000 4,620 1,439 4,077 26 3,227 400 143 68 894,234 18,536 18,536 Senegal 4,000,000 241 1,658 219 16 188 45 47 59,289 339,169 3,770 3,770 Gambia 325,000 7 46,429 7 7 5 1 1 4,205 2,688 15 15 Mall 4,500,000 6 750,000 4-20* 5-0 7 2 2 2 2,624 831 7 Mauritania Laope 1500,000 375,000 100 350 10 96 120 222 39 418,738 204,781 2,021 Cuba Laope 213,500 1,112 1,933 1,002 12 162 42 50 39 86,374 36,888 3,688 Singapore 240,100 248 8,468 205-10* 10 228 16 14 4 38,461 17,851 254 South Africa 21,448,169 24,005 893 2,010 3 22,428 2,478 1,434 461 470,011 17,497,781 18,533 Ascension Is. 1,527 176 764 12 2 2 2 3 39 12 12 1 Botswana 629,000 186 3,382 175 4 168 9 26\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1973-01-01\",\"publication_year\":1973,\"publication_month\":1,\"publication_day\":1,\"start_offset\":74728,\"end_offset\":78987,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.646,\"scores\":{\"vector\":0.669,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.646},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"partakers\"]},{\"article_id\":\"8149\",\"chunk_id\":\"1236515\",\"chunk_index\":8,\"title\":\"Is It Impossible? \u2014 The Watchtower\u20141976\",\"url\":\"https://thewt.org/api/rag/article/8149/redirect?text=Who%20should%20partake%20of%20the%20emblems%3F%20Only%20those%20of%20the%20%22little%20flock%22%20are%20the%20ones%20taken%20into%20the%20new%20covenant%20and%20therefore%20required%20to%20partake%20of%20the%20emblems.%20(\",\"excerpt\":\"Who should partake of the emblems? Only those of the \\\"little flock\\\" are the ones taken into the new covenant and therefore required to partake of the emblems. (Luke 12:32) It was the eleven faithful apostles who, as the small group of prospective anointed ones, comprised the nucleus of those later to be taken into the new covenant on Pentecost day of 33 C.E. (Luke 22:20) The \\\"great crowd,\\\" not being 'new creatures' in the new covenant, are not partakers of the bread and wine on this anniversary occasion.\u20142 Cor. 5:17. Each one of the anointed who attends the Memorial examines himself beforehand to see if he is worthy to partake and whether he truly has the witness of the spirit. (Rom. 8:16, 24; 1 Cor. 11:27-29) Occasionally there are some former partakers who have come to realize that their relationship to God is not that of an anointed son. They should properly cease partaking, but this would not be an indication that they have become unfaithful. It is just that their personal\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1976-02-01\",\"publication_year\":1976,\"publication_month\":2,\"publication_day\":1,\"start_offset\":33821,\"end_offset\":38193,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.633,\"scores\":{\"vector\":0.661,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.633},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"partakers\"]},{\"article_id\":\"8047\",\"chunk_id\":\"1116562\",\"chunk_index\":11,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141973\",\"url\":\"https://thewt.org/api/rag/article/8047/redirect?text=Jehovah%2C%20true%20to%20his%20promise%2C%20had%20many%20more%20good%20things%20in%20store%20for%20me.%20In%201969%20the%20Society%20arranged%20for%20round-trip%20air%20fare%20from%20Liberia%20to%20Vancouver%2C%20Canada%2C\",\"excerpt\":\"Jehovah, true to his promise, had many more good things in store for me. In 1969 the Society arranged for round-trip air fare from Liberia to Vancouver, Canada, and the \\\"Peace on Earth\\\" Assembly. Here I was reunited with my two sisters whom I had last seen in 1958. Two happy months were spent with my mother and father in Edmonton. During 1947-1948, I served as a full-time minister there prior to attending Gilead School. At that time there was only one congregation. Now there are and protection against materialism. During the pleasant tropical evenings there has been ample time to meditate and reflect on Jehovah's creation and draw near to him. My greatest happiness comes each evening when my mind is still awake, and while alone I can spend some time under the starry heavens walking and talking with Jehovah. This has drawn me closer to Jehovah. Also, I find it more refreshing to communicate with Jehovah in this manner, rather than to pray for only a minute or two before going to bed\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1973-03-15\",\"publication_year\":1973,\"publication_month\":3,\"publication_day\":15,\"start_offset\":42161,\"end_offset\":46400,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.631,\"scores\":{\"vector\":0.622,\"keyword\":0.2,\"phrase\":1,\"boost\":0,\"final\":1.631},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7959\",\"chunk_id\":\"1232040\",\"chunk_index\":16,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141971\",\"url\":\"https://thewt.org/api/rag/article/7959/redirect?text=front%20of%20the%20airport.%20It%20was%20erected%20on%20May%2012%2C%201959%2C%20in%20memory%20of%20the%20seventy-eight%20persons%20who%20lost%20their%20lives%20during%20the%20Berlin%20Blockade%20from%20June%2024%2C%201948%2C\",\"excerpt\":\"front of the airport. It was erected on May 12, 1959, in memory of the seventy-eight persons who lost their lives during the Berlin Blockade from June 24, 1948, to May 12, 1949. During those eleven months more than 200,000 flights delivered over two million tons of foodstuffs, coal and other necessities to the West Berliners. On the 300th day of the blockade, there were no less than 927 takeoffs and landings. There's where we waited for our names to be called out.\\\" Ten years ago, Karin was one of the million and a half refugees who fled from East Germany into West Berlin. Most of them were subsequently flown out to West Germany on a \\\"place available\\\" basis. Tempelhof, Berlin's busiest airport, handles the shuttle service through the three twenty- MAY 22, 1971 Karmi, who came from a nice town just outside of Berlin, recalled: \\\"At that time, there wasn't much to eat anywhere, in or outside of Berlin.\\\" What a contrast we noted now as we sat in a sidewalk caf\u00e9 for an evening snack, while\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1971-05-22\",\"publication_year\":1971,\"publication_month\":5,\"publication_day\":22,\"start_offset\":63307,\"end_offset\":67799,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.627,\"scores\":{\"vector\":0.652,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.627},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8014\",\"chunk_id\":\"1233284\",\"chunk_index\":2,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141972\",\"url\":\"https://thewt.org/api/rag/article/8014/redirect?text=Should%20parents%20who%20do%20this%20be%20surprised%20when%20they%20find%20their%20children%20developing%20an%20increasingly%20distant%20attitude%3F%20Parents%20must%20give%20their%20children%20great%20attent\",\"excerpt\":\"Should parents who do this be surprised when they find their children developing an increasingly distant attitude? Parents must give their children great attention if they want God's blessing themselves.\u2014Gen. 18:19. Many parents, however, may feel that they have demonstrated sincere love for their children in the past. Still they feel that their children's respect is waning. Here, too, the Bible can help. At Ephesians 6:1-4 the Christian apostle Paul counsels: \\\"Children, be obedient to your parents in union with the Lord, for this is righteous: 'Honor your father and your mother'; which is the first command with a promise: 'That it may go well with you and you may endure a long time on the earth.' And you, fathers, do not be irritating your children, but go on bringing them up in the discipline and mental-regulating of Jehovah.\\\" What does this tell us? Your child will have greater reason for respecting you and your counsel if he sees clear evidence that you are \\\"in union with the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1972-03-15\",\"publication_year\":1972,\"publication_month\":3,\"publication_day\":15,\"start_offset\":7965,\"end_offset\":12348,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.626,\"scores\":{\"vector\":0.65,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.626},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8049\",\"chunk_id\":\"1234239\",\"chunk_index\":23,\"title\":\"Would A God Of Love Torment Souls? \u2014 The Watchtower\u20141973\",\"url\":\"https://thewt.org/api/rag/article/8049/redirect?text=Of%20Onan's%20response%20to%20Judah's%20command%2C%20we%20read%3A%20%22Onan%20knew%20that%20the%20offspring%20would%20not%20become%20his%3B%20and%20it%20occurred%20that%20when%20he%20did%20have%20relations%20with%20his%20bro\",\"excerpt\":\"Of Onan's response to Judah's command, we read: \\\"Onan knew that the offspring would not become his; and it occurred that when he did have relations with his brother's wife he wasted his semen on the earth so as not to give offspring to his brother. Now what he did was bad in the eyes of Jehovah.\\\" (Gen. 38:8:10) Brother-in-law marriage was later incorporated into the Law covenant at Jehovah's command. \u2014Deut. 25:5, 6. By acting contrary to the purpose of brother-in-law marriage, Onan demonstrated disrespect for his father. In disobedience to his father's command, he selfishly held back from preserving Er's family line. This was also an expression of hatred for Er, as Onan worked, not for, but against his dead brother's interests. Onan callously disgraced his brother's widow. He selfishly laid bare her nakedness with withheld from her the rightful due of motherhood. He also showed that he had no appreciation for \\\"sacred things,\\\" as there was a possibility that the promised Messiah would\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1973-04-15\",\"publication_year\":1973,\"publication_month\":4,\"publication_day\":15,\"start_offset\":92508,\"end_offset\":95221,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.626,\"scores\":{\"vector\":0.635,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.626},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8009\",\"chunk_id\":\"1233194\",\"chunk_index\":20,\"title\":\"January 1, 1972 \u2014 The Watchtower\u20141972\",\"url\":\"https://thewt.org/api/rag/article/8009/redirect?text=704%2C855%209%2C604%20Antigua%20497%20491%2010%2C863%2061%2026%20959%2091%2015%206%2054%2C444%2056%2C444%20777%20Azores%20136%2C100%2086%203%2C430%2048%209%2079%2011%203%2029%2C028%2010%2C704%201077%20107%20Cape%20Verde%20Is.%20218%2C000%2010%202\",\"excerpt\":\"704,855 9,604 Antigua 497 491 10,863 61 26 959 91 15 6 54,444 56,444 777 Azores 136,100 86 3,430 48 9 79 11 3 29,028 10,704 1077 107 Cape Verde Is. 218,000 10 21,800 9 50 6 5 1 1,858 1,572 107 107 Madela 268,700 104 2,584 97 40 69 14 2 16,473 7,861 116 Portuguese Guinea 625,000 3 208,333 20 100 1 1 2 93 2 Portuguese Guinea 2,729,000 8,511 281,310 7,952 200 6,334 786 453 126 1,563,992 7,928 9,184 Virginia Is. (Brit.) 10,500 62 169 7,967 200 45 1 1 7,776 7,528 9,184 8,184 Virginia Is. (U.S.) 75,260 306 246 291 152 252 20 15 6,542 24,197 306 306 Rhodesia 5,400,000 12,456 434 11,530 71 10,747 684 793 354 2,548,534 965,023 10,613 Malawi 4,530,000 21,949 206 19,968 14 17,469 1,577 928 432 3,876,530 1,615,518 15,205 Mozambique 6,650,000 3,801 1,750 3,227 26 2,563 438 105 64 638,712 275,924 2,848 Sao Paulo 3,900,000 207 13,941 188 184 158 41 38 62 824,947 280,939 377 Gambia 325,000 7 46,429 7 22 9 3 1 4,142 2,842 377 387 Mali 4,500,000 6 750,000 2 17* 6 2 2 3,024 1,082 1 1 Mauritania\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1972-01-01\",\"publication_year\":1972,\"publication_month\":1,\"publication_day\":1,\"start_offset\":75167,\"end_offset\":79548,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.621,\"scores\":{\"vector\":0.632,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.621},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"partakers\"]},{\"article_id\":\"7970\",\"chunk_id\":\"1232379\",\"chunk_index\":23,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141971\",\"url\":\"https://thewt.org/api/rag/article/7970/redirect?text=2%209%20350%2016%2019%202%201%20550%201%2C795%2033%201%2C476%20801%2010%20Montreal%20Island%2012%2015%20-15%202%201%202%201%20202%201729%2013%201%2C476%20151%2010%20New%20Britain%2081%2081%2098%2098%2011%2015%202%202883%2031%2C841%2092%208%2C998%2011%2C7\",\"excerpt\":\"2 9 350 16 19 2 1 550 1,795 33 1,476 801 10 Montreal Island 12 15 -15 2 1 2 1 202 1729 13 1,476 151 10 New Britain 81 81 98 98 11 15 2 2883 31,841 92 8,998 11,788 137 New Ireland 255 32 9 361 42 48 11 4,594 97,173 107 19,274 35,338 370 New Ireland 35 35 40 40 16 1 979 16,083 48 4,284 5,898 63 54 Solomon Islands 465 488 7 553 58 57 12 3,644 147,225 48 0,785 70,875 63 Paraguay 651 67 10 893 31 57 10 2,628 17,126 1,449 162,876 10,938 104 Paraguay 121 15 15 4,518 646 441 78 178,181 1,222,179 7,349 909,265 520,729 55,90 Philippines 45,479 50,117 21 54,789 7,145 5,525 1,309 48,752 11,87,987 32,788 4,255,941 3,775,286 37,960 Portugal 5,487 6,909 26 7,498 1,136 289 101 148,384 12,97,271 42 53,286 607,783 6,569 Angola 179 259 25 335 34 5 4 4,531 62,091 1 303 50,089 500 Angola 69 79 -15* 87 6 3 2,268 17,126 19,97 1,049 9,677 100 10 Cape Verde Islands 5 6 20 8 5 14 2 1,915 11,562 2 636 10 5 Madeira 57 69 21 79 14 3 2 1,915 11,562 2 577 6,029 81 Portuguese Guinea 1 1 1 1 3 1 2 1,915 11,562 2 42\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1971-01-01\",\"publication_year\":1971,\"publication_month\":1,\"publication_day\":1,\"start_offset\":86922,\"end_offset\":91419,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.62,\"scores\":{\"vector\":0.631,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.62},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"partakers\"]},{\"article_id\":\"8025\",\"chunk_id\":\"1116010\",\"chunk_index\":17,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141972\",\"url\":\"https://thewt.org/api/rag/article/8025/redirect?text=IN%201897%2C%20when%20I%20was%20twelve%20years%20old%2C%20we%20lived%20on%20the%20little%20Danish%20island%20of%20Bornholm.%20A%20friend%20of%20the%20family%20by%20the%20name%20of%20Swen%20Swenson%2C%20having%20read%20a%20book%20p\",\"excerpt\":\"IN 1897, when I was twelve years old, we lived on the little Danish island of Bornholm. A friend of the family by the name of Swen Swenson, having read a book published by the Watch Tower Society and entitled \\\"The Millennial Dawn,\\\" dashed right to our home. With one hand he held up the book; with the other, he pounded his knee, and in a voice filled with emotion cried out: \\\"Here I have a book that surely is the truth, and I want to tell grandmother Pedersen [mother's mother] that grandfather is not in any hellfire as the preacher said at the funeral.\\\" Grandmother was so happy that she cried out: \\\"My prayers are answered!\\\" With that, about twenty-four hours of uninterrupted Bible study began at our house. During the night, if my father's eyes drooped, Swenson would ask: \\\"Are you asleep? Did you hear what I said?\\\" And they would continue. In the morning my paternal grandfather, a teacher in the Lutheran church, dropped in. Soon scriptures came up that showed the church to be teaching\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1972-12-15\",\"publication_year\":1972,\"publication_month\":12,\"publication_day\":15,\"start_offset\":63886,\"end_offset\":68051,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.619,\"scores\":{\"vector\":0.633,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.619},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"8047\",\"chunk_id\":\"1116577\",\"chunk_index\":26,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141973\",\"url\":\"https://thewt.org/api/rag/article/8047/redirect?text=Evidently%2C%20therefore%2C%20the%20thought%20conveyed%20is%20much%20like%20that%20expressed%20at%20Proverbs%207%3A2%2C%203%3A%20%22Keep%20my%20commandments%20and%20continue%20living%2C%20and%20my%20law%20like%20the%20pupil%20\",\"excerpt\":\"Evidently, therefore, the thought conveyed is much like that expressed at Proverbs 7:2, 3: \\\"Keep my commandments and continue living, and my law like the pupil of your eyes. Tie them upon your fingers, and write them upon the tablet of your heart.\\\" Clearly this is not literal. It would be impossible literally to write commandments upon the heart, and to tie written commands to one's fingers would only hinder one from accomplishing work. No useful purpose would be served. Similarly, with reference to the Passover, the commemoration of their deliverance from Egypt, Jehovah commanded the Israelites: \\\"It must serve for you as a sign upon your hand and as a memorial between your eyes, in order that Jehovah's law may prove to be in your mouth; because by a strong hand Jehovah brought you out of Egypt.\\\" (Ex. 13:9) Again, it is obvious that the commemoration itself could not literally be bound upon their hands nor serve as a literal memorial between their eyes. But the Israelites could\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1973-03-15\",\"publication_year\":1973,\"publication_month\":3,\"publication_day\":15,\"start_offset\":99459,\"end_offset\":103103,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.617,\"scores\":{\"vector\":0.623,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.617},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8051\",\"chunk_id\":\"1234287\",\"chunk_index\":20,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141973\",\"url\":\"https://thewt.org/api/rag/article/8051/redirect?text=With%20so%20many%20dead%2C%20there%20would%20be%20great%20danger%20of%20disease.%20Also%2C%20the%20task%20would%20be%20too%20gigantic%20for%20the%20comparatively%20few%20left%20on%20earth.%20So%20the%20expression%20%22seve\",\"excerpt\":\"With so many dead, there would be great danger of disease. Also, the task would be too gigantic for the comparatively few left on earth. So the expression \\\"seven months\\\" evidently merely serves to indicate the vastness of the crowd of ungodly people who will perish. Furthermore, as corpses were considered unclean in Israel, the 'burying' of them signifies that this earth will be purified from all defilement that Gog and his ungodly servants have brought.\u2014Num. 19:11-13; 2 Pet. 3:13. The memory of those who defiled the earth and joined Gog in his God-defying attack will be as nauseating to those surviving as the stench arising from the putrefying carcasses of Gog's crowd. It will figuratively 'stop up their noses.' The slaughtered ones have earned eternal infamy for themselves. There is no memorial for them as war warriors. To make a vivid picture of the completeness of the cleansing of the earth under the Messianic kingdom, Jehovah goes on to say respecting the survivors of Gog's\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1973-06-01\",\"publication_year\":1973,\"publication_month\":6,\"publication_day\":1,\"start_offset\":74839,\"end_offset\":78620,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.613,\"scores\":{\"vector\":0.621,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.613},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8138\",\"chunk_id\":\"1118918\",\"chunk_index\":13,\"title\":\"Why This Magazine Is Published \u2014 Awake!\u20141976\",\"url\":\"https://thewt.org/api/rag/article/8138/redirect?text=Caskets%20range%20from%20simple%2075%20pine%20boxes%20to%20elaborately%20fashioned%20sealed%20metal%20ones%20costing%208%2C000%20or%20more%2C%20including%20innerspring%20mattresses%20and%20fine%20fabrics.%20The\",\"excerpt\":\"Caskets range from simple 75 pine boxes to elaborately fashioned sealed metal ones costing 8,000 or more, including innerspring mattresses and fine fabrics. The sealed caskets are supposed to keep moisture from the body, with the apparent implication that this will somehow retard decomposition. However, experts say that just the opposite occurs. And what good are fine fabrics or a mattress to the dead, since the Bible says that they \\\"are conscious of nothing at all\\\"?\u2014Eccl. 9:5, 10; compare Psalm 146:3, 4. Thus many customary funeral procedures that are normally taken for granted are certainly not mandatory. In view of this, some who feel that the emphasis should be put on spiritual matters and not on the corpse have chosen to have their body disposed of immediately by cremation or simple burial, followed by a memorial service for the benefit of friends and relatives. In England, West Germany and Denmark, for example, more than half choose cremation, while only about 8 percent do so\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1976-07-08\",\"publication_year\":1976,\"publication_month\":7,\"publication_day\":8,\"start_offset\":51525,\"end_offset\":55927,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.61,\"scores\":{\"vector\":0.625,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.61},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7633\",\"chunk_id\":\"1105912\",\"chunk_index\":8,\"title\":\"November 15, 1975 \u2014 The Watchtower\u20141975\",\"url\":\"https://thewt.org/api/rag/article/7633/redirect?text=but%20the%20hundreds%20of%20millions%20who%20have%20died%20will%20be%20raised%20to%20life%20with%20the%20opportunity%20of%20enjoying%20righteous%20conditions%20for%20all%20eternity.%20%22The%20hour%20is%20coming%2C%22%20\",\"excerpt\":\"but the hundreds of millions who have died will be raised to life with the opportunity of enjoying righteous conditions for all eternity. \\\"The hour is coming,\\\" said Christ Jesus, \\\"in which all those in the memorial tombs will hear his voice and come out.\\\" (John 5:28, 29) What joy there will be as the Har-Magedon survivors welcome back the dead from the graves! EVENTS AHEAD SHOULD STIR US TO ACTION But what should the events that lie ahead stir you to do? Appreciating that this ungodly system of things is on its way out, would it not be right to join the ever-increasing crowd of persons who are helping others to put themselves in line for God's approval and life? Would it not be most appropriate to strive to maintain a clean standing before Jehovah God? Indeed! And this is exactly what the apostle Peter urged fellow believers to do in view of the coming annihilation of all ungodly elements. We read: \\\"Since all these things are thus to be dissolved, what sort of persons ought you to be\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1975-11-15\",\"publication_year\":1975,\"publication_month\":11,\"publication_day\":15,\"start_offset\":31488,\"end_offset\":35936,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.609,\"scores\":{\"vector\":0.624,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.609},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8111\",\"chunk_id\":\"1235756\",\"chunk_index\":22,\"title\":\"January 1, 1975 \u2014 The Watchtower\u20141975\",\"url\":\"https://thewt.org/api/rag/article/8111/redirect?text=Philippines%2040%2C000%2C000%2076%2C671%20522%2067%2C725%2018%2057%2C586%2015%2C069%207%2C922%201%2C634%2015%2C823%2C852%204%2C622%2C827%2036%2C150%20Portugal%208%2C300%2C000%2013%2C111%20633%2012%2C075%2022%209%2C984%202%2C448%20418%20186%2019\",\"excerpt\":\"Philippines 40,000,000 76,671 522 67,725 18 57,586 15,069 7,922 1,634 15,823,852 4,622,827 36,150 Portugal 8,300,000 13,111 633 12,075 22 9,984 2,448 418 186 19,882,627 84,953 12,181 Angola 5,300,000 1,817 2,917 1,409 75 803 471 40 18 325,678 233,577 1,321 Azores 255,000 167 1,766 152 19 128 45 8 4 31,867 126,202 182 Azores Verde Is. 125,000 14 1,271 15 9 119 39 3 2 21,401 14,262 160 Madreta 267,000 194 1,325 159 34 119 39 7 3 29,498 11,106 160 Puerto Rico 2,800,000 13,588 206 12,588 22 10,333 3,357 563 188 23,341,418 888,064 11,578 Virginia (Brit.) 10,500 81 130 74 7 69 17 4 12,535 18,534 85,634 11,578 Virginia (U.S.) 78,500 424 174 390 13 346 89 6 1 79,635 31,667 786 Bahamas 15,400 129 174 1350 12 115 1451 636 513 2,305,904 799,149 848 Maiwa 5,100,000 20,589 248 176,600 12 15,807 1,965 853 283 2,601,198 988,371 9157 Maiwa 8,000,000 6,373 1,255 5,238 25 4,251 1,209 212 111 10,624,987 421,087 5291 Senegal 4,000,000 302 13,245 271 14 237 39 58 7 119,824 56,158 151 Gambia 250,000 11\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1975-01-01\",\"publication_year\":1975,\"publication_month\":1,\"publication_day\":1,\"start_offset\":83341,\"end_offset\":87637,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.607,\"scores\":{\"vector\":0.616,\"keyword\":0.133,\"phrase\":1,\"boost\":0,\"final\":1.607},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"partakers\"]},{\"article_id\":\"8357\",\"chunk_id\":\"1127831\",\"chunk_index\":22,\"title\":\"March 22,1972 \u2014 Awake!\u20141972\",\"url\":\"https://thewt.org/api/rag/article/8357/redirect?text=For%20the%20bread%20and%20wine%20to%20be%20changed%20into%20the%20literal%20body%20and%20blood%20of%20Jesus%20would%20mean%20that%20Jesus%20was%20being%20offered%20up%20continually.%20This%20is%20wholly%20inconsisten\",\"excerpt\":\"For the bread and wine to be changed into the literal body and blood of Jesus would mean that Jesus was being offered up continually. This is wholly inconsistent with the Scriptures. Jesus himself told his disciples: \\\"Do this as a memorial [not sacrifice] of me.\\\" (Luke 22:19, JB) Obviously Jesus meant that this observance was to be in commemoration of his sacrifice, but not a repetition of it. Thus it can be seen that the renderings \\\"This means my body\\\" and \\\"this means my 'blood'\\\" are in full agreement with the rest of the Bible. They convey the real sense of Jesus' words as they must have been understood by his disciples at the time the Lord's Supper was instituted. \\\"Vanishing Nuns\\\" The St. Louis Post-Dispatch used the phrase \\\"vanishing nuns\\\" to describe their declining numbers in the United States. It noted the recent poll taken by the National Sisters' Vocation Conference which found that the number of new nuns dropped 86 percent in the last ten years. In addition, many who were\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1972-03-22\",\"publication_year\":1972,\"publication_month\":3,\"publication_day\":22,\"start_offset\":86749,\"end_offset\":90860,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.605,\"scores\":{\"vector\":0.647,\"keyword\":0.067,\"phrase\":1,\"boost\":0,\"final\":1.605},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7974\",\"chunk_id\":\"1232460\",\"chunk_index\":25,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141971\",\"url\":\"https://thewt.org/api/rag/article/7974/redirect?text=The%20situation%20was%20quite%20different%20when%20Jesus%20said%20what%20he%20did%20as%20recorded%20at%20Acts%201%3A8.%20He%20was%2C%20in%20effect%2C%20giving%20his%20followers%20some%20parting%20instructions%20that%20in\",\"excerpt\":\"The situation was quite different when Jesus said what he did as recorded at Acts 1:8. He was, in effect, giving his followers some parting instructions that indicated the worldwide preaching work to be accomplished. Just before ascending to heaven he said: \\\"You will be witnesses of me both in Jerusalem and in all Judea and Samaria and to the most distant part of the earth.\\\" And that is just the way it worked out. Due to persecution the Christian disciples were scattered, and as a result their message was preached in Samaria.\u2014Acts 8:1:17. It might be noted that this preaching to the Samaritans, with the result that many Samaritans were baptized and received holy spirit, took place prior to 36 C.E., when uncircumcised Gentiles (non-Jews) were for the first time accepted as believers. (Acts 10:34:48) This apparently was because the Samaritans had much more in common religiously with the Jews than did the Gentiles. The Samaritans accepted the first five books of the Bible (according to\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1971-03-01\",\"publication_year\":1971,\"publication_month\":3,\"publication_day\":1,\"start_offset\":95631,\"end_offset\":97964,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.597,\"scores\":{\"vector\":0.627,\"keyword\":0.067,\"phrase\":1,\"boost\":0,\"final\":1.597},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]}],\"result_count\":25,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"Memorial\" \"partakers\" \"United States\"",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "8149",
+            "chunk_id": "1236513",
+            "chunk_index": 6,
+            "title": "Is It Impossible? \u2014 The Watchtower\u20141976",
+            "url": "https://thewt.org/api/rag/article/8149/redirect?text=How%20is%20this%20important%20date%20determined%3F%20In%20the%20first%20century%20Jesus%20and%20the%20early%20Christians%20accepted%20the%20determination%20of%20the%20date%20Nisan%2014%20(which%20commenced%20at%20s",
+            "excerpt": "How is this important date determined? In the first century Jesus and the early Christians accepted the determination of the date Nisan 14 (which commenced at sundown) as set by the Jewish temple priesthood in Jerusalem. It is noteworthy that Jesus celebrated the Passover meal on Nisan 14, as directed in the law of Moses. (Ex. 12:6-8; Lev. 23:5; Matt. 26:18-20) He did not eat the Passover meal on Nisan 15, as most Jews do today. After the destruction of the temple in 70 C.E., Christians had to determine the Nisan 14 Passover date themselves. At the time when Roman Emperor Constantine made apostate Christianity the state religion (325 C.E.), the Council of Nicaea ordained that the celebration of Easter should always take place on the Sunday that immediately follows the full moon that happens upon, or next after, the day of the spring (vernal) equinox. Usually this equinox date is March 21. Should the fourteenth day from the new moon, which they regarded as the day of the full moon,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1976-02-01",
+            "publication_year": 1976,
+            "publication_month": 2,
+            "publication_day": 1,
+            "start_offset": 22299,
+            "end_offset": 26451,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.733,
+            "scores": {
+              "vector": 0.647,
+              "keyword": 0.467,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.733
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8114",
+            "chunk_id": "1235844",
+            "chunk_index": 7,
+            "title": "February 15, 1975 \u2014 The Watchtower\u20141975",
+            "url": "https://thewt.org/api/rag/article/8114/redirect?text=They%20should%20surely%20manifest%20the%20fruitage%20of%20God's%20spirit%2C%20which%20includes%20%22self-control.%22%20(Gal.%205%3A22%2C%2023%3B%201%20Cor.%2014%3A33)%20Those%20anointed%20have%20as%20their%20model%20God's%20",
+            "excerpt": "They should surely manifest the fruitage of God's spirit, which includes \"self-control.\" (Gal. 5:22, 23; 1 Cor. 14:33) Those anointed have as their model God's Chief Son, Christ Jesus, and should also reflect his spirit or dominant expression of himself. To give in to practices that smack of fleshy tribal customs or of religious sects that encourage uncontrolled emotionalism would not give evidence of genuine spiritual sonship. As the inspired apostle states: \"However, you are in harmony, not with the flesh, but with the spirit, if God's spirit truly dwells in you. But if anyone does not have Christ's spirit, this one does not belong to him.\"\u2014Rom. 8:9. At the annual celebration of the Memorial of Christ's death, then, the conduct of one who is truly of the anointed joint heirs of Christ should be above reproach or question. The apostle Paul had to reprove certain ones in the Corinthian congregation because their conduct at the Lord's Evening Meal was 'unworthy' of the occasion. Some\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1975-02-15",
+            "publication_year": 1975,
+            "publication_month": 2,
+            "publication_day": 15,
+            "start_offset": 27489,
+            "end_offset": 31135,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.682,
+            "scores": {
+              "vector": 0.655,
+              "keyword": 0.267,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.682
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8048",
+            "chunk_id": "1234192",
+            "chunk_index": 4,
+            "title": "Why Was It Written In That Way? \u2014 The Watchtower\u20141973",
+            "url": "https://thewt.org/api/rag/article/8048/redirect?text=%22He%20%5BJesus%5D%20took%20a%20loaf%2C%20gave%20thanks%2C%20broke%20it%2C%20and%20gave%20it%20to%20them%2C%20saying%3A%20'This%20means%20my%20body%20which%20is%20to%20be%20given%20in%20your%20behalf.%20Keep%20doing%20this%20in%20remembr",
+            "excerpt": "\"He [Jesus] took a loaf, gave thanks, broke it, and gave it to them, saying: 'This means my body which is to be given in your behalf. Keep doing this in remembrance of me.' Also, the cup in the same way after they had the evening meal, he saying: 'This cup means the new covenant by virtue of my blood, which is to be poured out in your behalf.'\"\u2014Luke 22:19, 20; Matt. 26:26-30; Mark 14:22-26; 1 Cor. 11:23-26. Jesus' words, \"keep doing this,\" are a command to all Christians in the new covenant to come together for this observance. However, this memorial is also of interest to others, to all persons who love justice and right and who desire to live in peace and unity with others. By understanding the meaning of the Memorial celebration, you can get the answers to the primary questions of life. You may have asked some of them: Why do all people die? Is there hope of a resurrection for the dead? Will the earth ever be ruled in peace and justice? Do all good persons go to heaven, or will\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1973-04-01",
+            "publication_year": 1973,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 15295,
+            "end_offset": 19333,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.681,
+            "scores": {
+              "vector": 0.692,
+              "keyword": 0.2,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.681
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8350",
+            "chunk_id": "1231948",
+            "chunk_index": 25,
+            "title": "March 22,1971 \u2014 Awake!\u20141971",
+            "url": "https://thewt.org/api/rag/article/8350/redirect?text=Nearly%20every%20one%20of%20Christendom's%20churches%20in%20the%20United%20States%20is%20having%20a%20severe%20financial%20squeeze.%20Declining%20donations%20are%20blamed%20not%20only%20on%20the%20economic%20re",
+            "excerpt": "Nearly every one of Christendom's churches in the United States is having a severe financial squeeze. Declining donations are blamed not only on the economic recession, but on the growing hostility of church members toward what the clergy are teaching and doing. Said U.S. News & World Report: \"The concept that a dollar given to the church collection was a dollar given to God is rapidly losing ground with an increasing number of discontented people.\" Parochial-School Crisis The Roman Catholic parochial-school system is in deep trouble. In the last five years nearly 1,400 of its schools in the United States have closed or consolidated. The main trouble? Money. It is simply not coming in large enough quantities from the Catholic population. Last year revenue fell 265 million short of the 14 thousand million needed. Enrollment has dropped from 5.5 million to 4.5 million in the five-year period. A Massachusetts school official predicted a \"deluge\" of other parochial closings in the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1971-03-22",
+            "publication_year": 1971,
+            "publication_month": 3,
+            "publication_day": 22,
+            "start_offset": 97594,
+            "end_offset": 100647,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.676,
+            "scores": {
+              "vector": 0.644,
+              "keyword": 0.267,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.676
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7976",
+            "chunk_id": "1114710",
+            "chunk_index": 1,
+            "title": "Uniting The Divided Household \u2014 The Watchtower\u20141971",
+            "url": "https://thewt.org/api/rag/article/7976/redirect?text=Second-class%20postpaid%E5%B8%96%E7%99%BB%20at%20Brooklyn%2C%20N.Y.%20Printed%20in%20U.S.A.%20Number%207%20Will%20You%20Be%20Present%20FRIDAY%20EVENING%2C%20APRIL%209%3F%20PRESENT%20where%3F%20At%20the%20local%20Kingdom%20Hall%20of%20Je",
+            "excerpt": "Second-class postpaid\u5e16\u767b at Brooklyn, N.Y. Printed in U.S.A. Number 7 Will You Be Present FRIDAY EVENING, APRIL 9? PRESENT where? At the local Kingdom Hall of Jehovah's Christian witnesses, after 6 p.m., Standard Time. For what purpose? To celebrate the Lord's evening meal or \"Lord's Supper.\" This was commanded by our Lord Jesus Christ, the Son of God, on the last evening before his death. Last year more than 3,225,000 persons attended this celebration that was held in upward of 26,000 congregations throughout the world. Will you be among those in attendance this year? Has your interest in religious subjects been limited to your perusing this magazine or other publications of Jehovah's witnesses? Why not widen out by attending the celebration of the Lord's evening meal at the local Kingdom Hall of Jehovah's Witnesses? You will doubtless be impressed with the sincerity of the presentation as well as the simplicity and the reasonableness of what is said on that occasion. But that is\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1971-04-01",
+            "publication_year": 1971,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 4063,
+            "end_offset": 8310,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.668,
+            "scores": {
+              "vector": 0.643,
+              "keyword": 0.267,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.668
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7628",
+            "chunk_id": "1235044",
+            "chunk_index": 4,
+            "title": "April 1, 1974 \u2014 The Watchtower\u20141974",
+            "url": "https://thewt.org/api/rag/article/7628/redirect?text=Is%20it%20any%20wonder%20that%20science%2C%20hailed%20as%20a%20savior%20a%20few%20years%20back%2C%20is%20now%20viewed%20by%20many%20with%20disenchantment%3F%20Why%20has%20it%20turned%20out%20this%20way%3F%20Well%2C%20scientific%20",
+            "excerpt": "Is it any wonder that science, hailed as a savior a few years back, is now viewed by many with disenchantment? Why has it turned out this way? Well, scientific accomplishments obviously require a certain degree of wisdom. Yet the apostle Paul says: \"The wisdom of this world is foolishness with God.\" The current situation shows that such \"wisdom\" cannot bring a lastingly \"good life.\" That requires the wisdom spurned by the scientific world, namely, \"God's wisdom.\"\u20141 Cor. 2:6-8; 3:19. The Roman Catholic Church is making changes in the confessional. The screen that separates the penitent from a listening priest is scheduled Changing the Confessional to disappear.New \"penance\" rites call for a \"conference room\" conversation between a few or many persons and a priest. Why the changes? For one thing, the popularity of confession, never great, has been declining for some time. It is hoped that current moves will revive interest in the practice. But why has popularity waned in this\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1974-04-01",
+            "publication_year": 1974,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 15792,
+            "end_offset": 20076,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.665,
+            "scores": {
+              "vector": 0.641,
+              "keyword": 0.267,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.665
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8048",
+            "chunk_id": "1234194",
+            "chunk_index": 6,
+            "title": "Why Was It Written In That Way? \u2014 The Watchtower\u20141973",
+            "url": "https://thewt.org/api/rag/article/8048/redirect?text=And%20all%20the%20nations%20will%20be%20gathered%20before%20him%2C%20and%20he%20will%20separate%20people%20one%20from%20another%2C%20just%20as%20a%20shepherd%20separates%20the%20sheep%20from%20the%20goats.%22%20(Matt.%2025",
+            "excerpt": "And all the nations will be gathered before him, and he will separate people one from another, just as a shepherd separates the sheep from the goats.\" (Matt. 25:31, 32) He said that the \"sheep\" would do good to his brothers. Since the year 1935, more than a million and a half of these \"sheep\" have associated with the spiritual brothers of Christ and have been of great help to them in getting the good news preached world wide, aiding others, in turn, to learn of God's provisions for life.\u2014Matt. 25:34-40; compare Zechariah 8:23. The Memorial is therefore not an occasion for sadness, but is, rather, one of happiness at the things Christ's death accomplished. At this commemoration meal, as celebrated by Jehovah's witnesses, a speaker will explain the meaning and significance of the Memorial. Then the emblems, the bread and the wine, will be served. The simple procedure set by Jesus Christ on that evening 1,940 years ago will be followed. You are cordially invited to come as an observer,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1973-04-01",
+            "publication_year": 1973,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 22932,
+            "end_offset": 27172,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.663,
+            "scores": {
+              "vector": 0.668,
+              "keyword": 0.2,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.663
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8116",
+            "chunk_id": "1235866",
+            "chunk_index": 2,
+            "title": "March 15,1975 \u2014 The Watchtower\u20141975",
+            "url": "https://thewt.org/api/rag/article/8116/redirect?text=26%3A%2026-30)%20For%20mankind's%20benefit%2C%20Jesus%20Christ%20gave%20his%20perfect%20body%2C%20represented%20by%20the%20bread%2C%20and%20poured%20out%20his%20blood%2C%20symbolized%20by%20the%20wine.%20Only%20those%20to%20",
+            "excerpt": "26: 26-30) For mankind's benefit, Jesus Christ gave his perfect body, represented by the bread, and poured out his blood, symbolized by the wine. Only those to whom Christ holds out the hope of being kings and priests with him in the heavenly kingdom partake of these Memorial emblems. (Luke 22:28-30; Rev. 20:6) But by attending, you will learn much more about these significant matters. THE WATCHTOWER MARCH 15,1975 WHAT WILL BE EXPECTED OF ME? As at all meetings of Jehovah's witnesses, seats will be free. No collection plate will be passed and you will not be asked for a donation. Nor will you be required to participate in any religious ritual. Instead, you can merely be an observer and enjoy a spiritually rewarding Bible discourse of about an hour's length. WHY ATTEND? Your presence at the Memorial this year will enable you to \"consider closely\" the part Jesus Christ plays in Jehovah God's purposes. (Heb. 12:1:3) Through Jesus, God has made possible the solution of mankind's greatest\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1975-03-15",
+            "publication_year": 1975,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 12100,
+            "end_offset": 16431,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.654,
+            "scores": {
+              "vector": 0.656,
+              "keyword": 0.2,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.654
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8357",
+            "chunk_id": "1127834",
+            "chunk_index": 25,
+            "title": "March 22,1972 \u2014 Awake!\u20141972",
+            "url": "https://thewt.org/api/rag/article/8357/redirect?text=This%20was%20similar%20to%20the%20damage%20found%20in%20humans%20who%20died%20from%20strokes.%20Drugs%20and%20Strokes%20Strokes%20are%20circulation%20stop-%20have%20almost%20completely%20replaced%20the%20domest",
+            "excerpt": "This was similar to the damage found in humans who died from strokes. Drugs and Strokes Strokes are circulation stop- have almost completely replaced the domestic bees in Brazil. They are well established also in Argentina, Uruguay, Paraguay, Bolivia and parts of Peru and are spreading rapidly to the north at about 200 miles a year. They are blamed for having killed thousands of animals, and some humans. Spread of Aggressive Bees In 1956 a small group of the number of abortions in Britain. A recent report shows that one in every six pregnancies is now being legally terminated. But the true ratio is higher because the number of illegal abortions is not known. Abortions for girls in 15 years old and under are 60 percent higher than in the previous year. OBSERVE THE MEMORIAL OF THE DEATH OF JESUS CHRIST On the last night of his earthly life Jesus Christ said: \"No one has love greater than this, that someone should surrender his soul in behalf of his friends.\" This is what he did when he\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1972-03-22",
+            "publication_year": 1972,
+            "publication_month": 3,
+            "publication_day": 22,
+            "start_offset": 98640,
+            "end_offset": 100432,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.647,
+            "scores": {
+              "vector": 0.661,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.647
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8045",
+            "chunk_id": "1234103",
+            "chunk_index": 17,
+            "title": "January 1, 1973 \u2014 The Watchtower\u20141973",
+            "url": "https://thewt.org/api/rag/article/8045/redirect?text=770%2C567%209%2C456%20Virginia%20Is.%20(Brit.)%2010%2C500%2069%20152%2064%2014%2056%208%201%201%208%2C486%2065%20152%20Virginia%20Is.%20(U.S.)%2075%2C260%20337%20223%20324%2011%20291%20921%20670%207%2053%2C083%2025%2C775%20333%20Rhodesia%20",
+            "excerpt": "770,567 9,456 Virginia Is. (Brit.) 10,500 69 152 64 14 56 8 1 1 8,486 65 152 Virginia Is. (U.S.) 75,260 337 223 324 11 291 921 670 7 53,083 25,775 333 Rhodesia 5,961,600 12,055 495 11,535 11 11,530 429 680 3,217,132 894,234 9,817 8,817 Rhodesia 4,944,600 23,384 194 22,255 11 11,530 1,617 1,143 1,894,234 18,536 18,536 18,536 Mozambique 6,650,000 4,620 1,439 4,077 26 3,227 400 143 68 894,234 18,536 18,536 Senegal 4,000,000 241 1,658 219 16 188 45 47 59,289 339,169 3,770 3,770 Gambia 325,000 7 46,429 7 7 5 1 1 4,205 2,688 15 15 Mall 4,500,000 6 750,000 4-20* 5-0 7 2 2 2 2,624 831 7 Mauritania Laope 1500,000 375,000 100 350 10 96 120 222 39 418,738 204,781 2,021 Cuba Laope 213,500 1,112 1,933 1,002 12 162 42 50 39 86,374 36,888 3,688 Singapore 240,100 248 8,468 205-10* 10 228 16 14 4 38,461 17,851 254 South Africa 21,448,169 24,005 893 2,010 3 22,428 2,478 1,434 461 470,011 17,497,781 18,533 Ascension Is. 1,527 176 764 12 2 2 2 3 39 12 12 1 Botswana 629,000 186 3,382 175 4 168 9 26\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1973-01-01",
+            "publication_year": 1973,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 74728,
+            "end_offset": 78987,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.646,
+            "scores": {
+              "vector": 0.669,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.646
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "8149",
+            "chunk_id": "1236515",
+            "chunk_index": 8,
+            "title": "Is It Impossible? \u2014 The Watchtower\u20141976",
+            "url": "https://thewt.org/api/rag/article/8149/redirect?text=Who%20should%20partake%20of%20the%20emblems%3F%20Only%20those%20of%20the%20%22little%20flock%22%20are%20the%20ones%20taken%20into%20the%20new%20covenant%20and%20therefore%20required%20to%20partake%20of%20the%20emblems.%20(",
+            "excerpt": "Who should partake of the emblems? Only those of the \"little flock\" are the ones taken into the new covenant and therefore required to partake of the emblems. (Luke 12:32) It was the eleven faithful apostles who, as the small group of prospective anointed ones, comprised the nucleus of those later to be taken into the new covenant on Pentecost day of 33 C.E. (Luke 22:20) The \"great crowd,\" not being 'new creatures' in the new covenant, are not partakers of the bread and wine on this anniversary occasion.\u20142 Cor. 5:17. Each one of the anointed who attends the Memorial examines himself beforehand to see if he is worthy to partake and whether he truly has the witness of the spirit. (Rom. 8:16, 24; 1 Cor. 11:27-29) Occasionally there are some former partakers who have come to realize that their relationship to God is not that of an anointed son. They should properly cease partaking, but this would not be an indication that they have become unfaithful. It is just that their personal\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1976-02-01",
+            "publication_year": 1976,
+            "publication_month": 2,
+            "publication_day": 1,
+            "start_offset": 33821,
+            "end_offset": 38193,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.633,
+            "scores": {
+              "vector": 0.661,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.633
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "8047",
+            "chunk_id": "1116562",
+            "chunk_index": 11,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141973",
+            "url": "https://thewt.org/api/rag/article/8047/redirect?text=Jehovah%2C%20true%20to%20his%20promise%2C%20had%20many%20more%20good%20things%20in%20store%20for%20me.%20In%201969%20the%20Society%20arranged%20for%20round-trip%20air%20fare%20from%20Liberia%20to%20Vancouver%2C%20Canada%2C",
+            "excerpt": "Jehovah, true to his promise, had many more good things in store for me. In 1969 the Society arranged for round-trip air fare from Liberia to Vancouver, Canada, and the \"Peace on Earth\" Assembly. Here I was reunited with my two sisters whom I had last seen in 1958. Two happy months were spent with my mother and father in Edmonton. During 1947-1948, I served as a full-time minister there prior to attending Gilead School. At that time there was only one congregation. Now there are and protection against materialism. During the pleasant tropical evenings there has been ample time to meditate and reflect on Jehovah's creation and draw near to him. My greatest happiness comes each evening when my mind is still awake, and while alone I can spend some time under the starry heavens walking and talking with Jehovah. This has drawn me closer to Jehovah. Also, I find it more refreshing to communicate with Jehovah in this manner, rather than to pray for only a minute or two before going to bed\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1973-03-15",
+            "publication_year": 1973,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 42161,
+            "end_offset": 46400,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.631,
+            "scores": {
+              "vector": 0.622,
+              "keyword": 0.2,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.631
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7959",
+            "chunk_id": "1232040",
+            "chunk_index": 16,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141971",
+            "url": "https://thewt.org/api/rag/article/7959/redirect?text=front%20of%20the%20airport.%20It%20was%20erected%20on%20May%2012%2C%201959%2C%20in%20memory%20of%20the%20seventy-eight%20persons%20who%20lost%20their%20lives%20during%20the%20Berlin%20Blockade%20from%20June%2024%2C%201948%2C",
+            "excerpt": "front of the airport. It was erected on May 12, 1959, in memory of the seventy-eight persons who lost their lives during the Berlin Blockade from June 24, 1948, to May 12, 1949. During those eleven months more than 200,000 flights delivered over two million tons of foodstuffs, coal and other necessities to the West Berliners. On the 300th day of the blockade, there were no less than 927 takeoffs and landings. There's where we waited for our names to be called out.\" Ten years ago, Karin was one of the million and a half refugees who fled from East Germany into West Berlin. Most of them were subsequently flown out to West Germany on a \"place available\" basis. Tempelhof, Berlin's busiest airport, handles the shuttle service through the three twenty- MAY 22, 1971 Karmi, who came from a nice town just outside of Berlin, recalled: \"At that time, there wasn't much to eat anywhere, in or outside of Berlin.\" What a contrast we noted now as we sat in a sidewalk caf\u00e9 for an evening snack, while\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1971-05-22",
+            "publication_year": 1971,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": 63307,
+            "end_offset": 67799,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.627,
+            "scores": {
+              "vector": 0.652,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.627
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8014",
+            "chunk_id": "1233284",
+            "chunk_index": 2,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141972",
+            "url": "https://thewt.org/api/rag/article/8014/redirect?text=Should%20parents%20who%20do%20this%20be%20surprised%20when%20they%20find%20their%20children%20developing%20an%20increasingly%20distant%20attitude%3F%20Parents%20must%20give%20their%20children%20great%20attent",
+            "excerpt": "Should parents who do this be surprised when they find their children developing an increasingly distant attitude? Parents must give their children great attention if they want God's blessing themselves.\u2014Gen. 18:19. Many parents, however, may feel that they have demonstrated sincere love for their children in the past. Still they feel that their children's respect is waning. Here, too, the Bible can help. At Ephesians 6:1-4 the Christian apostle Paul counsels: \"Children, be obedient to your parents in union with the Lord, for this is righteous: 'Honor your father and your mother'; which is the first command with a promise: 'That it may go well with you and you may endure a long time on the earth.' And you, fathers, do not be irritating your children, but go on bringing them up in the discipline and mental-regulating of Jehovah.\" What does this tell us? Your child will have greater reason for respecting you and your counsel if he sees clear evidence that you are \"in union with the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1972-03-15",
+            "publication_year": 1972,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 7965,
+            "end_offset": 12348,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.626,
+            "scores": {
+              "vector": 0.65,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.626
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8049",
+            "chunk_id": "1234239",
+            "chunk_index": 23,
+            "title": "Would A God Of Love Torment Souls? \u2014 The Watchtower\u20141973",
+            "url": "https://thewt.org/api/rag/article/8049/redirect?text=Of%20Onan's%20response%20to%20Judah's%20command%2C%20we%20read%3A%20%22Onan%20knew%20that%20the%20offspring%20would%20not%20become%20his%3B%20and%20it%20occurred%20that%20when%20he%20did%20have%20relations%20with%20his%20bro",
+            "excerpt": "Of Onan's response to Judah's command, we read: \"Onan knew that the offspring would not become his; and it occurred that when he did have relations with his brother's wife he wasted his semen on the earth so as not to give offspring to his brother. Now what he did was bad in the eyes of Jehovah.\" (Gen. 38:8:10) Brother-in-law marriage was later incorporated into the Law covenant at Jehovah's command. \u2014Deut. 25:5, 6. By acting contrary to the purpose of brother-in-law marriage, Onan demonstrated disrespect for his father. In disobedience to his father's command, he selfishly held back from preserving Er's family line. This was also an expression of hatred for Er, as Onan worked, not for, but against his dead brother's interests. Onan callously disgraced his brother's widow. He selfishly laid bare her nakedness with withheld from her the rightful due of motherhood. He also showed that he had no appreciation for \"sacred things,\" as there was a possibility that the promised Messiah would\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1973-04-15",
+            "publication_year": 1973,
+            "publication_month": 4,
+            "publication_day": 15,
+            "start_offset": 92508,
+            "end_offset": 95221,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.626,
+            "scores": {
+              "vector": 0.635,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.626
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8009",
+            "chunk_id": "1233194",
+            "chunk_index": 20,
+            "title": "January 1, 1972 \u2014 The Watchtower\u20141972",
+            "url": "https://thewt.org/api/rag/article/8009/redirect?text=704%2C855%209%2C604%20Antigua%20497%20491%2010%2C863%2061%2026%20959%2091%2015%206%2054%2C444%2056%2C444%20777%20Azores%20136%2C100%2086%203%2C430%2048%209%2079%2011%203%2029%2C028%2010%2C704%201077%20107%20Cape%20Verde%20Is.%20218%2C000%2010%202",
+            "excerpt": "704,855 9,604 Antigua 497 491 10,863 61 26 959 91 15 6 54,444 56,444 777 Azores 136,100 86 3,430 48 9 79 11 3 29,028 10,704 1077 107 Cape Verde Is. 218,000 10 21,800 9 50 6 5 1 1,858 1,572 107 107 Madela 268,700 104 2,584 97 40 69 14 2 16,473 7,861 116 Portuguese Guinea 625,000 3 208,333 20 100 1 1 2 93 2 Portuguese Guinea 2,729,000 8,511 281,310 7,952 200 6,334 786 453 126 1,563,992 7,928 9,184 Virginia Is. (Brit.) 10,500 62 169 7,967 200 45 1 1 7,776 7,528 9,184 8,184 Virginia Is. (U.S.) 75,260 306 246 291 152 252 20 15 6,542 24,197 306 306 Rhodesia 5,400,000 12,456 434 11,530 71 10,747 684 793 354 2,548,534 965,023 10,613 Malawi 4,530,000 21,949 206 19,968 14 17,469 1,577 928 432 3,876,530 1,615,518 15,205 Mozambique 6,650,000 3,801 1,750 3,227 26 2,563 438 105 64 638,712 275,924 2,848 Sao Paulo 3,900,000 207 13,941 188 184 158 41 38 62 824,947 280,939 377 Gambia 325,000 7 46,429 7 22 9 3 1 4,142 2,842 377 387 Mali 4,500,000 6 750,000 2 17* 6 2 2 3,024 1,082 1 1 Mauritania\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1972-01-01",
+            "publication_year": 1972,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 75167,
+            "end_offset": 79548,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.621,
+            "scores": {
+              "vector": 0.632,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.621
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "7970",
+            "chunk_id": "1232379",
+            "chunk_index": 23,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141971",
+            "url": "https://thewt.org/api/rag/article/7970/redirect?text=2%209%20350%2016%2019%202%201%20550%201%2C795%2033%201%2C476%20801%2010%20Montreal%20Island%2012%2015%20-15%202%201%202%201%20202%201729%2013%201%2C476%20151%2010%20New%20Britain%2081%2081%2098%2098%2011%2015%202%202883%2031%2C841%2092%208%2C998%2011%2C7",
+            "excerpt": "2 9 350 16 19 2 1 550 1,795 33 1,476 801 10 Montreal Island 12 15 -15 2 1 2 1 202 1729 13 1,476 151 10 New Britain 81 81 98 98 11 15 2 2883 31,841 92 8,998 11,788 137 New Ireland 255 32 9 361 42 48 11 4,594 97,173 107 19,274 35,338 370 New Ireland 35 35 40 40 16 1 979 16,083 48 4,284 5,898 63 54 Solomon Islands 465 488 7 553 58 57 12 3,644 147,225 48 0,785 70,875 63 Paraguay 651 67 10 893 31 57 10 2,628 17,126 1,449 162,876 10,938 104 Paraguay 121 15 15 4,518 646 441 78 178,181 1,222,179 7,349 909,265 520,729 55,90 Philippines 45,479 50,117 21 54,789 7,145 5,525 1,309 48,752 11,87,987 32,788 4,255,941 3,775,286 37,960 Portugal 5,487 6,909 26 7,498 1,136 289 101 148,384 12,97,271 42 53,286 607,783 6,569 Angola 179 259 25 335 34 5 4 4,531 62,091 1 303 50,089 500 Angola 69 79 -15* 87 6 3 2,268 17,126 19,97 1,049 9,677 100 10 Cape Verde Islands 5 6 20 8 5 14 2 1,915 11,562 2 636 10 5 Madeira 57 69 21 79 14 3 2 1,915 11,562 2 577 6,029 81 Portuguese Guinea 1 1 1 1 3 1 2 1,915 11,562 2 42\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1971-01-01",
+            "publication_year": 1971,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 86922,
+            "end_offset": 91419,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.62,
+            "scores": {
+              "vector": 0.631,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.62
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "8025",
+            "chunk_id": "1116010",
+            "chunk_index": 17,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141972",
+            "url": "https://thewt.org/api/rag/article/8025/redirect?text=IN%201897%2C%20when%20I%20was%20twelve%20years%20old%2C%20we%20lived%20on%20the%20little%20Danish%20island%20of%20Bornholm.%20A%20friend%20of%20the%20family%20by%20the%20name%20of%20Swen%20Swenson%2C%20having%20read%20a%20book%20p",
+            "excerpt": "IN 1897, when I was twelve years old, we lived on the little Danish island of Bornholm. A friend of the family by the name of Swen Swenson, having read a book published by the Watch Tower Society and entitled \"The Millennial Dawn,\" dashed right to our home. With one hand he held up the book; with the other, he pounded his knee, and in a voice filled with emotion cried out: \"Here I have a book that surely is the truth, and I want to tell grandmother Pedersen [mother's mother] that grandfather is not in any hellfire as the preacher said at the funeral.\" Grandmother was so happy that she cried out: \"My prayers are answered!\" With that, about twenty-four hours of uninterrupted Bible study began at our house. During the night, if my father's eyes drooped, Swenson would ask: \"Are you asleep? Did you hear what I said?\" And they would continue. In the morning my paternal grandfather, a teacher in the Lutheran church, dropped in. Soon scriptures came up that showed the church to be teaching\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1972-12-15",
+            "publication_year": 1972,
+            "publication_month": 12,
+            "publication_day": 15,
+            "start_offset": 63886,
+            "end_offset": 68051,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.619,
+            "scores": {
+              "vector": 0.633,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.619
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8047",
+            "chunk_id": "1116577",
+            "chunk_index": 26,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141973",
+            "url": "https://thewt.org/api/rag/article/8047/redirect?text=Evidently%2C%20therefore%2C%20the%20thought%20conveyed%20is%20much%20like%20that%20expressed%20at%20Proverbs%207%3A2%2C%203%3A%20%22Keep%20my%20commandments%20and%20continue%20living%2C%20and%20my%20law%20like%20the%20pupil%20",
+            "excerpt": "Evidently, therefore, the thought conveyed is much like that expressed at Proverbs 7:2, 3: \"Keep my commandments and continue living, and my law like the pupil of your eyes. Tie them upon your fingers, and write them upon the tablet of your heart.\" Clearly this is not literal. It would be impossible literally to write commandments upon the heart, and to tie written commands to one's fingers would only hinder one from accomplishing work. No useful purpose would be served. Similarly, with reference to the Passover, the commemoration of their deliverance from Egypt, Jehovah commanded the Israelites: \"It must serve for you as a sign upon your hand and as a memorial between your eyes, in order that Jehovah's law may prove to be in your mouth; because by a strong hand Jehovah brought you out of Egypt.\" (Ex. 13:9) Again, it is obvious that the commemoration itself could not literally be bound upon their hands nor serve as a literal memorial between their eyes. But the Israelites could\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1973-03-15",
+            "publication_year": 1973,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 99459,
+            "end_offset": 103103,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.617,
+            "scores": {
+              "vector": 0.623,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.617
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8051",
+            "chunk_id": "1234287",
+            "chunk_index": 20,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141973",
+            "url": "https://thewt.org/api/rag/article/8051/redirect?text=With%20so%20many%20dead%2C%20there%20would%20be%20great%20danger%20of%20disease.%20Also%2C%20the%20task%20would%20be%20too%20gigantic%20for%20the%20comparatively%20few%20left%20on%20earth.%20So%20the%20expression%20%22seve",
+            "excerpt": "With so many dead, there would be great danger of disease. Also, the task would be too gigantic for the comparatively few left on earth. So the expression \"seven months\" evidently merely serves to indicate the vastness of the crowd of ungodly people who will perish. Furthermore, as corpses were considered unclean in Israel, the 'burying' of them signifies that this earth will be purified from all defilement that Gog and his ungodly servants have brought.\u2014Num. 19:11-13; 2 Pet. 3:13. The memory of those who defiled the earth and joined Gog in his God-defying attack will be as nauseating to those surviving as the stench arising from the putrefying carcasses of Gog's crowd. It will figuratively 'stop up their noses.' The slaughtered ones have earned eternal infamy for themselves. There is no memorial for them as war warriors. To make a vivid picture of the completeness of the cleansing of the earth under the Messianic kingdom, Jehovah goes on to say respecting the survivors of Gog's\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1973-06-01",
+            "publication_year": 1973,
+            "publication_month": 6,
+            "publication_day": 1,
+            "start_offset": 74839,
+            "end_offset": 78620,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.613,
+            "scores": {
+              "vector": 0.621,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.613
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8138",
+            "chunk_id": "1118918",
+            "chunk_index": 13,
+            "title": "Why This Magazine Is Published \u2014 Awake!\u20141976",
+            "url": "https://thewt.org/api/rag/article/8138/redirect?text=Caskets%20range%20from%20simple%2075%20pine%20boxes%20to%20elaborately%20fashioned%20sealed%20metal%20ones%20costing%208%2C000%20or%20more%2C%20including%20innerspring%20mattresses%20and%20fine%20fabrics.%20The",
+            "excerpt": "Caskets range from simple 75 pine boxes to elaborately fashioned sealed metal ones costing 8,000 or more, including innerspring mattresses and fine fabrics. The sealed caskets are supposed to keep moisture from the body, with the apparent implication that this will somehow retard decomposition. However, experts say that just the opposite occurs. And what good are fine fabrics or a mattress to the dead, since the Bible says that they \"are conscious of nothing at all\"?\u2014Eccl. 9:5, 10; compare Psalm 146:3, 4. Thus many customary funeral procedures that are normally taken for granted are certainly not mandatory. In view of this, some who feel that the emphasis should be put on spiritual matters and not on the corpse have chosen to have their body disposed of immediately by cremation or simple burial, followed by a memorial service for the benefit of friends and relatives. In England, West Germany and Denmark, for example, more than half choose cremation, while only about 8 percent do so\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1976-07-08",
+            "publication_year": 1976,
+            "publication_month": 7,
+            "publication_day": 8,
+            "start_offset": 51525,
+            "end_offset": 55927,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.61,
+            "scores": {
+              "vector": 0.625,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.61
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7633",
+            "chunk_id": "1105912",
+            "chunk_index": 8,
+            "title": "November 15, 1975 \u2014 The Watchtower\u20141975",
+            "url": "https://thewt.org/api/rag/article/7633/redirect?text=but%20the%20hundreds%20of%20millions%20who%20have%20died%20will%20be%20raised%20to%20life%20with%20the%20opportunity%20of%20enjoying%20righteous%20conditions%20for%20all%20eternity.%20%22The%20hour%20is%20coming%2C%22%20",
+            "excerpt": "but the hundreds of millions who have died will be raised to life with the opportunity of enjoying righteous conditions for all eternity. \"The hour is coming,\" said Christ Jesus, \"in which all those in the memorial tombs will hear his voice and come out.\" (John 5:28, 29) What joy there will be as the Har-Magedon survivors welcome back the dead from the graves! EVENTS AHEAD SHOULD STIR US TO ACTION But what should the events that lie ahead stir you to do? Appreciating that this ungodly system of things is on its way out, would it not be right to join the ever-increasing crowd of persons who are helping others to put themselves in line for God's approval and life? Would it not be most appropriate to strive to maintain a clean standing before Jehovah God? Indeed! And this is exactly what the apostle Peter urged fellow believers to do in view of the coming annihilation of all ungodly elements. We read: \"Since all these things are thus to be dissolved, what sort of persons ought you to be\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1975-11-15",
+            "publication_year": 1975,
+            "publication_month": 11,
+            "publication_day": 15,
+            "start_offset": 31488,
+            "end_offset": 35936,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.609,
+            "scores": {
+              "vector": 0.624,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.609
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8111",
+            "chunk_id": "1235756",
+            "chunk_index": 22,
+            "title": "January 1, 1975 \u2014 The Watchtower\u20141975",
+            "url": "https://thewt.org/api/rag/article/8111/redirect?text=Philippines%2040%2C000%2C000%2076%2C671%20522%2067%2C725%2018%2057%2C586%2015%2C069%207%2C922%201%2C634%2015%2C823%2C852%204%2C622%2C827%2036%2C150%20Portugal%208%2C300%2C000%2013%2C111%20633%2012%2C075%2022%209%2C984%202%2C448%20418%20186%2019",
+            "excerpt": "Philippines 40,000,000 76,671 522 67,725 18 57,586 15,069 7,922 1,634 15,823,852 4,622,827 36,150 Portugal 8,300,000 13,111 633 12,075 22 9,984 2,448 418 186 19,882,627 84,953 12,181 Angola 5,300,000 1,817 2,917 1,409 75 803 471 40 18 325,678 233,577 1,321 Azores 255,000 167 1,766 152 19 128 45 8 4 31,867 126,202 182 Azores Verde Is. 125,000 14 1,271 15 9 119 39 3 2 21,401 14,262 160 Madreta 267,000 194 1,325 159 34 119 39 7 3 29,498 11,106 160 Puerto Rico 2,800,000 13,588 206 12,588 22 10,333 3,357 563 188 23,341,418 888,064 11,578 Virginia (Brit.) 10,500 81 130 74 7 69 17 4 12,535 18,534 85,634 11,578 Virginia (U.S.) 78,500 424 174 390 13 346 89 6 1 79,635 31,667 786 Bahamas 15,400 129 174 1350 12 115 1451 636 513 2,305,904 799,149 848 Maiwa 5,100,000 20,589 248 176,600 12 15,807 1,965 853 283 2,601,198 988,371 9157 Maiwa 8,000,000 6,373 1,255 5,238 25 4,251 1,209 212 111 10,624,987 421,087 5291 Senegal 4,000,000 302 13,245 271 14 237 39 58 7 119,824 56,158 151 Gambia 250,000 11\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1975-01-01",
+            "publication_year": 1975,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 83341,
+            "end_offset": 87637,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.607,
+            "scores": {
+              "vector": 0.616,
+              "keyword": 0.133,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.607
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "8357",
+            "chunk_id": "1127831",
+            "chunk_index": 22,
+            "title": "March 22,1972 \u2014 Awake!\u20141972",
+            "url": "https://thewt.org/api/rag/article/8357/redirect?text=For%20the%20bread%20and%20wine%20to%20be%20changed%20into%20the%20literal%20body%20and%20blood%20of%20Jesus%20would%20mean%20that%20Jesus%20was%20being%20offered%20up%20continually.%20This%20is%20wholly%20inconsisten",
+            "excerpt": "For the bread and wine to be changed into the literal body and blood of Jesus would mean that Jesus was being offered up continually. This is wholly inconsistent with the Scriptures. Jesus himself told his disciples: \"Do this as a memorial [not sacrifice] of me.\" (Luke 22:19, JB) Obviously Jesus meant that this observance was to be in commemoration of his sacrifice, but not a repetition of it. Thus it can be seen that the renderings \"This means my body\" and \"this means my 'blood'\" are in full agreement with the rest of the Bible. They convey the real sense of Jesus' words as they must have been understood by his disciples at the time the Lord's Supper was instituted. \"Vanishing Nuns\" The St. Louis Post-Dispatch used the phrase \"vanishing nuns\" to describe their declining numbers in the United States. It noted the recent poll taken by the National Sisters' Vocation Conference which found that the number of new nuns dropped 86 percent in the last ten years. In addition, many who were\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1972-03-22",
+            "publication_year": 1972,
+            "publication_month": 3,
+            "publication_day": 22,
+            "start_offset": 86749,
+            "end_offset": 90860,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.605,
+            "scores": {
+              "vector": 0.647,
+              "keyword": 0.067,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.605
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7974",
+            "chunk_id": "1232460",
+            "chunk_index": 25,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141971",
+            "url": "https://thewt.org/api/rag/article/7974/redirect?text=The%20situation%20was%20quite%20different%20when%20Jesus%20said%20what%20he%20did%20as%20recorded%20at%20Acts%201%3A8.%20He%20was%2C%20in%20effect%2C%20giving%20his%20followers%20some%20parting%20instructions%20that%20in",
+            "excerpt": "The situation was quite different when Jesus said what he did as recorded at Acts 1:8. He was, in effect, giving his followers some parting instructions that indicated the worldwide preaching work to be accomplished. Just before ascending to heaven he said: \"You will be witnesses of me both in Jerusalem and in all Judea and Samaria and to the most distant part of the earth.\" And that is just the way it worked out. Due to persecution the Christian disciples were scattered, and as a result their message was preached in Samaria.\u2014Acts 8:1:17. It might be noted that this preaching to the Samaritans, with the result that many Samaritans were baptized and received holy spirit, took place prior to 36 C.E., when uncircumcised Gentiles (non-Jews) were for the first time accepted as believers. (Acts 10:34:48) This apparently was because the Samaritans had much more in common religiously with the Jews than did the Gentiles. The Samaritans accepted the first five books of the Bible (according to\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1971-03-01",
+            "publication_year": 1971,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 95631,
+            "end_offset": 97964,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.597,
+            "scores": {
+              "vector": 0.627,
+              "keyword": 0.067,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.597
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          }
+        ],
+        "result_count": 25,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

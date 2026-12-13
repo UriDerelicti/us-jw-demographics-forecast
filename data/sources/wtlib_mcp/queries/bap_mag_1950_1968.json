@@ -1,0 +1,828 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"United States\\\" baptized service year\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"7783\",\"chunk_id\":\"1227707\",\"chunk_index\":29,\"title\":\"What Is Your Religious Custom? \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7783/redirect?text=Arrangements%20have%20been%20made%20for%20five-day%20assemblies%20in%201966%20for%20the%20benefit%20of%20Jehovah's%20witnesses%20and%20all%20others%20who%20are%20interested%20in%20God's%20Word%2C%20the%20Bible.%20P\",\"excerpt\":\"Arrangements have been made for five-day assemblies in 1966 for the benefit of Jehovah's witnesses and all others who are interested in God's Word, the Bible. Plans for the United States and Canada are now complete, and we are glad to publish this information so that you can make the necessary arrangements to be present. The assembly cities and dates are as follows: Canada : Toronto, Ontario, June 22-26. Corner Brook, Newfoundland, June 29-July 3. Hallfax, Nova Scotia, July 6-10. Montreal, Quebec, July 13-17. Winnipeg, Manitoba, July 27-31. Vancouver, British Columbia, August 3-7. United States: Dallas, Texas, and San Francisco, California, August 3-7. Anchorage, Alaska, August 10-14. Baltimore, Maryland, August 17-21. Miami Beach, Florida, and Mobile, Alabama, August 24-28. FIELD MINISTRY One who has come to know Jehovah God through study of his Word, the Bible, knows that the worship of God ought to come first in his life. (Matt. 4:10; 6:33) To aid other sincere persons to\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-01\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":1,\"start_offset\":104097,\"end_offset\":105325,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.579,\"scores\":{\"vector\":0.658,\"phrase\":1,\"boost\":0,\"final\":1.579},\"matched_terms\":[\"year\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12164\",\"chunk_id\":\"1372492\",\"chunk_index\":29,\"title\":\"The Watchtower, January 15, 1955 \u2014 The Watchtower\u20141955\",\"url\":\"https://thewt.org/api/rag/article/12164/redirect?text=It%20is%20the%20only%20one%20where%20such%20arrangements%20are%20being%20planned.%20and%20the%20way%20of%20life%2C%20now%20and%20forever.%20Those%20choosing%20to%20honor%20and%20serve%20God%20will%20have%20opportunity%20\",\"excerpt\":\"It is the only one where such arrangements are being planned. and the way of life, now and forever. Those choosing to honor and serve God will have opportunity to back up their choice by telling others of God's loving arrangements for life and offering fellow men a year's subscription for The Watchtower at the annual rate of $1. Three booklets on vital Bible subjects will be offered with each new subscription. A SPECIAL REASON FOR ZEAL Jehovah's witnesses are zealous in attending assemblies. This year thousands of Jehovah's witnesses from the United States and Canada who will attend assemblies in England, France, Italy, Germany, Sweden and the Netherlands will find that encouragement to be especially NUMBERING OUR DAYS \\\"Teach us to number our days, that we may get us a heart of wisdom\\\" was Moses' prayer. (Ps. 90:12, AS) To mark each day in a profitable and fitting way, we must give some thought to God's Word and work. To this end the Yearbook of Jehovah's Witnesses for 1955 and the calendar are timely aids. In the Yearbook there is a text for every day of the year, together with appropriate comments. There is also a report of Kingdom work as done worldwide. The calendar, marking the days as they pass, provides service themes for each month, as well as a yeartext and appropriate illustration in full color. The Yearbook is now available great. Here they will see evidence that they really are one people, undivided by nationalities or even by language barriers. Unity will be increased, love strengthened, zeal mutually encouraged. You have the opportunity of joining with this happy group of international conventioners. Make plans now! As announced in the January 1 Watchfor 50c; the calendar for 25c. Five calendars are sent to one address for $1. \\\"WATCHTOWER\\\" STUDIES FOR THE WEEKS February 20: God's Love to the Rescue in Man's Crisis, \\\\textcircled{1} 1-18. Page 49. February 27: God's Love to the Rescue in Man's Crisis, \\\\textcircled{1} 19-37. Page 56.\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1955-01-15\",\"publication_year\":1955,\"publication_month\":1,\"publication_day\":15,\"start_offset\":110189,\"end_offset\":113092,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.572,\"scores\":{\"vector\":0.659,\"phrase\":1,\"boost\":0,\"final\":1.572},\"matched_terms\":[\"service\",\"year\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6369\",\"chunk_id\":\"1224770\",\"chunk_index\":27,\"title\":\"Awake!, May 8, 1963 \u2014 Awake!\u20141963\",\"url\":\"https://thewt.org/api/rag/article/6369/redirect?text=Town%20-...................%20District%20No.%20.........County%20..........%20In%3A%20AUSTRALIA%20address%20T1.%20Beresford%20Rd.%2C%20Strathfield%2C%20N.S.W.%20CANADA%3A%20150%20Bridgeland%20Ave-%2C%20Toro\",\"excerpt\":\"Town -................... District No. .........County .......... In: AUSTRALIA address T1. Beresford Rd., Strathfield, N.S.W. CANADA: 150 Bridgeland Ave-, Toronto 19, Ont. GO. AFRICA: Private Bag 2. P-O. Elandafontein, Transvaal. UNITED STATES; 117 Adama St., Brooklyn N.Y. 32 AWAKE! 1 A detailed, disc kiss I on can be found In chapter 8 of the book \\\"Thw Mean* Bverlaating U/e/* 2 Fuller proof on the length of the Gentile times is given In chapter 4 of the book ''Your Will Be Done on Barth.\\\"\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1963-05-08\",\"publication_year\":1963,\"publication_month\":5,\"publication_day\":8,\"start_offset\":79256,\"end_offset\":79769,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7727\",\"chunk_id\":\"1226333\",\"chunk_index\":28,\"title\":\"July 8, 1965 \u2014 Awake!\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7727/redirect?text=Please%20send%20me%20the%2064-page%20hardbound%20book%20%22Babylon%20the%20Great%20Has%20Fallen!%22%20God's%20Kingdom%20makes%20us%20a%20nation.%20For%20mailing%20the%20coupon%201%20am%20to%20receive%20free%20the%20bookl\",\"excerpt\":\"Please send me the 64-page hardbound book \\\"Babylon the Great Has Fallen!\\\" God's Kingdom makes us a nation. For mailing the coupon 1 am to receive free the booklet When God Spread Peace to All Nations. Name Post Town Street and Number or Route and Box Postal District No. ... County In: AUSTRALIA: 11 Beresford Rd., Strathfield, N.S.W. AFRICA: Private Bag 2, P.O. Blandsfontein, Transvaal. CANADA: 150 Bridgeland Ave., Toronto 19, Ont. 80UTH UNITED STATES: 117 Adams St., Brooklyn, N.Y. 11201. AWAKE! Do You Have Time for God? Surgery Without Blood Transfusions PAGE 8 A Visit with the Pygmies Vietnam\u2014a Dangerous Powder Keg JULY 22,1965\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-07-08\",\"publication_year\":1965,\"publication_month\":7,\"publication_day\":8,\"start_offset\":105079,\"end_offset\":105702,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7863\",\"chunk_id\":\"1229743\",\"chunk_index\":26,\"title\":\"December 22,1968 \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/7863/redirect?text=If%20you%20have%20not%20yet%20availed%20yourself%20of%20the%20free%20ministerial%20service%20of%20Jehovah's%20witnesses%2C%20you%20will%20want%20to%20do%20so%20now!%20Read%20Send%20also%20for%20the%20dramatic%201969%20ca\",\"excerpt\":\"If you have not yet availed yourself of the free ministerial service of Jehovah's witnesses, you will want to do so now! Read Send also for the dramatic 1969 calendar emphasizing this theme of deliverance. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me [ ] 1963 Yearbook of Johnston's Witnesses (each, 4/3 for Australia; 5/6 for Canada; 1/6 for Australia; 2/3 for Australia; 2/6 for South Africa; 1/6). I am enclosing ... Name Post Town AU: AUSTRALIA! 11 Beresford Rd., Stratford, N.S.W. CANADA 155 Bridgeside, Toronto to 18, Ont. $OUTH AFRICA! Private Bag 2, P.O. Eldersfieldton, Transvaal. UNITED STATES! 117 Adams St., Brooklyn, N.Y. 1120.\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-12-22\",\"publication_year\":1968,\"publication_month\":12,\"publication_day\":22,\"start_offset\":100660,\"end_offset\":101268,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7861\",\"chunk_id\":\"1229638\",\"chunk_index\":20,\"title\":\"Is It Later Than You Think? \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/7861/redirect?text=Then%20contact%20Jehovah's%20witnesses%20at%20the%20Kingdom%20Hall%20nearest%20you%20or%20mark%20the%20coupon%20below%20and%20someone%20will%20call.%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20Please%20s\",\"excerpt\":\"Then contact Jehovah's witnesses at the Kingdom Hall nearest you or mark the coupon below and someone will call. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the 192 page pocket-size hardcover book The Truth That Leads to Eternal Life . I am enclosing 2/3 (for Australia, Zie: for South Africa, 195). Note: If you would like someone to study the Bible with you, free of charge, please check this box. Name Post Town IN: AUSTRALIA: 11 Borefield Road, Strathfield, N.S.W. CANADA: 150 Bridgend Ave, Toronto 10, Ont. SOUTH AFRICA: Patule Bag 2, T.O. Elmshottain, Transvaal. UNITED STATES: 117 Adams St, Brooklyn, N.Y. 12100.\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-10-08\",\"publication_year\":1968,\"publication_month\":10,\"publication_day\":8,\"start_offset\":80966,\"end_offset\":81573,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7681\",\"chunk_id\":\"1225212\",\"chunk_index\":27,\"title\":\"January 8, 1964 \u2014 Awake!\u20141964\",\"url\":\"https://thewt.org/api/rag/article/7681/redirect?text=And%2C%20since%20this%20flock%20is%20growing%20by%20the%20thousands%20each%20year%2C%20the%20Watchtower%20magazine%2C%20their%20rich%20spiritual%20pasture%20along%20with%20the%20Bible%2C%20is%20also%20expanding.%20Curr\",\"excerpt\":\"And, since this flock is growing by the thousands each year, the Watchtower magazine, their rich spiritual pasture along with the Bible, is also expanding. Currently, 4,200,000 copies each issue in 66 languages. Join this spiritually well-fed throng. (for Australia, 8/-; for South Africa, 70c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the Watcowertown for one year for 7/- (to Australia 8/-; for South Africa, Toc). Name ... Post Town Street and Number or Route and Box Postal District No. ... County ... AU: AUSTRALIA: 11 Beresford Rd, Strathfield, N.S.W. CANADA: 150 Bridgeland Ave, Toronto 18, Ont. $OUTH AFRICA: Private Eagle 2, P.O. Elandonforten, Tranvaal, UNITED STATES: 117 Adams Street, Brooklyn, N.Y. 11261.\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-01-08\",\"publication_year\":1964,\"publication_month\":1,\"publication_day\":8,\"start_offset\":102910,\"end_offset\":103524,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7860\",\"chunk_id\":\"1229375\",\"chunk_index\":26,\"title\":\"September 8,1968 \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/7860/redirect?text=(for%20Australia%2C%2050c%3B%20for%20South%20Africa%2C%2035c)%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20I%20am%20enclosing%204%2F3%20%5Bfor%20Australia%2C%205c%3B%20for%20South%20Africa%2C%203c%5D.%20Please%20send%20me%20\",\"excerpt\":\"(for Australia, 50c; for South Africa, 35c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 4/3 [for Australia, 5c; for South Africa, 3c]. Please send me postpaid the 416-gram envelope for the final booklet. I will mail the coupon 1 am to receive the free finely booklet. Who God Is King over All the Earth. Name Street and Number Or Note and Box Floor Postal District No. County AU: AUSTRALIA: 11 Beresford Rd, Strathefond, N.S.W. CANADA: 145 Bridgeland Ave, Toronto 19, Ont. SOUTH AFRICA: Private Bag 2, P. O. Elandfontein, Transvaal, UNITED STATES: 117 Adams St, Brooklyn, N.Y. 11201.\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-09-08\",\"publication_year\":1968,\"publication_month\":9,\"publication_day\":8,\"start_offset\":100229,\"end_offset\":100839,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"5557\",\"chunk_id\":\"1222889\",\"chunk_index\":27,\"title\":\"Awake!, July 22, 1960 \u2014 Awake!\u20141960\",\"url\":\"https://thewt.org/api/rag/article/5557/redirect?text=enclosed%2C%20please%20send%20me%20the%20two%20books%20%22Four%20Will%20Be%20Done%20on%20Fartk%22%20and%20%22Bet%20God%2C%20Be%20True.%22%20For%20mailing%20the%20coupon%20I%20am%20to%20receive%20free%20the%20two%20booklets%20God%E2%80%99s%20W\",\"excerpt\":\"enclosed, please send me the two books \\\"Four Will Be Done on Fartk\\\" and \\\"Bet God, Be True.\\\" For mailing the coupon I am to receive free the two booklets God\u2019s Way Is Lave and Alter Armageddon\u2014God\u2019s New World. \u25a0 Street and Number Name ...................................................................................... or Route and Box ......................._................................. Post postal Town ............... District No........... County...................................-.......... In: AUSTRALIA address 11 Beresford Rd., Strathfield, N.S.W. CANADA: 160 Bridgeland Ave., Toronto IS, Ont. SOUTH AFRICA: Private Bag, Elandsfouteln, Transvaal. UNITED STATES: 117 Adams St,, Brooklyn 1, N. Y. 32 AWAKE!\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1960-07-22\",\"publication_year\":1960,\"publication_month\":7,\"publication_day\":22,\"start_offset\":35029,\"end_offset\":35654,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7777\",\"chunk_id\":\"1227464\",\"chunk_index\":26,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7777/redirect?text=And%2C%20remember%2C%20it%20is%20absolutely%20free%20and%20without%20obligation.%20Have%20you%20ever%20wanted%20to%20understand%20the%20Bible%20better%3F%20Mail%20the%20coupon%20below%20and%20have%20this%20desire%20ful\",\"excerpt\":\"And, remember, it is absolutely free and without obligation. Have you ever wanted to understand the Bible better? Mail the coupon below and have this desire fulfilled. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am interested in your free home Bible-study service. The best time for someone to call would be on a at I understand this does not obligate me in any way. (day of week) (time of day) Name Post Town Street and Number or Route and Box Postal District No. County AU: INSTRALIA: 11 Beresford Rd., Strathfield, N.S.W. CANADA: 150 Bridgeland Ave., Toronto 19, Ont. SOUTH AFRICA: Private Bag 2, P.O. Elandtonshaw, Transvaal. UNITED STATES: 117 Adame St., Brooklyn, N.Y. N1210\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-10-08\",\"publication_year\":1966,\"publication_month\":10,\"publication_day\":8,\"start_offset\":99627,\"end_offset\":100319,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6378\",\"chunk_id\":\"1225018\",\"chunk_index\":27,\"title\":\"Awake!, September 22, 1963 \u2014 Awake!\u20141963\",\"url\":\"https://thewt.org/api/rag/article/6378/redirect?text=Plea%26e%20send%20me%20Awoke%2F%20for%20one%20year.%20I%20am%20enclosing%207%2F-%20(%20for%20Australia%2C%208%2F-%3B%20for%20South%20Africa%2C%2070c).%20For%20mailing%20the%20coupon%20I%20am%20to%20receive%20free%20the%20three%20bookl\",\"excerpt\":\"Plea&e send me Awoke/ for one year. I am enclosing 7/- ( for Australia, 8/-; for South Africa, 70c). For mailing the coupon I am to receive free the three booklets God'x Xinodom .Rules\u2014/s the WorM\u2019\u00ab ffftd Near?, \\\"T/we Good News of the Kingdom 11 and \\\"Looft? f Am iutiktnp AU Things New. ,J Street and Number Name....................................................................................... or Route and Box .......................................................... Post Postal \u2019 Town ..................... District No.............County............................................... In- AUSTRALIA address 11 Beresford Rd., Strathfleld, N.S.W. CANADA: 150 Bridgeland Ave., Toronto 19, Ont SO. AFRICA: Private Bag 2, P.O, Blandsfontein, Transvaal. UNITED STATES: 117 Adame St, Brooklyn 1, N. Y. 32 AWAKE!\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1963-09-22\",\"publication_year\":1963,\"publication_month\":9,\"publication_day\":22,\"start_offset\":100725,\"end_offset\":101462,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8328\",\"chunk_id\":\"1229564\",\"chunk_index\":26,\"title\":\"June 22,1968 \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/8328/redirect?text=You%20must%2C%20if%20you%20are%20going%20to%20keep%20a%20tight%20grip%20on%20life.%20Read%20it%20in%20the%20modern%20language%20of%20today%20and%20benefit%20from%20it%20the%20most.%20Read%20New%20World%20Translation%20of%20the\",\"excerpt\":\"You must, if you are going to keep a tight grip on life. Read it in the modern language of today and benefit from it the most. Read New World Translation of the Holy Scriptures. Available in English, Italian and Spanish. Send only 8/6 (for Australia, $1; for South Africa, 70c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 8/6 (for Australia, 1. for South Africa, 7c). Please send me the New World News. I am receiving the timely booklet \\\"Look! I Am Making All Things New!\\\" Name Post Town Street and Number or Route and Box Postal District No. County pa AUSTRALIA 11. Bengaluru 11. South Brisbane, N.S.W. CANADA 10. Brisbane Ave. Toronto 10. Queens, S.T. WESTMINSTER 12. Jamaica, Jamaica. Transwav. UNITED STATES 17. Adelaide St. Broken Bay 32\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-06-22\",\"publication_year\":1968,\"publication_month\":6,\"publication_day\":22,\"start_offset\":100462,\"end_offset\":101226,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"5562\",\"chunk_id\":\"1223026\",\"chunk_index\":27,\"title\":\"Awake!, October 8, 1960 \u2014 Awake!\u20141960\",\"url\":\"https://thewt.org/api/rag/article/5562/redirect?text=Send%20today%20and%20receive%20three%20booklets%20free..%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20I%20am%20enclosing%207%2F-%20(for%20Australia%2C%208%2F-)%20for%20a%20year%E2%80%99s%20subscription%20for%20Awake%2F\",\"excerpt\":\"Send today and receive three booklets free.. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 7/- (for Australia, 8/-) for a year\u2019s subscription for Awake/ For mailing the coupon I am to receive tree the three timely booklets \\\"This Good Notes of the Kingaomj\\\" God's Kingdom Kules\u2014Is the World\u2019s Bnd If eart and World Conquest Soon\u2014by God\u2019s Kingdom. Name...........................-.............. Post Town ......-................................. Street and Number or Route and Box.............................................. Postal District No........... County............................................... In: AUSTRALIA address 11 Beresford Rd., Strath Held, N.S.W. CANADA: 160 Bridgeland Ave., Toronto 19, Ont SOUTH AFRICA: Private Bag, Elandsfonteln, Transvaal. UNITED STATES: 11? Adams St, Brooklyn 1, N.Y. AWAKBt\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1960-10-08\",\"publication_year\":1960,\"publication_month\":10,\"publication_day\":8,\"start_offset\":68963,\"end_offset\":69807,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6379\",\"chunk_id\":\"1225046\",\"chunk_index\":27,\"title\":\"Awake!, October 8, 1963 \u2014 Awake!\u20141963\",\"url\":\"https://thewt.org/api/rag/article/6379/redirect?text=Do%20not%20think%20that%20you%20are%20not%20affected%2C%20for%20the%20Bible%20shows%20that%20the%20nations%20and%20even%20kings%20of%20the%20earth%20are%20its%20victims.%20So%20ACT%20NOW!%20Send%20for%20the%20new%20701-page%20\",\"excerpt\":\"Do not think that you are not affected, for the Bible shows that the nations and even kings of the earth are its victims. So ACT NOW! Send for the new 701-page hardbound book \u201cBabylon the Great Has Fallen!\u201d God's Kingdom Rules! It is only 5/6 (for Australia, 6/6; for South Africa, 55c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Flease send me the new book \\\"Babylon, the Great Has Fallen.'\u201d rtyd\u2019x fciitbdnm Rales\u2019 I am enclosing 5/6 (for Australia, 6/6; for South Africa, 55c). Street and Number Name.................................................................................... or Route and Box ............... Poet Postal Town.................... ... District No........County............................ ............. In: AUSTRALIA address It Beresford Rd., Strathfleld, N.S.W. CANADA: Bridgeland Ave., Tarowt\u00bb lA. Ont. SO. AFRICA: Private Bar 3. PO. Elandaftmtain, Transvaal, UNITED STATES: 117 Adams St., BrookgiCi/N. Y. 32 AWAKE!\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1963-10-08\",\"publication_year\":1963,\"publication_month\":10,\"publication_day\":8,\"start_offset\":30233,\"end_offset\":31094,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7685\",\"chunk_id\":\"1107003\",\"chunk_index\":27,\"title\":\"March 8, 1964 \u2014 Awake!\u20141964\",\"url\":\"https://thewt.org/api/rag/article/7685/redirect?text=One%20at%20a%20time%2C%20the%20books%20of%20the%20Bible%20are%20epitomized%20and%20principal%20ideas%20are%20highlighted%2C%20particular%20attention%20being%20directed%20to%20the%20practical%20value%20of%20these%20in\",\"excerpt\":\"One at a time, the books of the Bible are epitomized and principal ideas are highlighted, particular attention being directed to the practical value of these inspired Scriptures. Forcefully it demonstrates that the Bible is truly one harmonious Book, each part related to the whole. Reading this study aid will vastly enlarge your knowledge of the Scriptures and strengthen your conviction that they are inspired of God. Obtain your copy by sending the coupon below with just 7/6 (for Australia, 8/10; for South Africa, 75c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the objective Bible-study aid \\\"All Scripture Is Inspired of God and Beneficial.\\\" I am enclosing 7/6 (for Australia, 8/10; for South Africa, 156). Street and Number or Route and Box Name... Postal Post Town District No. County IN, AUSTRALIA: 1 Bercedra Rd, Strathfield, N.S.W. CANADA: 150 Bridgeland Ave, Toronto 15, Ont. $OUTH AFRICA: Private Bag 2, P.O. Islandstreet, Transvaal. UNITED STATES: 117 Adams Street,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-03-08\",\"publication_year\":1964,\"publication_month\":3,\"publication_day\":8,\"start_offset\":102201,\"end_offset\":103065,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7721\",\"chunk_id\":\"1226165\",\"chunk_index\":28,\"title\":\"April 8,1965 \u2014 Awake!\u20141965\",\"url\":\"https://thewt.org/api/rag/article/7721/redirect?text=God%20created%20man%20to%20live%20in%20peace%20with%20plenty.%20That%20is%20what%20Adam%20had.%20But%20Adam%20lost%20it%2C%20not%20only%20for%20himself%20but%20for%20all%20of%20us%2C%20his%20children.%20Since%20then%20men%20of%20f\",\"excerpt\":\"God created man to live in peace with plenty. That is what Adam had. But Adam lost it, not only for himself but for all of us, his children. Since then men of faith have lived in hope, hope that is based on God's sure promise. The paradise that Adam lost is certain to be restored. What is more, Bible prophecy points unerringly to our day as the time of realization. Will you live to see it? Learn how. Read the beautifully illustrated hardbound book of 256 pages: From Paradise Lost to Paradise Regained Send only 5/6 (for Australia, 6/6; for South Africa, 55c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the beautifully illustrated 256-page hardbound book Error Paradise Lost to Paradise Regained . I am an encyclopedia 5/6 (for Australia, 6/8; for South Africa, 55c). Name Post Town Street and Number or Route and Box Postal District No. County In: AUSTRALIA: 11 Beresford Rd., Strathfield, N.S.W. AFRICA: Private Bag 2, P.O. Elandsfontein, Transvank CANADA: 150 Bridgeland Ave.,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1965-04-08\",\"publication_year\":1965,\"publication_month\":4,\"publication_day\":8,\"start_offset\":103409,\"end_offset\":104304,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6376\",\"chunk_id\":\"1224963\",\"chunk_index\":28,\"title\":\"Awake!, August 22, 1963 \u2014 Awake!\u20141963\",\"url\":\"https://thewt.org/api/rag/article/6376/redirect?text=Street%20and%20Number%20Name.................................................................................%20or%20Route%20and%20Box%20..........%20Post%20Postal%20Town............\",\"excerpt\":\"Street and Number Name................................................................................. or Route and Box .......... Post Postal Town.............. District No........ County In: AUSTRALIA address 11 Beresford Rd., Strathfleld, N.S.W. CANADA: 150 Bridgeland Ave., Toronto 19, OnL 30. AFRICA: Private Bag 2, P.O. Elandafontein, Transvaal. UNITED STATES: 117 Adams St., Brooklyn 1. N. Y, 32 AWAKE! 1 This La known as the flag-salute case in which the Court ruled that a slate has no right to expel from schools students who refused on religious grounds to salute the flag. \\\"The Barnette decision made another significant point. The Court held that the State must make participation In the exercise voluntary for all students and not alone for those who found participation obnoxious on religious grounds.\u201d\u2014Justice Brennan, In his concurring opinion In the Schempp and Murray cases.\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1963-08-22\",\"publication_year\":1963,\"publication_month\":8,\"publication_day\":22,\"start_offset\":35841,\"end_offset\":36723,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"5296\",\"chunk_id\":\"1222337\",\"chunk_index\":28,\"title\":\"Awake!, September 22, 1959 \u2014 Awake!\u20141959\",\"url\":\"https://thewt.org/api/rag/article/5296/redirect?text=Send%203%2F6%20for%20your%20copy%20of%20the%20book%20Mail%20the%20coupon%20below%20today.%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20I%20am%20enclosing%203%2F6%20for%20the%20book%20%22Four%20ITill%20Be%20Done%20on%20Ea\",\"excerpt\":\"Send 3/6 for your copy of the book Mail the coupon below today. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 3/6 for the book \\\"Four ITill Be Done on Earth.\\\" 1 Please send my copy at once. Street and Number Name .........-.............................-......................................................- - or Route and Box ................................... .. post Postal Town .......................................-....................-............... District No........... County........................................................... In: AUSTRALIA address 11 Beresford Rd., Strathfield, N.S.W. CANADA: ISO Brid^eland Ave., Toronto 19, Ont. SOUTH AFRICA: Private Bag, Elandsfonteln, Transvaal. UNITED STATES: 117 Adama St., Brooklyn 1, N. Y. 32 AWAKE! 1 Louis Brfihler. professor at the University of Cler* mont-Ferrand, in l'ArJ page 71. 2 Iconograptiie de I\u2019Art Chretien, Tome I, page 438 SEPTEMBER 22, 1959\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1959-09-22\",\"publication_year\":1959,\"publication_month\":9,\"publication_day\":22,\"start_offset\":71221,\"end_offset\":72188,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"5558\",\"chunk_id\":\"1222917\",\"chunk_index\":27,\"title\":\"Awake!, August 8, 1960 \u2014 Awake!\u20141960\",\"url\":\"https://thewt.org/api/rag/article/5558/redirect?text=This%20beautifully%20Illustrated%20book%20is%20hard%20bound%20in%20a%20gold-titled%20embossed%20cover%20nt%20coral%20color.%20Its%20256%20pages%20are%20as%20easy%20to%20read%20ns%20Its%20message%20is%20to%20understan\",\"excerpt\":\"This beautifully Illustrated book is hard bound in a gold-titled embossed cover nt coral color. Its 256 pages are as easy to read ns Its message is to understand. It is written for young and old alike and cites God's Word, the Bible, as sole authority for the hope it holds out to all persons of good will. Send only 5/6 (for Australia, 6/6) with this coupon today WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 5/6 (for Australia, 6/6) for the book Prom Paradise Lost to Paradise Regained. For mailing the coupon I am to receive tree the booklet Healing o} the Nations Has Drawn Near. Street and Number Name.......................................................................-.............. or Route and Box ............................................................. post Postal Town ....................................................................................... District No...........County............................................... In: AUSTRALIA address 11 Beresford\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1960-08-08\",\"publication_year\":1960,\"publication_month\":8,\"publication_day\":8,\"start_offset\":43415,\"end_offset\":44416,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"7762\",\"chunk_id\":\"1227066\",\"chunk_index\":28,\"title\":\"February 22.1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7762/redirect?text=Do%20you%20believe%20that%20selfishness%20is%20on%20the%20increase%2C%20that%20morality%20is%20on%20the%20decrease%2C%20that%20lack%20of%20self-control%20is%20growing%2C%20that%20love%20of%20goodness%20is%20gradually%20f\",\"excerpt\":\"Do you believe that selfishness is on the increase, that morality is on the decrease, that lack of self-control is growing, that love of goodness is gradually fading out? Just get out your Bible and turn to 2 Timothy 3:1-5. Read it. That is how urgent the Bible says our times are. Protect yourself and your family. Read The Watchtower and Awakel Both for one year. Postpaid, 15/- (for Australia, $2; for South Africa, R1.40). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing ISL- ( for Australia, $2; for South Africa, R140). Please send me the Watchtower booklet, the the timely booklets Whom All Nations Unite Under God's Kingdom , when God is King over all the Earth, \\\"Peace Among Men of Good Will\\\" or Armageddon -Which! Security during \\\"War of Day, Day of God the Almighty,\\\" Healing of the Nations has Drawn Near and God's Way is Love. Name ... IN. AUSTRALIA: 11 Barsenford Rd., Strathfield, N.S.W. CANADA: 156 Bridgeland Ave., Toronto 19. Ont. SOUTH AFRICA: Private Bag 2, P.O.\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-02-22\",\"publication_year\":1966,\"publication_month\":2,\"publication_day\":22,\"start_offset\":106927,\"end_offset\":107943,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8325\",\"chunk_id\":\"1127002\",\"chunk_index\":27,\"title\":\"Special Issue \u2014 Awake!\u20141964\",\"url\":\"https://thewt.org/api/rag/article/8325/redirect?text=Today%20all%20religions%20are%20being%20called%20to%20account%20by%20God.%20Their%20foundations%20are%20being%20closely%20examined%2C%20as%20this%20special%20issue%20of%20Awake!%20clearly%20shows.%20What%20will%20b\",\"excerpt\":\"Today all religions are being called to account by God. Their foundations are being closely examined, as this special issue of Awake! clearly shows. What will be the outcome? What part will you be called upon to play? You have a choice. Inform yourself so that your decision will be a wise one. Send for and read \\\"Babylon the Great Has Fallen!\\\" God's Kingdom Rules! Sent postpaid for 5/6 (for Australia, 6/6; for South Africa, 55c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me \\\"Babylon the Great Has Fallen!\\\" God's Kingdom Rules! I am enclosing 5/6 (for Australia, 6/6; for South Africa, 55c). Name ............................................................... Post ............................................................... Town ............................................................... Street and Number or Route and Box ............................................................... Postal District No. ........ County\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1964-04-22\",\"publication_year\":1964,\"publication_month\":4,\"publication_day\":22,\"start_offset\":102364,\"end_offset\":103383,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6370\",\"chunk_id\":\"1224798\",\"chunk_index\":27,\"title\":\"Awake!, May 22, 1963 \u2014 Awake!\u20141963\",\"url\":\"https://thewt.org/api/rag/article/6370/redirect?text=This%20book%20is%20a%20documented%20history%20of%20Jehovah%E2%80%99s%20witnesses%20in%20modern%20times.%20It%20is%20a%20book%20that%20everyone%20who%20is%20interested%20in%20the%20survival%20of%20true%20worship%20in%20this%20a\",\"excerpt\":\"This book is a documented history of Jehovah\u2019s witnesses in modern times. It is a book that everyone who is interested in the survival of true worship in this atheistic world will read with pleasure and profit. It is a hardbound book of 320 pages, with charts and illustrations. It is only 7/- (for Australia, 8/10; for South Africa, 70c). Send today. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the book Jehovah's Witnesses in the Divine Purpose. I am enclosing 7/- (for Australia. 8/10; for South Africa, 70c>. Street and Number Name .... \u25a0 ................................................... or Route and Box .................. .. .. Post Postal Town................ District No............. County............................................... In: AUSTRALIA address It Beresford Rd., Strathfield, N.8.W. CANADA: 160 Bridgeland Ave., Toronto 19, Ont. SO, AFRICA: Private Bag 2, P.O. Elandsfonteln, Transvaal. UNITED STATES: 117 Adame St., Brooklyn 1, N. Y 32 AWAKE 1 Time magazine.\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1963-05-22\",\"publication_year\":1963,\"publication_month\":5,\"publication_day\":22,\"start_offset\":102390,\"end_offset\":103477,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12066\",\"chunk_id\":\"1369650\",\"chunk_index\":27,\"title\":\"The Watchtower, December 15, 1950 \u2014 The Watchtower\u20141950\",\"url\":\"https://thewt.org/api/rag/article/12066/redirect?text=Taking%20in%20Life-giving%20Knowledge%20275%20%22The%20Increase%20of%20His%20Government%22%20243%20Theocracy's%20Expansion%20in%20South%20Korea%20357%20%22Theocracy's%20Increase%22%20Assembly%20of%20Jehovah's%20W\",\"excerpt\":\"Taking in Life-giving Knowledge 275 \\\"The Increase of His Government\\\" 243 Theocracy's Expansion in South Korea 357 \\\"Theocracy's Increase\\\" Assembly of Jehovah's Witnesses 210 \\\"Theocracy's Increase\\\" Testimony Period 194 \\\"The Wisdom from Above\\\" 339 This Masquerade Called Christmas 501 Turning the Remaining Time to Profit 41 Turning to the Peoples a Pure Language 307 United States District Assemblies of 1949 28 Uniting Our Praises Universally 70 Use the Remaining Time Wisely 419 Victory Dedicated to Jehovah's Honor, A 179 Victory over Death 289 Visit to Central America, A 76 Visiting Jehovah's Witnesses in China 388 Was Christ Hung on a Cross? 425 Way of Success, The 341 Way to Gain Understanding, The 137 Way to Remain Fearless to the Final End, The 85 What Do You Do with Your Time? 35 \\\"Whatever Else You Get, Get Understanding\\\" 131 Who Will Share in the Final Witness? 22 Why Christians Shun Tobacco 59 Writing Before the Flood 297 Yearbook of Jehovah's Witnesses, 1951 464 Zechariah Urges God's Service Despite Ban 61 Zerubbabel Rebuilds the Temple 47\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1950-12-15\",\"publication_year\":1950,\"publication_month\":12,\"publication_day\":15,\"start_offset\":123968,\"end_offset\":125052,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"5827\",\"chunk_id\":\"1223784\",\"chunk_index\":27,\"title\":\"Awake!, September 22, 1961 \u2014 Awake!\u20141961\",\"url\":\"https://thewt.org/api/rag/article/5827/redirect?text=Total%20pages%3A%203%2C786.%20Size%20of%20each%20volume%3A%207%205%2F16%22%20x%204%207%2F8%22%20x%207%2F8%22%20(approx.).%20Green%20leatherette%20hard%20cover%20embossed%20in%20gold%3B%20Bible%20paper.%207%2F-%20(for%20Australia%2C%208%2F-%3B\",\"excerpt\":\"Total pages: 3,786. Size of each volume: 7 5/16\\\" x 4 7/8\\\" x 7/8\\\" (approx.). Green leatherette hard cover embossed in gold; Bible paper. 7/- (for Australia, 8/-; for South Africa, 70c) each volume, all six for 42/- (for Australia, 48/-; for South Africa, 4J20 rand). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing ............................ for the volume(s) of the New World Translation of the Holy Scriptures checked. \u25a1 Vol. I, H Vol. II, \u25a1 Vol. Ill, \u25a1 Vol. IV, \u25a1 Vol. V of the Hebrew Scriptures. S Christian Greek Scriptures. 7/- (for Australia, 8/-; for South Africa, 70c) each volume, 42/- (for ustralia, 48/-; for South Africa, 4.20 rand) for all six. Street and Number Name ...........................................-.............-..........-.............. or Route and Box.............\u201e...................... Post Postal Town ............ District No........... County.......................... In: AUSTRALIA address 11 Beresford Rd., Strath Held, N.S.W. CANADA: iso Bridgeland\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1961-09-22\",\"publication_year\":1961,\"publication_month\":9,\"publication_day\":22,\"start_offset\":18873,\"end_offset\":20021,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"12129\",\"chunk_id\":\"1371475\",\"chunk_index\":29,\"title\":\"The Watchtower, August 1, 1953 \u2014 The Watchtower\u20141953\",\"url\":\"https://thewt.org/api/rag/article/12129/redirect?text=CHECK%20YOUR%20MEMORY%20After%20reading%20this%20issue%20of%20%22The%20Watchtower%22%2C%20do%20you%20remember%E2%80%94%20Why%20the%20United%20States%20army%20switched%20from%20blood%20plasma%20to%20the%20blood%20substitute%20c\",\"excerpt\":\"CHECK YOUR MEMORY After reading this issue of \\\"The Watchtower\\\", do you remember\u2014 Why the United States army switched from blood plasma to the blood substitute called dextran? P. 451, 4. What force helps draw the water of truth from Jehovah's servants? P. 452, 4. Why some remember gossip, and others remember Bible truth? P. 454, 2. What is pictured by a fruitless fig tree Jesus discussed? P. 455, 4. Why Christians must have a good \\\"root system\\\"? P. 457, 2. What comparison and arguments show we should read all the articles in \\\"The Watchtower\\\"? P. 458, 1. What new method will be used in group study of \\\"The Watchtower\\\"? P. 458, 4. Why the Sadducees were not waiting for the Messiah? P. 461, 5. What harmful shepherds do, even resulting in the spread of communism? P. 466, 6. How the invisible Jehovah now shepherds his sheep on earth? P. 469, 14. Of what meaning and significance is the name Gilead? P. 474, 29. What growth occurred since Gilead School opened in 1943? P.475, 32. What slur \\\"Life\\\" magazine made against Gilead's missionaries in Africa? P. 476, 37. Why Noah cursed Canaan? P. 478, 2. Where the Jews got the command to hate their enemy? P. 479, 3.\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1953-08-01\",\"publication_year\":1953,\"publication_month\":8,\"publication_day\":1,\"start_offset\":109663,\"end_offset\":110847,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.214,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.214},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]}],\"result_count\":25,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"United States\" baptized service year",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "7783",
+            "chunk_id": "1227707",
+            "chunk_index": 29,
+            "title": "What Is Your Religious Custom? \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7783/redirect?text=Arrangements%20have%20been%20made%20for%20five-day%20assemblies%20in%201966%20for%20the%20benefit%20of%20Jehovah's%20witnesses%20and%20all%20others%20who%20are%20interested%20in%20God's%20Word%2C%20the%20Bible.%20P",
+            "excerpt": "Arrangements have been made for five-day assemblies in 1966 for the benefit of Jehovah's witnesses and all others who are interested in God's Word, the Bible. Plans for the United States and Canada are now complete, and we are glad to publish this information so that you can make the necessary arrangements to be present. The assembly cities and dates are as follows: Canada : Toronto, Ontario, June 22-26. Corner Brook, Newfoundland, June 29-July 3. Hallfax, Nova Scotia, July 6-10. Montreal, Quebec, July 13-17. Winnipeg, Manitoba, July 27-31. Vancouver, British Columbia, August 3-7. United States: Dallas, Texas, and San Francisco, California, August 3-7. Anchorage, Alaska, August 10-14. Baltimore, Maryland, August 17-21. Miami Beach, Florida, and Mobile, Alabama, August 24-28. FIELD MINISTRY One who has come to know Jehovah God through study of his Word, the Bible, knows that the worship of God ought to come first in his life. (Matt. 4:10; 6:33) To aid other sincere persons to\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-01",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 104097,
+            "end_offset": 105325,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.579,
+            "scores": {
+              "vector": 0.658,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.579
+            },
+            "matched_terms": [
+              "year",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12164",
+            "chunk_id": "1372492",
+            "chunk_index": 29,
+            "title": "The Watchtower, January 15, 1955 \u2014 The Watchtower\u20141955",
+            "url": "https://thewt.org/api/rag/article/12164/redirect?text=It%20is%20the%20only%20one%20where%20such%20arrangements%20are%20being%20planned.%20and%20the%20way%20of%20life%2C%20now%20and%20forever.%20Those%20choosing%20to%20honor%20and%20serve%20God%20will%20have%20opportunity%20",
+            "excerpt": "It is the only one where such arrangements are being planned. and the way of life, now and forever. Those choosing to honor and serve God will have opportunity to back up their choice by telling others of God's loving arrangements for life and offering fellow men a year's subscription for The Watchtower at the annual rate of $1. Three booklets on vital Bible subjects will be offered with each new subscription. A SPECIAL REASON FOR ZEAL Jehovah's witnesses are zealous in attending assemblies. This year thousands of Jehovah's witnesses from the United States and Canada who will attend assemblies in England, France, Italy, Germany, Sweden and the Netherlands will find that encouragement to be especially NUMBERING OUR DAYS \"Teach us to number our days, that we may get us a heart of wisdom\" was Moses' prayer. (Ps. 90:12, AS) To mark each day in a profitable and fitting way, we must give some thought to God's Word and work. To this end the Yearbook of Jehovah's Witnesses for 1955 and the calendar are timely aids. In the Yearbook there is a text for every day of the year, together with appropriate comments. There is also a report of Kingdom work as done worldwide. The calendar, marking the days as they pass, provides service themes for each month, as well as a yeartext and appropriate illustration in full color. The Yearbook is now available great. Here they will see evidence that they really are one people, undivided by nationalities or even by language barriers. Unity will be increased, love strengthened, zeal mutually encouraged. You have the opportunity of joining with this happy group of international conventioners. Make plans now! As announced in the January 1 Watchfor 50c; the calendar for 25c. Five calendars are sent to one address for $1. \"WATCHTOWER\" STUDIES FOR THE WEEKS February 20: God's Love to the Rescue in Man's Crisis, \\textcircled{1} 1-18. Page 49. February 27: God's Love to the Rescue in Man's Crisis, \\textcircled{1} 19-37. Page 56.\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1955-01-15",
+            "publication_year": 1955,
+            "publication_month": 1,
+            "publication_day": 15,
+            "start_offset": 110189,
+            "end_offset": 113092,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.572,
+            "scores": {
+              "vector": 0.659,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.572
+            },
+            "matched_terms": [
+              "service",
+              "year",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6369",
+            "chunk_id": "1224770",
+            "chunk_index": 27,
+            "title": "Awake!, May 8, 1963 \u2014 Awake!\u20141963",
+            "url": "https://thewt.org/api/rag/article/6369/redirect?text=Town%20-...................%20District%20No.%20.........County%20..........%20In%3A%20AUSTRALIA%20address%20T1.%20Beresford%20Rd.%2C%20Strathfield%2C%20N.S.W.%20CANADA%3A%20150%20Bridgeland%20Ave-%2C%20Toro",
+            "excerpt": "Town -................... District No. .........County .......... In: AUSTRALIA address T1. Beresford Rd., Strathfield, N.S.W. CANADA: 150 Bridgeland Ave-, Toronto 19, Ont. GO. AFRICA: Private Bag 2. P-O. Elandafontein, Transvaal. UNITED STATES; 117 Adama St., Brooklyn N.Y. 32 AWAKE! 1 A detailed, disc kiss I on can be found In chapter 8 of the book \"Thw Mean* Bverlaating U/e/* 2 Fuller proof on the length of the Gentile times is given In chapter 4 of the book ''Your Will Be Done on Barth.\"",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1963-05-08",
+            "publication_year": 1963,
+            "publication_month": 5,
+            "publication_day": 8,
+            "start_offset": 79256,
+            "end_offset": 79769,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7727",
+            "chunk_id": "1226333",
+            "chunk_index": 28,
+            "title": "July 8, 1965 \u2014 Awake!\u20141965",
+            "url": "https://thewt.org/api/rag/article/7727/redirect?text=Please%20send%20me%20the%2064-page%20hardbound%20book%20%22Babylon%20the%20Great%20Has%20Fallen!%22%20God's%20Kingdom%20makes%20us%20a%20nation.%20For%20mailing%20the%20coupon%201%20am%20to%20receive%20free%20the%20bookl",
+            "excerpt": "Please send me the 64-page hardbound book \"Babylon the Great Has Fallen!\" God's Kingdom makes us a nation. For mailing the coupon 1 am to receive free the booklet When God Spread Peace to All Nations. Name Post Town Street and Number or Route and Box Postal District No. ... County In: AUSTRALIA: 11 Beresford Rd., Strathfield, N.S.W. AFRICA: Private Bag 2, P.O. Blandsfontein, Transvaal. CANADA: 150 Bridgeland Ave., Toronto 19, Ont. 80UTH UNITED STATES: 117 Adams St., Brooklyn, N.Y. 11201. AWAKE! Do You Have Time for God? Surgery Without Blood Transfusions PAGE 8 A Visit with the Pygmies Vietnam\u2014a Dangerous Powder Keg JULY 22,1965",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-07-08",
+            "publication_year": 1965,
+            "publication_month": 7,
+            "publication_day": 8,
+            "start_offset": 105079,
+            "end_offset": 105702,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7863",
+            "chunk_id": "1229743",
+            "chunk_index": 26,
+            "title": "December 22,1968 \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/7863/redirect?text=If%20you%20have%20not%20yet%20availed%20yourself%20of%20the%20free%20ministerial%20service%20of%20Jehovah's%20witnesses%2C%20you%20will%20want%20to%20do%20so%20now!%20Read%20Send%20also%20for%20the%20dramatic%201969%20ca",
+            "excerpt": "If you have not yet availed yourself of the free ministerial service of Jehovah's witnesses, you will want to do so now! Read Send also for the dramatic 1969 calendar emphasizing this theme of deliverance. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me [ ] 1963 Yearbook of Johnston's Witnesses (each, 4/3 for Australia; 5/6 for Canada; 1/6 for Australia; 2/3 for Australia; 2/6 for South Africa; 1/6). I am enclosing ... Name Post Town AU: AUSTRALIA! 11 Beresford Rd., Stratford, N.S.W. CANADA 155 Bridgeside, Toronto to 18, Ont. $OUTH AFRICA! Private Bag 2, P.O. Eldersfieldton, Transvaal. UNITED STATES! 117 Adams St., Brooklyn, N.Y. 1120.",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-12-22",
+            "publication_year": 1968,
+            "publication_month": 12,
+            "publication_day": 22,
+            "start_offset": 100660,
+            "end_offset": 101268,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7861",
+            "chunk_id": "1229638",
+            "chunk_index": 20,
+            "title": "Is It Later Than You Think? \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/7861/redirect?text=Then%20contact%20Jehovah's%20witnesses%20at%20the%20Kingdom%20Hall%20nearest%20you%20or%20mark%20the%20coupon%20below%20and%20someone%20will%20call.%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20Please%20s",
+            "excerpt": "Then contact Jehovah's witnesses at the Kingdom Hall nearest you or mark the coupon below and someone will call. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the 192 page pocket-size hardcover book The Truth That Leads to Eternal Life . I am enclosing 2/3 (for Australia, Zie: for South Africa, 195). Note: If you would like someone to study the Bible with you, free of charge, please check this box. Name Post Town IN: AUSTRALIA: 11 Borefield Road, Strathfield, N.S.W. CANADA: 150 Bridgend Ave, Toronto 10, Ont. SOUTH AFRICA: Patule Bag 2, T.O. Elmshottain, Transvaal. UNITED STATES: 117 Adams St, Brooklyn, N.Y. 12100.",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-10-08",
+            "publication_year": 1968,
+            "publication_month": 10,
+            "publication_day": 8,
+            "start_offset": 80966,
+            "end_offset": 81573,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7681",
+            "chunk_id": "1225212",
+            "chunk_index": 27,
+            "title": "January 8, 1964 \u2014 Awake!\u20141964",
+            "url": "https://thewt.org/api/rag/article/7681/redirect?text=And%2C%20since%20this%20flock%20is%20growing%20by%20the%20thousands%20each%20year%2C%20the%20Watchtower%20magazine%2C%20their%20rich%20spiritual%20pasture%20along%20with%20the%20Bible%2C%20is%20also%20expanding.%20Curr",
+            "excerpt": "And, since this flock is growing by the thousands each year, the Watchtower magazine, their rich spiritual pasture along with the Bible, is also expanding. Currently, 4,200,000 copies each issue in 66 languages. Join this spiritually well-fed throng. (for Australia, 8/-; for South Africa, 70c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the Watcowertown for one year for 7/- (to Australia 8/-; for South Africa, Toc). Name ... Post Town Street and Number or Route and Box Postal District No. ... County ... AU: AUSTRALIA: 11 Beresford Rd, Strathfield, N.S.W. CANADA: 150 Bridgeland Ave, Toronto 18, Ont. $OUTH AFRICA: Private Eagle 2, P.O. Elandonforten, Tranvaal, UNITED STATES: 117 Adams Street, Brooklyn, N.Y. 11261.",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-01-08",
+            "publication_year": 1964,
+            "publication_month": 1,
+            "publication_day": 8,
+            "start_offset": 102910,
+            "end_offset": 103524,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7860",
+            "chunk_id": "1229375",
+            "chunk_index": 26,
+            "title": "September 8,1968 \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/7860/redirect?text=(for%20Australia%2C%2050c%3B%20for%20South%20Africa%2C%2035c)%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20I%20am%20enclosing%204%2F3%20%5Bfor%20Australia%2C%205c%3B%20for%20South%20Africa%2C%203c%5D.%20Please%20send%20me%20",
+            "excerpt": "(for Australia, 50c; for South Africa, 35c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 4/3 [for Australia, 5c; for South Africa, 3c]. Please send me postpaid the 416-gram envelope for the final booklet. I will mail the coupon 1 am to receive the free finely booklet. Who God Is King over All the Earth. Name Street and Number Or Note and Box Floor Postal District No. County AU: AUSTRALIA: 11 Beresford Rd, Strathefond, N.S.W. CANADA: 145 Bridgeland Ave, Toronto 19, Ont. SOUTH AFRICA: Private Bag 2, P. O. Elandfontein, Transvaal, UNITED STATES: 117 Adams St, Brooklyn, N.Y. 11201.",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-09-08",
+            "publication_year": 1968,
+            "publication_month": 9,
+            "publication_day": 8,
+            "start_offset": 100229,
+            "end_offset": 100839,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "5557",
+            "chunk_id": "1222889",
+            "chunk_index": 27,
+            "title": "Awake!, July 22, 1960 \u2014 Awake!\u20141960",
+            "url": "https://thewt.org/api/rag/article/5557/redirect?text=enclosed%2C%20please%20send%20me%20the%20two%20books%20%22Four%20Will%20Be%20Done%20on%20Fartk%22%20and%20%22Bet%20God%2C%20Be%20True.%22%20For%20mailing%20the%20coupon%20I%20am%20to%20receive%20free%20the%20two%20booklets%20God%E2%80%99s%20W",
+            "excerpt": "enclosed, please send me the two books \"Four Will Be Done on Fartk\" and \"Bet God, Be True.\" For mailing the coupon I am to receive free the two booklets God\u2019s Way Is Lave and Alter Armageddon\u2014God\u2019s New World. \u25a0 Street and Number Name ...................................................................................... or Route and Box ......................._................................. Post postal Town ............... District No........... County...................................-.......... In: AUSTRALIA address 11 Beresford Rd., Strathfield, N.S.W. CANADA: 160 Bridgeland Ave., Toronto IS, Ont. SOUTH AFRICA: Private Bag, Elandsfouteln, Transvaal. UNITED STATES: 117 Adams St,, Brooklyn 1, N. Y. 32 AWAKE!",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1960-07-22",
+            "publication_year": 1960,
+            "publication_month": 7,
+            "publication_day": 22,
+            "start_offset": 35029,
+            "end_offset": 35654,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7777",
+            "chunk_id": "1227464",
+            "chunk_index": 26,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7777/redirect?text=And%2C%20remember%2C%20it%20is%20absolutely%20free%20and%20without%20obligation.%20Have%20you%20ever%20wanted%20to%20understand%20the%20Bible%20better%3F%20Mail%20the%20coupon%20below%20and%20have%20this%20desire%20ful",
+            "excerpt": "And, remember, it is absolutely free and without obligation. Have you ever wanted to understand the Bible better? Mail the coupon below and have this desire fulfilled. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am interested in your free home Bible-study service. The best time for someone to call would be on a at I understand this does not obligate me in any way. (day of week) (time of day) Name Post Town Street and Number or Route and Box Postal District No. County AU: INSTRALIA: 11 Beresford Rd., Strathfield, N.S.W. CANADA: 150 Bridgeland Ave., Toronto 19, Ont. SOUTH AFRICA: Private Bag 2, P.O. Elandtonshaw, Transvaal. UNITED STATES: 117 Adame St., Brooklyn, N.Y. N1210",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-10-08",
+            "publication_year": 1966,
+            "publication_month": 10,
+            "publication_day": 8,
+            "start_offset": 99627,
+            "end_offset": 100319,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6378",
+            "chunk_id": "1225018",
+            "chunk_index": 27,
+            "title": "Awake!, September 22, 1963 \u2014 Awake!\u20141963",
+            "url": "https://thewt.org/api/rag/article/6378/redirect?text=Plea%26e%20send%20me%20Awoke%2F%20for%20one%20year.%20I%20am%20enclosing%207%2F-%20(%20for%20Australia%2C%208%2F-%3B%20for%20South%20Africa%2C%2070c).%20For%20mailing%20the%20coupon%20I%20am%20to%20receive%20free%20the%20three%20bookl",
+            "excerpt": "Plea&e send me Awoke/ for one year. I am enclosing 7/- ( for Australia, 8/-; for South Africa, 70c). For mailing the coupon I am to receive free the three booklets God'x Xinodom .Rules\u2014/s the WorM\u2019\u00ab ffftd Near?, \"T/we Good News of the Kingdom 11 and \"Looft? f Am iutiktnp AU Things New. ,J Street and Number Name....................................................................................... or Route and Box .......................................................... Post Postal \u2019 Town ..................... District No.............County............................................... In- AUSTRALIA address 11 Beresford Rd., Strathfleld, N.S.W. CANADA: 150 Bridgeland Ave., Toronto 19, Ont SO. AFRICA: Private Bag 2, P.O, Blandsfontein, Transvaal. UNITED STATES: 117 Adame St, Brooklyn 1, N. Y. 32 AWAKE!",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1963-09-22",
+            "publication_year": 1963,
+            "publication_month": 9,
+            "publication_day": 22,
+            "start_offset": 100725,
+            "end_offset": 101462,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8328",
+            "chunk_id": "1229564",
+            "chunk_index": 26,
+            "title": "June 22,1968 \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/8328/redirect?text=You%20must%2C%20if%20you%20are%20going%20to%20keep%20a%20tight%20grip%20on%20life.%20Read%20it%20in%20the%20modern%20language%20of%20today%20and%20benefit%20from%20it%20the%20most.%20Read%20New%20World%20Translation%20of%20the",
+            "excerpt": "You must, if you are going to keep a tight grip on life. Read it in the modern language of today and benefit from it the most. Read New World Translation of the Holy Scriptures. Available in English, Italian and Spanish. Send only 8/6 (for Australia, $1; for South Africa, 70c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 8/6 (for Australia, 1. for South Africa, 7c). Please send me the New World News. I am receiving the timely booklet \"Look! I Am Making All Things New!\" Name Post Town Street and Number or Route and Box Postal District No. County pa AUSTRALIA 11. Bengaluru 11. South Brisbane, N.S.W. CANADA 10. Brisbane Ave. Toronto 10. Queens, S.T. WESTMINSTER 12. Jamaica, Jamaica. Transwav. UNITED STATES 17. Adelaide St. Broken Bay 32",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-06-22",
+            "publication_year": 1968,
+            "publication_month": 6,
+            "publication_day": 22,
+            "start_offset": 100462,
+            "end_offset": 101226,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "5562",
+            "chunk_id": "1223026",
+            "chunk_index": 27,
+            "title": "Awake!, October 8, 1960 \u2014 Awake!\u20141960",
+            "url": "https://thewt.org/api/rag/article/5562/redirect?text=Send%20today%20and%20receive%20three%20booklets%20free..%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20I%20am%20enclosing%207%2F-%20(for%20Australia%2C%208%2F-)%20for%20a%20year%E2%80%99s%20subscription%20for%20Awake%2F",
+            "excerpt": "Send today and receive three booklets free.. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 7/- (for Australia, 8/-) for a year\u2019s subscription for Awake/ For mailing the coupon I am to receive tree the three timely booklets \"This Good Notes of the Kingaomj\" God's Kingdom Kules\u2014Is the World\u2019s Bnd If eart and World Conquest Soon\u2014by God\u2019s Kingdom. Name...........................-.............. Post Town ......-................................. Street and Number or Route and Box.............................................. Postal District No........... County............................................... In: AUSTRALIA address 11 Beresford Rd., Strath Held, N.S.W. CANADA: 160 Bridgeland Ave., Toronto 19, Ont SOUTH AFRICA: Private Bag, Elandsfonteln, Transvaal. UNITED STATES: 11? Adams St, Brooklyn 1, N.Y. AWAKBt",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1960-10-08",
+            "publication_year": 1960,
+            "publication_month": 10,
+            "publication_day": 8,
+            "start_offset": 68963,
+            "end_offset": 69807,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6379",
+            "chunk_id": "1225046",
+            "chunk_index": 27,
+            "title": "Awake!, October 8, 1963 \u2014 Awake!\u20141963",
+            "url": "https://thewt.org/api/rag/article/6379/redirect?text=Do%20not%20think%20that%20you%20are%20not%20affected%2C%20for%20the%20Bible%20shows%20that%20the%20nations%20and%20even%20kings%20of%20the%20earth%20are%20its%20victims.%20So%20ACT%20NOW!%20Send%20for%20the%20new%20701-page%20",
+            "excerpt": "Do not think that you are not affected, for the Bible shows that the nations and even kings of the earth are its victims. So ACT NOW! Send for the new 701-page hardbound book \u201cBabylon the Great Has Fallen!\u201d God's Kingdom Rules! It is only 5/6 (for Australia, 6/6; for South Africa, 55c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Flease send me the new book \"Babylon, the Great Has Fallen.'\u201d rtyd\u2019x fciitbdnm Rales\u2019 I am enclosing 5/6 (for Australia, 6/6; for South Africa, 55c). Street and Number Name.................................................................................... or Route and Box ............... Poet Postal Town.................... ... District No........County............................ ............. In: AUSTRALIA address It Beresford Rd., Strathfleld, N.S.W. CANADA: Bridgeland Ave., Tarowt\u00bb lA. Ont. SO. AFRICA: Private Bar 3. PO. Elandaftmtain, Transvaal, UNITED STATES: 117 Adams St., BrookgiCi/N. Y. 32 AWAKE!",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1963-10-08",
+            "publication_year": 1963,
+            "publication_month": 10,
+            "publication_day": 8,
+            "start_offset": 30233,
+            "end_offset": 31094,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7685",
+            "chunk_id": "1107003",
+            "chunk_index": 27,
+            "title": "March 8, 1964 \u2014 Awake!\u20141964",
+            "url": "https://thewt.org/api/rag/article/7685/redirect?text=One%20at%20a%20time%2C%20the%20books%20of%20the%20Bible%20are%20epitomized%20and%20principal%20ideas%20are%20highlighted%2C%20particular%20attention%20being%20directed%20to%20the%20practical%20value%20of%20these%20in",
+            "excerpt": "One at a time, the books of the Bible are epitomized and principal ideas are highlighted, particular attention being directed to the practical value of these inspired Scriptures. Forcefully it demonstrates that the Bible is truly one harmonious Book, each part related to the whole. Reading this study aid will vastly enlarge your knowledge of the Scriptures and strengthen your conviction that they are inspired of God. Obtain your copy by sending the coupon below with just 7/6 (for Australia, 8/10; for South Africa, 75c). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the objective Bible-study aid \"All Scripture Is Inspired of God and Beneficial.\" I am enclosing 7/6 (for Australia, 8/10; for South Africa, 156). Street and Number or Route and Box Name... Postal Post Town District No. County IN, AUSTRALIA: 1 Bercedra Rd, Strathfield, N.S.W. CANADA: 150 Bridgeland Ave, Toronto 15, Ont. $OUTH AFRICA: Private Bag 2, P.O. Islandstreet, Transvaal. UNITED STATES: 117 Adams Street,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-03-08",
+            "publication_year": 1964,
+            "publication_month": 3,
+            "publication_day": 8,
+            "start_offset": 102201,
+            "end_offset": 103065,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7721",
+            "chunk_id": "1226165",
+            "chunk_index": 28,
+            "title": "April 8,1965 \u2014 Awake!\u20141965",
+            "url": "https://thewt.org/api/rag/article/7721/redirect?text=God%20created%20man%20to%20live%20in%20peace%20with%20plenty.%20That%20is%20what%20Adam%20had.%20But%20Adam%20lost%20it%2C%20not%20only%20for%20himself%20but%20for%20all%20of%20us%2C%20his%20children.%20Since%20then%20men%20of%20f",
+            "excerpt": "God created man to live in peace with plenty. That is what Adam had. But Adam lost it, not only for himself but for all of us, his children. Since then men of faith have lived in hope, hope that is based on God's sure promise. The paradise that Adam lost is certain to be restored. What is more, Bible prophecy points unerringly to our day as the time of realization. Will you live to see it? Learn how. Read the beautifully illustrated hardbound book of 256 pages: From Paradise Lost to Paradise Regained Send only 5/6 (for Australia, 6/6; for South Africa, 55c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the beautifully illustrated 256-page hardbound book Error Paradise Lost to Paradise Regained . I am an encyclopedia 5/6 (for Australia, 6/8; for South Africa, 55c). Name Post Town Street and Number or Route and Box Postal District No. County In: AUSTRALIA: 11 Beresford Rd., Strathfield, N.S.W. AFRICA: Private Bag 2, P.O. Elandsfontein, Transvank CANADA: 150 Bridgeland Ave.,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1965-04-08",
+            "publication_year": 1965,
+            "publication_month": 4,
+            "publication_day": 8,
+            "start_offset": 103409,
+            "end_offset": 104304,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6376",
+            "chunk_id": "1224963",
+            "chunk_index": 28,
+            "title": "Awake!, August 22, 1963 \u2014 Awake!\u20141963",
+            "url": "https://thewt.org/api/rag/article/6376/redirect?text=Street%20and%20Number%20Name.................................................................................%20or%20Route%20and%20Box%20..........%20Post%20Postal%20Town............",
+            "excerpt": "Street and Number Name................................................................................. or Route and Box .......... Post Postal Town.............. District No........ County In: AUSTRALIA address 11 Beresford Rd., Strathfleld, N.S.W. CANADA: 150 Bridgeland Ave., Toronto 19, OnL 30. AFRICA: Private Bag 2, P.O. Elandafontein, Transvaal. UNITED STATES: 117 Adams St., Brooklyn 1. N. Y, 32 AWAKE! 1 This La known as the flag-salute case in which the Court ruled that a slate has no right to expel from schools students who refused on religious grounds to salute the flag. \"The Barnette decision made another significant point. The Court held that the State must make participation In the exercise voluntary for all students and not alone for those who found participation obnoxious on religious grounds.\u201d\u2014Justice Brennan, In his concurring opinion In the Schempp and Murray cases.",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1963-08-22",
+            "publication_year": 1963,
+            "publication_month": 8,
+            "publication_day": 22,
+            "start_offset": 35841,
+            "end_offset": 36723,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "5296",
+            "chunk_id": "1222337",
+            "chunk_index": 28,
+            "title": "Awake!, September 22, 1959 \u2014 Awake!\u20141959",
+            "url": "https://thewt.org/api/rag/article/5296/redirect?text=Send%203%2F6%20for%20your%20copy%20of%20the%20book%20Mail%20the%20coupon%20below%20today.%20WATCH%20TOWER%20THE%20RIDGEWAY%20LONDON%20N.W.%207%20I%20am%20enclosing%203%2F6%20for%20the%20book%20%22Four%20ITill%20Be%20Done%20on%20Ea",
+            "excerpt": "Send 3/6 for your copy of the book Mail the coupon below today. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 3/6 for the book \"Four ITill Be Done on Earth.\" 1 Please send my copy at once. Street and Number Name .........-.............................-......................................................- - or Route and Box ................................... .. post Postal Town .......................................-....................-............... District No........... County........................................................... In: AUSTRALIA address 11 Beresford Rd., Strathfield, N.S.W. CANADA: ISO Brid^eland Ave., Toronto 19, Ont. SOUTH AFRICA: Private Bag, Elandsfonteln, Transvaal. UNITED STATES: 117 Adama St., Brooklyn 1, N. Y. 32 AWAKE! 1 Louis Brfihler. professor at the University of Cler* mont-Ferrand, in l'ArJ page 71. 2 Iconograptiie de I\u2019Art Chretien, Tome I, page 438 SEPTEMBER 22, 1959",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1959-09-22",
+            "publication_year": 1959,
+            "publication_month": 9,
+            "publication_day": 22,
+            "start_offset": 71221,
+            "end_offset": 72188,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "5558",
+            "chunk_id": "1222917",
+            "chunk_index": 27,
+            "title": "Awake!, August 8, 1960 \u2014 Awake!\u20141960",
+            "url": "https://thewt.org/api/rag/article/5558/redirect?text=This%20beautifully%20Illustrated%20book%20is%20hard%20bound%20in%20a%20gold-titled%20embossed%20cover%20nt%20coral%20color.%20Its%20256%20pages%20are%20as%20easy%20to%20read%20ns%20Its%20message%20is%20to%20understan",
+            "excerpt": "This beautifully Illustrated book is hard bound in a gold-titled embossed cover nt coral color. Its 256 pages are as easy to read ns Its message is to understand. It is written for young and old alike and cites God's Word, the Bible, as sole authority for the hope it holds out to all persons of good will. Send only 5/6 (for Australia, 6/6) with this coupon today WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing 5/6 (for Australia, 6/6) for the book Prom Paradise Lost to Paradise Regained. For mailing the coupon I am to receive tree the booklet Healing o} the Nations Has Drawn Near. Street and Number Name.......................................................................-.............. or Route and Box ............................................................. post Postal Town ....................................................................................... District No...........County............................................... In: AUSTRALIA address 11 Beresford\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1960-08-08",
+            "publication_year": 1960,
+            "publication_month": 8,
+            "publication_day": 8,
+            "start_offset": 43415,
+            "end_offset": 44416,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7762",
+            "chunk_id": "1227066",
+            "chunk_index": 28,
+            "title": "February 22.1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7762/redirect?text=Do%20you%20believe%20that%20selfishness%20is%20on%20the%20increase%2C%20that%20morality%20is%20on%20the%20decrease%2C%20that%20lack%20of%20self-control%20is%20growing%2C%20that%20love%20of%20goodness%20is%20gradually%20f",
+            "excerpt": "Do you believe that selfishness is on the increase, that morality is on the decrease, that lack of self-control is growing, that love of goodness is gradually fading out? Just get out your Bible and turn to 2 Timothy 3:1-5. Read it. That is how urgent the Bible says our times are. Protect yourself and your family. Read The Watchtower and Awakel Both for one year. Postpaid, 15/- (for Australia, $2; for South Africa, R1.40). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing ISL- ( for Australia, $2; for South Africa, R140). Please send me the Watchtower booklet, the the timely booklets Whom All Nations Unite Under God's Kingdom , when God is King over all the Earth, \"Peace Among Men of Good Will\" or Armageddon -Which! Security during \"War of Day, Day of God the Almighty,\" Healing of the Nations has Drawn Near and God's Way is Love. Name ... IN. AUSTRALIA: 11 Barsenford Rd., Strathfield, N.S.W. CANADA: 156 Bridgeland Ave., Toronto 19. Ont. SOUTH AFRICA: Private Bag 2, P.O.\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-02-22",
+            "publication_year": 1966,
+            "publication_month": 2,
+            "publication_day": 22,
+            "start_offset": 106927,
+            "end_offset": 107943,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8325",
+            "chunk_id": "1127002",
+            "chunk_index": 27,
+            "title": "Special Issue \u2014 Awake!\u20141964",
+            "url": "https://thewt.org/api/rag/article/8325/redirect?text=Today%20all%20religions%20are%20being%20called%20to%20account%20by%20God.%20Their%20foundations%20are%20being%20closely%20examined%2C%20as%20this%20special%20issue%20of%20Awake!%20clearly%20shows.%20What%20will%20b",
+            "excerpt": "Today all religions are being called to account by God. Their foundations are being closely examined, as this special issue of Awake! clearly shows. What will be the outcome? What part will you be called upon to play? You have a choice. Inform yourself so that your decision will be a wise one. Send for and read \"Babylon the Great Has Fallen!\" God's Kingdom Rules! Sent postpaid for 5/6 (for Australia, 6/6; for South Africa, 55c) WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me \"Babylon the Great Has Fallen!\" God's Kingdom Rules! I am enclosing 5/6 (for Australia, 6/6; for South Africa, 55c). Name ............................................................... Post ............................................................... Town ............................................................... Street and Number or Route and Box ............................................................... Postal District No. ........ County\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1964-04-22",
+            "publication_year": 1964,
+            "publication_month": 4,
+            "publication_day": 22,
+            "start_offset": 102364,
+            "end_offset": 103383,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6370",
+            "chunk_id": "1224798",
+            "chunk_index": 27,
+            "title": "Awake!, May 22, 1963 \u2014 Awake!\u20141963",
+            "url": "https://thewt.org/api/rag/article/6370/redirect?text=This%20book%20is%20a%20documented%20history%20of%20Jehovah%E2%80%99s%20witnesses%20in%20modern%20times.%20It%20is%20a%20book%20that%20everyone%20who%20is%20interested%20in%20the%20survival%20of%20true%20worship%20in%20this%20a",
+            "excerpt": "This book is a documented history of Jehovah\u2019s witnesses in modern times. It is a book that everyone who is interested in the survival of true worship in this atheistic world will read with pleasure and profit. It is a hardbound book of 320 pages, with charts and illustrations. It is only 7/- (for Australia, 8/10; for South Africa, 70c). Send today. WATCH TOWER THE RIDGEWAY LONDON N.W. 7 Please send me the book Jehovah's Witnesses in the Divine Purpose. I am enclosing 7/- (for Australia. 8/10; for South Africa, 70c>. Street and Number Name .... \u25a0 ................................................... or Route and Box .................. .. .. Post Postal Town................ District No............. County............................................... In: AUSTRALIA address It Beresford Rd., Strathfield, N.8.W. CANADA: 160 Bridgeland Ave., Toronto 19, Ont. SO, AFRICA: Private Bag 2, P.O. Elandsfonteln, Transvaal. UNITED STATES: 117 Adame St., Brooklyn 1, N. Y 32 AWAKE 1 Time magazine.\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1963-05-22",
+            "publication_year": 1963,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": 102390,
+            "end_offset": 103477,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12066",
+            "chunk_id": "1369650",
+            "chunk_index": 27,
+            "title": "The Watchtower, December 15, 1950 \u2014 The Watchtower\u20141950",
+            "url": "https://thewt.org/api/rag/article/12066/redirect?text=Taking%20in%20Life-giving%20Knowledge%20275%20%22The%20Increase%20of%20His%20Government%22%20243%20Theocracy's%20Expansion%20in%20South%20Korea%20357%20%22Theocracy's%20Increase%22%20Assembly%20of%20Jehovah's%20W",
+            "excerpt": "Taking in Life-giving Knowledge 275 \"The Increase of His Government\" 243 Theocracy's Expansion in South Korea 357 \"Theocracy's Increase\" Assembly of Jehovah's Witnesses 210 \"Theocracy's Increase\" Testimony Period 194 \"The Wisdom from Above\" 339 This Masquerade Called Christmas 501 Turning the Remaining Time to Profit 41 Turning to the Peoples a Pure Language 307 United States District Assemblies of 1949 28 Uniting Our Praises Universally 70 Use the Remaining Time Wisely 419 Victory Dedicated to Jehovah's Honor, A 179 Victory over Death 289 Visit to Central America, A 76 Visiting Jehovah's Witnesses in China 388 Was Christ Hung on a Cross? 425 Way of Success, The 341 Way to Gain Understanding, The 137 Way to Remain Fearless to the Final End, The 85 What Do You Do with Your Time? 35 \"Whatever Else You Get, Get Understanding\" 131 Who Will Share in the Final Witness? 22 Why Christians Shun Tobacco 59 Writing Before the Flood 297 Yearbook of Jehovah's Witnesses, 1951 464 Zechariah Urges God's Service Despite Ban 61 Zerubbabel Rebuilds the Temple 47",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1950-12-15",
+            "publication_year": 1950,
+            "publication_month": 12,
+            "publication_day": 15,
+            "start_offset": 123968,
+            "end_offset": 125052,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "5827",
+            "chunk_id": "1223784",
+            "chunk_index": 27,
+            "title": "Awake!, September 22, 1961 \u2014 Awake!\u20141961",
+            "url": "https://thewt.org/api/rag/article/5827/redirect?text=Total%20pages%3A%203%2C786.%20Size%20of%20each%20volume%3A%207%205%2F16%22%20x%204%207%2F8%22%20x%207%2F8%22%20(approx.).%20Green%20leatherette%20hard%20cover%20embossed%20in%20gold%3B%20Bible%20paper.%207%2F-%20(for%20Australia%2C%208%2F-%3B",
+            "excerpt": "Total pages: 3,786. Size of each volume: 7 5/16\" x 4 7/8\" x 7/8\" (approx.). Green leatherette hard cover embossed in gold; Bible paper. 7/- (for Australia, 8/-; for South Africa, 70c) each volume, all six for 42/- (for Australia, 48/-; for South Africa, 4J20 rand). WATCH TOWER THE RIDGEWAY LONDON N.W. 7 I am enclosing ............................ for the volume(s) of the New World Translation of the Holy Scriptures checked. \u25a1 Vol. I, H Vol. II, \u25a1 Vol. Ill, \u25a1 Vol. IV, \u25a1 Vol. V of the Hebrew Scriptures. S Christian Greek Scriptures. 7/- (for Australia, 8/-; for South Africa, 70c) each volume, 42/- (for ustralia, 48/-; for South Africa, 4.20 rand) for all six. Street and Number Name ...........................................-.............-..........-.............. or Route and Box.............\u201e...................... Post Postal Town ............ District No........... County.......................... In: AUSTRALIA address 11 Beresford Rd., Strath Held, N.S.W. CANADA: iso Bridgeland\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1961-09-22",
+            "publication_year": 1961,
+            "publication_month": 9,
+            "publication_day": 22,
+            "start_offset": 18873,
+            "end_offset": 20021,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "12129",
+            "chunk_id": "1371475",
+            "chunk_index": 29,
+            "title": "The Watchtower, August 1, 1953 \u2014 The Watchtower\u20141953",
+            "url": "https://thewt.org/api/rag/article/12129/redirect?text=CHECK%20YOUR%20MEMORY%20After%20reading%20this%20issue%20of%20%22The%20Watchtower%22%2C%20do%20you%20remember%E2%80%94%20Why%20the%20United%20States%20army%20switched%20from%20blood%20plasma%20to%20the%20blood%20substitute%20c",
+            "excerpt": "CHECK YOUR MEMORY After reading this issue of \"The Watchtower\", do you remember\u2014 Why the United States army switched from blood plasma to the blood substitute called dextran? P. 451, 4. What force helps draw the water of truth from Jehovah's servants? P. 452, 4. Why some remember gossip, and others remember Bible truth? P. 454, 2. What is pictured by a fruitless fig tree Jesus discussed? P. 455, 4. Why Christians must have a good \"root system\"? P. 457, 2. What comparison and arguments show we should read all the articles in \"The Watchtower\"? P. 458, 1. What new method will be used in group study of \"The Watchtower\"? P. 458, 4. Why the Sadducees were not waiting for the Messiah? P. 461, 5. What harmful shepherds do, even resulting in the spread of communism? P. 466, 6. How the invisible Jehovah now shepherds his sheep on earth? P. 469, 14. Of what meaning and significance is the name Gilead? P. 474, 29. What growth occurred since Gilead School opened in 1943? P.475, 32. What slur \"Life\" magazine made against Gilead's missionaries in Africa? P. 476, 37. Why Noah cursed Canaan? P. 478, 2. Where the Jews got the command to hate their enemy? P. 479, 3.",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1953-08-01",
+            "publication_year": 1953,
+            "publication_month": 8,
+            "publication_day": 1,
+            "start_offset": 109663,
+            "end_offset": 110847,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.214,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.214
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          }
+        ],
+        "result_count": 25,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

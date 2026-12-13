@@ -1,0 +1,449 @@
+{
+  "source": "Pew Research Center 2023-24 RLS-III Public Use File (Feb 19, 2025 CSV)",
+  "total_n": 36908,
+  "jw_current": {
+    "unweighted_n": 113,
+    "weighted_share_pct": 0.416,
+    "implied_us_adults_257_52m": 1071097,
+    "inperson_attendance": {
+      "more_than_once_wk": {
+        "pct": 68.26,
+        "n_num": 74,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 6.13
+      },
+      "once_wk": {
+        "pct": 6.56,
+        "n_num": 8,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 3.26
+      },
+      "once_twice_mo": {
+        "pct": 3.16,
+        "n_num": 7,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 2.3
+      },
+      "few_times_yr": {
+        "pct": 4.26,
+        "n_num": 6,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 2.66
+      },
+      "seldom": {
+        "pct": 9.9,
+        "n_num": 12,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 3.93
+      },
+      "never": {
+        "pct": 7.87,
+        "n_num": 6,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 3.54
+      },
+      "dk_ref": {
+        "pct": 0.0,
+        "n_num": 0,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 0.0
+      }
+    },
+    "online_attendance": {
+      "more_than_once_wk": {
+        "pct": 29.01,
+        "n_num": 27,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 5.97
+      },
+      "once_wk": {
+        "pct": 13.5,
+        "n_num": 17,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 4.5
+      },
+      "once_twice_mo": {
+        "pct": 11.42,
+        "n_num": 15,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 4.19
+      },
+      "few_times_yr": {
+        "pct": 4.67,
+        "n_num": 5,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 2.78
+      },
+      "seldom": {
+        "pct": 11.89,
+        "n_num": 10,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 4.26
+      },
+      "never": {
+        "pct": 29.51,
+        "n_num": 39,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 6.0
+      },
+      "dk_ref": {
+        "pct": 0.0,
+        "n_num": 0,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 0.0
+      }
+    },
+    "attendance_typology": {
+      "J_full_inperson_gt1wk": {
+        "pct": 68.26,
+        "n_num": 74,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 6.13
+      },
+      "J_hyb_inperson_1wk": {
+        "pct": 6.56,
+        "n_num": 8,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 3.26
+      },
+      "Z_online_weekly_low_inperson": {
+        "pct": 2.96,
+        "n_num": 5,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 2.23
+      },
+      "monthly_inperson_only": {
+        "pct": 2.51,
+        "n_num": 5,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 2.06
+      },
+      "rare_or_never_both": {
+        "pct": 19.72,
+        "n_num": 21,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 5.24
+      }
+    },
+    "weekly_any_pct": {
+      "pct": 77.77,
+      "n_num": 87,
+      "n_den": 113,
+      "n_eff": 57.7,
+      "se_pp": 5.47
+    },
+    "weekly_inperson_pct": {
+      "pct": 74.82,
+      "n_num": 82,
+      "n_den": 113,
+      "n_eff": 57.7,
+      "se_pp": 5.71
+    },
+    "weekly_online_pct": {
+      "pct": 42.51,
+      "n_num": 44,
+      "n_den": 113,
+      "n_eff": 57.7,
+      "se_pp": 6.51
+    },
+    "belief_and_pimi": {
+      "relimp_very_important": {
+        "pct": 86.38,
+        "n_num": 99,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 4.51
+      },
+      "god_absolutely_certain": {
+        "pct": 96.34,
+        "n_num": 108,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 2.47
+      },
+      "pimi_strict_proxy": {
+        "pct": 74.22,
+        "n_num": 83,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 5.76
+      }
+    },
+    "neutrality_and_attitudes": {
+      "party_id_incl_leaners": {
+        "pct": 46.46,
+        "n_num": 45,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 6.56
+      },
+      "us_party_id_incl_leaners": {
+        "pct": 92.44,
+        "n_num": 33939,
+        "n_den": 36908,
+        "n_eff": 16908.2,
+        "se_pp": 0.2
+      },
+      "party_ratio_jw_over_us_pct": 50.26,
+      "party_id_rep_dem_ind": {
+        "pct": 27.3,
+        "n_num": 29,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 5.86
+      },
+      "gay_marriage_favor": {
+        "pct": 15.73,
+        "n_num": 21,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 4.79
+      },
+      "us_gay_marriage_favor": {
+        "pct": 66.59,
+        "n_num": 25489,
+        "n_den": 36908,
+        "n_eff": 16908.2,
+        "se_pp": 0.36
+      },
+      "gay_marriage_ratio_jw_over_us_pct": 23.62,
+      "registered_to_vote": {
+        "pct": 15.85,
+        "n_num": 30,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 4.81
+      },
+      "us_registered_to_vote": {
+        "pct": 72.25,
+        "n_num": 31577,
+        "n_den": 36908,
+        "n_eff": 16908.2,
+        "se_pp": 0.34
+      }
+    },
+    "demographics": {
+      "gender": {
+        "male": {
+          "pct": 45.03,
+          "n_num": 40,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 6.55
+        },
+        "female": {
+          "pct": 53.83,
+          "n_num": 72,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 6.56
+        },
+        "other": {
+          "pct": 0.0,
+          "n_num": 0,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 0.0
+        },
+        "dk_ref": {
+          "pct": 1.15,
+          "n_num": 1,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 1.4
+        }
+      },
+      "birth_decade": {
+        "1940s_or_earlier": {
+          "pct": 13.29,
+          "n_num": 20,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 4.47
+        },
+        "1950s": {
+          "pct": 21.71,
+          "n_num": 29,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 5.43
+        },
+        "1960s": {
+          "pct": 12.44,
+          "n_num": 21,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 4.34
+        },
+        "1970s": {
+          "pct": 13.57,
+          "n_num": 13,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 4.51
+        },
+        "1980s": {
+          "pct": 23.22,
+          "n_num": 18,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 5.56
+        },
+        "1990s": {
+          "pct": 14.87,
+          "n_num": 10,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 4.68
+        },
+        "2000s": {
+          "pct": 0.22,
+          "n_num": 1,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 0.62
+        },
+        "no_answer": {
+          "pct": 0.67,
+          "n_num": 1,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 1.08
+        }
+      },
+      "age_approx_64_plus": {
+        "pct": 35.0,
+        "n_num": 49,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 6.28
+      },
+      "age_approx_44_63": {
+        "pct": 26.02,
+        "n_num": 34,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 5.77
+      },
+      "age_approx_under_44": {
+        "pct": 38.31,
+        "n_num": 29,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 6.4
+      },
+      "age_approx_under_34": {
+        "pct": 15.09,
+        "n_num": 11,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 4.71
+      },
+      "education": {
+        "hs_or_less": {
+          "pct": 54.64,
+          "n_num": 43,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 6.55
+        },
+        "some_college": {
+          "pct": 32.46,
+          "n_num": 41,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 6.16
+        },
+        "college_grad": {
+          "pct": 10.18,
+          "n_num": 23,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 3.98
+        },
+        "postgrad": {
+          "pct": 2.73,
+          "n_num": 6,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 2.14
+        },
+        "no_answer": {
+          "pct": 0.0,
+          "n_num": 0,
+          "n_den": 113,
+          "n_eff": 57.7,
+          "se_pp": 0.0
+        }
+      },
+      "married_share": {
+        "pct": 55.43,
+        "n_num": 52,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 6.54
+      },
+      "married_same_faith_of_married": {
+        "pct": 66.07,
+        "n_num": 33,
+        "n_den": 52,
+        "n_eff": 30.6,
+        "se_pp": 8.56
+      },
+      "married_same_faith_of_all_jw": {
+        "pct": 36.63,
+        "n_num": 33,
+        "n_den": 113,
+        "n_eff": 57.7,
+        "se_pp": 6.34
+      }
+    },
+    "raised_in_share_of_current_jw": {
+      "pct": 53.47,
+      "n_num": 49,
+      "n_den": 113,
+      "n_eff": 57.7,
+      "se_pp": 6.56
+    }
+  },
+  "jw_raised_in": {
+    "unweighted_n": 158,
+    "weighted_share_pct": 0.646,
+    "retention_pct": {
+      "pct": 34.43,
+      "n_num": 49,
+      "n_den": 158,
+      "n_eff": 81.1,
+      "se_pp": 5.27
+    },
+    "ex_jw_unweighted_n": 109,
+    "ex_jw_weighted_share_pct": 0.423,
+    "ex_jw_implied_us_adults": 1090587,
+    "ex_jw_now_unaffiliated": {
+      "pct": 68.5,
+      "n_num": 65,
+      "n_den": 109,
+      "n_eff": 54.4,
+      "se_pp": 6.3
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "Pew Research Center 2023-24 Religious Landscape Study (RLS-III, N=36,908)",
+  "url": "https://www.pewresearch.org/religious-landscape-study/",
+  "extracted_utc": "2026-12-13",
+  "jehovahs_witness_2023_24": {
+    "label": "Jehovah's Witness",
+    "condensed": "Jehovah's Witness",
+    "data": {
+      "value": 1071096.8817307071,
+      "sample_size": 113
+    },
+    "name": "jehovahs-witness",
+    "is_active": false,
+    "url": null,
+    "total_sample_size": 0,
+    "children": [],
+    "percent": {
+      "value": "0",
+      "label": "<1%",
+      "total": 257520023.9999999,
+      "population": "0.4"
+    }
+  },
+  "comparison_across_pew_waves": {
+    "2007_rls1": {
+      "pct_us_adults": 0.7,
+      "approx_adults": 1600000
+    },
+    "2014_rls2": {
+      "pct_us_adults": 0.8,
+      "approx_adults": 1960000
+    },
+    "2023_24_rls3": {
+      "pct_us_adults": 0.4,
+      "weighted_adults": 1071097.0,
+      "unweighted_n": 113,
+      "us_adult_total": 257520024.0,
+      "dedicated_subpage_suppressed": true,
+      "reason": "sample_size=113 below Pew online cross-tab publication threshold; full microdata available in PUF/ICPSR 39498"
+    }
+  }
+}

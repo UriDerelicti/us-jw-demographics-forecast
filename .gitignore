@@ -1,0 +1,23 @@
+# Large third-party raw datasets (exceed GitHub 100 MB limit / redistribution terms)
+data/2023-24-Religious-Landscape-Study-Dataset-Public-Use-File/
+
+# Large OCR page renders & raw Yearbook image caches (provenance manifest & SQLite DB ARE tracked)
+data/sources/external/yb_spreads/
+data/sources/external/jwfacts_1950_1969/
+data/sources/external/page_renders/
+data/sources/external/page_renders_150/
+data/sources/external/ia_djvu/
+data/sources/external/*.html
+
+# SQLite WAL/SHM transient lock files
+*.sqlite-wal
+*.sqlite-shm
+
+# Local scratch / chat drafts / zip bundles / old backups
+data/.bak_pre_hermes/
+files.zip
+*reply.md
+turn.md
+__pycache__/
+*.pyc
+.DS_Store

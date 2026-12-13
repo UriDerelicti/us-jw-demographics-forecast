@@ -1,0 +1,5 @@
+JW U.S. Congregation Snapshot (2026-12-13)
+Status: BASELINE_RECORDED
+U.S. Congregations: 11,753 (EN: 7,560 | ES: 3,326 | Other: 867)
+Physical Halls: 5,248 (2.24 congs/hall) | Groups: 340
+Model Envelope (2026-12-13): LB-1=11,443 | LB-2=11,419 | Diff vs LB-2=+334

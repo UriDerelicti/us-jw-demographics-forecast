@@ -1,0 +1,1 @@
+/home/rumple/projects/us-jw-demographics-forecast/claude assets/files/jwmodel.py

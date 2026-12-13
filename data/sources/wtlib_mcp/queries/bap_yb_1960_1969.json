@@ -1,0 +1,834 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"United States\\\" baptized OR immersed OR dedicated\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"6829\",\"chunk_id\":\"1258111\",\"chunk_index\":32,\"title\":\"1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6829/redirect?text=And%20many%20other%20nationalities%20were%20represented.%20It%20was%20a%20fine%20assembly%20and%20the%20weather%20was%20ideal.%20One%20of%20the%20things%20that%20brought%20great%20joy%20to%20Jehovah%E2%80%99s%20witnesses\",\"excerpt\":\"And many other nationalities were represented. It was a fine assembly and the weather was ideal. One of the things that brought great joy to Jehovah\u2019s witnesses was that at this assembly about 9 percent of those in attendance were baptized. One thousand two hundred and three symbolized their dedication to the doing of Jehovah\u2019s will. Percentage-wise this was by far greater than any of the other assemblies held during this summer of 1961. This brought to a close the six wonderful assemblies in Europe, and then the delegates started for home. There was still a series of four assemblies to be held in the United States: Oklahoma City, Omaha, Milwaukee and San Francisco. All of these proved to be most successful. The grandstands, auditoriums and other facilities all proved to be just about large enough to handle the crowds, with the exception of Milwaukee. Here every accommodation that Jehovah\u2019s witnesses could rent in the heart of the city, the Arena, the Auditorium, and many other\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1962\",\"publication_year\":1962,\"publication_month\":null,\"start_offset\":116420,\"end_offset\":119358,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.696,\"scores\":{\"vector\":0.649,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.696},\"matched_terms\":[\"baptized\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8310\",\"chunk_id\":\"1255004\",\"chunk_index\":27,\"title\":\"Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8310/redirect?text=A%20revised%20edition%20of%20the%20booklet%20%22This%20Good%20News%20of%20the%20Kingdom%22%20was%20also%20released%20in%20English%20and%20Spanish%20at%20the%20New%20York%20assembly.%20This%20too%20was%20greatly%20appreci\",\"excerpt\":\"A revised edition of the booklet \\\"This Good News of the Kingdom\\\" was also released in English and Spanish at the New York assembly. This too was greatly appreciated by those in attendance. The series of conventions throughout the Northern Hemisphere that began in June of 1965 and ended in August revealed that 614,334 persons attended the public meeting and 11,126 individuals were baptized in symbol of having dedicated their lives to the doing of Jehovah's will. This series of \\\"Word of Truth\\\" conventions will now continue throughout other parts of the world, and by next spring all of Jehovah's witnesses around the earth will have had the opportunity of learning the fine truths that were brought out by the talks and demonstrations. All will have a greater appreciation of the Word of truth, the Holy Bible, and will know that it is sharper than any two-eledged sword. They will realize, too, that it is their responsibility to use the Word of God daily in preaching the good news of the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1966\",\"publication_year\":1966,\"publication_month\":null,\"start_offset\":94173,\"end_offset\":98356,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.687,\"scores\":{\"vector\":0.65,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.687},\"matched_terms\":[\"baptized\",\"dedicated\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6827\",\"chunk_id\":\"1257593\",\"chunk_index\":28,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6827/redirect?text=Many%20newly%20associated%20persons%20came%20to%20the%20various%20assemblies%20throughout%20the%20world.%20In%20the%20United%20States%20alone%20there%20were%204%2C890%20persons%20who%20symbolized%20their%20dedi\",\"excerpt\":\"Many newly associated persons came to the various assemblies throughout the world. In the United States alone there were 4,890 persons who symbolized their dedication to Jehovah God by water baptism. Arrangements were made at all the conventions throughout the world to baptize those persons who had dedicated their lives to Jehovah God and had declared themselves as wanting to do the divine will to the honor and glory of Jehovah\u2019s name. RESPONSIBILITY OF OVERSEERS With persons associating themselves with Jehovah\u2019s witnesses in the tens of thousands each year it places a great responsibility upon those who are overseers in the congregations of God\u2019s people to see to it that these newly interested ones come to an accurate knowledge of the truth. All overseers among Jehovah\u2019s witnesses should appreciate what Peter said: \u201cMay undeserved kindness and peace be increased to you by an accurate knowledge of God and of Jesus our Lord, forasmuch as his divine power has given us freely all the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1960\",\"publication_year\":1960,\"publication_month\":null,\"start_offset\":101602,\"end_offset\":105466,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.606,\"scores\":{\"vector\":0.692,\"phrase\":1,\"boost\":0,\"final\":1.606},\"matched_terms\":[\"united\",\"states\",\"dedicated\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6827\",\"chunk_id\":\"1257566\",\"chunk_index\":1,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6827/redirect?text=Qatar%20....................%20200%20Union%20of%20Soviet%20Socialist%20Romania%20.................%20308%20Republics%20St.%20Croix%2C%20V.1.............%20253%20United%20Arab%20Republic%20....%20St.%20E\",\"excerpt\":\"Qatar .................... 200 Union of Soviet Socialist Romania ................. 308 Republics St. Croix, V.1............. 253 United Arab Republic .... St. Eustatius, N.W.1......201 United States of America . St. Helena ................261 Uruguay St. John, V.l.............. 253 Venezuela St. Kitts ............ 204 Vietnam St. Lucia ................. 237 Yugoslavia Service year chart, page 36 Pictures: new addition to Brooklyn Bethel home, and new branch office in London, England, insert after page 64; new branch offices in Paris, France, and Wiesbaden, Germany, insert after day\u2019s text and comment for June 25 I960 YEARBOOK of Jehovah's Witnesses Religious organizations, such as the Protestant and the Catholic, make much ado about ordaining their clergy. A pastor of a congregation must have first studied in a theological seminary for a number of years, and after he graduates then he is presumed ready to enter the clergy class. Now comes an elaborate ceremony with much pomp and\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1960\",\"publication_year\":1960,\"publication_month\":null,\"start_offset\":4098,\"end_offset\":8496,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.602,\"scores\":{\"vector\":0.695,\"phrase\":1,\"boost\":0,\"final\":1.602},\"matched_terms\":[\"united\",\"states\",\"baptized\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8308\",\"chunk_id\":\"1258475\",\"chunk_index\":1,\"title\":\"Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8308/redirect?text=Salapan%20F-36%2090%20Samara%2C%20American%20N-49%20143%20Toum%20L-12%20241%20Sarawak%20F-30%20241%20Souagat%2C%20Republic%20of%20K-15%20156%20Sierra%20Leone%20K-15%20143%20Singapore%20F-28%20245%20Singapore%20Island\",\"excerpt\":\"Salapan F-36 90 Samara, American N-49 143 Toum L-12 241 Sarawak F-30 241 Souagat, Republic of K-15 156 Sierra Leone K-15 143 Singapore F-28 245 Singapore Islands L-96 Somalia L-12 183 South African P-19 247 South-West Africa N-18 251 Safia F-16 253 Saira K-20 194 Sarasin K-10 255 Swaziland O-20 251 Sweden C-19 256 Switzerland E-18 257 Syria G-21 197 Tahiti N-13 147 Talwan, Republic of C-33 160 Tanganyika N-20 219 Tethad, Republic of J-19 125 Thailand C-29 262 Tukotai K-10 176 Tushetian Republic K-17 162 Tonga O-30 147 Tortola (Br.V.L.) J-9 242 Trinidad K-10 265 Turks and Caledos Islands H-9 185 Uganda L-20 191 Union of Soviet Socialist Republics D-22 282 United Arab Republic H-20 285 United States of America G-6 28 Upper Volta K-17 163 Uganda P-19 203 Venezuela K-9 271 Vietnam D-30 265 Virgin Islands (U.S.) J-10 243 Vuyeslavia F-19 286 Zanzibar M-21 220 Service year chart, page 32 The ticker and number symbol following the name of each country indicates the country's location on the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1964\",\"publication_year\":1964,\"publication_month\":null,\"start_offset\":4078,\"end_offset\":8054,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.579,\"scores\":{\"vector\":0.655,\"phrase\":1,\"boost\":0,\"final\":1.579},\"matched_terms\":[\"united\",\"states\",\"baptized\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8309\",\"chunk_id\":\"1254826\",\"chunk_index\":24,\"title\":\"Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8309/redirect?text=There%20is%20work%20to%20be%20done%20today%20and%2C%20by%20Jehovah's%20undeserved%20kindness%2C%20Jehovah's%20witnesses%20want%20to%20do%20that%20work%20of%20spreading%20the%20good%20news%20everywhere.%20Now%20is%20the\",\"excerpt\":\"There is work to be done today and, by Jehovah's undeserved kindness, Jehovah's witnesses want to do that work of spreading the good news everywhere. Now is the day of salvation. Now is the time to take your stand just as the three Hebrews did when they said to Nebuchadnezzar: \\\"Your gods are not the ones we are serving.\\\" (Dan. 3:18) Be like the apostles who walked in the footsteps of Christ Jesus. They were bold and said: \\\"We must obey God as ruler rather than men.\\\"\u2014Acts 5:29. Everyone who hears the everlasting good news should get well acquainted with it and study God's Word and then share in the declaration of it \\\"to every nation and tribe and tongue and people, saying in a loud voice: 'The Lord is my shepherd, I will not die; judgment by him has arrived, and so worship the One who made the heaven and the earth and sea and fountains of waters.'\\\" (Rev. 14:6, 7) This is not the time to put off your decision as to whom you will worship because of fear of pressure, persecution,\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1965\",\"publication_year\":1965,\"publication_month\":null,\"start_offset\":81786,\"end_offset\":85897,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.575,\"scores\":{\"vector\":0.651,\"phrase\":1,\"boost\":0,\"final\":1.575},\"matched_terms\":[\"united\",\"states\",\"baptized\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255184\",\"chunk_index\":25,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=The%20time%20must%20come%20in%20each%20one's%20life%20for%20him%20to%20make%20a%20decision%2C%20especially%20after%20reading%20and%20studying%20the%20Holy%20Scriptures.%20When%20you%20hear%20the%20call%2C%20%22Come%20after\",\"excerpt\":\"The time must come in each one's life for him to make a decision, especially after reading and studying the Holy Scriptures. When you hear the call, \\\"Come after me, and I will make you fishers of men,\\\" what will your answer be? All of Jehovah's baptized witnesses have made this decision; they want to be fishers of men, and they will be if 'they follow him.' \u2014Matt. 4:19. \\\"GOD'S SONS OF LIBERTY\\\" DISTRICT ASSEMBLY OF JEHOVAH'S WITNESSES In 1964 it was decided by the Society that Canada would be given special attention in 1966 by our arranging for a series of conventions from coast to coast. So for two years preparation was made for big Canadian assemblies, and Jehovah's witnesses were informed so that if they desired they could visit Canada during the summer of 1966. People from all parts of the United States showed they were happy that Canada was chosen as one of the principal countries in which to have international assemblies. Jehovah's witnesses came by the thousands! There was no\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":86859,\"end_offset\":90807,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.574,\"scores\":{\"vector\":0.65,\"phrase\":1,\"boost\":0,\"final\":1.574},\"matched_terms\":[\"united\",\"states\",\"baptized\",\"dedicated\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6829\",\"chunk_id\":\"1258131\",\"chunk_index\":52,\"title\":\"1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6829/redirect?text=A%20home%20Bible%20study%20was%20started%20and%20he%20also%20never%20failed%20to%20be%20present%20at%20the%20meetings.%20Thus%20he%20made%20good%20progress%20and%20within%20a%20short%20time%20he%20was%20baptized%20and%20be\",\"excerpt\":\"A home Bible study was started and he also never failed to be present at the meetings. Thus he made good progress and within a short time he was baptized and became a mature servant of the Most High. Often the creedal traditions have put a kind of superstitious fear in the hearts of the people, which makes the \u201csoil\u201d so hard that it seems difficult to plant the seed of truth. However, the following experience is certainly encouraging: A woman of good will decided to do away with all her Catholic things, a lot of which she had brought from a pilgrimage to Lourdes. Just when she was taking down from the wall a crucifix the woman living next door came in and, terrified, asked her: \u201cWhat are you doing?\u201d \u201cI am going to throw all this into the river Salzach,\u201d was the answer. \u201cYou are out of your senses,\u201d said the neighbor, and told her excitedly that a man who threw a stone against a crucifix soon thereafter caught his hand in a circular saw. \u201cYou will see,\u201d she said; \u201cyou will not survive\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1962\",\"publication_year\":1962,\"publication_month\":null,\"start_offset\":198218,\"end_offset\":202563,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.563,\"scores\":{\"vector\":0.641,\"phrase\":1,\"boost\":0,\"final\":1.563},\"matched_terms\":[\"united\",\"states\",\"baptized\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8309\",\"chunk_id\":\"1254833\",\"chunk_index\":31,\"title\":\"Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8309/redirect?text=However%2C%20he%20went%20on%20to%20say%3A%20%22Perhaps%20if%20I%20went%20along%20with%20you%20it%20would%20help.%20Would%20that%20be%20all%20right%3F%22%20Surprised%2C%20but%20happy%2C%20they%20accepted%20his%20offer.%20At%20each%20do\",\"excerpt\":\"However, he went on to say: \\\"Perhaps if I went along with you it would help. Would that be all right?\\\" Surprised, but happy, they accepted his offer. At each door he would knock and say: \\\"I have some people here who have a good message for you. Perhaps you might like to listen to them.\\\" Doors opened! A brief witness would be given. For two hours the superintendent accompanied them to a total of sixty-four doors. Twenty-eight magazines and six booklets were placed. A young man studying at a Chicago theological seminary was contacted by Jehovah's witnesses in the early spring of 1963. Before this he had had difficulty trying to harmonize traditional church teachings with the Bible. Reared a Methodist, he had from early childhood looked for a religion in which to pursue a career of the ministry, investigating everything from Congregationalists to Mennonites. He was able to recite long passages of Scripture and, when one of Jehovah's witnesses called on him and opened up to him an\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1965\",\"publication_year\":1965,\"publication_month\":null,\"start_offset\":107155,\"end_offset\":111005,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.387,\"scores\":{\"vector\":0,\"keyword\":0.545,\"phrase\":1,\"boost\":0,\"final\":1.387},\"matched_terms\":[\"baptized\",\"immersed\",\"dedicated\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8308\",\"chunk_id\":\"1258523\",\"chunk_index\":49,\"title\":\"Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8308/redirect?text=In%20the%20United%20States%20959%20brothers%20and%2079%20sisters%20were%20called%20to%20school%20during%20the%201963%20service%20year.%20This%20brought%20the%20total%20attending%20this%20school%20to%201%2C038%20for%20t\",\"excerpt\":\"In the United States 959 brothers and 79 sisters were called to school during the 1963 service year. This brought the total attending this school to 1,038 for the service year in the United States. Adding to this those already taking the course in the United States, 1,038 came to 3,328 other countries throughout the world are doing a good work too in training their overseers. We feel that the whole organization of Jehovah's witnesses is profiting through the good leadership the congregation servants give their fellow workers. There is no end to study on the part of any overseer, whether he goes to school or not. All of us have the obligation toward Jehovah to gain maturity and a sense of responsibility. We must into practice the things we have learned from that Word that will aid others to come to an appreciation of Jehovah's will and purpose. Each congregation throughout the world also has a theocratic ministry school where every member of the congregation has the opportunity of\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1964\",\"publication_year\":1964,\"publication_month\":null,\"start_offset\":179268,\"end_offset\":183695,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.38,\"scores\":{\"vector\":0,\"keyword\":0.545,\"phrase\":1,\"boost\":0,\"final\":1.38},\"matched_terms\":[\"baptized\",\"dedicated\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6829\",\"chunk_id\":\"1258177\",\"chunk_index\":98,\"title\":\"1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6829/redirect?text=A%20subscription%20was%20traded%20for%20a%20pair%20of%20pants%20for%20my%20child%3B%20one%20book%20each%20I%20traded%20for%20a%20hoe%2C%20wooden%20ladder%2C%20a%20machete%2C%20a%20chicken%2C%20four%20flower%20pots%20and%20a%20small%20\",\"excerpt\":\"A subscription was traded for a pair of pants for my child; one book each I traded for a hoe, wooden ladder, a machete, a chicken, four flower pots and a small blackboard to use in the Kingdom Hall. Larger combinations I traded for a wrist-watch strap, a \u2018huipil\u2019 (as the women\u2019s native blouses are called) and many other items. From all these placements I have a good many home Bible studies with those who gave up material things to acquire spiritual things.\u201d In Puerto Barrios a brother served as vacation pioneer for two months, and every afternoon he would leave home on his bicycle with his brief case. After a good many days a young woman clerk in the store asked the brother: \u201cWhere do you go every afternoon with your case? I am curious to know, because I have seen you leave every afternoon, even in the rain.\u201d The brother gave a brief explanation, with a promise to continue the explanation later. Several days later he left her two magazines and she asked him to speak to her mother,\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1962\",\"publication_year\":1962,\"publication_month\":null,\"start_offset\":361186,\"end_offset\":364874,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.329,\"scores\":{\"vector\":0,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.329},\"matched_terms\":[\"baptized\",\"dedicated\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6828\",\"chunk_id\":\"1257825\",\"chunk_index\":48,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6828/redirect?text=Teaching%20starts%20off%20with%20the%20use%20of%20simple%20stick%20sermons%2C%20which%20are%20neatly%20drawn%20on%20the%20blackboards%3B%20the%20drawings%20help%20tremendously%20to%20convey%20the%20thought%20to%20the\",\"excerpt\":\"Teaching starts off with the use of simple stick sermons, which are neatly drawn on the blackboards; the drawings help tremendously to convey the thought to the minds where often the spoken word might be misunderstood. Scriptures are drilled over and over again, and it is astonishing how many of these simple folk know up to a hundred Bible texts. A few hours each night of such concentrated study has brought remarkable maturity to a number of natives. Seven were recently baptized and many more are considering it. Four have now taken up the vacation pioneer work. Often the question has been asked, \u201cHow will the truth reach the natives in the inaccessible mountain villages of New Guinea?\u201d Now the question is being answered, for many of the boys receiving instruction at Rabaul plan, once they are mature and have mastered the reading and writing of English, to pioneer back in their native villages. NEW GUINEA Population: 1,224,003 Peak Publishers: 80 Ratio: 1 to 15,300 With three\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1961\",\"publication_year\":1961,\"publication_month\":null,\"start_offset\":173809,\"end_offset\":177841,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.324,\"scores\":{\"vector\":0,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.324},\"matched_terms\":[\"baptized\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255187\",\"chunk_index\":28,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=From%20one%20end%20of%20the%20country%20to%20another%2C%20from%20Halifax%2C%20to%20Montreal%2C%20to%20Winnipeg%20and%20to%20Vancouver%2C%20the%20radio%20stations%2C%20newspapers%20and%20other%20publicity%20outlets%20were\",\"excerpt\":\"From one end of the country to another, from Halifax, to Montreal, to Winnipeg and to Vancouver, the radio stations, newspapers and other publicity outlets were interested in this grand series of conveniences. In the six assemblies from Newfoundland across the country to Vancouver there were 118,314 in attendance at the public meetings and 1,429 was baptized in symbol of their dedication to do Jehovah's will. Jehovah's witnesses gave excellent support to the assembly in Montreal. Fifteen years ago Jehovah's witnesses were not very welcome in Montreal, but things have changed because of the fight for freedom that Jehovah's witnesses undertook, freedom to preach the good news to the people of Quebec. They won their cases in court, and now the whole atmosphere of Quebec is changed toward Jehovah's witnesses, and their convention was most welcome in the city of Montreal, two years earlier. In simultaneously, one in the French language and another in the English language. At the Marche\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":97800,\"end_offset\":101969,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.323,\"scores\":{\"vector\":0,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.323},\"matched_terms\":[\"baptized\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6828\",\"chunk_id\":\"1257802\",\"chunk_index\":25,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6828/redirect?text=It%20was%20a%20day%20that%20none%20who%20had%20the%20privilege%20of%20attending%20will%20forget%2C%20because%20here%20again%20we%20see%20God%E2%80%99s%20people%20building%20to%20the%20future%2C%20and%20everyone%20keeping%20upper\",\"excerpt\":\"It was a day that none who had the privilege of attending will forget, because here again we see God\u2019s people building to the future, and everyone keeping uppermost in his mind the need for greater knowledge, which is gained through education, and certainly the Society has provided the facilities for this. The New World society of Jehovah\u2019s witnesses is truly expanding, and every effort is being put forth by God\u2019s servants in the earth to use the things that he has given them to spread the good news of Jehovah\u2019s kingdom world-wide. Other facilities are also under construction in different parts of the world where the Society is erecting new branch offices, Bethel homes and printing plants so that adequate facilities will be on hand in these different countries to take care of the increase of work. What a joy it is to be associated with the New World society and to share in the prosperity of God\u2019s people! It was Samuel who said: \u201cAnd you must not turn aside to follow the unrealities\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1961\",\"publication_year\":1961,\"publication_month\":null,\"start_offset\":90054,\"end_offset\":94415,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.32,\"scores\":{\"vector\":0,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.32},\"matched_terms\":[\"baptized\",\"dedicated\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6830\",\"chunk_id\":\"1258304\",\"chunk_index\":40,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6830/redirect?text=The%20Gilead%20School%20in%20Brooklyn%2C%20New%20York%2C%20which%20covers%20a%20ten-month%20course%2C%20calls%20in%20circuit%20servants%2C%20district%20servants%2C%20branch%20servants%20and%20people%20from%20branch%20o\",\"excerpt\":\"The Gilead School in Brooklyn, New York, which covers a ten-month course, calls in circuit servants, district servants, branch servants and people from branch offices in all parts of the world and trains them in organization to a much higher degree than the Kingdom Ministry School. However, what is taught in the Kingdom Ministry School is also included in the ten-month course at Gilead School, so that everyone is fully acquainted with the main things that every overseer should know. The Kingdom Ministry School has certainly had Jehovah\u2019s rich blessing upon it, and the knowledge that the overseers are gaining is reflecting itself in the spiritual blessings received by the brothers in the various congregations throughout the world. Maturity on the part of the greater number of brothers is now being manifest, and this maturity can only be gained by studying the Word of God, which all people who are dedicated to Jehovah must do. So the Society has three fine schools in operation, the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1963\",\"publication_year\":1963,\"publication_month\":null,\"start_offset\":144193,\"end_offset\":148550,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.32,\"scores\":{\"vector\":0,\"keyword\":0.364,\"phrase\":1,\"boost\":0,\"final\":1.32},\"matched_terms\":[\"baptized\",\"dedicated\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8309\",\"chunk_id\":\"1254835\",\"chunk_index\":33,\"title\":\"Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8309/redirect?text=REPORT%20ON%20OTHER%20TERRITORIES%20UNDER%20THE%20UNITED%20STATES%20BRANCH%20It%20is%20good%20to%20see%20another%20fine%20witness%20given%20in%20some%20of%20the%20outlying%20territories%20under%20the%20jurisdicti\",\"excerpt\":\"REPORT ON OTHER TERRITORIES UNDER THE UNITED STATES BRANCH It is good to see another fine witness given in some of the outlying territories under the jurisdiction of the United States branch. Here are some experiences on what is going on in Bermuda, Guam, Saipan and Sudan. BERMUDA Peak Publishers: 108 Population: 50,000 Ratio: 1 to 463 Many times persons are helped in some indirect way as they study the Scriptures with Jehovah's witnesses. A person who had a bad speech problem had to write her name before it could be understood. However, magazines were placed and a study started. It was quite noticeable that the woman stuttered less and less each week and was finally able to express herself more clearly. She was soon attending meetings, and after four months of study she was participating in the house-to-house ministry. Now she has no difficulty in giving a good magazine presentation and makes many placements. Due to her interest, a study is also being held with her sister, who now\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1965\",\"publication_year\":1965,\"publication_month\":null,\"start_offset\":114404,\"end_offset\":118119,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.3,\"scores\":{\"vector\":0,\"keyword\":0.273,\"phrase\":1,\"boost\":0,\"final\":1.3},\"matched_terms\":[\"baptized\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6830\",\"chunk_id\":\"1258473\",\"chunk_index\":209,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6830/redirect?text=HONDURAS%3A%20Apartado%20147%2C%20Tegucigalpa.%20HONG%20KONG%3A%20312%20Prince%20Edward%20Rd.%2C%20Second%20Floor%2C%20Kowloon.%20ICELAND%3A%20P.O.%20Box%20251%2C%20Reykjavik.%20INDIA%3A%20South%20Avenue%2C%20Santa%20Cruz%2C\",\"excerpt\":\"HONDURAS: Apartado 147, Tegucigalpa. HONG KONG: 312 Prince Edward Rd., Second Floor, Kowloon. ICELAND: P.O. Box 251, Reykjavik. INDIA: South Avenue, Santa Cruz, Bombay 54. INDONESIA: Kotakpos 2105, Djakarta. ITALY: Via Monte Maloia 32 (Monte Sacro), Rome. JAMAICA, W.I.: 41 Trafalgar Rd., Kingston 10. JAPAN: 1 Toyooka-Cho, Shiba-Mita, Minato-Ku, Tokyo. KOREA: P.O. Box 7, Sodaemun-ku P.O., Seoul. LEBANON: P.O. Box 1122, Beirut. LEEWARD ISLANDS, W.I.: Box 119, St. Johns, Antigua. LIBERIA: P.O. Box 171, Monrovia. LUXEMBOURG: rue Antoine Meyer 14, G.D. Luxembourg. MAURITIUS: 12 rue Rev. Lebrun, Rose Hill. MEXICO: Calzada Melchor Ocampo 71, Mexico 4, D.F. MOROCCO: W. Malenfant, B.P. 1028 Principal, Tangier., NETHERLANDS: Koningslaan 1, Amsterdam-Z. NETHERLANDS ANTILLES: Pietermaaiweg 152, Willemstad, Curacao. NEWFOUNDLAND, CANADA: 239 Pennywell Rd., St. John\u2019s. NEW ZEALAND: 621 New North Rd., Auckland S.W. 1. NICARAGUA: Apartado 183, Managua, D.N. NIGERIA, WEST AFRICA: P.O. Box 194, Yaba,\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1963\",\"publication_year\":1963,\"publication_month\":null,\"start_offset\":753544,\"end_offset\":755650,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255315\",\"chunk_index\":156,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=The%20leading%20newspaper%20of%20the%20Azores%20Islands%20recently%20published%20an%20article%20on%20the%20front%20page%20entitled%20%22The%20Christian%20Disinterest%20in%20the%20Defense%20of%20the%20Church%2C%22%20i\",\"excerpt\":\"The leading newspaper of the Azores Islands recently published an article on the front page entitled \\\"The Christian Disinterest in the Defense of the Church,\\\" in which it lamented the condition of the Catholic church and then went on to say: \\\"The Church in the Azores is persecuted by sects that teach error in the Church, and the Fatherland, . . . The carriers of this discord go from door to door as Jebovah's Witnesses.\\\" Babylon the Great sees its walls tumbling down around it and viciously lashes out against a handful of Witnesses who offer refuge to lovers of the Bible. In its attack it uses everything within reach, including the hand of the State. The police have been goaded to take action against the Witnesses, and interested persons have been warned not to study with us. This has caused a weeding out of those less interested as well as a firmer stand by those who are really God's \\\"sheep.\\\" Brother B\u2014\u2014 was given notice to appear before the local police and was detained for several\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":573855,\"end_offset\":576795,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258811\",\"chunk_index\":157,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=Once%20while%20the%20sister%20was%20looking%20up%20information%20in%20one%20of%20the%20bound%20volumes%20for%20him%2C%20he%20chanced%20to%20see%20the%20article%20%22Training%20for%20Violence%22%20and%20read%20it.%20Being%20a\",\"excerpt\":\"Once while the sister was looking up information in one of the bound volumes for him, he chanced to see the article \\\"Training for Violence\\\" and read it. Being a keen judoist, he was surprised to see how a Christian should view such violence, which he thought was sport. The next day he told his mother that he had given up judo. His mother was glad, because it had cost a lot of money. He recently attended his first circuit assembly and is making fine progress. ASCENSION ISLAND Population: 2,000 Peak Publishers: 1 Ratio: 1 to 2,000 Although this small island of approximately 37 square miles formerly only had a population of around 300, the population has grown to over 2,000 in recent years. With the United States Airforce Missile test center and other companies on the island, many people have been sent here by their companies and others have come, interested in making money. The majority are men, but now some are bringing their families with them and are planning to stay for longer\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":568115,\"end_offset\":571258,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258683\",\"chunk_index\":29,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=Twenty-six%20two-week%20sessions%20have%20been%20held%20during%20the%20fiscal%20year%2C%20and%2C%201%2C299%20students%20finished%20the%20course.%20Of%20these%20students%20443%20were%20congregation%20overseers%2C%20\",\"excerpt\":\"Twenty-six two-week sessions have been held during the fiscal year, and, 1,299 students finished the course. Of these students 443 were congregation overseers, 833 were assistant congregation overseers, and 23 were Bible study servants. So far, 9,122 individuals have completed the course in the Kingdom Ministry School in the United States. We are equipped themselves to serve in a much better way in the congregations where they have been assigned. Due to the press of work at the printing plant in Brooklyn, which furnishes magazines, bound books and Bibles for all parts of the earth, and because more personnel was needed to meet the demand for literature, the Society decided to transfer the Kingdom Ministry School from Brooklyn, New York, to the Society's headquarter building in Pittsburgh, Pennsylvania, at 4100 Bigelow Boulevard. So during the 1969 service year, beginning with September 8, 1968, the Kingdom Ministry School has been in operation in Pittsburgh. This will continue until\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":103255,\"end_offset\":106551,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6827\",\"chunk_id\":\"1257609\",\"chunk_index\":44,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6827/redirect?text=The%20Bethel%20family%20in%20the%20United%20States%20appreciates%20very%2C%20very%20much%20their%20glorious%20treasure%20of%20service%20and%20are%20grateful%20that%20they%20can%20assist%20their%20brothers%20in%20al\",\"excerpt\":\"The Bethel family in the United States appreciates very, very much their glorious treasure of service and are grateful that they can assist their brothers in all parts of the world by furnishing them with Bibles, magazines, booklets, books, tracts and any other thing that is needed for the preaching of this good news of the Kingdom. Some interesting field experiences have occurred in the United States and these are set out in this report along with the results of the accomplishments at the printing plant at 117 Adams Street in Brooklyn. On learning that the stirring Resolution passed at the Divine Will International Assembly would be widely distributed, all publishers and pioneers anxiously looked forward to December. From the first of the month till all Resolution tracts were put out, all shared wholeheartedly in the distribution. It was suggested by the Society that publishers give a brief introduction, place the Resolution in the hand of the householder and encourage him to read\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1960\",\"publication_year\":1960,\"publication_month\":null,\"start_offset\":159783,\"end_offset\":163091,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6828\",\"chunk_id\":\"1257814\",\"chunk_index\":37,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6828/redirect?text=%E2%80%9CWhat%20a%20sense%20of%20security%20we%20have%20gained%20in%20coming%20to%20know%20Jehovah%E2%80%99s%20goodness%20more%20fully.%20Perfect%20and%20practical%E2%80%94so%20Jehovah's%20Word%20has%20proved%20to%20be.%20Our%20faith%20ha\",\"excerpt\":\"\u201cWhat a sense of security we have gained in coming to know Jehovah\u2019s goodness more fully. Perfect and practical\u2014so Jehovah's Word has proved to be. Our faith has grown as we have seen the Bible\u2019s complete harmony. But what strengthens faith more than seeing its principles in action? Nothing! Not only have we been taught the theory, but we have observed living examples of how Bible principles applied earnestly smooth out an amazing number of wrinkles in the lives of imperfect creatures. The fact that Jehovah thus reveals himself to us who are mere humans causes us to be deeply grateful.\u201d The weather for the Saturday and Sunday sessions was sunny, enabling the weekend's activities to be a veritable festival amidst the lawns, gardens and pine groves of Gilead and by its water courses. For the Saturday evening session 3,655 assembled, and for Sunday 5,684 came from many parts of Canada and the United States. Brother M. G. Henschel gave the principal graduation address, in view of Brother\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1961\",\"publication_year\":1961,\"publication_month\":null,\"start_offset\":133590,\"end_offset\":137611,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6830\",\"chunk_id\":\"1258464\",\"chunk_index\":200,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6830/redirect?text=Now%2C%20after%20twenty%20years%20of%20faithful%20work%2C%20believing%20and%20trying%20to%20accomplish%20Jesus%E2%80%99%20command%20to%20go%20and%20disciple%20people%20of%20all%20nations%2C%20they%20have%20succeeded%20in%20get\",\"excerpt\":\"Now, after twenty years of faithful work, believing and trying to accomplish Jesus\u2019 command to go and disciple people of all nations, they have succeeded in getting into 189 different countries, islands, protectorates and colonies in different parts of the world. During this twenty-year period there have been years of large increases in gathering together the people of goodwill, and in other years the increases were small. But, regardless, in favorable or unfavorable season they have \u201cendured a great contest under suffering\u201d and have not drawn back but have diligently pressed on. When we reflect on the work performed in 1942 we find it was done by 106,000 witnesses of Jehovah. These ministered to all sorts of people throughout the world, even during the years of the second world war. Because of their diligence, in ten years\u2019 time the organization grew to 426,704 ministers preaching regularly every month. This meant that by 1952 there was an increase of 320,704 regular ministers over\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1963\",\"publication_year\":1963,\"publication_month\":null,\"start_offset\":723734,\"end_offset\":727267,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255403\",\"chunk_index\":40,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=Under%20the%20branch%20office%20reports%20you%20will%20find%20islands%20or%20territories%20listed%20over%20which%20the%20branch%20office%20has%20jurisdiction.%20For%20example%2C%20you%20have%20just%20finished%20r\",\"excerpt\":\"Under the branch office reports you will find islands or territories listed over which the branch office has jurisdiction. For example, you have just finished reading the report for the United States. Under the jurisdiction of the Brooklyn branch office in the United States are Bermuda, Guam, Ponape, Saipan and Truk. Therefore, reports on these places follow the United States report. BERMUDA Population: 47,000 Peak Publishers: 97 Ratio: 1 to 484 The highlight of the year was the \\\"Disciple-making\\\" District Assembly held in Bermuda August 3-6. There were approximately 150 brothers in attendance from the United States, and one group from Long Island, New York, was assigned to put on one of the Scriptural dramas, much to the enjoyment of the brothers present for the assembly. It is quite an undertaking for one congregation, which averaged 90 publishers during the service year, to put on an entire district assembly program, so the brothers in Bermuda were glad to have some qualified\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":141459,\"end_offset\":145108,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8308\",\"chunk_id\":\"1258498\",\"chunk_index\":24,\"title\":\"Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8308/redirect?text=The%20branch%20offices%20in%20twenty-two%20places%20cooperated%20fully%20with%20the%20office%20of%20the%20president%20in%20working%20out%20all%20the%20problems%20pertaining%20to%20the%20convention%20location%2C\",\"excerpt\":\"The branch offices in twenty-two places cooperated fully with the office of the president in working out all the problems pertaining to the convention location, housing delegates, transportation and arranging for world travelers to share in the field service and seeing points of interest, especially those pertaining to religion. Due to the splendid cooperation of all the brothers and the diligent effort put forth by all the branch offices of the Society the \\\"Everlasting Good News\\\" Assembly proved to be a huge success. Unless a person shared in all the work that went into arranging this Around-the-World Assembly it would be difficult to comprehend the many details that had to be cared for and the great amount of time and effort that went into making the arrangements. The president of the Society made a preliminary trip around the world in December, 1962, visiting all but four of the convention branches to work out the final details with the branch servants and their assistants. The\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1964\",\"publication_year\":1964,\"publication_month\":null,\"start_offset\":85499,\"end_offset\":89174,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]}],\"result_count\":25,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"United States\" baptized OR immersed OR dedicated",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "6829",
+            "chunk_id": "1258111",
+            "chunk_index": 32,
+            "title": "1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6829/redirect?text=And%20many%20other%20nationalities%20were%20represented.%20It%20was%20a%20fine%20assembly%20and%20the%20weather%20was%20ideal.%20One%20of%20the%20things%20that%20brought%20great%20joy%20to%20Jehovah%E2%80%99s%20witnesses",
+            "excerpt": "And many other nationalities were represented. It was a fine assembly and the weather was ideal. One of the things that brought great joy to Jehovah\u2019s witnesses was that at this assembly about 9 percent of those in attendance were baptized. One thousand two hundred and three symbolized their dedication to the doing of Jehovah\u2019s will. Percentage-wise this was by far greater than any of the other assemblies held during this summer of 1961. This brought to a close the six wonderful assemblies in Europe, and then the delegates started for home. There was still a series of four assemblies to be held in the United States: Oklahoma City, Omaha, Milwaukee and San Francisco. All of these proved to be most successful. The grandstands, auditoriums and other facilities all proved to be just about large enough to handle the crowds, with the exception of Milwaukee. Here every accommodation that Jehovah\u2019s witnesses could rent in the heart of the city, the Arena, the Auditorium, and many other\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1962",
+            "publication_year": 1962,
+            "publication_month": null,
+            "start_offset": 116420,
+            "end_offset": 119358,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.696,
+            "scores": {
+              "vector": 0.649,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.696
+            },
+            "matched_terms": [
+              "baptized",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8310",
+            "chunk_id": "1255004",
+            "chunk_index": 27,
+            "title": "Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8310/redirect?text=A%20revised%20edition%20of%20the%20booklet%20%22This%20Good%20News%20of%20the%20Kingdom%22%20was%20also%20released%20in%20English%20and%20Spanish%20at%20the%20New%20York%20assembly.%20This%20too%20was%20greatly%20appreci",
+            "excerpt": "A revised edition of the booklet \"This Good News of the Kingdom\" was also released in English and Spanish at the New York assembly. This too was greatly appreciated by those in attendance. The series of conventions throughout the Northern Hemisphere that began in June of 1965 and ended in August revealed that 614,334 persons attended the public meeting and 11,126 individuals were baptized in symbol of having dedicated their lives to the doing of Jehovah's will. This series of \"Word of Truth\" conventions will now continue throughout other parts of the world, and by next spring all of Jehovah's witnesses around the earth will have had the opportunity of learning the fine truths that were brought out by the talks and demonstrations. All will have a greater appreciation of the Word of truth, the Holy Bible, and will know that it is sharper than any two-eledged sword. They will realize, too, that it is their responsibility to use the Word of God daily in preaching the good news of the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1966",
+            "publication_year": 1966,
+            "publication_month": null,
+            "start_offset": 94173,
+            "end_offset": 98356,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.687,
+            "scores": {
+              "vector": 0.65,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.687
+            },
+            "matched_terms": [
+              "baptized",
+              "dedicated",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6827",
+            "chunk_id": "1257593",
+            "chunk_index": 28,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6827/redirect?text=Many%20newly%20associated%20persons%20came%20to%20the%20various%20assemblies%20throughout%20the%20world.%20In%20the%20United%20States%20alone%20there%20were%204%2C890%20persons%20who%20symbolized%20their%20dedi",
+            "excerpt": "Many newly associated persons came to the various assemblies throughout the world. In the United States alone there were 4,890 persons who symbolized their dedication to Jehovah God by water baptism. Arrangements were made at all the conventions throughout the world to baptize those persons who had dedicated their lives to Jehovah God and had declared themselves as wanting to do the divine will to the honor and glory of Jehovah\u2019s name. RESPONSIBILITY OF OVERSEERS With persons associating themselves with Jehovah\u2019s witnesses in the tens of thousands each year it places a great responsibility upon those who are overseers in the congregations of God\u2019s people to see to it that these newly interested ones come to an accurate knowledge of the truth. All overseers among Jehovah\u2019s witnesses should appreciate what Peter said: \u201cMay undeserved kindness and peace be increased to you by an accurate knowledge of God and of Jesus our Lord, forasmuch as his divine power has given us freely all the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1960",
+            "publication_year": 1960,
+            "publication_month": null,
+            "start_offset": 101602,
+            "end_offset": 105466,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.606,
+            "scores": {
+              "vector": 0.692,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.606
+            },
+            "matched_terms": [
+              "united",
+              "states",
+              "dedicated"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6827",
+            "chunk_id": "1257566",
+            "chunk_index": 1,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6827/redirect?text=Qatar%20....................%20200%20Union%20of%20Soviet%20Socialist%20Romania%20.................%20308%20Republics%20St.%20Croix%2C%20V.1.............%20253%20United%20Arab%20Republic%20....%20St.%20E",
+            "excerpt": "Qatar .................... 200 Union of Soviet Socialist Romania ................. 308 Republics St. Croix, V.1............. 253 United Arab Republic .... St. Eustatius, N.W.1......201 United States of America . St. Helena ................261 Uruguay St. John, V.l.............. 253 Venezuela St. Kitts ............ 204 Vietnam St. Lucia ................. 237 Yugoslavia Service year chart, page 36 Pictures: new addition to Brooklyn Bethel home, and new branch office in London, England, insert after page 64; new branch offices in Paris, France, and Wiesbaden, Germany, insert after day\u2019s text and comment for June 25 I960 YEARBOOK of Jehovah's Witnesses Religious organizations, such as the Protestant and the Catholic, make much ado about ordaining their clergy. A pastor of a congregation must have first studied in a theological seminary for a number of years, and after he graduates then he is presumed ready to enter the clergy class. Now comes an elaborate ceremony with much pomp and\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1960",
+            "publication_year": 1960,
+            "publication_month": null,
+            "start_offset": 4098,
+            "end_offset": 8496,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.602,
+            "scores": {
+              "vector": 0.695,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.602
+            },
+            "matched_terms": [
+              "united",
+              "states",
+              "baptized"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8308",
+            "chunk_id": "1258475",
+            "chunk_index": 1,
+            "title": "Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8308/redirect?text=Salapan%20F-36%2090%20Samara%2C%20American%20N-49%20143%20Toum%20L-12%20241%20Sarawak%20F-30%20241%20Souagat%2C%20Republic%20of%20K-15%20156%20Sierra%20Leone%20K-15%20143%20Singapore%20F-28%20245%20Singapore%20Island",
+            "excerpt": "Salapan F-36 90 Samara, American N-49 143 Toum L-12 241 Sarawak F-30 241 Souagat, Republic of K-15 156 Sierra Leone K-15 143 Singapore F-28 245 Singapore Islands L-96 Somalia L-12 183 South African P-19 247 South-West Africa N-18 251 Safia F-16 253 Saira K-20 194 Sarasin K-10 255 Swaziland O-20 251 Sweden C-19 256 Switzerland E-18 257 Syria G-21 197 Tahiti N-13 147 Talwan, Republic of C-33 160 Tanganyika N-20 219 Tethad, Republic of J-19 125 Thailand C-29 262 Tukotai K-10 176 Tushetian Republic K-17 162 Tonga O-30 147 Tortola (Br.V.L.) J-9 242 Trinidad K-10 265 Turks and Caledos Islands H-9 185 Uganda L-20 191 Union of Soviet Socialist Republics D-22 282 United Arab Republic H-20 285 United States of America G-6 28 Upper Volta K-17 163 Uganda P-19 203 Venezuela K-9 271 Vietnam D-30 265 Virgin Islands (U.S.) J-10 243 Vuyeslavia F-19 286 Zanzibar M-21 220 Service year chart, page 32 The ticker and number symbol following the name of each country indicates the country's location on the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1964",
+            "publication_year": 1964,
+            "publication_month": null,
+            "start_offset": 4078,
+            "end_offset": 8054,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.579,
+            "scores": {
+              "vector": 0.655,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.579
+            },
+            "matched_terms": [
+              "united",
+              "states",
+              "baptized"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8309",
+            "chunk_id": "1254826",
+            "chunk_index": 24,
+            "title": "Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8309/redirect?text=There%20is%20work%20to%20be%20done%20today%20and%2C%20by%20Jehovah's%20undeserved%20kindness%2C%20Jehovah's%20witnesses%20want%20to%20do%20that%20work%20of%20spreading%20the%20good%20news%20everywhere.%20Now%20is%20the",
+            "excerpt": "There is work to be done today and, by Jehovah's undeserved kindness, Jehovah's witnesses want to do that work of spreading the good news everywhere. Now is the day of salvation. Now is the time to take your stand just as the three Hebrews did when they said to Nebuchadnezzar: \"Your gods are not the ones we are serving.\" (Dan. 3:18) Be like the apostles who walked in the footsteps of Christ Jesus. They were bold and said: \"We must obey God as ruler rather than men.\"\u2014Acts 5:29. Everyone who hears the everlasting good news should get well acquainted with it and study God's Word and then share in the declaration of it \"to every nation and tribe and tongue and people, saying in a loud voice: 'The Lord is my shepherd, I will not die; judgment by him has arrived, and so worship the One who made the heaven and the earth and sea and fountains of waters.'\" (Rev. 14:6, 7) This is not the time to put off your decision as to whom you will worship because of fear of pressure, persecution,\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1965",
+            "publication_year": 1965,
+            "publication_month": null,
+            "start_offset": 81786,
+            "end_offset": 85897,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.575,
+            "scores": {
+              "vector": 0.651,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.575
+            },
+            "matched_terms": [
+              "united",
+              "states",
+              "baptized"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255184",
+            "chunk_index": 25,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=The%20time%20must%20come%20in%20each%20one's%20life%20for%20him%20to%20make%20a%20decision%2C%20especially%20after%20reading%20and%20studying%20the%20Holy%20Scriptures.%20When%20you%20hear%20the%20call%2C%20%22Come%20after",
+            "excerpt": "The time must come in each one's life for him to make a decision, especially after reading and studying the Holy Scriptures. When you hear the call, \"Come after me, and I will make you fishers of men,\" what will your answer be? All of Jehovah's baptized witnesses have made this decision; they want to be fishers of men, and they will be if 'they follow him.' \u2014Matt. 4:19. \"GOD'S SONS OF LIBERTY\" DISTRICT ASSEMBLY OF JEHOVAH'S WITNESSES In 1964 it was decided by the Society that Canada would be given special attention in 1966 by our arranging for a series of conventions from coast to coast. So for two years preparation was made for big Canadian assemblies, and Jehovah's witnesses were informed so that if they desired they could visit Canada during the summer of 1966. People from all parts of the United States showed they were happy that Canada was chosen as one of the principal countries in which to have international assemblies. Jehovah's witnesses came by the thousands! There was no\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 86859,
+            "end_offset": 90807,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.574,
+            "scores": {
+              "vector": 0.65,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.574
+            },
+            "matched_terms": [
+              "united",
+              "states",
+              "baptized",
+              "dedicated"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6829",
+            "chunk_id": "1258131",
+            "chunk_index": 52,
+            "title": "1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6829/redirect?text=A%20home%20Bible%20study%20was%20started%20and%20he%20also%20never%20failed%20to%20be%20present%20at%20the%20meetings.%20Thus%20he%20made%20good%20progress%20and%20within%20a%20short%20time%20he%20was%20baptized%20and%20be",
+            "excerpt": "A home Bible study was started and he also never failed to be present at the meetings. Thus he made good progress and within a short time he was baptized and became a mature servant of the Most High. Often the creedal traditions have put a kind of superstitious fear in the hearts of the people, which makes the \u201csoil\u201d so hard that it seems difficult to plant the seed of truth. However, the following experience is certainly encouraging: A woman of good will decided to do away with all her Catholic things, a lot of which she had brought from a pilgrimage to Lourdes. Just when she was taking down from the wall a crucifix the woman living next door came in and, terrified, asked her: \u201cWhat are you doing?\u201d \u201cI am going to throw all this into the river Salzach,\u201d was the answer. \u201cYou are out of your senses,\u201d said the neighbor, and told her excitedly that a man who threw a stone against a crucifix soon thereafter caught his hand in a circular saw. \u201cYou will see,\u201d she said; \u201cyou will not survive\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1962",
+            "publication_year": 1962,
+            "publication_month": null,
+            "start_offset": 198218,
+            "end_offset": 202563,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.563,
+            "scores": {
+              "vector": 0.641,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.563
+            },
+            "matched_terms": [
+              "united",
+              "states",
+              "baptized"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8309",
+            "chunk_id": "1254833",
+            "chunk_index": 31,
+            "title": "Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8309/redirect?text=However%2C%20he%20went%20on%20to%20say%3A%20%22Perhaps%20if%20I%20went%20along%20with%20you%20it%20would%20help.%20Would%20that%20be%20all%20right%3F%22%20Surprised%2C%20but%20happy%2C%20they%20accepted%20his%20offer.%20At%20each%20do",
+            "excerpt": "However, he went on to say: \"Perhaps if I went along with you it would help. Would that be all right?\" Surprised, but happy, they accepted his offer. At each door he would knock and say: \"I have some people here who have a good message for you. Perhaps you might like to listen to them.\" Doors opened! A brief witness would be given. For two hours the superintendent accompanied them to a total of sixty-four doors. Twenty-eight magazines and six booklets were placed. A young man studying at a Chicago theological seminary was contacted by Jehovah's witnesses in the early spring of 1963. Before this he had had difficulty trying to harmonize traditional church teachings with the Bible. Reared a Methodist, he had from early childhood looked for a religion in which to pursue a career of the ministry, investigating everything from Congregationalists to Mennonites. He was able to recite long passages of Scripture and, when one of Jehovah's witnesses called on him and opened up to him an\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1965",
+            "publication_year": 1965,
+            "publication_month": null,
+            "start_offset": 107155,
+            "end_offset": 111005,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.387,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.545,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.387
+            },
+            "matched_terms": [
+              "baptized",
+              "immersed",
+              "dedicated",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8308",
+            "chunk_id": "1258523",
+            "chunk_index": 49,
+            "title": "Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8308/redirect?text=In%20the%20United%20States%20959%20brothers%20and%2079%20sisters%20were%20called%20to%20school%20during%20the%201963%20service%20year.%20This%20brought%20the%20total%20attending%20this%20school%20to%201%2C038%20for%20t",
+            "excerpt": "In the United States 959 brothers and 79 sisters were called to school during the 1963 service year. This brought the total attending this school to 1,038 for the service year in the United States. Adding to this those already taking the course in the United States, 1,038 came to 3,328 other countries throughout the world are doing a good work too in training their overseers. We feel that the whole organization of Jehovah's witnesses is profiting through the good leadership the congregation servants give their fellow workers. There is no end to study on the part of any overseer, whether he goes to school or not. All of us have the obligation toward Jehovah to gain maturity and a sense of responsibility. We must into practice the things we have learned from that Word that will aid others to come to an appreciation of Jehovah's will and purpose. Each congregation throughout the world also has a theocratic ministry school where every member of the congregation has the opportunity of\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1964",
+            "publication_year": 1964,
+            "publication_month": null,
+            "start_offset": 179268,
+            "end_offset": 183695,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.38,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.545,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.38
+            },
+            "matched_terms": [
+              "baptized",
+              "dedicated",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6829",
+            "chunk_id": "1258177",
+            "chunk_index": 98,
+            "title": "1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6829/redirect?text=A%20subscription%20was%20traded%20for%20a%20pair%20of%20pants%20for%20my%20child%3B%20one%20book%20each%20I%20traded%20for%20a%20hoe%2C%20wooden%20ladder%2C%20a%20machete%2C%20a%20chicken%2C%20four%20flower%20pots%20and%20a%20small%20",
+            "excerpt": "A subscription was traded for a pair of pants for my child; one book each I traded for a hoe, wooden ladder, a machete, a chicken, four flower pots and a small blackboard to use in the Kingdom Hall. Larger combinations I traded for a wrist-watch strap, a \u2018huipil\u2019 (as the women\u2019s native blouses are called) and many other items. From all these placements I have a good many home Bible studies with those who gave up material things to acquire spiritual things.\u201d In Puerto Barrios a brother served as vacation pioneer for two months, and every afternoon he would leave home on his bicycle with his brief case. After a good many days a young woman clerk in the store asked the brother: \u201cWhere do you go every afternoon with your case? I am curious to know, because I have seen you leave every afternoon, even in the rain.\u201d The brother gave a brief explanation, with a promise to continue the explanation later. Several days later he left her two magazines and she asked him to speak to her mother,\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1962",
+            "publication_year": 1962,
+            "publication_month": null,
+            "start_offset": 361186,
+            "end_offset": 364874,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.329,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.329
+            },
+            "matched_terms": [
+              "baptized",
+              "dedicated",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6828",
+            "chunk_id": "1257825",
+            "chunk_index": 48,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6828/redirect?text=Teaching%20starts%20off%20with%20the%20use%20of%20simple%20stick%20sermons%2C%20which%20are%20neatly%20drawn%20on%20the%20blackboards%3B%20the%20drawings%20help%20tremendously%20to%20convey%20the%20thought%20to%20the",
+            "excerpt": "Teaching starts off with the use of simple stick sermons, which are neatly drawn on the blackboards; the drawings help tremendously to convey the thought to the minds where often the spoken word might be misunderstood. Scriptures are drilled over and over again, and it is astonishing how many of these simple folk know up to a hundred Bible texts. A few hours each night of such concentrated study has brought remarkable maturity to a number of natives. Seven were recently baptized and many more are considering it. Four have now taken up the vacation pioneer work. Often the question has been asked, \u201cHow will the truth reach the natives in the inaccessible mountain villages of New Guinea?\u201d Now the question is being answered, for many of the boys receiving instruction at Rabaul plan, once they are mature and have mastered the reading and writing of English, to pioneer back in their native villages. NEW GUINEA Population: 1,224,003 Peak Publishers: 80 Ratio: 1 to 15,300 With three\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1961",
+            "publication_year": 1961,
+            "publication_month": null,
+            "start_offset": 173809,
+            "end_offset": 177841,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.324,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.324
+            },
+            "matched_terms": [
+              "baptized",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255187",
+            "chunk_index": 28,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=From%20one%20end%20of%20the%20country%20to%20another%2C%20from%20Halifax%2C%20to%20Montreal%2C%20to%20Winnipeg%20and%20to%20Vancouver%2C%20the%20radio%20stations%2C%20newspapers%20and%20other%20publicity%20outlets%20were",
+            "excerpt": "From one end of the country to another, from Halifax, to Montreal, to Winnipeg and to Vancouver, the radio stations, newspapers and other publicity outlets were interested in this grand series of conveniences. In the six assemblies from Newfoundland across the country to Vancouver there were 118,314 in attendance at the public meetings and 1,429 was baptized in symbol of their dedication to do Jehovah's will. Jehovah's witnesses gave excellent support to the assembly in Montreal. Fifteen years ago Jehovah's witnesses were not very welcome in Montreal, but things have changed because of the fight for freedom that Jehovah's witnesses undertook, freedom to preach the good news to the people of Quebec. They won their cases in court, and now the whole atmosphere of Quebec is changed toward Jehovah's witnesses, and their convention was most welcome in the city of Montreal, two years earlier. In simultaneously, one in the French language and another in the English language. At the Marche\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 97800,
+            "end_offset": 101969,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.323,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.323
+            },
+            "matched_terms": [
+              "baptized",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6828",
+            "chunk_id": "1257802",
+            "chunk_index": 25,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6828/redirect?text=It%20was%20a%20day%20that%20none%20who%20had%20the%20privilege%20of%20attending%20will%20forget%2C%20because%20here%20again%20we%20see%20God%E2%80%99s%20people%20building%20to%20the%20future%2C%20and%20everyone%20keeping%20upper",
+            "excerpt": "It was a day that none who had the privilege of attending will forget, because here again we see God\u2019s people building to the future, and everyone keeping uppermost in his mind the need for greater knowledge, which is gained through education, and certainly the Society has provided the facilities for this. The New World society of Jehovah\u2019s witnesses is truly expanding, and every effort is being put forth by God\u2019s servants in the earth to use the things that he has given them to spread the good news of Jehovah\u2019s kingdom world-wide. Other facilities are also under construction in different parts of the world where the Society is erecting new branch offices, Bethel homes and printing plants so that adequate facilities will be on hand in these different countries to take care of the increase of work. What a joy it is to be associated with the New World society and to share in the prosperity of God\u2019s people! It was Samuel who said: \u201cAnd you must not turn aside to follow the unrealities\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1961",
+            "publication_year": 1961,
+            "publication_month": null,
+            "start_offset": 90054,
+            "end_offset": 94415,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.32,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.32
+            },
+            "matched_terms": [
+              "baptized",
+              "dedicated",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6830",
+            "chunk_id": "1258304",
+            "chunk_index": 40,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6830/redirect?text=The%20Gilead%20School%20in%20Brooklyn%2C%20New%20York%2C%20which%20covers%20a%20ten-month%20course%2C%20calls%20in%20circuit%20servants%2C%20district%20servants%2C%20branch%20servants%20and%20people%20from%20branch%20o",
+            "excerpt": "The Gilead School in Brooklyn, New York, which covers a ten-month course, calls in circuit servants, district servants, branch servants and people from branch offices in all parts of the world and trains them in organization to a much higher degree than the Kingdom Ministry School. However, what is taught in the Kingdom Ministry School is also included in the ten-month course at Gilead School, so that everyone is fully acquainted with the main things that every overseer should know. The Kingdom Ministry School has certainly had Jehovah\u2019s rich blessing upon it, and the knowledge that the overseers are gaining is reflecting itself in the spiritual blessings received by the brothers in the various congregations throughout the world. Maturity on the part of the greater number of brothers is now being manifest, and this maturity can only be gained by studying the Word of God, which all people who are dedicated to Jehovah must do. So the Society has three fine schools in operation, the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1963",
+            "publication_year": 1963,
+            "publication_month": null,
+            "start_offset": 144193,
+            "end_offset": 148550,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.32,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.364,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.32
+            },
+            "matched_terms": [
+              "baptized",
+              "dedicated",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8309",
+            "chunk_id": "1254835",
+            "chunk_index": 33,
+            "title": "Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8309/redirect?text=REPORT%20ON%20OTHER%20TERRITORIES%20UNDER%20THE%20UNITED%20STATES%20BRANCH%20It%20is%20good%20to%20see%20another%20fine%20witness%20given%20in%20some%20of%20the%20outlying%20territories%20under%20the%20jurisdicti",
+            "excerpt": "REPORT ON OTHER TERRITORIES UNDER THE UNITED STATES BRANCH It is good to see another fine witness given in some of the outlying territories under the jurisdiction of the United States branch. Here are some experiences on what is going on in Bermuda, Guam, Saipan and Sudan. BERMUDA Peak Publishers: 108 Population: 50,000 Ratio: 1 to 463 Many times persons are helped in some indirect way as they study the Scriptures with Jehovah's witnesses. A person who had a bad speech problem had to write her name before it could be understood. However, magazines were placed and a study started. It was quite noticeable that the woman stuttered less and less each week and was finally able to express herself more clearly. She was soon attending meetings, and after four months of study she was participating in the house-to-house ministry. Now she has no difficulty in giving a good magazine presentation and makes many placements. Due to her interest, a study is also being held with her sister, who now\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1965",
+            "publication_year": 1965,
+            "publication_month": null,
+            "start_offset": 114404,
+            "end_offset": 118119,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.3,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.273,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.3
+            },
+            "matched_terms": [
+              "baptized",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6830",
+            "chunk_id": "1258473",
+            "chunk_index": 209,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6830/redirect?text=HONDURAS%3A%20Apartado%20147%2C%20Tegucigalpa.%20HONG%20KONG%3A%20312%20Prince%20Edward%20Rd.%2C%20Second%20Floor%2C%20Kowloon.%20ICELAND%3A%20P.O.%20Box%20251%2C%20Reykjavik.%20INDIA%3A%20South%20Avenue%2C%20Santa%20Cruz%2C",
+            "excerpt": "HONDURAS: Apartado 147, Tegucigalpa. HONG KONG: 312 Prince Edward Rd., Second Floor, Kowloon. ICELAND: P.O. Box 251, Reykjavik. INDIA: South Avenue, Santa Cruz, Bombay 54. INDONESIA: Kotakpos 2105, Djakarta. ITALY: Via Monte Maloia 32 (Monte Sacro), Rome. JAMAICA, W.I.: 41 Trafalgar Rd., Kingston 10. JAPAN: 1 Toyooka-Cho, Shiba-Mita, Minato-Ku, Tokyo. KOREA: P.O. Box 7, Sodaemun-ku P.O., Seoul. LEBANON: P.O. Box 1122, Beirut. LEEWARD ISLANDS, W.I.: Box 119, St. Johns, Antigua. LIBERIA: P.O. Box 171, Monrovia. LUXEMBOURG: rue Antoine Meyer 14, G.D. Luxembourg. MAURITIUS: 12 rue Rev. Lebrun, Rose Hill. MEXICO: Calzada Melchor Ocampo 71, Mexico 4, D.F. MOROCCO: W. Malenfant, B.P. 1028 Principal, Tangier., NETHERLANDS: Koningslaan 1, Amsterdam-Z. NETHERLANDS ANTILLES: Pietermaaiweg 152, Willemstad, Curacao. NEWFOUNDLAND, CANADA: 239 Pennywell Rd., St. John\u2019s. NEW ZEALAND: 621 New North Rd., Auckland S.W. 1. NICARAGUA: Apartado 183, Managua, D.N. NIGERIA, WEST AFRICA: P.O. Box 194, Yaba,\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1963",
+            "publication_year": 1963,
+            "publication_month": null,
+            "start_offset": 753544,
+            "end_offset": 755650,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255315",
+            "chunk_index": 156,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=The%20leading%20newspaper%20of%20the%20Azores%20Islands%20recently%20published%20an%20article%20on%20the%20front%20page%20entitled%20%22The%20Christian%20Disinterest%20in%20the%20Defense%20of%20the%20Church%2C%22%20i",
+            "excerpt": "The leading newspaper of the Azores Islands recently published an article on the front page entitled \"The Christian Disinterest in the Defense of the Church,\" in which it lamented the condition of the Catholic church and then went on to say: \"The Church in the Azores is persecuted by sects that teach error in the Church, and the Fatherland, . . . The carriers of this discord go from door to door as Jebovah's Witnesses.\" Babylon the Great sees its walls tumbling down around it and viciously lashes out against a handful of Witnesses who offer refuge to lovers of the Bible. In its attack it uses everything within reach, including the hand of the State. The police have been goaded to take action against the Witnesses, and interested persons have been warned not to study with us. This has caused a weeding out of those less interested as well as a firmer stand by those who are really God's \"sheep.\" Brother B\u2014\u2014 was given notice to appear before the local police and was detained for several\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 573855,
+            "end_offset": 576795,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258811",
+            "chunk_index": 157,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=Once%20while%20the%20sister%20was%20looking%20up%20information%20in%20one%20of%20the%20bound%20volumes%20for%20him%2C%20he%20chanced%20to%20see%20the%20article%20%22Training%20for%20Violence%22%20and%20read%20it.%20Being%20a",
+            "excerpt": "Once while the sister was looking up information in one of the bound volumes for him, he chanced to see the article \"Training for Violence\" and read it. Being a keen judoist, he was surprised to see how a Christian should view such violence, which he thought was sport. The next day he told his mother that he had given up judo. His mother was glad, because it had cost a lot of money. He recently attended his first circuit assembly and is making fine progress. ASCENSION ISLAND Population: 2,000 Peak Publishers: 1 Ratio: 1 to 2,000 Although this small island of approximately 37 square miles formerly only had a population of around 300, the population has grown to over 2,000 in recent years. With the United States Airforce Missile test center and other companies on the island, many people have been sent here by their companies and others have come, interested in making money. The majority are men, but now some are bringing their families with them and are planning to stay for longer\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 568115,
+            "end_offset": 571258,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258683",
+            "chunk_index": 29,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=Twenty-six%20two-week%20sessions%20have%20been%20held%20during%20the%20fiscal%20year%2C%20and%2C%201%2C299%20students%20finished%20the%20course.%20Of%20these%20students%20443%20were%20congregation%20overseers%2C%20",
+            "excerpt": "Twenty-six two-week sessions have been held during the fiscal year, and, 1,299 students finished the course. Of these students 443 were congregation overseers, 833 were assistant congregation overseers, and 23 were Bible study servants. So far, 9,122 individuals have completed the course in the Kingdom Ministry School in the United States. We are equipped themselves to serve in a much better way in the congregations where they have been assigned. Due to the press of work at the printing plant in Brooklyn, which furnishes magazines, bound books and Bibles for all parts of the earth, and because more personnel was needed to meet the demand for literature, the Society decided to transfer the Kingdom Ministry School from Brooklyn, New York, to the Society's headquarter building in Pittsburgh, Pennsylvania, at 4100 Bigelow Boulevard. So during the 1969 service year, beginning with September 8, 1968, the Kingdom Ministry School has been in operation in Pittsburgh. This will continue until\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 103255,
+            "end_offset": 106551,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6827",
+            "chunk_id": "1257609",
+            "chunk_index": 44,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6827/redirect?text=The%20Bethel%20family%20in%20the%20United%20States%20appreciates%20very%2C%20very%20much%20their%20glorious%20treasure%20of%20service%20and%20are%20grateful%20that%20they%20can%20assist%20their%20brothers%20in%20al",
+            "excerpt": "The Bethel family in the United States appreciates very, very much their glorious treasure of service and are grateful that they can assist their brothers in all parts of the world by furnishing them with Bibles, magazines, booklets, books, tracts and any other thing that is needed for the preaching of this good news of the Kingdom. Some interesting field experiences have occurred in the United States and these are set out in this report along with the results of the accomplishments at the printing plant at 117 Adams Street in Brooklyn. On learning that the stirring Resolution passed at the Divine Will International Assembly would be widely distributed, all publishers and pioneers anxiously looked forward to December. From the first of the month till all Resolution tracts were put out, all shared wholeheartedly in the distribution. It was suggested by the Society that publishers give a brief introduction, place the Resolution in the hand of the householder and encourage him to read\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1960",
+            "publication_year": 1960,
+            "publication_month": null,
+            "start_offset": 159783,
+            "end_offset": 163091,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6828",
+            "chunk_id": "1257814",
+            "chunk_index": 37,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6828/redirect?text=%E2%80%9CWhat%20a%20sense%20of%20security%20we%20have%20gained%20in%20coming%20to%20know%20Jehovah%E2%80%99s%20goodness%20more%20fully.%20Perfect%20and%20practical%E2%80%94so%20Jehovah's%20Word%20has%20proved%20to%20be.%20Our%20faith%20ha",
+            "excerpt": "\u201cWhat a sense of security we have gained in coming to know Jehovah\u2019s goodness more fully. Perfect and practical\u2014so Jehovah's Word has proved to be. Our faith has grown as we have seen the Bible\u2019s complete harmony. But what strengthens faith more than seeing its principles in action? Nothing! Not only have we been taught the theory, but we have observed living examples of how Bible principles applied earnestly smooth out an amazing number of wrinkles in the lives of imperfect creatures. The fact that Jehovah thus reveals himself to us who are mere humans causes us to be deeply grateful.\u201d The weather for the Saturday and Sunday sessions was sunny, enabling the weekend's activities to be a veritable festival amidst the lawns, gardens and pine groves of Gilead and by its water courses. For the Saturday evening session 3,655 assembled, and for Sunday 5,684 came from many parts of Canada and the United States. Brother M. G. Henschel gave the principal graduation address, in view of Brother\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1961",
+            "publication_year": 1961,
+            "publication_month": null,
+            "start_offset": 133590,
+            "end_offset": 137611,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6830",
+            "chunk_id": "1258464",
+            "chunk_index": 200,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6830/redirect?text=Now%2C%20after%20twenty%20years%20of%20faithful%20work%2C%20believing%20and%20trying%20to%20accomplish%20Jesus%E2%80%99%20command%20to%20go%20and%20disciple%20people%20of%20all%20nations%2C%20they%20have%20succeeded%20in%20get",
+            "excerpt": "Now, after twenty years of faithful work, believing and trying to accomplish Jesus\u2019 command to go and disciple people of all nations, they have succeeded in getting into 189 different countries, islands, protectorates and colonies in different parts of the world. During this twenty-year period there have been years of large increases in gathering together the people of goodwill, and in other years the increases were small. But, regardless, in favorable or unfavorable season they have \u201cendured a great contest under suffering\u201d and have not drawn back but have diligently pressed on. When we reflect on the work performed in 1942 we find it was done by 106,000 witnesses of Jehovah. These ministered to all sorts of people throughout the world, even during the years of the second world war. Because of their diligence, in ten years\u2019 time the organization grew to 426,704 ministers preaching regularly every month. This meant that by 1952 there was an increase of 320,704 regular ministers over\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1963",
+            "publication_year": 1963,
+            "publication_month": null,
+            "start_offset": 723734,
+            "end_offset": 727267,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255403",
+            "chunk_index": 40,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=Under%20the%20branch%20office%20reports%20you%20will%20find%20islands%20or%20territories%20listed%20over%20which%20the%20branch%20office%20has%20jurisdiction.%20For%20example%2C%20you%20have%20just%20finished%20r",
+            "excerpt": "Under the branch office reports you will find islands or territories listed over which the branch office has jurisdiction. For example, you have just finished reading the report for the United States. Under the jurisdiction of the Brooklyn branch office in the United States are Bermuda, Guam, Ponape, Saipan and Truk. Therefore, reports on these places follow the United States report. BERMUDA Population: 47,000 Peak Publishers: 97 Ratio: 1 to 484 The highlight of the year was the \"Disciple-making\" District Assembly held in Bermuda August 3-6. There were approximately 150 brothers in attendance from the United States, and one group from Long Island, New York, was assigned to put on one of the Scriptural dramas, much to the enjoyment of the brothers present for the assembly. It is quite an undertaking for one congregation, which averaged 90 publishers during the service year, to put on an entire district assembly program, so the brothers in Bermuda were glad to have some qualified\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 141459,
+            "end_offset": 145108,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8308",
+            "chunk_id": "1258498",
+            "chunk_index": 24,
+            "title": "Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8308/redirect?text=The%20branch%20offices%20in%20twenty-two%20places%20cooperated%20fully%20with%20the%20office%20of%20the%20president%20in%20working%20out%20all%20the%20problems%20pertaining%20to%20the%20convention%20location%2C",
+            "excerpt": "The branch offices in twenty-two places cooperated fully with the office of the president in working out all the problems pertaining to the convention location, housing delegates, transportation and arranging for world travelers to share in the field service and seeing points of interest, especially those pertaining to religion. Due to the splendid cooperation of all the brothers and the diligent effort put forth by all the branch offices of the Society the \"Everlasting Good News\" Assembly proved to be a huge success. Unless a person shared in all the work that went into arranging this Around-the-World Assembly it would be difficult to comprehend the many details that had to be cared for and the great amount of time and effort that went into making the arrangements. The president of the Society made a preliminary trip around the world in December, 1962, visiting all but four of the convention branches to work out the final details with the branch servants and their assistants. The\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1964",
+            "publication_year": 1964,
+            "publication_month": null,
+            "start_offset": 85499,
+            "end_offset": 89174,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          }
+        ],
+        "result_count": 25,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

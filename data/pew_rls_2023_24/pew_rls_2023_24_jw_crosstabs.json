@@ -1,0 +1,485 @@
+{
+  "source": "Pew Research Center 2023-24 Religious Landscape Study (RLS-III) Public Use File (Feb 19, 2025)",
+  "extracted_utc": "2026-12-13T19:04:41Z",
+  "headline": {
+    "us_unweighted_n": 36908,
+    "us_weighted_adults": 257520024.0,
+    "jw_current_unweighted_n": 113,
+    "jw_current_weighted_adults": 1071096.9,
+    "jw_current_pct_us": 0.42,
+    "jw_raised_in_unweighted_n": 158,
+    "jw_raised_in_weighted_adults": 1663322.8,
+    "jw_raised_in_pct_us": 0.65,
+    "jw_retention_rate_pct": 34.43,
+    "jw_raised_in_left_pct": 65.57,
+    "jw_former_weighted_adults": 1090587.3,
+    "jw_convert_share_of_current_pct": 46.53,
+    "jw_born_in_share_of_current_pct": 53.47
+  },
+  "key_model_checks": {
+    "inperson_gt_1x_wk_pct": {
+      "jw": 68.26,
+      "us": 7.93
+    },
+    "weekly_inperson_pct": {
+      "jw": 74.82,
+      "us": 24.67
+    },
+    "weekly_online_pct": {
+      "jw": 42.51,
+      "us": 15.89
+    },
+    "weekly_online_only_pct": {
+      "jw": 2.96,
+      "us": 6.72
+    },
+    "weekly_either_pct": {
+      "jw": 77.77,
+      "us": 31.39
+    },
+    "party_dem_rep_or_lean_pct": {
+      "jw": 46.46,
+      "us": 92.44
+    },
+    "gaymarr_favor_pct": {
+      "jw": 15.73,
+      "us": 66.59
+    }
+  },
+  "crosstabs": {
+    "ATTNDPERRLS": [
+      {
+        "code": "1",
+        "label": "More than once a week",
+        "jw_unweighted_n": 74,
+        "jw_weighted_adults": 731139.5,
+        "jw_pct": 68.26,
+        "us_pct": 7.93
+      },
+      {
+        "code": "2",
+        "label": "Once a week",
+        "jw_unweighted_n": 8,
+        "jw_weighted_adults": 70216.8,
+        "jw_pct": 6.56,
+        "us_pct": 16.74
+      },
+      {
+        "code": "3",
+        "label": "Once or twice a month",
+        "jw_unweighted_n": 7,
+        "jw_weighted_adults": 33872.2,
+        "jw_pct": 3.16,
+        "us_pct": 7.93
+      },
+      {
+        "code": "4",
+        "label": "A few times a year",
+        "jw_unweighted_n": 6,
+        "jw_weighted_adults": 45583.5,
+        "jw_pct": 4.26,
+        "us_pct": 17.74
+      },
+      {
+        "code": "5",
+        "label": "Seldom",
+        "jw_unweighted_n": 12,
+        "jw_weighted_adults": 106009.3,
+        "jw_pct": 9.9,
+        "us_pct": 24.61
+      },
+      {
+        "code": "6",
+        "label": "Never",
+        "jw_unweighted_n": 6,
+        "jw_weighted_adults": 84275.5,
+        "jw_pct": 7.87,
+        "us_pct": 24.41
+      },
+      {
+        "code": "99",
+        "label": "DK/Refused",
+        "jw_unweighted_n": 0,
+        "jw_weighted_adults": 0.0,
+        "jw_pct": 0.0,
+        "us_pct": 0.66
+      }
+    ],
+    "ATTNDONRLS": [
+      {
+        "code": "1",
+        "label": "More than once a week",
+        "jw_unweighted_n": 27,
+        "jw_weighted_adults": 310687.5,
+        "jw_pct": 29.01,
+        "us_pct": 8.11
+      },
+      {
+        "code": "2",
+        "label": "Once a week",
+        "jw_unweighted_n": 17,
+        "jw_weighted_adults": 144599.8,
+        "jw_pct": 13.5,
+        "us_pct": 7.78
+      },
+      {
+        "code": "3",
+        "label": "Once or twice a month",
+        "jw_unweighted_n": 15,
+        "jw_weighted_adults": 122314.9,
+        "jw_pct": 11.42,
+        "us_pct": 7.39
+      },
+      {
+        "code": "4",
+        "label": "A few times a year",
+        "jw_unweighted_n": 5,
+        "jw_weighted_adults": 49992.8,
+        "jw_pct": 4.67,
+        "us_pct": 11.49
+      },
+      {
+        "code": "5",
+        "label": "Seldom",
+        "jw_unweighted_n": 10,
+        "jw_weighted_adults": 127399.4,
+        "jw_pct": 11.89,
+        "us_pct": 17.85
+      },
+      {
+        "code": "6",
+        "label": "Never",
+        "jw_unweighted_n": 39,
+        "jw_weighted_adults": 316102.5,
+        "jw_pct": 29.51,
+        "us_pct": 46.81
+      },
+      {
+        "code": "99",
+        "label": "DK/Refused",
+        "jw_unweighted_n": 0,
+        "jw_weighted_adults": 0.0,
+        "jw_pct": 0.0,
+        "us_pct": 0.57
+      }
+    ],
+    "RELIMP": [
+      {
+        "code": "1",
+        "label": "Very important",
+        "jw_unweighted_n": 99,
+        "jw_weighted_adults": 925182.2,
+        "jw_pct": 86.38,
+        "us_pct": 38.12
+      },
+      {
+        "code": "2",
+        "label": "Somewhat important",
+        "jw_unweighted_n": 13,
+        "jw_weighted_adults": 128633.0,
+        "jw_pct": 12.01,
+        "us_pct": 26.03
+      },
+      {
+        "code": "3",
+        "label": "Not too important",
+        "jw_unweighted_n": 1,
+        "jw_weighted_adults": 17281.7,
+        "jw_pct": 1.61,
+        "us_pct": 16.82
+      },
+      {
+        "code": "4",
+        "label": "Not at all important",
+        "jw_unweighted_n": 0,
+        "jw_weighted_adults": 0.0,
+        "jw_pct": 0.0,
+        "us_pct": 18.49
+      },
+      {
+        "code": "99",
+        "label": "DK/Refused",
+        "jw_unweighted_n": 0,
+        "jw_weighted_adults": 0.0,
+        "jw_pct": 0.0,
+        "us_pct": 0.54
+      }
+    ],
+    "BIRTHDECADE": [
+      {
+        "code": "1",
+        "label": "1940s or earlier (74+)",
+        "jw_unweighted_n": 20,
+        "jw_weighted_adults": 142340.9,
+        "jw_pct": 13.29,
+        "us_pct": 10.52
+      },
+      {
+        "code": "2",
+        "label": "1950s (64-73)",
+        "jw_unweighted_n": 29,
+        "jw_weighted_adults": 232572.8,
+        "jw_pct": 21.71,
+        "us_pct": 14.15
+      },
+      {
+        "code": "3",
+        "label": "1960s (54-63)",
+        "jw_unweighted_n": 21,
+        "jw_weighted_adults": 133266.8,
+        "jw_pct": 12.44,
+        "us_pct": 16.9
+      },
+      {
+        "code": "4",
+        "label": "1970s (44-53)",
+        "jw_unweighted_n": 13,
+        "jw_weighted_adults": 145399.3,
+        "jw_pct": 13.57,
+        "us_pct": 14.32
+      },
+      {
+        "code": "5",
+        "label": "1980s (34-43)",
+        "jw_unweighted_n": 18,
+        "jw_weighted_adults": 248679.7,
+        "jw_pct": 23.22,
+        "us_pct": 17.11
+      },
+      {
+        "code": "6",
+        "label": "1990s (24-33)",
+        "jw_unweighted_n": 10,
+        "jw_weighted_adults": 159277.2,
+        "jw_pct": 14.87,
+        "us_pct": 17.05
+      },
+      {
+        "code": "7",
+        "label": "2000s (18-23)",
+        "jw_unweighted_n": 1,
+        "jw_weighted_adults": 2347.6,
+        "jw_pct": 0.22,
+        "us_pct": 8.72
+      },
+      {
+        "code": "99",
+        "label": "No answer",
+        "jw_unweighted_n": 1,
+        "jw_weighted_adults": 7212.5,
+        "jw_pct": 0.67,
+        "us_pct": 1.23
+      }
+    ],
+    "GENDER": [
+      {
+        "code": "1",
+        "label": "Man",
+        "jw_unweighted_n": 40,
+        "jw_weighted_adults": 482270.3,
+        "jw_pct": 45.03,
+        "us_pct": 46.49
+      },
+      {
+        "code": "2",
+        "label": "Woman",
+        "jw_unweighted_n": 72,
+        "jw_weighted_adults": 576548.7,
+        "jw_pct": 53.83,
+        "us_pct": 50.94
+      },
+      {
+        "code": "3",
+        "label": "Some other way",
+        "jw_unweighted_n": 0,
+        "jw_weighted_adults": 0.0,
+        "jw_pct": 0.0,
+        "us_pct": 1.54
+      },
+      {
+        "code": "99",
+        "label": "DK/Refused",
+        "jw_unweighted_n": 1,
+        "jw_weighted_adults": 12277.9,
+        "jw_pct": 1.15,
+        "us_pct": 1.04
+      }
+    ],
+    "EDUCREC": [
+      {
+        "code": "1",
+        "label": "High school or less",
+        "jw_unweighted_n": 43,
+        "jw_weighted_adults": 585250.9,
+        "jw_pct": 54.64,
+        "us_pct": 35.15
+      },
+      {
+        "code": "2",
+        "label": "Some college/associate",
+        "jw_unweighted_n": 41,
+        "jw_weighted_adults": 347635.7,
+        "jw_pct": 32.46,
+        "us_pct": 29.68
+      },
+      {
+        "code": "3",
+        "label": "College graduate",
+        "jw_unweighted_n": 23,
+        "jw_weighted_adults": 109012.5,
+        "jw_pct": 10.18,
+        "us_pct": 19.09
+      },
+      {
+        "code": "4",
+        "label": "Master's or higher",
+        "jw_unweighted_n": 6,
+        "jw_weighted_adults": 29197.7,
+        "jw_pct": 2.73,
+        "us_pct": 15.47
+      },
+      {
+        "code": "99",
+        "label": "No answer",
+        "jw_unweighted_n": 0,
+        "jw_weighted_adults": 0.0,
+        "jw_pct": 0.0,
+        "us_pct": 0.61
+      }
+    ],
+    "RACECMB": [
+      {
+        "code": "1",
+        "label": "White",
+        "jw_unweighted_n": 62,
+        "jw_weighted_adults": 584709.9,
+        "jw_pct": 54.59,
+        "us_pct": 68.66
+      },
+      {
+        "code": "2",
+        "label": "Black",
+        "jw_unweighted_n": 35,
+        "jw_weighted_adults": 321711.1,
+        "jw_pct": 30.04,
+        "us_pct": 11.89
+      },
+      {
+        "code": "3",
+        "label": "Asian",
+        "jw_unweighted_n": 2,
+        "jw_weighted_adults": 4284.8,
+        "jw_pct": 0.4,
+        "us_pct": 6.03
+      },
+      {
+        "code": "4",
+        "label": "Mixed Race",
+        "jw_unweighted_n": 4,
+        "jw_weighted_adults": 53409.7,
+        "jw_pct": 4.99,
+        "us_pct": 5.33
+      },
+      {
+        "code": "5",
+        "label": "Other",
+        "jw_unweighted_n": 8,
+        "jw_weighted_adults": 101071.4,
+        "jw_pct": 9.44,
+        "us_pct": 5.52
+      },
+      {
+        "code": "9",
+        "label": "DK/Refused",
+        "jw_unweighted_n": 2,
+        "jw_weighted_adults": 5910.0,
+        "jw_pct": 0.55,
+        "us_pct": 2.57
+      }
+    ],
+    "GAYMARR": [
+      {
+        "code": "1",
+        "label": "Strongly favor",
+        "jw_unweighted_n": 6,
+        "jw_weighted_adults": 35770.5,
+        "jw_pct": 3.34,
+        "us_pct": 33.34
+      },
+      {
+        "code": "2",
+        "label": "Favor",
+        "jw_unweighted_n": 15,
+        "jw_weighted_adults": 132705.2,
+        "jw_pct": 12.39,
+        "us_pct": 33.25
+      },
+      {
+        "code": "3",
+        "label": "Oppose",
+        "jw_unweighted_n": 35,
+        "jw_weighted_adults": 421167.0,
+        "jw_pct": 39.32,
+        "us_pct": 16.38
+      },
+      {
+        "code": "4",
+        "label": "Strongly oppose",
+        "jw_unweighted_n": 48,
+        "jw_weighted_adults": 399784.5,
+        "jw_pct": 37.32,
+        "us_pct": 15.18
+      },
+      {
+        "code": "99",
+        "label": "DK/Refused",
+        "jw_unweighted_n": 9,
+        "jw_weighted_adults": 81669.6,
+        "jw_pct": 7.62,
+        "us_pct": 1.85
+      }
+    ],
+    "PARTY": [
+      {
+        "code": "1",
+        "label": "Republican",
+        "jw_unweighted_n": 6,
+        "jw_weighted_adults": 57127.6,
+        "jw_pct": 5.33,
+        "us_pct": 29.27
+      },
+      {
+        "code": "2",
+        "label": "Democrat",
+        "jw_unweighted_n": 15,
+        "jw_weighted_adults": 163467.0,
+        "jw_pct": 15.26,
+        "us_pct": 29.23
+      },
+      {
+        "code": "3",
+        "label": "Independent",
+        "jw_unweighted_n": 8,
+        "jw_weighted_adults": 71823.4,
+        "jw_pct": 6.71,
+        "us_pct": 25.48
+      },
+      {
+        "code": "4",
+        "label": "Something else",
+        "jw_unweighted_n": 60,
+        "jw_weighted_adults": 583547.6,
+        "jw_pct": 54.48,
+        "us_pct": 12.32
+      },
+      {
+        "code": "99",
+        "label": "DK/Refused",
+        "jw_unweighted_n": 24,
+        "jw_weighted_adults": 195131.2,
+        "jw_pct": 18.22,
+        "us_pct": 3.71
+      }
+    ]
+  }
+}

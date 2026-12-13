@@ -1,0 +1,829 @@
+{
+  "description": "Offline provenance receipt for 1950-1976 primary-source recoveries (thewt.org MCP, IA DjVu/HOCR, Watchtower scans)",
+  "total_entries": 102,
+  "sqlite_mismatches": 0,
+  "recoveries": [
+    {
+      "year": 1966,
+      "metric": "peak_publishers",
+      "value": 318559,
+      "thewt_cids": [],
+      "source_ref": "1967 Yearbook (1966 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1967,
+      "metric": "avg_publishers",
+      "value": 311378,
+      "thewt_cids": [],
+      "source_ref": "1969 Yearbook prior-year avg (1967 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1968,
+      "metric": "peak_publishers",
+      "value": 338672,
+      "thewt_cids": [],
+      "source_ref": "1969 Yearbook (1968 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1968,
+      "metric": "avg_publishers",
+      "value": 323638,
+      "thewt_cids": [],
+      "source_ref": "1970 Yearbook prior-year avg (1968 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "peak_publishers",
+      "value": 359146,
+      "thewt_cids": [],
+      "source_ref": "1970 Yearbook (1969 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "avg_publishers",
+      "value": 343673,
+      "thewt_cids": [],
+      "source_ref": "1970 Yearbook (1969 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "baptisms",
+      "value": 29730,
+      "thewt_cids": [],
+      "source_ref": "1970 Yearbook (1969 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "pioneers",
+      "value": 20943,
+      "thewt_cids": [],
+      "source_ref": "1970 Yearbook (1969 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "peak_publishers",
+      "value": 388920,
+      "thewt_cids": [],
+      "source_ref": "1971 Yearbook (1970 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "avg_publishers",
+      "value": 371561,
+      "thewt_cids": [],
+      "source_ref": "1971 Yearbook (1970 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "baptisms",
+      "value": 38790,
+      "thewt_cids": [],
+      "source_ref": "1971 Yearbook (1970 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "pioneers",
+      "value": 24448,
+      "thewt_cids": [],
+      "source_ref": "1971 Yearbook (1970 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1973,
+      "metric": "peak_publishers",
+      "value": 472662,
+      "thewt_cids": [],
+      "source_ref": "1974 Yearbook (1973 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1973,
+      "metric": "avg_publishers",
+      "value": 439489,
+      "thewt_cids": [],
+      "source_ref": "1974 Yearbook (1973 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "peak_publishers",
+      "value": 577362,
+      "thewt_cids": [],
+      "source_ref": "1977 Yearbook (1976 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1967,
+      "metric": "peak_publishers",
+      "value": 328648,
+      "thewt_cids": [],
+      "source_ref": "1968 Yearbook (1967 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1971,
+      "metric": "peak_publishers",
+      "value": 416789,
+      "thewt_cids": [],
+      "source_ref": "1972 Yearbook (1971 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1971,
+      "metric": "avg_publishers",
+      "value": 402893,
+      "thewt_cids": [],
+      "source_ref": "1972 Yearbook (1971 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "avg_publishers",
+      "value": 544644,
+      "thewt_cids": [],
+      "source_ref": "1977 Yearbook (1976 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1953,
+      "metric": "peak_publishers",
+      "value": 153624,
+      "thewt_cids": [],
+      "source_ref": "1954 Yearbook (1953 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1953,
+      "metric": "pioneers",
+      "value": 6921,
+      "thewt_cids": [],
+      "source_ref": "1954 Yearbook (1953 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1966,
+      "metric": "avg_publishers",
+      "value": 305481,
+      "thewt_cids": [],
+      "source_ref": "1967 Yearbook (1966 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1974,
+      "metric": "avg_publishers",
+      "value": 506367,
+      "thewt_cids": [],
+      "source_ref": "1975 Yearbook (1974 Service Year, IA hocr_searchtext)"
+    },
+    {
+      "year": 1953,
+      "metric": "congregations",
+      "value": 3195,
+      "thewt_cids": [],
+      "source_ref": "1953 Service Year Report (Watchtower Jan 1, 1954 p. 21)"
+    },
+    {
+      "year": 1953,
+      "metric": "total_hours",
+      "value": 21978943,
+      "thewt_cids": [],
+      "source_ref": "1953 Service Year Report (Watchtower Jan 1, 1954 p. 21)"
+    },
+    {
+      "year": 1953,
+      "metric": "avg_bible_studies",
+      "value": 87858,
+      "thewt_cids": [],
+      "source_ref": "1953 Service Year Report (Watchtower Jan 1, 1954 p. 21)"
+    },
+    {
+      "year": 1954,
+      "metric": "pioneers",
+      "value": 6379,
+      "thewt_cids": [],
+      "source_ref": "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)"
+    },
+    {
+      "year": 1954,
+      "metric": "congregations",
+      "value": 3350,
+      "thewt_cids": [],
+      "source_ref": "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)"
+    },
+    {
+      "year": 1954,
+      "metric": "total_hours",
+      "value": 24417154,
+      "thewt_cids": [],
+      "source_ref": "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)"
+    },
+    {
+      "year": 1954,
+      "metric": "avg_bible_studies",
+      "value": 88796,
+      "thewt_cids": [],
+      "source_ref": "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)"
+    },
+    {
+      "year": 1957,
+      "metric": "peak_publishers",
+      "value": 208193,
+      "thewt_cids": [],
+      "source_ref": "1957 Service Year Report (Watchtower Jan 1, 1958 p. 28; fixes 208260 OCR merge)"
+    },
+    {
+      "year": 1957,
+      "metric": "avg_bible_studies",
+      "value": 135022,
+      "thewt_cids": [],
+      "source_ref": "1957 Service Year Report (Watchtower Jan 1, 1958 p. 28)"
+    },
+    {
+      "year": 1967,
+      "metric": "total_hours",
+      "value": 51507265,
+      "thewt_cids": [],
+      "source_ref": "1968 Yearbook (1967 Service Year, IA djvu.txt U.S. narrative)"
+    },
+    {
+      "year": 1950,
+      "metric": "memorial_attendance",
+      "value": 144215,
+      "thewt_cids": [
+        "1096133"
+      ],
+      "source_ref": "May 1950 Informant (U.S. Memorial Report, thewt.org cid=1096133)"
+    },
+    {
+      "year": 1951,
+      "metric": "memorial_attendance",
+      "value": 178728,
+      "thewt_cids": [
+        "1096214"
+      ],
+      "source_ref": "May 1951 Informant (U.S. Memorial Report, thewt.org cid=1096214)"
+    },
+    {
+      "year": 1952,
+      "metric": "memorial_attendance",
+      "value": 196266,
+      "thewt_cids": [
+        "1247311"
+      ],
+      "source_ref": "June 1953 Informant (1952 prior-year U.S. Memorial Report, thewt.org cid=1247311)"
+    },
+    {
+      "year": 1953,
+      "metric": "memorial_attendance",
+      "value": 213991,
+      "thewt_cids": [
+        "1247311"
+      ],
+      "source_ref": "June 1953 Informant (U.S. Memorial Report, thewt.org cid=1247311)"
+    },
+    {
+      "year": 1954,
+      "metric": "memorial_attendance",
+      "value": 234445,
+      "thewt_cids": [
+        "1096487"
+      ],
+      "source_ref": "June 1954 Informant (U.S. Memorial Report, thewt.org cid=1096487)"
+    },
+    {
+      "year": 1955,
+      "metric": "memorial_attendance",
+      "value": 244959,
+      "thewt_cids": [
+        "1096580"
+      ],
+      "source_ref": "June 1955 Informant (U.S. Memorial Report; July 1955 correction confirms US-only, thewt.org cid=1096580)"
+    },
+    {
+      "year": 1956,
+      "metric": "memorial_attendance",
+      "value": 260703,
+      "thewt_cids": [
+        "1096672/1096761"
+      ],
+      "source_ref": "May 1956 Informant & June 1957 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096672/1096761)"
+    },
+    {
+      "year": 1957,
+      "metric": "memorial_attendance",
+      "value": 298455,
+      "thewt_cids": [
+        "1096761/1096848"
+      ],
+      "source_ref": "June 1957 & June 1958 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096761/1096848)"
+    },
+    {
+      "year": 1958,
+      "metric": "memorial_attendance",
+      "value": 325106,
+      "thewt_cids": [
+        "1096848"
+      ],
+      "source_ref": "June 1958 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096848)"
+    },
+    {
+      "year": 1959,
+      "metric": "memorial_attendance",
+      "value": 354983,
+      "thewt_cids": [
+        "1097084"
+      ],
+      "source_ref": "March 1961 Kingdom Ministry (derived: 434,795 - 79,812 YoY increase, thewt.org cid=1097084)"
+    },
+    {
+      "year": 1960,
+      "metric": "memorial_attendance",
+      "value": 434795,
+      "thewt_cids": [
+        "1097084"
+      ],
+      "source_ref": "March 1961 Kingdom Ministry (U.S. Memorial attendance, thewt.org cid=1097084)"
+    },
+    {
+      "year": 1961,
+      "metric": "memorial_attendance",
+      "value": 451356,
+      "thewt_cids": [
+        "1097111/1247457"
+      ],
+      "source_ref": "June 1961 & June 1962 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1097111/1247457)"
+    },
+    {
+      "year": 1962,
+      "metric": "memorial_attendance",
+      "value": 474196,
+      "thewt_cids": [
+        "1247457/1097366"
+      ],
+      "source_ref": "June 1962 & June 1963 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1247457/1097366)"
+    },
+    {
+      "year": 1963,
+      "metric": "memorial_attendance",
+      "value": 491375,
+      "thewt_cids": [
+        "1097366"
+      ],
+      "source_ref": "June 1963 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1097366)"
+    },
+    {
+      "year": 1964,
+      "metric": "memorial_attendance",
+      "value": 509501,
+      "thewt_cids": [
+        "1299978"
+      ],
+      "source_ref": "June 1965 Kingdom Ministry (derived: 535,731 - 26,230 YoY increase, thewt.org cid=1299978)"
+    },
+    {
+      "year": 1965,
+      "metric": "memorial_attendance",
+      "value": 535731,
+      "thewt_cids": [
+        "1299978/1298342"
+      ],
+      "source_ref": "June 1965 & June 1966 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1299978/1298342)"
+    },
+    {
+      "year": 1966,
+      "metric": "memorial_attendance",
+      "value": 558494,
+      "thewt_cids": [
+        "1298342"
+      ],
+      "source_ref": "June 1966 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1298342)"
+    },
+    {
+      "year": 1967,
+      "metric": "memorial_attendance",
+      "value": 600756,
+      "thewt_cids": [
+        "1300081"
+      ],
+      "source_ref": "June 1967 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1300081)"
+    },
+    {
+      "year": 1968,
+      "metric": "memorial_attendance",
+      "value": 680773,
+      "thewt_cids": [
+        "1300195"
+      ],
+      "source_ref": "June 1968 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1300195)"
+    },
+    {
+      "year": 1971,
+      "metric": "memorial_attendance",
+      "value": 901195,
+      "thewt_cids": [
+        "1141801/1141914"
+      ],
+      "source_ref": "June 1971 & June 1972 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1141801/1141914)"
+    },
+    {
+      "year": 1972,
+      "metric": "memorial_attendance",
+      "value": 976233,
+      "thewt_cids": [
+        "1141914/1142049"
+      ],
+      "source_ref": "June 1972 & July 1973 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1141914/1142049)"
+    },
+    {
+      "year": 1973,
+      "metric": "memorial_attendance",
+      "value": 1046346,
+      "thewt_cids": [
+        "1142049/1142164"
+      ],
+      "source_ref": "July 1973 & July 1974 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142049/1142164)"
+    },
+    {
+      "year": 1974,
+      "metric": "memorial_attendance",
+      "value": 1182112,
+      "thewt_cids": [
+        "1142164/1142278"
+      ],
+      "source_ref": "July 1974 & July 1975 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142164/1142278)"
+    },
+    {
+      "year": 1975,
+      "metric": "memorial_attendance",
+      "value": 1248641,
+      "thewt_cids": [
+        "1142278"
+      ],
+      "source_ref": "July 1975 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142278)"
+    },
+    {
+      "year": 1976,
+      "metric": "memorial_attendance",
+      "value": 1279075,
+      "thewt_cids": [],
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1957,
+      "metric": "baptisms",
+      "value": 15275,
+      "thewt_cids": [
+        "1256992"
+      ],
+      "source_ref": "1958 Yearbook (1957 Service Year U.S. Branch report, thewt.org cid=1256992)"
+    },
+    {
+      "year": 1964,
+      "metric": "baptisms",
+      "value": 19781,
+      "thewt_cids": [
+        "1299906"
+      ],
+      "source_ref": "October 1964 Kingdom Ministry (1964 Service Year U.S. Branch territory, thewt.org cid=1299906)"
+    },
+    {
+      "year": 1966,
+      "metric": "baptisms",
+      "value": 14163,
+      "thewt_cids": [
+        "1298379"
+      ],
+      "source_ref": "November 1966 Kingdom Ministry (1966 Service Year U.S. Branch Letter, thewt.org cid=1298379)"
+    },
+    {
+      "year": 1967,
+      "metric": "baptisms",
+      "value": 18582,
+      "thewt_cids": [
+        "1300126"
+      ],
+      "source_ref": "November 1967 Kingdom Ministry (1967 Service Year U.S. Branch Letter, thewt.org cid=1300126)"
+    },
+    {
+      "year": 1971,
+      "metric": "baptisms",
+      "value": 40336,
+      "thewt_cids": [
+        "1259463/1233191"
+      ],
+      "source_ref": "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, thewt.org cid=1259463/1233191)"
+    },
+    {
+      "year": 1973,
+      "metric": "baptisms",
+      "value": 55775,
+      "thewt_cids": [],
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1975,
+      "metric": "baptisms",
+      "value": 71300,
+      "thewt_cids": [
+        "1236471"
+      ],
+      "source_ref": "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)"
+    },
+    {
+      "year": 1976,
+      "metric": "baptisms",
+      "value": 43900,
+      "thewt_cids": [],
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1966,
+      "metric": "pioneers",
+      "value": 14323,
+      "thewt_cids": [
+        "1255176"
+      ],
+      "source_ref": "1967 Yearbook (1966 Service Year Report table, thewt.org cid=1255176)"
+    },
+    {
+      "year": 1967,
+      "metric": "pioneers",
+      "value": 16101,
+      "thewt_cids": [
+        "1255380/1111835"
+      ],
+      "source_ref": "1968 Yearbook & Jan 1, 1968 Watchtower (1967 Service Year Report, thewt.org cid=1255380/1111835)"
+    },
+    {
+      "year": 1968,
+      "metric": "pioneers",
+      "value": 18287,
+      "thewt_cids": [],
+      "source_ref": "1969 Yearbook (1968 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1971,
+      "metric": "pioneers",
+      "value": 25740,
+      "thewt_cids": [
+        "1259463/1233191"
+      ],
+      "source_ref": "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, thewt.org cid=1259463/1233191)"
+    },
+    {
+      "year": 1973,
+      "metric": "pioneers",
+      "value": 25952,
+      "thewt_cids": [],
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1974,
+      "metric": "pioneers",
+      "value": 35049,
+      "thewt_cids": [
+        "1260238"
+      ],
+      "source_ref": "1975 Yearbook (1974 Service Year Report table, thewt.org cid=1260238)"
+    },
+    {
+      "year": 1975,
+      "metric": "pioneers",
+      "value": 31833,
+      "thewt_cids": [
+        "1236471"
+      ],
+      "source_ref": "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)"
+    },
+    {
+      "year": 1976,
+      "metric": "pioneers",
+      "value": 25954,
+      "thewt_cids": [],
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1966,
+      "metric": "congregations",
+      "value": 5242,
+      "thewt_cids": [
+        "1255177"
+      ],
+      "source_ref": "1967 Yearbook (1966 Service Year Report table, thewt.org cid=1255177)"
+    },
+    {
+      "year": 1967,
+      "metric": "congregations",
+      "value": 5317,
+      "thewt_cids": [
+        "1111835"
+      ],
+      "source_ref": "Jan 1, 1968 Watchtower (1967 Service Year Report table, thewt.org cid=1111835)"
+    },
+    {
+      "year": 1968,
+      "metric": "congregations",
+      "value": 5341,
+      "thewt_cids": [
+        "1258670"
+      ],
+      "source_ref": "1969 Yearbook (1968 Service Year Report table, thewt.org cid=1258670)"
+    },
+    {
+      "year": 1969,
+      "metric": "congregations",
+      "value": 5384,
+      "thewt_cids": [],
+      "source_ref": "1970 Yearbook (1969 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "congregations",
+      "value": 5492,
+      "thewt_cids": [
+        "1232376"
+      ],
+      "source_ref": "Jan 1, 1971 Watchtower (1970 Service Year Report table, thewt.org cid=1232376)"
+    },
+    {
+      "year": 1971,
+      "metric": "congregations",
+      "value": 5676,
+      "thewt_cids": [
+        "1259463/1233191"
+      ],
+      "source_ref": "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, thewt.org cid=1259463/1233191)"
+    },
+    {
+      "year": 1973,
+      "metric": "congregations",
+      "value": 6059,
+      "thewt_cids": [],
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1974,
+      "metric": "congregations",
+      "value": 6542,
+      "thewt_cids": [
+        "1142212/1260238"
+      ],
+      "source_ref": "November 1974 Kingdom Ministry & 1975 Yearbook (1974 Service Year Report, thewt.org cid=1142212/1260238)"
+    },
+    {
+      "year": 1975,
+      "metric": "congregations",
+      "value": 7117,
+      "thewt_cids": [
+        "1236471"
+      ],
+      "source_ref": "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)"
+    },
+    {
+      "year": 1976,
+      "metric": "congregations",
+      "value": 7341,
+      "thewt_cids": [],
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1966,
+      "metric": "total_hours",
+      "value": 48647551,
+      "thewt_cids": [
+        "1255177/1298379"
+      ],
+      "source_ref": "1967 Yearbook & Nov 1966 Kingdom Ministry (1966 Service Year Report, thewt.org cid=1255177/1298379)"
+    },
+    {
+      "year": 1968,
+      "metric": "total_hours",
+      "value": 57231373,
+      "thewt_cids": [
+        "1258670"
+      ],
+      "source_ref": "1969 Yearbook (1968 Service Year Report table, thewt.org cid=1258670)"
+    },
+    {
+      "year": 1969,
+      "metric": "total_hours",
+      "value": 63098871,
+      "thewt_cids": [],
+      "source_ref": "1970 Yearbook (1969 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "total_hours",
+      "value": 69791988,
+      "thewt_cids": [
+        "1232376"
+      ],
+      "source_ref": "Jan 1, 1971 Watchtower (1970 Service Year Report table, thewt.org cid=1232376)"
+    },
+    {
+      "year": 1971,
+      "metric": "total_hours",
+      "value": 75413326,
+      "thewt_cids": [
+        "1259463"
+      ],
+      "source_ref": "1972 Yearbook (1971 Service Year Report table, IA djvu.txt & thewt.org cid=1259463)"
+    },
+    {
+      "year": 1972,
+      "metric": "total_hours",
+      "value": 71912301,
+      "thewt_cids": [
+        "1234100"
+      ],
+      "source_ref": "Jan 1, 1973 Watchtower (1972 Service Year Report; fixes 34,032,676 Return Visits misparse, thewt.org cid=1234100)"
+    },
+    {
+      "year": 1973,
+      "metric": "total_hours",
+      "value": 78806678,
+      "thewt_cids": [],
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1975,
+      "metric": "total_hours",
+      "value": 92925486,
+      "thewt_cids": [
+        "1142319"
+      ],
+      "source_ref": "1976 Yearbook & Nov 1975 Kingdom Ministry (1975 Service Year Report, IA djvu.txt & thewt.org cid=1142319)"
+    },
+    {
+      "year": 1976,
+      "metric": "total_hours",
+      "value": 84986395,
+      "thewt_cids": [],
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1966,
+      "metric": "avg_bible_studies",
+      "value": 233584,
+      "thewt_cids": [
+        "1255177"
+      ],
+      "source_ref": "1967 Yearbook (1966 Service Year Report table, thewt.org cid=1255177)"
+    },
+    {
+      "year": 1967,
+      "metric": "avg_bible_studies",
+      "value": 247957,
+      "thewt_cids": [
+        "1300126"
+      ],
+      "source_ref": "November 1967 Kingdom Ministry (1967 Service Year U.S. Branch Letter, thewt.org cid=1300126)"
+    },
+    {
+      "year": 1969,
+      "metric": "avg_bible_studies",
+      "value": 303420,
+      "thewt_cids": [],
+      "source_ref": "1970 Yearbook (1969 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "avg_bible_studies",
+      "value": 255488,
+      "thewt_cids": [
+        "1232376"
+      ],
+      "source_ref": "Jan 1, 1971 Watchtower (1970 Service Year Report table, thewt.org cid=1232376)"
+    },
+    {
+      "year": 1971,
+      "metric": "avg_bible_studies",
+      "value": 310449,
+      "thewt_cids": [
+        "1233191"
+      ],
+      "source_ref": "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, IA djvu.txt & thewt.org cid=1233191)"
+    },
+    {
+      "year": 1972,
+      "metric": "avg_bible_studies",
+      "value": 281129,
+      "thewt_cids": [
+        "1234100"
+      ],
+      "source_ref": "Jan 1, 1973 Watchtower (1972 Service Year Report table, thewt.org cid=1234100)"
+    },
+    {
+      "year": 1973,
+      "metric": "avg_bible_studies",
+      "value": 281337,
+      "thewt_cids": [],
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1975,
+      "metric": "avg_bible_studies",
+      "value": 306734,
+      "thewt_cids": [
+        "1236471"
+      ],
+      "source_ref": "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)"
+    },
+    {
+      "year": 1976,
+      "metric": "avg_bible_studies",
+      "value": 282557,
+      "thewt_cids": [],
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    }
+  ]
+}

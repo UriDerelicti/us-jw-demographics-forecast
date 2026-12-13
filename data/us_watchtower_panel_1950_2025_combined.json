@@ -1,0 +1,3979 @@
+{
+  "metadata": {
+    "generated_utc": "2026-12-10T22:37:35.262548+00:00",
+    "source_db": "/home/rumple/projects/us-jw-demographics-forecast/data/us_watchtower_panel_1950_2025.sqlite",
+    "year_range": [
+      1950,
+      2025
+    ],
+    "total_cells": 608,
+    "populated_cells": 505,
+    "missing_cells": 35,
+    "updated_utc": "2026-12-12T22:34:54.679928+00:00",
+    "non_null_cells": 573
+  },
+  "missing_inventory": [
+    {
+      "year": 1950,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1951,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1952,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1953,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1954,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1955,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1956,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1958,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1959,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1960,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1961,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1962,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1963,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1965,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1968,
+      "metric": "avg_bible_studies",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1968,
+      "metric": "baptisms",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1969,
+      "metric": "memorial_attendance",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1970,
+      "metric": "memorial_attendance",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1974,
+      "metric": "avg_bible_studies",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1974,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2017,
+      "metric": "avg_bible_studies",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2017,
+      "metric": "avg_publishers",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2017,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2018,
+      "metric": "avg_bible_studies",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2018,
+      "metric": "avg_publishers",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2018,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2019,
+      "metric": "avg_bible_studies",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2019,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2020,
+      "metric": "avg_bible_studies",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2020,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2021,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2022,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2023,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2024,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2025,
+      "metric": "total_hours",
+      "reason": "Not published in annual country table or scan pending"
+    }
+  ],
+  "records": [
+    {
+      "year": 1950,
+      "metric": "avg_bible_studies",
+      "value": 76377,
+      "source_ref": "1950 Service Year Publisher Report PDF (1950-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1950,
+      "metric": "avg_publishers",
+      "value": 98468,
+      "source_ref": "1950 Service Year Publisher Report PDF (1950-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1950,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1950,
+      "metric": "congregations",
+      "value": 2941,
+      "source_ref": "1950 Service Year Publisher Report PDF (1950-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1950,
+      "metric": "memorial_attendance",
+      "value": 144215,
+      "source_ref": "May 1950 Informant (U.S. Memorial Report, thewt.org cid=1096133)"
+    },
+    {
+      "year": 1950,
+      "metric": "peak_publishers",
+      "value": 108144,
+      "source_ref": "1950 Service Year Publisher Report PDF (1950-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1950,
+      "metric": "pioneers",
+      "value": 5273,
+      "source_ref": "1950 Service Year Publisher Report PDF (1950-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1950,
+      "metric": "total_hours",
+      "value": 15796063,
+      "source_ref": "1950 Service Year Publisher Report PDF (1950-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1951,
+      "metric": "avg_bible_studies",
+      "value": 92056,
+      "source_ref": "1951 Service Year Publisher Report PDF (1951-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1951,
+      "metric": "avg_publishers",
+      "value": 118462,
+      "source_ref": "1951 Service Year Publisher Report PDF (1951-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1951,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1951,
+      "metric": "congregations",
+      "value": 3015,
+      "source_ref": "1951 Service Year Publisher Report PDF (1951-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1951,
+      "metric": "memorial_attendance",
+      "value": 178728,
+      "source_ref": "May 1951 Informant (U.S. Memorial Report, thewt.org cid=1096214)"
+    },
+    {
+      "year": 1951,
+      "metric": "peak_publishers",
+      "value": 135356,
+      "source_ref": "1951 Service Year Publisher Report PDF (1951-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1951,
+      "metric": "pioneers",
+      "value": 6966,
+      "source_ref": "1951 Service Year Publisher Report PDF (1951-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1951,
+      "metric": "total_hours",
+      "value": 19428636,
+      "source_ref": "1951 Service Year Publisher Report PDF (1951-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1952,
+      "metric": "avg_bible_studies",
+      "value": 91842,
+      "source_ref": "1952 Service Year Publisher Report PDF (1952-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1952,
+      "metric": "avg_publishers",
+      "value": 126626,
+      "source_ref": "1952 Service Year Publisher Report PDF (1952-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1952,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1952,
+      "metric": "congregations",
+      "value": 3103,
+      "source_ref": "1952 Service Year Publisher Report PDF (1952-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1952,
+      "metric": "memorial_attendance",
+      "value": 196266,
+      "source_ref": "June 1953 Informant (1952 prior-year U.S. Memorial Report, thewt.org cid=1247311)"
+    },
+    {
+      "year": 1952,
+      "metric": "peak_publishers",
+      "value": 132797,
+      "source_ref": "1952 Service Year Publisher Report PDF (1952-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1952,
+      "metric": "pioneers",
+      "value": 7110,
+      "source_ref": "1952 Service Year Publisher Report PDF (1952-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1952,
+      "metric": "total_hours",
+      "value": 21136069,
+      "source_ref": "1952 Service Year Publisher Report PDF (1952-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1953,
+      "metric": "avg_bible_studies",
+      "value": 87858,
+      "source_ref": "1953 Service Year Report (Watchtower Jan 1, 1954 p. 21)"
+    },
+    {
+      "year": 1953,
+      "metric": "avg_publishers",
+      "value": 139966,
+      "source_ref": "1955 Yearbook (yb55-E) prior-year average via wt_stats.csv"
+    },
+    {
+      "year": 1953,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1953,
+      "metric": "congregations",
+      "value": 3195,
+      "source_ref": "1953 Service Year Report (Watchtower Jan 1, 1954 p. 21)"
+    },
+    {
+      "year": 1953,
+      "metric": "memorial_attendance",
+      "value": 213991,
+      "source_ref": "June 1953 Informant (U.S. Memorial Report, thewt.org cid=1247311)"
+    },
+    {
+      "year": 1953,
+      "metric": "peak_publishers",
+      "value": 153624,
+      "source_ref": "1954 Yearbook (1953 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1953,
+      "metric": "pioneers",
+      "value": 6921,
+      "source_ref": "1954 Yearbook (1953 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1953,
+      "metric": "total_hours",
+      "value": 21978943,
+      "source_ref": "1953 Service Year Report (Watchtower Jan 1, 1954 p. 21)"
+    },
+    {
+      "year": 1954,
+      "metric": "avg_bible_studies",
+      "value": 88796,
+      "source_ref": "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)"
+    },
+    {
+      "year": 1954,
+      "metric": "avg_publishers",
+      "value": 153969,
+      "source_ref": "1955 Yearbook (yb55-E) via wt_stats.csv"
+    },
+    {
+      "year": 1954,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1954,
+      "metric": "congregations",
+      "value": 3350,
+      "source_ref": "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)"
+    },
+    {
+      "year": 1954,
+      "metric": "memorial_attendance",
+      "value": 234445,
+      "source_ref": "June 1954 Informant (U.S. Memorial Report, thewt.org cid=1096487)"
+    },
+    {
+      "year": 1954,
+      "metric": "peak_publishers",
+      "value": 169015,
+      "source_ref": "1955 Yearbook (yb55-E) via wt_stats.csv"
+    },
+    {
+      "year": 1954,
+      "metric": "pioneers",
+      "value": 6379,
+      "source_ref": "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)"
+    },
+    {
+      "year": 1954,
+      "metric": "total_hours",
+      "value": 24417154,
+      "source_ref": "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)"
+    },
+    {
+      "year": 1955,
+      "metric": "avg_bible_studies",
+      "value": 98343,
+      "source_ref": "1955 Service Year Publisher Report PDF (1955-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1955,
+      "metric": "avg_publishers",
+      "value": 163875,
+      "source_ref": "1955 Service Year Publisher Report PDF (1955-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1955,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1955,
+      "metric": "congregations",
+      "value": 3484,
+      "source_ref": "1955 Service Year Publisher Report PDF (1955-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1955,
+      "metric": "memorial_attendance",
+      "value": 244959,
+      "source_ref": "June 1955 Informant (U.S. Memorial Report; July 1955 correction confirms US-only, thewt.org cid=1096580)"
+    },
+    {
+      "year": 1955,
+      "metric": "peak_publishers",
+      "value": 187120,
+      "source_ref": "1955 Service Year Publisher Report PDF (1955-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1955,
+      "metric": "pioneers",
+      "value": 5809,
+      "source_ref": "1955 Service Year Publisher Report PDF (1955-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1955,
+      "metric": "total_hours",
+      "value": 24878721,
+      "source_ref": "1955 Service Year Publisher Report PDF (1955-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1956,
+      "metric": "avg_bible_studies",
+      "value": 106001,
+      "source_ref": "1956 Service Year Publisher Report PDF (1956-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1956,
+      "metric": "avg_publishers",
+      "value": 169835,
+      "source_ref": "1956 Service Year Publisher Report PDF (1956-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1956,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1956,
+      "metric": "congregations",
+      "value": 3597,
+      "source_ref": "1956 Service Year Publisher Report PDF (1956-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1956,
+      "metric": "memorial_attendance",
+      "value": 260703,
+      "source_ref": "May 1956 Informant & June 1957 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096672/1096761)"
+    },
+    {
+      "year": 1956,
+      "metric": "peak_publishers",
+      "value": 185010,
+      "source_ref": "1956 Service Year Publisher Report PDF (1956-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1956,
+      "metric": "pioneers",
+      "value": 5957,
+      "source_ref": "1956 Service Year Publisher Report PDF (1956-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1956,
+      "metric": "total_hours",
+      "value": 26475456,
+      "source_ref": "1956 Service Year Publisher Report PDF (1956-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1957,
+      "metric": "avg_bible_studies",
+      "value": 135022,
+      "source_ref": "1957 Service Year Report (Watchtower Jan 1, 1958 p. 28)"
+    },
+    {
+      "year": 1957,
+      "metric": "avg_publishers",
+      "value": 187762,
+      "source_ref": "1957 Service Year Publisher Report PDF (wrapped U.S. row)"
+    },
+    {
+      "year": 1957,
+      "metric": "baptisms",
+      "value": 15275,
+      "source_ref": "1958 Yearbook (1957 Service Year U.S. Branch report, thewt.org cid=1256992)"
+    },
+    {
+      "year": 1957,
+      "metric": "congregations",
+      "value": 3718,
+      "source_ref": "1957 Service Year Publisher Report PDF (wrapped U.S. row)"
+    },
+    {
+      "year": 1957,
+      "metric": "memorial_attendance",
+      "value": 298455,
+      "source_ref": "June 1957 & June 1958 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096761/1096848)"
+    },
+    {
+      "year": 1957,
+      "metric": "peak_publishers",
+      "value": 208193,
+      "source_ref": "1957 Service Year Report (Watchtower Jan 1, 1958 p. 28; fixes 208260 OCR merge)"
+    },
+    {
+      "year": 1957,
+      "metric": "pioneers",
+      "value": 7467,
+      "source_ref": "1957 Service Year Publisher Report PDF (wrapped U.S. row)"
+    },
+    {
+      "year": 1957,
+      "metric": "total_hours",
+      "value": 31113033,
+      "source_ref": "1957 Service Year Publisher Report PDF (wrapped U.S. row)"
+    },
+    {
+      "year": 1958,
+      "metric": "avg_bible_studies",
+      "value": 159904,
+      "source_ref": "1958 Service Year Publisher Report PDF (1958-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1958,
+      "metric": "avg_publishers",
+      "value": 202141,
+      "source_ref": "1958 Service Year Publisher Report PDF (1958-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1958,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1958,
+      "metric": "congregations",
+      "value": 3848,
+      "source_ref": "1958 Service Year Publisher Report PDF (1958-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1958,
+      "metric": "memorial_attendance",
+      "value": 325106,
+      "source_ref": "June 1958 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096848)"
+    },
+    {
+      "year": 1958,
+      "metric": "peak_publishers",
+      "value": 226797,
+      "source_ref": "1958 Service Year Publisher Report PDF (1958-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1958,
+      "metric": "pioneers",
+      "value": 7724,
+      "source_ref": "1958 Service Year Publisher Report PDF (1958-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1958,
+      "metric": "total_hours",
+      "value": 32371482,
+      "source_ref": "1958 Service Year Publisher Report PDF (1958-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1959,
+      "metric": "avg_bible_studies",
+      "value": 192765,
+      "source_ref": "1959 Service Year Publisher Report PDF (1959-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1959,
+      "metric": "avg_publishers",
+      "value": 221240,
+      "source_ref": "1959 Service Year Publisher Report PDF (1959-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1959,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1959,
+      "metric": "congregations",
+      "value": 4020,
+      "source_ref": "1959 Service Year Publisher Report PDF (1959-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1959,
+      "metric": "memorial_attendance",
+      "value": 354983,
+      "source_ref": "March 1961 Kingdom Ministry (derived: 434,795 - 79,812 YoY increase, thewt.org cid=1097084)"
+    },
+    {
+      "year": 1959,
+      "metric": "peak_publishers",
+      "value": 239418,
+      "source_ref": "1959 Service Year Publisher Report PDF (1959-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1959,
+      "metric": "pioneers",
+      "value": 8978,
+      "source_ref": "1959 Service Year Publisher Report PDF (1959-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1959,
+      "metric": "total_hours",
+      "value": 36890221,
+      "source_ref": "1959 Service Year Publisher Report PDF (1959-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1960,
+      "metric": "avg_bible_studies",
+      "value": 193920,
+      "source_ref": "1960 Service Year Publisher Report PDF (1960-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1960,
+      "metric": "avg_publishers",
+      "value": 232632,
+      "source_ref": "1960 Service Year Publisher Report PDF (1960-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1960,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1960,
+      "metric": "congregations",
+      "value": 4170,
+      "source_ref": "1960 Service Year Publisher Report PDF (1960-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1960,
+      "metric": "memorial_attendance",
+      "value": 434795,
+      "source_ref": "March 1961 Kingdom Ministry (U.S. Memorial attendance, thewt.org cid=1097084)"
+    },
+    {
+      "year": 1960,
+      "metric": "peak_publishers",
+      "value": 250900,
+      "source_ref": "1960 Service Year Publisher Report PDF (1960-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1960,
+      "metric": "pioneers",
+      "value": 8664,
+      "source_ref": "1960 Service Year Publisher Report PDF (1960-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1960,
+      "metric": "total_hours",
+      "value": 36480690,
+      "source_ref": "1960 Service Year Publisher Report PDF (1960-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1961,
+      "metric": "avg_bible_studies",
+      "value": 185785,
+      "source_ref": "1961 Service Year Publisher Report PDF (1961-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1961,
+      "metric": "avg_publishers",
+      "value": 248681,
+      "source_ref": "1961 Service Year Publisher Report PDF (1961-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1961,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1961,
+      "metric": "congregations",
+      "value": 4333,
+      "source_ref": "1961 Service Year Publisher Report PDF (1961-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1961,
+      "metric": "memorial_attendance",
+      "value": 451356,
+      "source_ref": "June 1961 & June 1962 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1097111/1247457)"
+    },
+    {
+      "year": 1961,
+      "metric": "peak_publishers",
+      "value": 273131,
+      "source_ref": "1961 Service Year Publisher Report PDF (1961-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1961,
+      "metric": "pioneers",
+      "value": 8353,
+      "source_ref": "1961 Service Year Publisher Report PDF (1961-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1961,
+      "metric": "total_hours",
+      "value": 37232859,
+      "source_ref": "1961 Service Year Publisher Report PDF (1961-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1962,
+      "metric": "avg_bible_studies",
+      "value": 198921,
+      "source_ref": "1962 Service Year Publisher Report PDF (1962-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1962,
+      "metric": "avg_publishers",
+      "value": 267436,
+      "source_ref": "1962 Service Year Publisher Report PDF (1962-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1962,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1962,
+      "metric": "congregations",
+      "value": 4564,
+      "source_ref": "1962 Service Year Publisher Report PDF (1962-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1962,
+      "metric": "memorial_attendance",
+      "value": 474196,
+      "source_ref": "June 1962 & June 1963 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1247457/1097366)"
+    },
+    {
+      "year": 1962,
+      "metric": "peak_publishers",
+      "value": 286908,
+      "source_ref": "1962 Service Year Publisher Report PDF (1962-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1962,
+      "metric": "pioneers",
+      "value": 10006,
+      "source_ref": "1962 Service Year Publisher Report PDF (1962-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1962,
+      "metric": "total_hours",
+      "value": 41379040,
+      "source_ref": "1962 Service Year Publisher Report PDF (1962-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1963,
+      "metric": "avg_bible_studies",
+      "value": 210918,
+      "source_ref": "1963 Service Year Publisher Report PDF (1963-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1963,
+      "metric": "avg_publishers",
+      "value": 280052,
+      "source_ref": "1963 Service Year Publisher Report PDF (1963-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1963,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1963,
+      "metric": "congregations",
+      "value": 4777,
+      "source_ref": "1963 Service Year Publisher Report PDF (1963-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1963,
+      "metric": "memorial_attendance",
+      "value": 491375,
+      "source_ref": "June 1963 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1097366)"
+    },
+    {
+      "year": 1963,
+      "metric": "peak_publishers",
+      "value": 308370,
+      "source_ref": "1963 Service Year Publisher Report PDF (1963-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1963,
+      "metric": "pioneers",
+      "value": 11806,
+      "source_ref": "1963 Service Year Publisher Report PDF (1963-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1963,
+      "metric": "total_hours",
+      "value": 44572990,
+      "source_ref": "1963 Service Year Publisher Report PDF (1963-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1964,
+      "metric": "avg_bible_studies",
+      "value": 219677,
+      "source_ref": "1964 Service Year Publisher Report PDF (1964-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1964,
+      "metric": "avg_publishers",
+      "value": 292318,
+      "source_ref": "1964 Service Year Publisher Report PDF (1964-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1964,
+      "metric": "baptisms",
+      "value": 19781,
+      "source_ref": "October 1964 Kingdom Ministry (1964 Service Year U.S. Branch territory, thewt.org cid=1299906)"
+    },
+    {
+      "year": 1964,
+      "metric": "congregations",
+      "value": 4943,
+      "source_ref": "1964 Service Year Publisher Report PDF (1964-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1964,
+      "metric": "memorial_attendance",
+      "value": 509501,
+      "source_ref": "June 1965 Kingdom Ministry (derived: 535,731 - 26,230 YoY increase, thewt.org cid=1299978)"
+    },
+    {
+      "year": 1964,
+      "metric": "peak_publishers",
+      "value": 315568,
+      "source_ref": "1964 Service Year Publisher Report PDF (1964-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1964,
+      "metric": "pioneers",
+      "value": 13295,
+      "source_ref": "1964 Service Year Publisher Report PDF (1964-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1964,
+      "metric": "total_hours",
+      "value": 47452222,
+      "source_ref": "1964 Service Year Publisher Report PDF (1964-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1965,
+      "metric": "avg_bible_studies",
+      "value": 225033,
+      "source_ref": "1965 Service Year Publisher Report PDF (1965-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1965,
+      "metric": "avg_publishers",
+      "value": 302450,
+      "source_ref": "1965 Service Year Publisher Report PDF (1965-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1965,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1965,
+      "metric": "congregations",
+      "value": 5099,
+      "source_ref": "1965 Service Year Publisher Report PDF (1965-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1965,
+      "metric": "memorial_attendance",
+      "value": 535731,
+      "source_ref": "June 1965 & June 1966 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1299978/1298342)"
+    },
+    {
+      "year": 1965,
+      "metric": "peak_publishers",
+      "value": 327588,
+      "source_ref": "1965 Service Year Publisher Report PDF (1965-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1965,
+      "metric": "pioneers",
+      "value": 14680,
+      "source_ref": "1965 Service Year Publisher Report PDF (1965-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1965,
+      "metric": "total_hours",
+      "value": 49729120,
+      "source_ref": "1965 Service Year Publisher Report PDF (1965-service-yr-publisher-report.pdf)"
+    },
+    {
+      "year": 1966,
+      "metric": "avg_bible_studies",
+      "value": 233584,
+      "source_ref": "1967 Yearbook (1966 Service Year Report table, thewt.org cid=1255177)"
+    },
+    {
+      "year": 1966,
+      "metric": "avg_publishers",
+      "value": 305481,
+      "source_ref": "1967 Yearbook (1966 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1966,
+      "metric": "baptisms",
+      "value": 14163,
+      "source_ref": "November 1966 Kingdom Ministry (1966 Service Year U.S. Branch Letter, thewt.org cid=1298379)"
+    },
+    {
+      "year": 1966,
+      "metric": "congregations",
+      "value": 5242,
+      "source_ref": "1967 Yearbook (1966 Service Year Report table, thewt.org cid=1255177)"
+    },
+    {
+      "year": 1966,
+      "metric": "memorial_attendance",
+      "value": 558494,
+      "source_ref": "June 1966 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1298342)"
+    },
+    {
+      "year": 1966,
+      "metric": "peak_publishers",
+      "value": 318559,
+      "source_ref": "1967 Yearbook (1966 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1966,
+      "metric": "pioneers",
+      "value": 14323,
+      "source_ref": "1967 Yearbook (1966 Service Year Report table, thewt.org cid=1255176)"
+    },
+    {
+      "year": 1966,
+      "metric": "total_hours",
+      "value": 48647551,
+      "source_ref": "1967 Yearbook & Nov 1966 Kingdom Ministry (1966 Service Year Report, thewt.org cid=1255177/1298379)"
+    },
+    {
+      "year": 1967,
+      "metric": "avg_bible_studies",
+      "value": 247957,
+      "source_ref": "November 1967 Kingdom Ministry (1967 Service Year U.S. Branch Letter, thewt.org cid=1300126)"
+    },
+    {
+      "year": 1967,
+      "metric": "avg_publishers",
+      "value": 311378,
+      "source_ref": "1969 Yearbook prior-year avg (1967 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1967,
+      "metric": "baptisms",
+      "value": 18582,
+      "source_ref": "November 1967 Kingdom Ministry (1967 Service Year U.S. Branch Letter, thewt.org cid=1300126)"
+    },
+    {
+      "year": 1967,
+      "metric": "congregations",
+      "value": 5317,
+      "source_ref": "Jan 1, 1968 Watchtower (1967 Service Year Report table, thewt.org cid=1111835)"
+    },
+    {
+      "year": 1967,
+      "metric": "memorial_attendance",
+      "value": 600756,
+      "source_ref": "June 1967 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1300081)"
+    },
+    {
+      "year": 1967,
+      "metric": "peak_publishers",
+      "value": 328648,
+      "source_ref": "1968 Yearbook (1967 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1967,
+      "metric": "pioneers",
+      "value": 16101,
+      "source_ref": "1968 Yearbook & Jan 1, 1968 Watchtower (1967 Service Year Report, thewt.org cid=1255380/1111835)"
+    },
+    {
+      "year": 1967,
+      "metric": "total_hours",
+      "value": 51507265,
+      "source_ref": "1968 Yearbook (1967 Service Year, IA djvu.txt U.S. narrative)"
+    },
+    {
+      "year": 1968,
+      "metric": "avg_bible_studies",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1968,
+      "metric": "avg_publishers",
+      "value": 323638,
+      "source_ref": "1970 Yearbook prior-year avg (1968 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1968,
+      "metric": "baptisms",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1968,
+      "metric": "congregations",
+      "value": 5341,
+      "source_ref": "1969 Yearbook (1968 Service Year Report table, thewt.org cid=1258670)"
+    },
+    {
+      "year": 1968,
+      "metric": "memorial_attendance",
+      "value": 680773,
+      "source_ref": "June 1968 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1300195)"
+    },
+    {
+      "year": 1968,
+      "metric": "peak_publishers",
+      "value": 338672,
+      "source_ref": "1969 Yearbook (1968 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1968,
+      "metric": "pioneers",
+      "value": 18287,
+      "source_ref": "1969 Yearbook (1968 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1968,
+      "metric": "total_hours",
+      "value": 57231373,
+      "source_ref": "1969 Yearbook (1968 Service Year Report table, thewt.org cid=1258670)"
+    },
+    {
+      "year": 1969,
+      "metric": "avg_bible_studies",
+      "value": 303420,
+      "source_ref": "1970 Yearbook (1969 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "avg_publishers",
+      "value": 343673,
+      "source_ref": "1970 Yearbook (1969 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "baptisms",
+      "value": 29730,
+      "source_ref": "1970 Yearbook (1969 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "congregations",
+      "value": 5384,
+      "source_ref": "1970 Yearbook (1969 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "memorial_attendance",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1969,
+      "metric": "peak_publishers",
+      "value": 359146,
+      "source_ref": "1970 Yearbook (1969 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "pioneers",
+      "value": 20943,
+      "source_ref": "1970 Yearbook (1969 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1969,
+      "metric": "total_hours",
+      "value": 63098871,
+      "source_ref": "1970 Yearbook (1969 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "avg_bible_studies",
+      "value": 255488,
+      "source_ref": "Jan 1, 1971 Watchtower (1970 Service Year Report table, thewt.org cid=1232376)"
+    },
+    {
+      "year": 1970,
+      "metric": "avg_publishers",
+      "value": 371561,
+      "source_ref": "1971 Yearbook (1970 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "baptisms",
+      "value": 38790,
+      "source_ref": "1971 Yearbook (1970 Service Year, jw_yb_1971_sec_2.html U.S. narrative)"
+    },
+    {
+      "year": 1970,
+      "metric": "congregations",
+      "value": 5492,
+      "source_ref": "Jan 1, 1971 Watchtower (1970 Service Year Report table, thewt.org cid=1232376)"
+    },
+    {
+      "year": 1970,
+      "metric": "memorial_attendance",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1970,
+      "metric": "peak_publishers",
+      "value": 388920,
+      "source_ref": "1971 Yearbook (1970 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "pioneers",
+      "value": 24448,
+      "source_ref": "1971 Yearbook (1970 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1970,
+      "metric": "total_hours",
+      "value": 69791988,
+      "source_ref": "Jan 1, 1971 Watchtower (1970 Service Year Report table, thewt.org cid=1232376)"
+    },
+    {
+      "year": 1971,
+      "metric": "avg_bible_studies",
+      "value": 310449,
+      "source_ref": "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, IA djvu.txt & thewt.org cid=1233191)"
+    },
+    {
+      "year": 1971,
+      "metric": "avg_publishers",
+      "value": 402893,
+      "source_ref": "1972 Yearbook (1971 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1971,
+      "metric": "baptisms",
+      "value": 40336,
+      "source_ref": "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, thewt.org cid=1259463/1233191)"
+    },
+    {
+      "year": 1971,
+      "metric": "congregations",
+      "value": 5676,
+      "source_ref": "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, thewt.org cid=1259463/1233191)"
+    },
+    {
+      "year": 1971,
+      "metric": "memorial_attendance",
+      "value": 901195,
+      "source_ref": "June 1971 & June 1972 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1141801/1141914)"
+    },
+    {
+      "year": 1971,
+      "metric": "peak_publishers",
+      "value": 416789,
+      "source_ref": "1972 Yearbook (1971 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1971,
+      "metric": "pioneers",
+      "value": 25740,
+      "source_ref": "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, thewt.org cid=1259463/1233191)"
+    },
+    {
+      "year": 1971,
+      "metric": "total_hours",
+      "value": 75413326,
+      "source_ref": "1972 Yearbook (1971 Service Year Report table, IA djvu.txt & thewt.org cid=1259463)"
+    },
+    {
+      "year": 1972,
+      "metric": "avg_bible_studies",
+      "value": 281129,
+      "source_ref": "Jan 1, 1973 Watchtower (1972 Service Year Report table, thewt.org cid=1234100)"
+    },
+    {
+      "year": 1972,
+      "metric": "avg_publishers",
+      "value": 418239,
+      "source_ref": "1973 Yearbook (yb73-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1972,
+      "metric": "baptisms",
+      "value": 47953,
+      "source_ref": "1973 Yearbook (yb73-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1972,
+      "metric": "congregations",
+      "value": 5794,
+      "source_ref": "1973 Yearbook (yb73-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1972,
+      "metric": "memorial_attendance",
+      "value": 976233,
+      "source_ref": "June 1972 & July 1973 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1141914/1142049)"
+    },
+    {
+      "year": 1972,
+      "metric": "peak_publishers",
+      "value": 431179,
+      "source_ref": "1973 Yearbook (yb73-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1972,
+      "metric": "pioneers",
+      "value": 23330,
+      "source_ref": "1973 Yearbook (yb73-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1972,
+      "metric": "total_hours",
+      "value": 71912301,
+      "source_ref": "Jan 1, 1973 Watchtower (1972 Service Year Report; fixes 34,032,676 Return Visits misparse, thewt.org cid=1234100)"
+    },
+    {
+      "year": 1973,
+      "metric": "avg_bible_studies",
+      "value": 281337,
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1973,
+      "metric": "avg_publishers",
+      "value": 439489,
+      "source_ref": "1974 Yearbook (1973 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1973,
+      "metric": "baptisms",
+      "value": 55775,
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1973,
+      "metric": "congregations",
+      "value": 6059,
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1973,
+      "metric": "memorial_attendance",
+      "value": 1046346,
+      "source_ref": "July 1973 & July 1974 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142049/1142164)"
+    },
+    {
+      "year": 1973,
+      "metric": "peak_publishers",
+      "value": 472662,
+      "source_ref": "1974 Yearbook (1973 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1973,
+      "metric": "pioneers",
+      "value": 25952,
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1973,
+      "metric": "total_hours",
+      "value": 78806678,
+      "source_ref": "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1974,
+      "metric": "avg_bible_studies",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1974,
+      "metric": "avg_publishers",
+      "value": 506367,
+      "source_ref": "1975 Yearbook (1974 Service Year, IA hocr_searchtext)"
+    },
+    {
+      "year": 1974,
+      "metric": "baptisms",
+      "value": 81588,
+      "source_ref": "1975 Yearbook (1974 Service Year, jw_yb_1975_sec_7.html U.S. narrative)"
+    },
+    {
+      "year": 1974,
+      "metric": "congregations",
+      "value": 6542,
+      "source_ref": "November 1974 Kingdom Ministry & 1975 Yearbook (1974 Service Year Report, thewt.org cid=1142212/1260238)"
+    },
+    {
+      "year": 1974,
+      "metric": "memorial_attendance",
+      "value": 1182112,
+      "source_ref": "July 1974 & July 1975 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142164/1142278)"
+    },
+    {
+      "year": 1974,
+      "metric": "peak_publishers",
+      "value": 539262,
+      "source_ref": "1975 Yearbook Part 3\u2014United States of America (May 1974 peak)"
+    },
+    {
+      "year": 1974,
+      "metric": "pioneers",
+      "value": 35049,
+      "source_ref": "1975 Yearbook (1974 Service Year Report table, thewt.org cid=1260238)"
+    },
+    {
+      "year": 1974,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 1975,
+      "metric": "avg_bible_studies",
+      "value": 306734,
+      "source_ref": "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)"
+    },
+    {
+      "year": 1975,
+      "metric": "avg_publishers",
+      "value": 534765,
+      "source_ref": "1976 Yearbook (yb76-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1975,
+      "metric": "baptisms",
+      "value": 71300,
+      "source_ref": "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)"
+    },
+    {
+      "year": 1975,
+      "metric": "congregations",
+      "value": 7117,
+      "source_ref": "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)"
+    },
+    {
+      "year": 1975,
+      "metric": "memorial_attendance",
+      "value": 1248641,
+      "source_ref": "July 1975 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142278)"
+    },
+    {
+      "year": 1975,
+      "metric": "peak_publishers",
+      "value": 560897,
+      "source_ref": "1976 Yearbook (yb76-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1975,
+      "metric": "pioneers",
+      "value": 31833,
+      "source_ref": "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)"
+    },
+    {
+      "year": 1975,
+      "metric": "total_hours",
+      "value": 92925486,
+      "source_ref": "1976 Yearbook & Nov 1975 Kingdom Ministry (1975 Service Year Report, IA djvu.txt & thewt.org cid=1142319)"
+    },
+    {
+      "year": 1976,
+      "metric": "avg_bible_studies",
+      "value": 282557,
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "avg_publishers",
+      "value": 544644,
+      "source_ref": "1977 Yearbook (1976 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "baptisms",
+      "value": 43900,
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "congregations",
+      "value": 7341,
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "memorial_attendance",
+      "value": 1279075,
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "peak_publishers",
+      "value": 577362,
+      "source_ref": "1977 Yearbook (1976 Service Year, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "pioneers",
+      "value": 25954,
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1976,
+      "metric": "total_hours",
+      "value": 84986395,
+      "source_ref": "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)"
+    },
+    {
+      "year": 1977,
+      "metric": "avg_bible_studies",
+      "value": 273564,
+      "source_ref": "1978 Yearbook (yb78-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1977,
+      "metric": "avg_publishers",
+      "value": 530374,
+      "source_ref": "1978 Yearbook (yb78-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1977,
+      "metric": "baptisms",
+      "value": 27995,
+      "source_ref": "1978 Yearbook (yb78-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1977,
+      "metric": "congregations",
+      "value": 7438,
+      "source_ref": "1978 Yearbook (yb78-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1977,
+      "metric": "memorial_attendance",
+      "value": 1270172,
+      "source_ref": "1978 Yearbook (yb78-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1977,
+      "metric": "peak_publishers",
+      "value": 554018,
+      "source_ref": "1978 Yearbook (yb78-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1977,
+      "metric": "pioneers",
+      "value": 29160,
+      "source_ref": "1978 Yearbook (yb78-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1977,
+      "metric": "total_hours",
+      "value": 76065701,
+      "source_ref": "1978 Yearbook (yb78-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1978,
+      "metric": "avg_bible_studies",
+      "value": 263156,
+      "source_ref": "1979 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1978,
+      "metric": "avg_publishers",
+      "value": 513673,
+      "source_ref": "1979 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1978,
+      "metric": "baptisms",
+      "value": 20471,
+      "source_ref": "1979 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1978,
+      "metric": "congregations",
+      "value": 7445,
+      "source_ref": "1979 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1978,
+      "metric": "memorial_attendance",
+      "value": 1264420,
+      "source_ref": "1979 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1978,
+      "metric": "peak_publishers",
+      "value": 535737,
+      "source_ref": "1979 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1978,
+      "metric": "pioneers",
+      "value": 28192,
+      "source_ref": "1979 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1978,
+      "metric": "total_hours",
+      "value": 72065793,
+      "source_ref": "1979 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1979,
+      "metric": "avg_bible_studies",
+      "value": 275978,
+      "source_ref": "1980 Yearbook (yb80-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1979,
+      "metric": "avg_publishers",
+      "value": 521370,
+      "source_ref": "1980 Yearbook (yb80-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1979,
+      "metric": "baptisms",
+      "value": 26958,
+      "source_ref": "1980 Yearbook (yb80-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1979,
+      "metric": "congregations",
+      "value": 7464,
+      "source_ref": "1980 Yearbook (yb80-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1979,
+      "metric": "memorial_attendance",
+      "value": 1335268,
+      "source_ref": "1980 Yearbook (yb80-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1979,
+      "metric": "peak_publishers",
+      "value": 533781,
+      "source_ref": "1980 Yearbook (yb80-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1979,
+      "metric": "pioneers",
+      "value": 32878,
+      "source_ref": "1980 Yearbook (yb80-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1979,
+      "metric": "total_hours",
+      "value": 76477271,
+      "source_ref": "1980 Yearbook (yb80-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1980,
+      "metric": "avg_bible_studies",
+      "value": 302359,
+      "source_ref": "1981 Yearbook (yb81-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1980,
+      "metric": "avg_publishers",
+      "value": 543457,
+      "source_ref": "1981 Yearbook (yb81-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1980,
+      "metric": "baptisms",
+      "value": 27811,
+      "source_ref": "1981 Yearbook (yb81-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1980,
+      "metric": "congregations",
+      "value": 7515,
+      "source_ref": "1981 Yearbook (yb81-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1980,
+      "metric": "memorial_attendance",
+      "value": 1361612,
+      "source_ref": "1981 Yearbook (yb81-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1980,
+      "metric": "peak_publishers",
+      "value": 565309,
+      "source_ref": "1981 Yearbook (yb81-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1980,
+      "metric": "pioneers",
+      "value": 34695,
+      "source_ref": "1981 Yearbook (yb81-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1980,
+      "metric": "total_hours",
+      "value": 81088601,
+      "source_ref": "1981 Yearbook (yb81-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1981,
+      "metric": "avg_bible_studies",
+      "value": 322207,
+      "source_ref": "1982 Yearbook (yb82-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1981,
+      "metric": "avg_publishers",
+      "value": 563452,
+      "source_ref": "1982 Yearbook (yb82-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1981,
+      "metric": "baptisms",
+      "value": 28496,
+      "source_ref": "1982 Yearbook (yb82-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1981,
+      "metric": "congregations",
+      "value": 7590,
+      "source_ref": "1982 Yearbook (yb82-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1981,
+      "metric": "memorial_attendance",
+      "value": 1463070,
+      "source_ref": "1982 Yearbook (yb82-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1981,
+      "metric": "peak_publishers",
+      "value": 588503,
+      "source_ref": "1982 Yearbook (yb82-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1981,
+      "metric": "pioneers",
+      "value": 38933,
+      "source_ref": "1982 Yearbook (yb82-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1981,
+      "metric": "total_hours",
+      "value": 86724369,
+      "source_ref": "1982 Yearbook (yb82-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1982,
+      "metric": "avg_bible_studies",
+      "value": 344493,
+      "source_ref": "1983 Yearbook (yb83-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1982,
+      "metric": "avg_publishers",
+      "value": 581934,
+      "source_ref": "1983 Yearbook (yb83-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1982,
+      "metric": "baptisms",
+      "value": 33734,
+      "source_ref": "1983 Yearbook (yb83-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1982,
+      "metric": "congregations",
+      "value": 7670,
+      "source_ref": "1983 Yearbook (yb83-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1982,
+      "metric": "memorial_attendance",
+      "value": 1499284,
+      "source_ref": "1983 Yearbook (yb83-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1982,
+      "metric": "peak_publishers",
+      "value": 613007,
+      "source_ref": "1983 Yearbook (yb83-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1982,
+      "metric": "pioneers",
+      "value": 45801,
+      "source_ref": "1983 Yearbook (yb83-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1982,
+      "metric": "total_hours",
+      "value": 92857170,
+      "source_ref": "1983 Yearbook (yb83-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1983,
+      "metric": "avg_bible_studies",
+      "value": 390678,
+      "source_ref": "1984 Yearbook (yb84-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1983,
+      "metric": "avg_publishers",
+      "value": 616058,
+      "source_ref": "1984 Yearbook (yb84-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1983,
+      "metric": "baptisms",
+      "value": 35303,
+      "source_ref": "1984 Yearbook (yb84-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1983,
+      "metric": "congregations",
+      "value": 7837,
+      "source_ref": "1984 Yearbook (yb84-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1983,
+      "metric": "memorial_attendance",
+      "value": 1574212,
+      "source_ref": "1984 Yearbook (yb84-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1983,
+      "metric": "peak_publishers",
+      "value": 643170,
+      "source_ref": "1984 Yearbook (yb84-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1983,
+      "metric": "pioneers",
+      "value": 52808,
+      "source_ref": "1984 Yearbook (yb84-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1983,
+      "metric": "total_hours",
+      "value": 103985822,
+      "source_ref": "1984 Yearbook (yb84-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1984,
+      "metric": "avg_bible_studies",
+      "value": 416987,
+      "source_ref": "1985 Yearbook (yb85-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1984,
+      "metric": "avg_publishers",
+      "value": 648704,
+      "source_ref": "1985 Yearbook (yb85-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1984,
+      "metric": "baptisms",
+      "value": 35618,
+      "source_ref": "1985 Yearbook (yb85-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1984,
+      "metric": "congregations",
+      "value": 7980,
+      "source_ref": "1985 Yearbook (yb85-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1984,
+      "metric": "memorial_attendance",
+      "value": 1611310,
+      "source_ref": "1985 Yearbook (yb85-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1984,
+      "metric": "peak_publishers",
+      "value": 690830,
+      "source_ref": "1985 Yearbook (yb85-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1984,
+      "metric": "pioneers",
+      "value": 62563,
+      "source_ref": "1985 Yearbook (yb85-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1984,
+      "metric": "total_hours",
+      "value": 115047299,
+      "source_ref": "1985 Yearbook (yb85-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1985,
+      "metric": "avg_bible_studies",
+      "value": 447298,
+      "source_ref": "1986 Yearbook (yb86-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1985,
+      "metric": "avg_publishers",
+      "value": 678510,
+      "source_ref": "1986 Yearbook (yb86-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1985,
+      "metric": "baptisms",
+      "value": 34348,
+      "source_ref": "1986 Yearbook (yb86-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1985,
+      "metric": "congregations",
+      "value": 8129,
+      "source_ref": "1986 Yearbook (yb86-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1985,
+      "metric": "memorial_attendance",
+      "value": 1657753,
+      "source_ref": "1986 Yearbook (yb86-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1985,
+      "metric": "peak_publishers",
+      "value": 723220,
+      "source_ref": "1986 Yearbook (yb86-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1985,
+      "metric": "pioneers",
+      "value": 74715,
+      "source_ref": "1986 Yearbook (yb86-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1985,
+      "metric": "total_hours",
+      "value": 130224261,
+      "source_ref": "1986 Yearbook (yb86-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1986,
+      "metric": "avg_bible_studies",
+      "value": 486426,
+      "source_ref": "1987 Yearbook (yb87-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1986,
+      "metric": "avg_publishers",
+      "value": 710344,
+      "source_ref": "1987 Yearbook (yb87-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1986,
+      "metric": "baptisms",
+      "value": 41697,
+      "source_ref": "1987 Yearbook (yb87-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1986,
+      "metric": "congregations",
+      "value": 8336,
+      "source_ref": "1987 Yearbook (yb87-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1986,
+      "metric": "memorial_attendance",
+      "value": 1691297,
+      "source_ref": "1987 Yearbook (yb87-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1986,
+      "metric": "peak_publishers",
+      "value": 744919,
+      "source_ref": "1987 Yearbook (yb87-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1986,
+      "metric": "pioneers",
+      "value": 88312,
+      "source_ref": "1987 Yearbook (yb87-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1986,
+      "metric": "total_hours",
+      "value": 146673490,
+      "source_ref": "1987 Yearbook (yb87-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1987,
+      "metric": "avg_bible_studies",
+      "value": 509502,
+      "source_ref": "1988 Yearbook (yb88-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1987,
+      "metric": "avg_publishers",
+      "value": 734378,
+      "source_ref": "1988 Yearbook (yb88-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1987,
+      "metric": "baptisms",
+      "value": 39189,
+      "source_ref": "1988 Yearbook (yb88-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1987,
+      "metric": "congregations",
+      "value": 8547,
+      "source_ref": "1988 Yearbook (yb88-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1987,
+      "metric": "memorial_attendance",
+      "value": 1778066,
+      "source_ref": "1988 Yearbook (yb88-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1987,
+      "metric": "peak_publishers",
+      "value": 773219,
+      "source_ref": "1988 Yearbook (yb88-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1987,
+      "metric": "pioneers",
+      "value": 94856,
+      "source_ref": "1988 Yearbook (yb88-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1987,
+      "metric": "total_hours",
+      "value": 155191882,
+      "source_ref": "1988 Yearbook (yb88-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1988,
+      "metric": "avg_bible_studies",
+      "value": 529495,
+      "source_ref": "1989 Yearbook (yb89-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1988,
+      "metric": "avg_publishers",
+      "value": 762960,
+      "source_ref": "1989 Yearbook (yb89-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1988,
+      "metric": "baptisms",
+      "value": 43415,
+      "source_ref": "1989 Yearbook (yb89-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1988,
+      "metric": "congregations",
+      "value": 8754,
+      "source_ref": "1989 Yearbook (yb89-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1988,
+      "metric": "memorial_attendance",
+      "value": 1822607,
+      "source_ref": "1989 Yearbook (yb89-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1988,
+      "metric": "peak_publishers",
+      "value": 797104,
+      "source_ref": "1989 Yearbook (yb89-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1988,
+      "metric": "pioneers",
+      "value": 96947,
+      "source_ref": "1989 Yearbook (yb89-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1988,
+      "metric": "total_hours",
+      "value": 161478732,
+      "source_ref": "1989 Yearbook (yb89-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1989,
+      "metric": "avg_bible_studies",
+      "value": 535764,
+      "source_ref": "1990 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1989,
+      "metric": "avg_publishers",
+      "value": 788709,
+      "source_ref": "1990 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1989,
+      "metric": "baptisms",
+      "value": 48358,
+      "source_ref": "1990 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1989,
+      "metric": "congregations",
+      "value": 9007,
+      "source_ref": "1990 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1989,
+      "metric": "memorial_attendance",
+      "value": 1824916,
+      "source_ref": "1990 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1989,
+      "metric": "peak_publishers",
+      "value": 817881,
+      "source_ref": "1990 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1989,
+      "metric": "pioneers",
+      "value": 102188,
+      "source_ref": "1990 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1989,
+      "metric": "total_hours",
+      "value": 166312728,
+      "source_ref": "1990 Yearbook (read from the page) via ExJW Analyzer"
+    },
+    {
+      "year": 1990,
+      "metric": "avg_bible_studies",
+      "value": 541024,
+      "source_ref": "1991 Yearbook (yb91-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1990,
+      "metric": "avg_publishers",
+      "value": 816417,
+      "source_ref": "1991 Yearbook (yb91-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1990,
+      "metric": "baptisms",
+      "value": 47234,
+      "source_ref": "1991 Yearbook (yb91-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1990,
+      "metric": "congregations",
+      "value": 9250,
+      "source_ref": "1991 Yearbook (yb91-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1990,
+      "metric": "memorial_attendance",
+      "value": 1863641,
+      "source_ref": "1991 Yearbook (yb91-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1990,
+      "metric": "peak_publishers",
+      "value": 850120,
+      "source_ref": "1991 Yearbook (yb91-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1990,
+      "metric": "pioneers",
+      "value": 102192,
+      "source_ref": "1991 Yearbook (yb91-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1990,
+      "metric": "total_hours",
+      "value": 169778953,
+      "source_ref": "1991 Yearbook (yb91-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1991,
+      "metric": "avg_bible_studies",
+      "value": 566155,
+      "source_ref": "1992 Yearbook (yb92-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1991,
+      "metric": "avg_publishers",
+      "value": 846028,
+      "source_ref": "1992 Yearbook (yb92-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1991,
+      "metric": "baptisms",
+      "value": 44583,
+      "source_ref": "1992 Yearbook (yb92-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1991,
+      "metric": "congregations",
+      "value": 9524,
+      "source_ref": "1992 Yearbook (yb92-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1991,
+      "metric": "memorial_attendance",
+      "value": 1910194,
+      "source_ref": "1992 Yearbook (yb92-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1991,
+      "metric": "peak_publishers",
+      "value": 892551,
+      "source_ref": "1992 Yearbook (yb92-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1991,
+      "metric": "pioneers",
+      "value": 100938,
+      "source_ref": "1992 Yearbook (yb92-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1991,
+      "metric": "total_hours",
+      "value": 174552163,
+      "source_ref": "1992 Yearbook (yb92-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1992,
+      "metric": "avg_bible_studies",
+      "value": 585441,
+      "source_ref": "1993 Yearbook (yb93-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1992,
+      "metric": "avg_publishers",
+      "value": 866362,
+      "source_ref": "1993 Yearbook (yb93-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1992,
+      "metric": "baptisms",
+      "value": 40716,
+      "source_ref": "1993 Yearbook (yb93-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1992,
+      "metric": "congregations",
+      "value": 9782,
+      "source_ref": "1993 Yearbook (yb93-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1992,
+      "metric": "memorial_attendance",
+      "value": 1939220,
+      "source_ref": "1993 Yearbook (yb93-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1992,
+      "metric": "peak_publishers",
+      "value": 904963,
+      "source_ref": "1993 Yearbook (yb93-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1992,
+      "metric": "pioneers",
+      "value": 106031,
+      "source_ref": "1993 Yearbook (yb93-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1992,
+      "metric": "total_hours",
+      "value": 181113528,
+      "source_ref": "1993 Yearbook (yb93-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1993,
+      "metric": "avg_bible_studies",
+      "value": 586218,
+      "source_ref": "1994 Yearbook (yb94-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1993,
+      "metric": "avg_publishers",
+      "value": 878841,
+      "source_ref": "1994 Yearbook (yb94-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1993,
+      "metric": "baptisms",
+      "value": 41581,
+      "source_ref": "1994 Yearbook (yb94-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1993,
+      "metric": "congregations",
+      "value": 9985,
+      "source_ref": "1994 Yearbook (yb94-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1993,
+      "metric": "memorial_attendance",
+      "value": 1975255,
+      "source_ref": "1994 Yearbook (yb94-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1993,
+      "metric": "peak_publishers",
+      "value": 926914,
+      "source_ref": "1994 Yearbook (yb94-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1993,
+      "metric": "pioneers",
+      "value": 105931,
+      "source_ref": "1994 Yearbook (yb94-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1993,
+      "metric": "total_hours",
+      "value": 180872361,
+      "source_ref": "1994 Yearbook (yb94-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1994,
+      "metric": "avg_bible_studies",
+      "value": 578730,
+      "source_ref": "1995 Yearbook (yb95-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1994,
+      "metric": "avg_publishers",
+      "value": 889570,
+      "source_ref": "1995 Yearbook (yb95-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1994,
+      "metric": "baptisms",
+      "value": 39106,
+      "source_ref": "1995 Yearbook (yb95-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1994,
+      "metric": "congregations",
+      "value": 10194,
+      "source_ref": "1995 Yearbook (yb95-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1994,
+      "metric": "memorial_attendance",
+      "value": 1994485,
+      "source_ref": "1995 Yearbook (yb95-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1994,
+      "metric": "peak_publishers",
+      "value": 936264,
+      "source_ref": "1995 Yearbook (yb95-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1994,
+      "metric": "pioneers",
+      "value": 103917,
+      "source_ref": "1995 Yearbook (yb95-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1994,
+      "metric": "total_hours",
+      "value": 180835756,
+      "source_ref": "1995 Yearbook (yb95-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1995,
+      "metric": "avg_bible_studies",
+      "value": 568480,
+      "source_ref": "1996 Yearbook (yb96-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1995,
+      "metric": "avg_publishers",
+      "value": 912002,
+      "source_ref": "1996 Yearbook (yb96-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1995,
+      "metric": "baptisms",
+      "value": 43909,
+      "source_ref": "1996 Yearbook (yb96-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1995,
+      "metric": "congregations",
+      "value": 10425,
+      "source_ref": "1996 Yearbook (yb96-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1995,
+      "metric": "memorial_attendance",
+      "value": 2110638,
+      "source_ref": "1996 Yearbook (yb96-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1995,
+      "metric": "peak_publishers",
+      "value": 956346,
+      "source_ref": "1996 Yearbook (yb96-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1995,
+      "metric": "pioneers",
+      "value": 105357,
+      "source_ref": "1996 Yearbook (yb96-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1995,
+      "metric": "total_hours",
+      "value": 186637836,
+      "source_ref": "1996 Yearbook (yb96-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1996,
+      "metric": "avg_bible_studies",
+      "value": 530200,
+      "source_ref": "1997 Yearbook (yb97-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1996,
+      "metric": "avg_publishers",
+      "value": 921123,
+      "source_ref": "1997 Yearbook (yb97-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1996,
+      "metric": "baptisms",
+      "value": 43663,
+      "source_ref": "1997 Yearbook (yb97-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1996,
+      "metric": "congregations",
+      "value": 10671,
+      "source_ref": "1997 Yearbook (yb97-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1996,
+      "metric": "memorial_attendance",
+      "value": 2024476,
+      "source_ref": "1997 Yearbook (yb97-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1996,
+      "metric": "peak_publishers",
+      "value": 975829,
+      "source_ref": "1997 Yearbook (yb97-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1996,
+      "metric": "pioneers",
+      "value": 99189,
+      "source_ref": "1997 Yearbook (yb97-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1996,
+      "metric": "total_hours",
+      "value": 178325740,
+      "source_ref": "1997 Yearbook (yb97-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1997,
+      "metric": "avg_bible_studies",
+      "value": 455239,
+      "source_ref": "1998 Yearbook (yb98-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1997,
+      "metric": "avg_publishers",
+      "value": 929471,
+      "source_ref": "1998 Yearbook (yb98-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1997,
+      "metric": "baptisms",
+      "value": 45220,
+      "source_ref": "1998 Yearbook (yb98-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1997,
+      "metric": "congregations",
+      "value": 10883,
+      "source_ref": "1998 Yearbook (yb98-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1997,
+      "metric": "memorial_attendance",
+      "value": 2135167,
+      "source_ref": "1998 Yearbook (yb98-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1997,
+      "metric": "peak_publishers",
+      "value": 974719,
+      "source_ref": "1998 Yearbook (yb98-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1997,
+      "metric": "pioneers",
+      "value": 107792,
+      "source_ref": "1998 Yearbook (yb98-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1997,
+      "metric": "total_hours",
+      "value": 182994613,
+      "source_ref": "1998 Yearbook (yb98-E) via ExJW Analyzer"
+    },
+    {
+      "year": 1998,
+      "metric": "avg_bible_studies",
+      "value": 405282,
+      "source_ref": "1999 Yearbook (yb99-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1998,
+      "metric": "avg_publishers",
+      "value": 944218,
+      "source_ref": "1999 Yearbook (yb99-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1998,
+      "metric": "baptisms",
+      "value": 37351,
+      "source_ref": "1999 Yearbook (yb99-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1998,
+      "metric": "congregations",
+      "value": 11064,
+      "source_ref": "1999 Yearbook (yb99-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1998,
+      "metric": "memorial_attendance",
+      "value": 2066919,
+      "source_ref": "1999 Yearbook (yb99-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1998,
+      "metric": "peak_publishers",
+      "value": 1040283,
+      "source_ref": "1999 Yearbook (yb99-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1998,
+      "metric": "pioneers",
+      "value": 105151,
+      "source_ref": "1999 Yearbook (yb99-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1998,
+      "metric": "total_hours",
+      "value": 182823355,
+      "source_ref": "1999 Yearbook (yb99-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1999,
+      "metric": "avg_bible_studies",
+      "value": 403557,
+      "source_ref": "2000 Yearbook (yb00-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1999,
+      "metric": "avg_publishers",
+      "value": 940650,
+      "source_ref": "2000 Yearbook (yb00-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1999,
+      "metric": "baptisms",
+      "value": 32585,
+      "source_ref": "2000 Yearbook (yb00-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1999,
+      "metric": "congregations",
+      "value": 11257,
+      "source_ref": "2000 Yearbook (yb00-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1999,
+      "metric": "memorial_attendance",
+      "value": 2073368,
+      "source_ref": "2000 Yearbook (yb00-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1999,
+      "metric": "peak_publishers",
+      "value": 980419,
+      "source_ref": "2000 Yearbook (yb00-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1999,
+      "metric": "pioneers",
+      "value": 112182,
+      "source_ref": "2000 Yearbook (yb00-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 1999,
+      "metric": "total_hours",
+      "value": 174594349,
+      "source_ref": "2000 Yearbook (yb00-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2000,
+      "metric": "avg_bible_studies",
+      "value": 424696,
+      "source_ref": "2001 Yearbook (yb01-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2000,
+      "metric": "avg_publishers",
+      "value": 945000,
+      "source_ref": "2001 Yearbook (yb01-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2000,
+      "metric": "baptisms",
+      "value": 30290,
+      "source_ref": "2001 Yearbook (yb01-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2000,
+      "metric": "congregations",
+      "value": 11426,
+      "source_ref": "2001 Yearbook (yb01-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2000,
+      "metric": "memorial_attendance",
+      "value": 2153268,
+      "source_ref": "2001 Yearbook (yb01-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2000,
+      "metric": "peak_publishers",
+      "value": 988469,
+      "source_ref": "2001 Yearbook (yb01-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2000,
+      "metric": "pioneers",
+      "value": 127040,
+      "source_ref": "2001 Yearbook (yb01-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2000,
+      "metric": "total_hours",
+      "value": 181475589,
+      "source_ref": "2001 Yearbook (yb01-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2001,
+      "metric": "avg_bible_studies",
+      "value": 416556,
+      "source_ref": "2002 Yearbook (yb02-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2001,
+      "metric": "avg_publishers",
+      "value": 945689,
+      "source_ref": "2002 Yearbook (yb02-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2001,
+      "metric": "baptisms",
+      "value": 27731,
+      "source_ref": "2002 Yearbook (yb02-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2001,
+      "metric": "congregations",
+      "value": 11582,
+      "source_ref": "2002 Yearbook (yb02-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2001,
+      "metric": "memorial_attendance",
+      "value": 2163602,
+      "source_ref": "2002 Yearbook (yb02-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2001,
+      "metric": "peak_publishers",
+      "value": 979637,
+      "source_ref": "2002 Yearbook (yb02-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2001,
+      "metric": "pioneers",
+      "value": 121697,
+      "source_ref": "2002 Yearbook (yb02-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2001,
+      "metric": "total_hours",
+      "value": 178831678,
+      "source_ref": "2002 Yearbook (yb02-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2002,
+      "metric": "avg_bible_studies",
+      "value": 463249,
+      "source_ref": "2003 Yearbook (yb03-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2002,
+      "metric": "avg_publishers",
+      "value": 972754,
+      "source_ref": "2003 Yearbook (yb03-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2002,
+      "metric": "baptisms",
+      "value": 29816,
+      "source_ref": "2003 Yearbook (yb03-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2002,
+      "metric": "congregations",
+      "value": 11752,
+      "source_ref": "2003 Yearbook (yb03-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2002,
+      "metric": "memorial_attendance",
+      "value": 2217148,
+      "source_ref": "2003 Yearbook (yb03-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2002,
+      "metric": "peak_publishers",
+      "value": 1012201,
+      "source_ref": "2003 Yearbook (yb03-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2002,
+      "metric": "pioneers",
+      "value": 121514,
+      "source_ref": "2003 Yearbook (yb03-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2002,
+      "metric": "total_hours",
+      "value": 184842031,
+      "source_ref": "2003 Yearbook (yb03-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2003,
+      "metric": "avg_bible_studies",
+      "value": 501804,
+      "source_ref": "2004 Yearbook (yb04-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2003,
+      "metric": "avg_publishers",
+      "value": 988236,
+      "source_ref": "2004 Yearbook (yb04-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2003,
+      "metric": "baptisms",
+      "value": 30401,
+      "source_ref": "2004 Yearbook (yb04-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2003,
+      "metric": "congregations",
+      "value": 11930,
+      "source_ref": "2004 Yearbook (yb04-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2003,
+      "metric": "memorial_attendance",
+      "value": 2273856,
+      "source_ref": "2004 Yearbook (yb04-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2003,
+      "metric": "peak_publishers",
+      "value": 1029652,
+      "source_ref": "2004 Yearbook (yb04-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2003,
+      "metric": "pioneers",
+      "value": 122611,
+      "source_ref": "2004 Yearbook (yb04-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2003,
+      "metric": "total_hours",
+      "value": 184805690,
+      "source_ref": "2004 Yearbook (yb04-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2004,
+      "metric": "avg_bible_studies",
+      "value": 519648,
+      "source_ref": "2005 Yearbook (yb05-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2004,
+      "metric": "avg_publishers",
+      "value": 992809,
+      "source_ref": "2005 Yearbook (yb05-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2004,
+      "metric": "baptisms",
+      "value": 30576,
+      "source_ref": "2005 Yearbook (yb05-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2004,
+      "metric": "congregations",
+      "value": 12078,
+      "source_ref": "2005 Yearbook (yb05-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2004,
+      "metric": "memorial_attendance",
+      "value": 2303015,
+      "source_ref": "2005 Yearbook (yb05-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2004,
+      "metric": "peak_publishers",
+      "value": 1019696,
+      "source_ref": "2005 Yearbook (yb05-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2004,
+      "metric": "pioneers",
+      "value": 125982,
+      "source_ref": "2005 Yearbook (yb05-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2004,
+      "metric": "total_hours",
+      "value": 189740398,
+      "source_ref": "2005 Yearbook (yb05-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2005,
+      "metric": "avg_bible_studies",
+      "value": 508525,
+      "source_ref": "2006 Yearbook (yb06-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2005,
+      "metric": "avg_publishers",
+      "value": 995071,
+      "source_ref": "2006 Yearbook (yb06-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2005,
+      "metric": "baptisms",
+      "value": 28384,
+      "source_ref": "2006 Yearbook (yb06-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2005,
+      "metric": "congregations",
+      "value": 12261,
+      "source_ref": "2006 Yearbook (yb06-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2005,
+      "metric": "memorial_attendance",
+      "value": 2257453,
+      "source_ref": "2006 Yearbook (yb06-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2005,
+      "metric": "peak_publishers",
+      "value": 1035802,
+      "source_ref": "2006 Yearbook (yb06-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2005,
+      "metric": "pioneers",
+      "value": 94049,
+      "source_ref": "2006 Yearbook (yb06-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2005,
+      "metric": "total_hours",
+      "value": 185834994,
+      "source_ref": "2006 Yearbook (yb06-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2006,
+      "metric": "avg_bible_studies",
+      "value": 531075,
+      "source_ref": "2007 Yearbook (yb07-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2006,
+      "metric": "avg_publishers",
+      "value": 1008281,
+      "source_ref": "2007 Yearbook (yb07-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2006,
+      "metric": "baptisms",
+      "value": 28915,
+      "source_ref": "2007 Yearbook (yb07-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2006,
+      "metric": "congregations",
+      "value": 12390,
+      "source_ref": "2007 Yearbook (yb07-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2006,
+      "metric": "memorial_attendance",
+      "value": 2308035,
+      "source_ref": "2007 Yearbook (yb07-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2006,
+      "metric": "peak_publishers",
+      "value": 1059325,
+      "source_ref": "2007 Yearbook (yb07-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2006,
+      "metric": "pioneers",
+      "value": 96113,
+      "source_ref": "2007 Yearbook (yb07-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2006,
+      "metric": "total_hours",
+      "value": 194815417,
+      "source_ref": "2007 Yearbook (yb07-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2007,
+      "metric": "avg_bible_studies",
+      "value": 546631,
+      "source_ref": "2008 Yearbook (yb08-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2007,
+      "metric": "avg_publishers",
+      "value": 1042528,
+      "source_ref": "2008 Yearbook (yb08-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2007,
+      "metric": "baptisms",
+      "value": 37243,
+      "source_ref": "2008 Yearbook (yb08-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2007,
+      "metric": "congregations",
+      "value": 12494,
+      "source_ref": "2008 Yearbook (yb08-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2007,
+      "metric": "memorial_attendance",
+      "value": 2353263,
+      "source_ref": "2008 Yearbook (yb08-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2007,
+      "metric": "peak_publishers",
+      "value": 1084005,
+      "source_ref": "2008 Yearbook (yb08-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2007,
+      "metric": "pioneers",
+      "value": 102150,
+      "source_ref": "2008 Yearbook (yb08-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2007,
+      "metric": "total_hours",
+      "value": 211314864,
+      "source_ref": "2008 Yearbook (yb08-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2008,
+      "metric": "avg_bible_studies",
+      "value": 603313,
+      "source_ref": "2009 Yearbook (yb09-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2008,
+      "metric": "avg_publishers",
+      "value": 1059253,
+      "source_ref": "2009 Yearbook (yb09-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2008,
+      "metric": "baptisms",
+      "value": 35597,
+      "source_ref": "2009 Yearbook (yb09-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2008,
+      "metric": "congregations",
+      "value": 12635,
+      "source_ref": "2009 Yearbook (yb09-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2008,
+      "metric": "memorial_attendance",
+      "value": 2418903,
+      "source_ref": "2009 Yearbook (yb09-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2008,
+      "metric": "peak_publishers",
+      "value": 1105789,
+      "source_ref": "2009 Yearbook (yb09-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2008,
+      "metric": "pioneers",
+      "value": 110163,
+      "source_ref": "2009 Yearbook (yb09-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2008,
+      "metric": "total_hours",
+      "value": 217881267,
+      "source_ref": "2009 Yearbook (yb09-E) + page read via ExJW Analyzer"
+    },
+    {
+      "year": 2009,
+      "metric": "avg_bible_studies",
+      "value": 657544,
+      "source_ref": "2010 Yearbook (yb10-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2009,
+      "metric": "avg_publishers",
+      "value": 1096502,
+      "source_ref": "2010 Yearbook (yb10-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2009,
+      "metric": "baptisms",
+      "value": 34739,
+      "source_ref": "2010 Yearbook (yb10-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2009,
+      "metric": "congregations",
+      "value": 12800,
+      "source_ref": "2010 Yearbook (yb10-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2009,
+      "metric": "memorial_attendance",
+      "value": 2469036,
+      "source_ref": "2010 Yearbook (yb10-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2009,
+      "metric": "peak_publishers",
+      "value": 1154275,
+      "source_ref": "2010 Yearbook (yb10-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2009,
+      "metric": "pioneers",
+      "value": 118678,
+      "source_ref": "2010 Yearbook (yb10-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2009,
+      "metric": "total_hours",
+      "value": 230075885,
+      "source_ref": "2010 Yearbook (yb10-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2010,
+      "metric": "avg_bible_studies",
+      "value": 683090,
+      "source_ref": "2011 Yearbook (yb11-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2010,
+      "metric": "avg_publishers",
+      "value": 1115786,
+      "source_ref": "2011 Yearbook (yb11-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2010,
+      "metric": "baptisms",
+      "value": 35120,
+      "source_ref": "2011 Yearbook (yb11-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2010,
+      "metric": "congregations",
+      "value": 12995,
+      "source_ref": "2011 Yearbook (yb11-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2010,
+      "metric": "memorial_attendance",
+      "value": 2485231,
+      "source_ref": "2011 Yearbook (yb11-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2010,
+      "metric": "peak_publishers",
+      "value": 1178349,
+      "source_ref": "2011 Yearbook (yb11-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2010,
+      "metric": "pioneers",
+      "value": 127609,
+      "source_ref": "2011 Yearbook (yb11-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2010,
+      "metric": "total_hours",
+      "value": 234901534,
+      "source_ref": "2011 Yearbook (yb11-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2011,
+      "metric": "avg_bible_studies",
+      "value": 714151,
+      "source_ref": "2012 Yearbook (yb12-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2011,
+      "metric": "avg_publishers",
+      "value": 1145723,
+      "source_ref": "2012 Yearbook (yb12-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2011,
+      "metric": "baptisms",
+      "value": 32953,
+      "source_ref": "2012 Yearbook (yb12-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2011,
+      "metric": "congregations",
+      "value": 13309,
+      "source_ref": "2012 Yearbook (yb12-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2011,
+      "metric": "memorial_attendance",
+      "value": 2563518,
+      "source_ref": "2012 Yearbook (yb12-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2011,
+      "metric": "peak_publishers",
+      "value": 1200572,
+      "source_ref": "2012 Yearbook (yb12-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2011,
+      "metric": "pioneers",
+      "value": 137036,
+      "source_ref": "2012 Yearbook (yb12-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2011,
+      "metric": "total_hours",
+      "value": 252819231,
+      "source_ref": "2012 Yearbook (yb12-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2012,
+      "metric": "avg_bible_studies",
+      "value": 722179,
+      "source_ref": "2013 Yearbook (yb13-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2012,
+      "metric": "avg_publishers",
+      "value": 1156150,
+      "source_ref": "2013 Yearbook (yb13-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2012,
+      "metric": "baptisms",
+      "value": 32039,
+      "source_ref": "2013 Yearbook (yb13-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2012,
+      "metric": "congregations",
+      "value": 13546,
+      "source_ref": "2013 Yearbook (yb13-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2012,
+      "metric": "memorial_attendance",
+      "value": 2502055,
+      "source_ref": "2013 Yearbook (yb13-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2012,
+      "metric": "peak_publishers",
+      "value": 1203642,
+      "source_ref": "2013 Yearbook (yb13-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2012,
+      "metric": "pioneers",
+      "value": 143072,
+      "source_ref": "2013 Yearbook (yb13-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2012,
+      "metric": "total_hours",
+      "value": 255048430,
+      "source_ref": "2013 Yearbook (yb13-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2013,
+      "metric": "avg_bible_studies",
+      "value": 732326,
+      "source_ref": "2014 Yearbook (yb14-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2013,
+      "metric": "avg_publishers",
+      "value": 1167723,
+      "source_ref": "2014 Yearbook (yb14-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2013,
+      "metric": "baptisms",
+      "value": 32118,
+      "source_ref": "2014 Yearbook (yb14-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2013,
+      "metric": "congregations",
+      "value": 13714,
+      "source_ref": "2014 Yearbook (yb14-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2013,
+      "metric": "memorial_attendance",
+      "value": 2504114,
+      "source_ref": "2014 Yearbook (yb14-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2013,
+      "metric": "peak_publishers",
+      "value": 1219931,
+      "source_ref": "2014 Yearbook (yb14-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2013,
+      "metric": "pioneers",
+      "value": 152653,
+      "source_ref": "2014 Yearbook (yb14-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2013,
+      "metric": "total_hours",
+      "value": 262583801,
+      "source_ref": "2014 Yearbook (yb14-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2014,
+      "metric": "avg_bible_studies",
+      "value": 721884,
+      "source_ref": "2015 Yearbook (yb15-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2014,
+      "metric": "avg_publishers",
+      "value": 1186598,
+      "source_ref": "2015 Yearbook (yb15-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2014,
+      "metric": "baptisms",
+      "value": 36064,
+      "source_ref": "2015 Yearbook (yb15-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2014,
+      "metric": "congregations",
+      "value": 13871,
+      "source_ref": "2015 Yearbook (yb15-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2014,
+      "metric": "memorial_attendance",
+      "value": 2505825,
+      "source_ref": "2015 Yearbook (yb15-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2014,
+      "metric": "peak_publishers",
+      "value": 1243387,
+      "source_ref": "2015 Yearbook (yb15-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2014,
+      "metric": "pioneers",
+      "value": 160273,
+      "source_ref": "2015 Yearbook (yb15-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2014,
+      "metric": "total_hours",
+      "value": 274164941,
+      "source_ref": "2015 Yearbook (yb15-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2015,
+      "metric": "avg_bible_studies",
+      "value": 737471,
+      "source_ref": "2016 Yearbook (yb16-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2015,
+      "metric": "avg_publishers",
+      "value": 1195081,
+      "source_ref": "2016 Yearbook (yb16-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2015,
+      "metric": "baptisms",
+      "value": 28358,
+      "source_ref": "2016 Yearbook (yb16-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2015,
+      "metric": "congregations",
+      "value": 14063,
+      "source_ref": "2016 Yearbook (yb16-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2015,
+      "metric": "memorial_attendance",
+      "value": 2475339,
+      "source_ref": "2016 Yearbook (yb16-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2015,
+      "metric": "peak_publishers",
+      "value": 1231867,
+      "source_ref": "2016 Yearbook (yb16-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2015,
+      "metric": "pioneers",
+      "value": 167404,
+      "source_ref": "2016 Yearbook (yb16-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2015,
+      "metric": "total_hours",
+      "value": 268657014,
+      "source_ref": "2016 Yearbook (yb16-E) via ExJW Analyzer"
+    },
+    {
+      "year": 2016,
+      "metric": "avg_bible_studies",
+      "value": 747554,
+      "source_ref": "jw.org 2016 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2016,
+      "metric": "avg_publishers",
+      "value": 1198026,
+      "source_ref": "jw.org 2016 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2016,
+      "metric": "baptisms",
+      "value": 28588,
+      "source_ref": "jw.org 2016 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2016,
+      "metric": "congregations",
+      "value": 14040,
+      "source_ref": "jw.org 2016 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2016,
+      "metric": "memorial_attendance",
+      "value": 2495181,
+      "source_ref": "jw.org 2016 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2016,
+      "metric": "peak_publishers",
+      "value": 1231609,
+      "source_ref": "jw.org 2016 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2016,
+      "metric": "pioneers",
+      "value": 168318,
+      "source_ref": "jw.org 2016 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2016,
+      "metric": "total_hours",
+      "value": 273517480,
+      "source_ref": "jw.org 2016 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2017,
+      "metric": "avg_bible_studies",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2017,
+      "metric": "avg_publishers",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2017,
+      "metric": "baptisms",
+      "value": 27674,
+      "source_ref": "jw.org 2017 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2017,
+      "metric": "congregations",
+      "value": 13578,
+      "source_ref": "jw.org 2017 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2017,
+      "metric": "memorial_attendance",
+      "value": 2459741,
+      "source_ref": "jw.org 2017 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2017,
+      "metric": "peak_publishers",
+      "value": 1232293,
+      "source_ref": "jw.org 2017 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2017,
+      "metric": "pioneers",
+      "value": 181879,
+      "source_ref": "jw.org 2017 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2017,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2018,
+      "metric": "avg_bible_studies",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2018,
+      "metric": "avg_publishers",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2018,
+      "metric": "baptisms",
+      "value": 26618,
+      "source_ref": "jw.org 2018 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2018,
+      "metric": "congregations",
+      "value": 13016,
+      "source_ref": "jw.org 2018 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2018,
+      "metric": "memorial_attendance",
+      "value": 2441125,
+      "source_ref": "jw.org 2018 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2018,
+      "metric": "peak_publishers",
+      "value": 1234877,
+      "source_ref": "jw.org 2018 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2018,
+      "metric": "pioneers",
+      "value": 181822,
+      "source_ref": "jw.org 2018 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2018,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2019,
+      "metric": "avg_bible_studies",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2019,
+      "metric": "avg_publishers",
+      "value": 1207438,
+      "source_ref": "jw.org 2019 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2019,
+      "metric": "baptisms",
+      "value": 28611,
+      "source_ref": "jw.org 2019 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2019,
+      "metric": "congregations",
+      "value": 12594,
+      "source_ref": "jw.org 2019 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2019,
+      "metric": "memorial_attendance",
+      "value": 2416752,
+      "source_ref": "jw.org 2019 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2019,
+      "metric": "peak_publishers",
+      "value": 1237054,
+      "source_ref": "jw.org 2019 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2019,
+      "metric": "pioneers",
+      "value": 182882,
+      "source_ref": "jw.org 2019 service year report via ExJW Analyzer"
+    },
+    {
+      "year": 2019,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2020,
+      "metric": "avg_bible_studies",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2020,
+      "metric": "avg_publishers",
+      "value": 1210950,
+      "source_ref": "wol.jw.org 2020 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2020,
+      "metric": "baptisms",
+      "value": 24462,
+      "source_ref": "wol.jw.org 2020 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2020,
+      "metric": "congregations",
+      "value": 12355,
+      "source_ref": "wol.jw.org 2020 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2020,
+      "metric": "memorial_attendance",
+      "value": 2068674,
+      "source_ref": "wol.jw.org 2020 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2020,
+      "metric": "peak_publishers",
+      "value": 1242976,
+      "source_ref": "wol.jw.org 2020 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2020,
+      "metric": "pioneers",
+      "value": 185616,
+      "source_ref": "wol.jw.org 2020 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2020,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2021,
+      "metric": "avg_bible_studies",
+      "value": 501328,
+      "source_ref": "wol.jw.org 2021 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2021,
+      "metric": "avg_publishers",
+      "value": 1242370,
+      "source_ref": "wol.jw.org 2021 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2021,
+      "metric": "baptisms",
+      "value": 19627,
+      "source_ref": "wol.jw.org 2021 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2021,
+      "metric": "congregations",
+      "value": 12163,
+      "source_ref": "wol.jw.org 2021 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2021,
+      "metric": "memorial_attendance",
+      "value": 2461094,
+      "source_ref": "wol.jw.org 2021 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2021,
+      "metric": "peak_publishers",
+      "value": 1255657,
+      "source_ref": "wol.jw.org 2021 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2021,
+      "metric": "pioneers",
+      "value": 196999,
+      "source_ref": "wol.jw.org 2021 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2021,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2022,
+      "metric": "avg_bible_studies",
+      "value": 453281,
+      "source_ref": "wol.jw.org 2022 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2022,
+      "metric": "avg_publishers",
+      "value": 1230463,
+      "source_ref": "wol.jw.org 2022 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2022,
+      "metric": "baptisms",
+      "value": 16200,
+      "source_ref": "wol.jw.org 2022 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2022,
+      "metric": "congregations",
+      "value": 12040,
+      "source_ref": "wol.jw.org 2022 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2022,
+      "metric": "memorial_attendance",
+      "value": 2344212,
+      "source_ref": "wol.jw.org 2022 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2022,
+      "metric": "peak_publishers",
+      "value": 1238431,
+      "source_ref": "wol.jw.org 2022 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2022,
+      "metric": "pioneers",
+      "value": 229730,
+      "source_ref": "wol.jw.org 2022 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2022,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2023,
+      "metric": "avg_bible_studies",
+      "value": 466083,
+      "source_ref": "wol.jw.org 2023 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2023,
+      "metric": "avg_publishers",
+      "value": 1220070,
+      "source_ref": "wol.jw.org 2023 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2023,
+      "metric": "baptisms",
+      "value": 23029,
+      "source_ref": "wol.jw.org 2023 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2023,
+      "metric": "congregations",
+      "value": 11942,
+      "source_ref": "wol.jw.org 2023 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2023,
+      "metric": "memorial_attendance",
+      "value": 2355217,
+      "source_ref": "wol.jw.org 2023 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2023,
+      "metric": "peak_publishers",
+      "value": 1233609,
+      "source_ref": "wol.jw.org 2023 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2023,
+      "metric": "pioneers",
+      "value": 238987,
+      "source_ref": "wol.jw.org 2023 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2023,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2024,
+      "metric": "avg_bible_studies",
+      "value": 455800,
+      "source_ref": "wol.jw.org 2024 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2024,
+      "metric": "avg_publishers",
+      "value": 1236274,
+      "source_ref": "wol.jw.org 2024 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2024,
+      "metric": "baptisms",
+      "value": 23367,
+      "source_ref": "wol.jw.org 2024 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2024,
+      "metric": "congregations",
+      "value": 11858,
+      "source_ref": "wol.jw.org 2024 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2024,
+      "metric": "memorial_attendance",
+      "value": 2408873,
+      "source_ref": "wol.jw.org 2024 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2024,
+      "metric": "peak_publishers",
+      "value": 1259538,
+      "source_ref": "wol.jw.org 2024 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2024,
+      "metric": "pioneers",
+      "value": 243002,
+      "source_ref": "wol.jw.org 2024 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2024,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    },
+    {
+      "year": 2025,
+      "metric": "avg_bible_studies",
+      "value": 448305,
+      "source_ref": "wol.jw.org 2025 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2025,
+      "metric": "avg_publishers",
+      "value": 1249518,
+      "source_ref": "wol.jw.org 2025 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2025,
+      "metric": "baptisms",
+      "value": 23848,
+      "source_ref": "wol.jw.org 2025 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2025,
+      "metric": "congregations",
+      "value": 11803,
+      "source_ref": "wol.jw.org 2025 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2025,
+      "metric": "memorial_attendance",
+      "value": 2377763,
+      "source_ref": "wol.jw.org 2025 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2025,
+      "metric": "peak_publishers",
+      "value": 1256919,
+      "source_ref": "wol.jw.org 2025 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2025,
+      "metric": "pioneers",
+      "value": 241894,
+      "source_ref": "wol.jw.org 2025 Service Year Report via ExJW Analyzer"
+    },
+    {
+      "year": 2025,
+      "metric": "total_hours",
+      "value": null,
+      "source_ref": "Not published in annual country table or scan pending"
+    }
+  ],
+  "source_citations": [
+    "1950 Service Year Publisher Report PDF (1950-service-yr-publisher-report.pdf)",
+    "1951 Service Year Publisher Report PDF (1951-service-yr-publisher-report.pdf)",
+    "1952 Service Year Publisher Report PDF (1952-service-yr-publisher-report.pdf)",
+    "1953 Service Year Report (Watchtower Jan 1, 1954 p. 21)",
+    "1954 Service Year Report (Watchtower Jan 1, 1955 p. 27)",
+    "1954 Yearbook (1953 Service Year, IA djvu.txt)",
+    "1955 Service Year Publisher Report PDF (1955-service-yr-publisher-report.pdf)",
+    "1955 Yearbook (yb55-E) prior-year average via wt_stats.csv",
+    "1955 Yearbook (yb55-E) via wt_stats.csv",
+    "1956 Service Year Publisher Report PDF (1956-service-yr-publisher-report.pdf)",
+    "1957 Service Year Publisher Report PDF (wrapped U.S. row)",
+    "1957 Service Year Report (Watchtower Jan 1, 1958 p. 28)",
+    "1957 Service Year Report (Watchtower Jan 1, 1958 p. 28; fixes 208260 OCR merge)",
+    "1958 Service Year Publisher Report PDF (1958-service-yr-publisher-report.pdf)",
+    "1958 Yearbook (1957 Service Year U.S. Branch report, thewt.org cid=1256992)",
+    "1959 Service Year Publisher Report PDF (1959-service-yr-publisher-report.pdf)",
+    "1960 Service Year Publisher Report PDF (1960-service-yr-publisher-report.pdf)",
+    "1961 Service Year Publisher Report PDF (1961-service-yr-publisher-report.pdf)",
+    "1962 Service Year Publisher Report PDF (1962-service-yr-publisher-report.pdf)",
+    "1963 Service Year Publisher Report PDF (1963-service-yr-publisher-report.pdf)",
+    "1964 Service Year Publisher Report PDF (1964-service-yr-publisher-report.pdf)",
+    "1965 Service Year Publisher Report PDF (1965-service-yr-publisher-report.pdf)",
+    "1967 Yearbook & Nov 1966 Kingdom Ministry (1966 Service Year Report, thewt.org cid=1255177/1298379)",
+    "1967 Yearbook (1966 Service Year Report table, thewt.org cid=1255176)",
+    "1967 Yearbook (1966 Service Year Report table, thewt.org cid=1255177)",
+    "1967 Yearbook (1966 Service Year, IA djvu.txt)",
+    "1968 Yearbook & Jan 1, 1968 Watchtower (1967 Service Year Report, thewt.org cid=1255380/1111835)",
+    "1968 Yearbook (1967 Service Year, IA djvu.txt U.S. narrative)",
+    "1968 Yearbook (1967 Service Year, IA djvu.txt)",
+    "1969 Yearbook (1968 Service Year Report table, IA djvu.txt)",
+    "1969 Yearbook (1968 Service Year Report table, thewt.org cid=1258670)",
+    "1969 Yearbook (1968 Service Year, IA djvu.txt)",
+    "1969 Yearbook prior-year avg (1967 Service Year, IA djvu.txt)",
+    "1970 Yearbook (1969 Service Year Report table, IA djvu.txt)",
+    "1970 Yearbook (1969 Service Year, IA djvu.txt)",
+    "1970 Yearbook prior-year avg (1968 Service Year, IA djvu.txt)",
+    "1971 Yearbook (1970 Service Year, IA djvu.txt)",
+    "1971 Yearbook (1970 Service Year, jw_yb_1971_sec_2.html U.S. narrative)",
+    "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, IA djvu.txt & thewt.org cid=1233191)",
+    "1972 Yearbook & Jan 1, 1972 Watchtower (1971 Service Year Report, thewt.org cid=1259463/1233191)",
+    "1972 Yearbook (1971 Service Year Report table, IA djvu.txt & thewt.org cid=1259463)",
+    "1972 Yearbook (1971 Service Year, IA djvu.txt)",
+    "1973 Yearbook (yb73-E) via ExJW Analyzer",
+    "1974 Yearbook (1973 Service Year Report table, IA djvu.txt)",
+    "1974 Yearbook (1973 Service Year, IA djvu.txt)",
+    "1975 Yearbook (1974 Service Year Report table, thewt.org cid=1260238)",
+    "1975 Yearbook (1974 Service Year, IA hocr_searchtext)",
+    "1975 Yearbook (1974 Service Year, jw_yb_1975_sec_7.html U.S. narrative)",
+    "1975 Yearbook Part 3\u2014United States of America (May 1974 peak)",
+    "1976 Yearbook & Jan 1, 1976 Watchtower (1975 Service Year Report, IA djvu.txt & thewt.org cid=1236471)",
+    "1976 Yearbook & Nov 1975 Kingdom Ministry (1975 Service Year Report, IA djvu.txt & thewt.org cid=1142319)",
+    "1976 Yearbook (yb76-E) via ExJW Analyzer",
+    "1977 Yearbook (1976 Service Year Report table, IA djvu.txt)",
+    "1977 Yearbook (1976 Service Year, IA djvu.txt)",
+    "1978 Yearbook (yb78-E) via ExJW Analyzer",
+    "1979 Yearbook (read from the page) via ExJW Analyzer",
+    "1980 Yearbook (yb80-E) + page read via ExJW Analyzer",
+    "1981 Yearbook (yb81-E) + page read via ExJW Analyzer",
+    "1982 Yearbook (yb82-E) + page read via ExJW Analyzer",
+    "1983 Yearbook (yb83-E) + page read via ExJW Analyzer",
+    "1984 Yearbook (yb84-E) + page read via ExJW Analyzer",
+    "1985 Yearbook (yb85-E) + page read via ExJW Analyzer",
+    "1986 Yearbook (yb86-E) via ExJW Analyzer",
+    "1987 Yearbook (yb87-E) via ExJW Analyzer",
+    "1988 Yearbook (yb88-E) via ExJW Analyzer",
+    "1989 Yearbook (yb89-E) + page read via ExJW Analyzer",
+    "1990 Yearbook (read from the page) via ExJW Analyzer",
+    "1991 Yearbook (yb91-E) + page read via ExJW Analyzer",
+    "1992 Yearbook (yb92-E) + page read via ExJW Analyzer",
+    "1993 Yearbook (yb93-E) via ExJW Analyzer",
+    "1994 Yearbook (yb94-E) + page read via ExJW Analyzer",
+    "1995 Yearbook (yb95-E) via ExJW Analyzer",
+    "1996 Yearbook (yb96-E) via ExJW Analyzer",
+    "1997 Yearbook (yb97-E) via ExJW Analyzer",
+    "1998 Yearbook (yb98-E) via ExJW Analyzer",
+    "1999 Yearbook (yb99-E) + page read via ExJW Analyzer",
+    "2000 Yearbook (yb00-E) + page read via ExJW Analyzer",
+    "2001 Yearbook (yb01-E) via ExJW Analyzer",
+    "2002 Yearbook (yb02-E) + page read via ExJW Analyzer",
+    "2003 Yearbook (yb03-E) via ExJW Analyzer",
+    "2004 Yearbook (yb04-E) via ExJW Analyzer",
+    "2005 Yearbook (yb05-E) via ExJW Analyzer",
+    "2006 Yearbook (yb06-E) via ExJW Analyzer",
+    "2007 Yearbook (yb07-E) via ExJW Analyzer",
+    "2008 Yearbook (yb08-E) via ExJW Analyzer",
+    "2009 Yearbook (yb09-E) + page read via ExJW Analyzer",
+    "2010 Yearbook (yb10-E) via ExJW Analyzer",
+    "2011 Yearbook (yb11-E) via ExJW Analyzer",
+    "2012 Yearbook (yb12-E) via ExJW Analyzer",
+    "2013 Yearbook (yb13-E) via ExJW Analyzer",
+    "2014 Yearbook (yb14-E) via ExJW Analyzer",
+    "2015 Yearbook (yb15-E) via ExJW Analyzer",
+    "2016 Yearbook (yb16-E) via ExJW Analyzer",
+    "Jan 1, 1968 Watchtower (1967 Service Year Report table, thewt.org cid=1111835)",
+    "Jan 1, 1971 Watchtower (1970 Service Year Report table, thewt.org cid=1232376)",
+    "Jan 1, 1973 Watchtower (1972 Service Year Report table, thewt.org cid=1234100)",
+    "Jan 1, 1973 Watchtower (1972 Service Year Report; fixes 34,032,676 Return Visits misparse, thewt.org cid=1234100)",
+    "July 1973 & July 1974 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142049/1142164)",
+    "July 1974 & July 1975 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142164/1142278)",
+    "July 1975 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1142278)",
+    "June 1953 Informant (1952 prior-year U.S. Memorial Report, thewt.org cid=1247311)",
+    "June 1953 Informant (U.S. Memorial Report, thewt.org cid=1247311)",
+    "June 1954 Informant (U.S. Memorial Report, thewt.org cid=1096487)",
+    "June 1955 Informant (U.S. Memorial Report; July 1955 correction confirms US-only, thewt.org cid=1096580)",
+    "June 1957 & June 1958 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096761/1096848)",
+    "June 1958 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096848)",
+    "June 1961 & June 1962 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1097111/1247457)",
+    "June 1962 & June 1963 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1247457/1097366)",
+    "June 1963 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1097366)",
+    "June 1965 & June 1966 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1299978/1298342)",
+    "June 1965 Kingdom Ministry (derived: 535,731 - 26,230 YoY increase, thewt.org cid=1299978)",
+    "June 1966 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1298342)",
+    "June 1967 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1300081)",
+    "June 1968 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1300195)",
+    "June 1971 & June 1972 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1141801/1141914)",
+    "June 1972 & July 1973 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1141914/1142049)",
+    "March 1961 Kingdom Ministry (U.S. Memorial attendance, thewt.org cid=1097084)",
+    "March 1961 Kingdom Ministry (derived: 434,795 - 79,812 YoY increase, thewt.org cid=1097084)",
+    "May 1950 Informant (U.S. Memorial Report, thewt.org cid=1096133)",
+    "May 1951 Informant (U.S. Memorial Report, thewt.org cid=1096214)",
+    "May 1956 Informant & June 1957 Kingdom Ministry (U.S. Memorial Report, thewt.org cid=1096672/1096761)",
+    "November 1966 Kingdom Ministry (1966 Service Year U.S. Branch Letter, thewt.org cid=1298379)",
+    "November 1967 Kingdom Ministry (1967 Service Year U.S. Branch Letter, thewt.org cid=1300126)",
+    "November 1974 Kingdom Ministry & 1975 Yearbook (1974 Service Year Report, thewt.org cid=1142212/1260238)",
+    "October 1964 Kingdom Ministry (1964 Service Year U.S. Branch territory, thewt.org cid=1299906)",
+    "jw.org 2016 service year report via ExJW Analyzer",
+    "jw.org 2017 service year report via ExJW Analyzer",
+    "jw.org 2018 service year report via ExJW Analyzer",
+    "jw.org 2019 service year report via ExJW Analyzer",
+    "wol.jw.org 2020 Service Year Report via ExJW Analyzer",
+    "wol.jw.org 2021 Service Year Report via ExJW Analyzer",
+    "wol.jw.org 2022 Service Year Report via ExJW Analyzer",
+    "wol.jw.org 2023 Service Year Report via ExJW Analyzer",
+    "wol.jw.org 2024 Service Year Report via ExJW Analyzer",
+    "wol.jw.org 2025 Service Year Report via ExJW Analyzer"
+  ]
+}

@@ -1,0 +1,919 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"U.S. of America\\\" \\\"Peak Pubs.\\\" OR \\\"Av. Pubs.\\\" OR \\\"Total Hours\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"oldest_first\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"6817\",\"chunk_id\":\"1253982\",\"chunk_index\":12,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=128%20216%2069%20274%20Ecuador%2029%2056%2093%2082%20Wvador%2014%2096%20151%20134%20171%2040%2014%20167%20207%20Finland%20305%20429%202%2C610%203%2C293%2026%203%2C723%20France%20447%20845%202%2C627%203%2C236%2023%203%2C571%20JEHOVAH%E2%80%99S%20WIT\",\"excerpt\":\"128 216 69 274 Ecuador 29 56 93 82 Wvador 14 96 151 134 171 40 14 167 207 Finland 305 429 2,610 3,293 26 3,723 France 447 845 2,627 3,236 23 3,571 JEHOVAH\u2019S WITNESSES WORLD-WIDE No. of Comp\u2019s Total Literature Total Hours New Subs. Individual Magazines Back-Calls 1 Av. Bible Studies 2,905 7,316,373 16,749,899 291,296 7,453,310 5.043,956 61,193 3 5,613 10,704 423 6,302 3,958 42 1 5,647 15,204 206 5,436 6,797 116 1 185 1,024 4 10,319 334 34 3,278 2,042 41 657 564 12 7 370 2,215 82 1,680 39 1,095 579 44 77 305 8 2 2,836 11,630 53 1,521 2,631 40 1 7,069 2,896 444 3,363 1,114 8 1 562 721 2 105 11 8 8,325 26,284 146 5,546 5,958 72 1 2,078 8,251 92 1,031 3,286 53 2 21,251 15,868 777 12,471 6,238 56 2 1,288 4,441 128 511 2 1 4,031 4,597 91 306 2,290 10 1 1,873 3,516 15 1,389 672 6 6 2,356 8,685 61 441 3,443 29 2 7,890 12,443 602 3,098 6,593 114 48 129,381 255,142 3,941 79,007 87,917 754 210 223,616 738,384 8,098 339,106 219,595 2,286 1 3,411 3,725 63 1,745 1,507 14 1 4,732 8,018 731 1,925 3,868 60 1 8,436 5,541 23 349 1,413 19 140 275,403 342,597 3,346 103,253 153,061 903 58 150,008 334,920 2,505 60,591\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":41879,\"end_offset\":46379,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.55,\"scores\":{\"vector\":0.604,\"phrase\":1,\"boost\":0,\"final\":1.55},\"matched_terms\":[\"peak\",\"pubs\"],\"matched_phrases\":[\"Peak Pubs.\",\"Av. Pubs.\",\"Total Hours\"]},{\"article_id\":\"6817\",\"chunk_id\":\"1253970\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=1950%20YEARBOOK%20of%20Jehovah%E2%80%99s%20witnesses%20containing%20report%20for%20the%20service%20year%20of%201949%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT\",\"excerpt\":\"1950 YEARBOOK of Jehovah\u2019s witnesses containing report for the service year of 1949 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 2, N.Y., U.S.A. Branch offices appear on last page Copyright, 1949, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Alaska ..................................... Argentina ................................. Australia .................................. Austria .................................... Bahamas .................................. Basutoland ................................ Bechuanaland ............................. Belgian Congo ............................. Belgium.................................... Bermuda ................................... Bolivia ..................................... Brazil ..................................... British Guiana ............................ British Honduras .......................... British Isles ............................... British West Indies ....................... Burma ..................................... Cameroon .................................. Canada .................................... Ceylon ..................................... Chile ....................................... China ...................................... Colombia\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4501,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.352,\"scores\":{\"vector\":0.617,\"boost\":0,\"final\":0.352}},{\"article_id\":\"6817\",\"chunk_id\":\"1254182\",\"chunk_index\":212,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=How%20belittling%2C%20how%20undignifying%20it%20is%20to%20God%20to%20represent%20him%20as%20like%20any%20created%20thing%20we%20know!%20Since%20he%20does%20not%20worship%20the%20things%20he%20creates%2C%20then%20for%20us%20t\",\"excerpt\":\"How belittling, how undignifying it is to God to represent him as like any created thing we know! Since he does not worship the things he creates, then for us to be godlike we should not worship anything man makes. If it is disobedient to do honors to make-believe images of God, whom we have not seen, how much more insane and disobedient it is to render worship to an image of a creature we have seen! So let us not deify any visible creature. W 2/15 Then shall the King say unto them on his right hand, Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world.\u2014Matt. 25 : 34. What the \u201cother sheep\u201d inherit is not the kingdom of heaven which was predestined before the foundation of the new world. But it is styled a kingdom because to inherit it means for the sheep to become children of the King, his earthly children. He laid down his earthly life for them as his sheep. As he thus gives life to them he becomes their royal Father. Their faithful obedience to him as their King will make it everlasting life. The sheep will be the children of their invisible overlord, \u201cThe everlasting Father.\u201d (Isa. 9:6) This will be a new relationship for earth\u2019s inhabitants, for back in Eden Adam and Eve were not the children of the \u201ccovering cherub\u201d whom God made their invisible overlord.\u2014Ezek. 28:1316. W 5/15 Wednesday, June 7 Yield yourselves unto Cod, as those that are alive from the dead.\u2014Rom. 6: IS. Alive unto God and alive from the dead, yes, that we are, if we are conducting ourselves now by faith and in obedience to God. What if the world does hate us? Our true Christian brethren love us, and we love them. \u201cWe have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death.\u201d (1 John 3:14) If we thus live now as \u201cnew creatures\u201d in relation to Christ we shall not come into a judgment against us, but shall have the \u201cresurrection of life\u201d, to union with him in the heavenly\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":376293,\"end_offset\":380616,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.346,\"scores\":{\"vector\":0.612,\"boost\":0,\"final\":0.346}},{\"article_id\":\"6818\",\"chunk_id\":\"1254250\",\"chunk_index\":14,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=Thailand%2062%2071%2015%2089%2014%2060%20Uruguay%20304%20404%2033%20468%2035%20120%20Venezuela%2091%20224%20146%20353%2030%20333%20Yugoslavia%20460%20422%20517%20Miscellaneous%208%2C004%20Grand%20Totals%3A%20279%2C421%20328%2C57\",\"excerpt\":\"Thailand 62 71 15 89 14 60 Uruguay 304 404 33 468 35 120 Venezuela 91 224 146 353 30 333 Yugoslavia 460 422 517 Miscellaneous 8,004 Grand Totals: 279,421 328,572 18 373,430 14,093 223,941 No. of Comp's Total Literature Total Hours New Subs. Individual Magazines I Av. Bible Jack-Calls Studies 5 10,451 26,174 199 4,844 10,283 180 9 37,460 64,452 2,192 26,033 29,030 539 7 6,923 31,805 326 5,224 12,838 212 251 19,797 307,643 115,504 1,990 30 31,117 87,446 1,283 25,353 26,618 388 1 6,141 12,705 355 7,965 5,194 55 114 193 7 93 61 1 1 8,104 10,005 483 4,245 3,876 37 87 90,283 157,107 1,116 12,581 60,309 665 131 36,251 364,206 1,357 61,825 114,235 2,264 5 36,345 50,148 51 2,626 16,889 401 4 227 22 128 2 7 13,484 35,768 322 4,238 8,323 85 3 526 5,276 15 444 851 12 344 220,660 983,218 7,727 164,664 231,538 4,541 134 78,822 822,195 3,285 141,766 237,956 2,532 2 16,614 18,465 933 18,273 9,066 112 15 11,704 33,992 696 16,910 10,910 137 60 79,019 159,630 3,834 119,738 57,774 769 4 6,461 27,245 264 6,548 9,875 117 337 84,320 1,441,451 1,983 103,378 211,747 2,685 14 2,492 35,887 101 1,744 6,355 110 5 598 50,488 15 466 6,745 126 1 113\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":52176,\"end_offset\":56462,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.546,\"scores\":{\"vector\":0.606,\"phrase\":1,\"boost\":0,\"final\":1.546},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6818\",\"chunk_id\":\"1254248\",\"chunk_index\":12,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=Czechoslovakia%201%2C290%202%2C403%2086%202%2C882%202%2036%20Denmark%203%2C774%204%2C552%2021%204%2C936%20137%202%2C786%20Dominican%20Republic%20216%20245%2013%20292%2042%20189%20Ecuador%2056%20100%2079%20160%2017%2020%20Egypt%20134%201\",\"excerpt\":\"Czechoslovakia 1,290 2,403 86 2,882 2 36 Denmark 3,774 4,552 21 4,936 137 2,786 Dominican Republic 216 245 13 292 42 189 Ecuador 56 100 79 160 17 20 Egypt 134 184 37 221 9 190 Anglo-Egyptian Sudan 1 New 1 Libya 3 New 5 1 1 El Salvador 171 207 21 250 16 76 Finland 3,293 3,985 21 4,354 207 6,209 France 3,236 4,526 40 5,441 142 2,562 Saar 326 441 35 549 8 267 Germany 38,897 47,853 23 52,473 1,765 17,413 Gold Coast 1,412 2.120 50 2,856 73 2,211 Ivory Coast 2 New 2 1 Greece 2,299 2,676 16 3,441 21 1,139 Turkey 30 47 57 60 4 1 Guatemala 188 210 12 286 20 155 JEHOVAH\u2019S WITNESSES WORLD-WIDE No. of Comp\u2019s Total Literature Total Hours New Subs. Individual Magazines Av. Bible Back-Calls Studies 2,941 7,362,431 15,796,063 322,805 9,028,995 5,631,903 76,377 3 5,607 11,213 473 7,282 4,570 59 1 234 511 4 16 155 2 1 5,335 16,934 240 12,914 7,779 127 1 27 181 3 159 2 3 787 4,180 57 37 3,633 117 1,083 2,405 80 447 1,426 10 1 1,240 8,590 51 1,857 2,528 32 1 8,901 4,197 64 2,921 1,495 10 1 14,690 15,911 16 484 5,979 119 2 7,411 15,147 428 5,107 8,830 151 1 1,630 5,655 12 2,063 2,255 32 5 2,270 7,105 41 619 1,418 17\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":43984,\"end_offset\":48478,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6818\",\"chunk_id\":\"1254264\",\"chunk_index\":28,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=Okpukpan%2C%20Efiong%20Okpan%20Olander%2C%20Werner%20Olllff%2C%20John%20William%20Olson%2C%20Nels%20Willis%20Olsson%2C%20Ake%20Oltmanns%2C%20Gerhard%20Oman%2C%20Enok%20Omuah%2C%20James%20Adarighova%20Oppermann%2C%20Harry\",\"excerpt\":\"Okpukpan, Efiong Okpan Olander, Werner Olllff, John William Olson, Nels Willis Olsson, Ake Oltmanns, Gerhard Oman, Enok Omuah, James Adarighova Oppermann, Harry Orrell, Eugene Dallas Ortiz, Roman Oshunloye, Simon Ashaolu Osorio, Jorge Osterloh, Albert Henry (Jr.) Ott, Carlos Outten, Ernest C. Oyewole, Ladlpo Padilla, Arnaldo Paine, Robert Edward Paixao, Agenor da Pajasalmi, Esko Kalervo Pakathl, Dick Pallari, Vaino Jaakko Pann, Joseph Michael Pantas, Pacifico Elechoza Panting, James A. Papadem, George Drakos Papageorge, Demetrius Papargyropoulos, Aristotles P. Papp, Laszlo Parcell, Lowell Leon Parker, John Nathan Parkin. Ronald James Parr, George Wessel Parr, Glynn Parrish, William Roscoe Paschall, Arthur Lee Pate, Arden Paterakis, Emmanouel Paterson, Gabriel C. A. Paterson, Robert W. Pattison, Donald Horace Pearson, David Frederic Pellechia, Pasqual Percival. McKay D. Perez, Paul Peter Perez, Santos Perholtz, Michael Perry. John Alves Persson, Karl-Erik Peter, Egon Peter, Willi Peters, August Peterson, Charles Taze Russell Peterson, William Petersson, Viktor Pfuetzner, Johannes Phillips, Frederick Edward Phillips, George Ross Phillips, Llewelyn Phillips, Wendell Photinos, Peter Pietrangelo, Cesldio Pletzko, Ernst Pilet, Roger Pillars, Oscar Lawrence Plnda, James Pinder, Jack Pino, Rogelio del Platt, Frank Gordon Pletscher, Reinhard Plumhoff, Fred Henry Poggensee, Russell Taze Pohl, Willi Ponting, John Herbert Porsch, Otto Porsche, Franz Potzinger, Martin Powell, Grover C. Powers, Jack Daniel Pramberg, Jack Pratt, Orman Donald Prewitt, James Fred Price, William Frank Prighen, Matthew Prosser, Calvin Sheridan Przybysz, Wladyslaw Puckett, Joseph O. Pysh, John Quackenbush, Colin Dale Quackenbush, Myron Nell Quansah, Joseph Galton Queyrol, Jean Quick, Frederick Endicott Quintanilla, Josd Rainbow, Jean Charles Ralnold, Alfred Ramu, Donald Shepherd Ramu, Julio Shepherd Ranca, Petre Randall, Charles Alfred Rann, George Alexander Rantanen, Sulho Antero\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":105238,\"end_offset\":109079,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.355,\"scores\":{\"vector\":0.62,\"boost\":0,\"final\":0.355}},{\"article_id\":\"6819\",\"chunk_id\":\"1254687\",\"chunk_index\":154,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=Of%20the%2018%20brothers%20sentenced%20in%20February%201947%2C%209%20are%20still%20in%20prison.%20After%20these%2C%20other%20publishers%20got%20shorter%20or%20longer%20sentences%2C%20so%20that%20at%20present%20there%20ar\",\"excerpt\":\"Of the 18 brothers sentenced in February 1947, 9 are still in prison. After these, other publishers got shorter or longer sentences, so that at present there are 20 of our brothers in prison. All these we regularly help with food packages. In this respect we were very grateful to the Lord that we received from abroad some food and a quantity of clothes, shoes, etc. With these we were able to help many destitute ones. It is our resolution to serve faithfully with the Lord's help under the direction of his \u201cfaithful and discreet slave\u201d and to thus participate with our feeble strength in the vindication of his holy name. We do not know what the Lord in his wisdom will permit to come upon us yet, but whatever may be our experiences in the future we will ask him to strengthen us so that we may endure faithfully to the end. For this we pray and thank Jehovah, to whom all praise is due. IN APPRECIATION Jehovah\u2019s witnesses are very grateful to their God for the undeserved kindness shown to them, for truly it is a privilege and honor to be one of those called to declare the good news to the nations. The congregation of the body of Christ, which had its beginning nineteen hundred years ago, was chosen especially by God to do this great work. Today there is a remnant of this body of Christ still upon the earth. But they are not alone in making this expression of appreciation, because today thousands upon thousands of \u201cother sheep\u201d are busying themselves with the Kingdom interests. Christ Jesus has informed us that he has \u201cother sheep\u201d, and these he will gather together so that there will be one Shepherd and one flock. The report of Jehovah\u2019s witnesses as set forth in this Yearbook for 1952 shows that there is one flock and that all of the flock have the one Shepherd. The report reveals their joy in service and the happiness they have in associating one with another in declaring the good news of the Kingdom in all parts of the world as they have opportunity. All o\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":574347,\"end_offset\":576970,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.213,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.213},\"matched_terms\":[\"peak\",\"pubs\"],\"matched_phrases\":[\"Peak Pubs.\",\"Av. Pubs.\"]},{\"article_id\":\"6819\",\"chunk_id\":\"1254689\",\"chunk_index\":156,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=6%2C465%20JEHOVAH%E2%80%99S%20WITNESSES%20WORLD-WIDE%20No.%20of%20Comp%E2%80%99s%203%2C015%205%201%201%20Total%20%2C%20Literature%208%2C976%2C598%208%2C169%20949%20604%20689%20Total%20Hours%2019%2C428%2C636%2014%2C022%203%2C118%202%2C523%203%2C191%20Ne\",\"excerpt\":\"6,465 JEHOVAH\u2019S WITNESSES WORLD-WIDE No. of Comp\u2019s 3,015 5 1 1 Total , Literature 8,976,598 8,169 949 604 689 Total Hours 19,428,636 14,022 3,118 2,523 3,191 New Subs. 389,793 552 8 60 17 Individual Magazines 10,983,157 11,624 108 242 495 Av. Bible Back-Calls Studies 7,080,826 5,530 1,260 1,320 1,064 92,056 58 12 22 11 3 7,126 6 5,343 60 13 67 6 10 3 563 1,430 20 179 861 12 3 1,304 10,750 58 2,522 3,510 40 2 1,018 4,694 19 459 1,398 7 1 11,720 7,310 66 3,119 2,874 25 2,053 3,024 11 757 660 14 2 3,247 6,480 28 3,148 20 1 3,439 14,981 257 4,083 7,974 105 721 2,365 16 1,058 922 23 1 3,567 8,229 45 315 4,014 39 1 2,696 11,575 56 4,146 5,182 116 7 1,460 9,263 50 748 4,467 46 66 56,752 290,941 3,480 143,767 143,563 1,511 256 339,252 854,768 8,223 411,205 322,234 3,518 1 3,860 6,360 57 2,522 3,429 33 155 160,234 417,417 2,642 342,401 203,386 1,632 1 5,863 21,972 210 8,392 9,928 154 80 122,713 409,369 2,996 78,499 140,464 1,768 6 3,103 17,414 101 8,416 7,153 77 3 11,339 33,839 821 9,901 14,276 234 128 418 856 721,967 5,885 106,918 212,321 2,491 15 20,559 70,220 406 33,624 27,019 388 4 3,223 11,829 125 5,734 4,917 77 631 2,323,775 3,443,103 55,544 470,633 1,522,070\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":580023,\"end_offset\":584524,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6819\",\"chunk_id\":\"1254691\",\"chunk_index\":158,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=1%2C073%2080%20Total%20Literature%20223%2C458%2024%2C041%2036%2C485%20953%2C885%2043%2C783%20Total%20Hours%20749%2C225%2084%2C473%201%2C317%2C863%206%2C252%2C619%20647%2C870%20New%20Subs.%206%2C732%20703%20777%2024%2C068%20840%20Individ\",\"excerpt\":\"1,073 80 Total Literature 223,458 24,041 36,485 953,885 43,783 Total Hours 749,225 84,473 1,317,863 6,252,619 647,870 New Subs. 6,732 703 777 24,068 840 Individual Magazines i 219,581 27,209 91,673 1,529,226 45,099 Av. Bible Back-Calls Studies 294,708 47,281 624,770 2,447.446 122,581 2,750 304 9,288 23,517 1,983 205 2,793 8 255 1,130 16 236 49,062 283,368 2,145 51,725 116,061 904 6 18,776 52,163 1,212 14,159 26,020 443 7 9,814 36,743 263 5,691 14,694 267 11 32,619 86,199 2,533 31,495 37,868 688 11 15,643 48,764 480 12,138 23,586 342 288 9,064 280,960 94,403 1,721 33 31,223 94,585 1,059 19,640 26,600 376 1 8,008 10,415 230 4,528 4,008 45 445 366 20 161 79 2 97 91,392 231,572 1,254 18,261 94,218 947 133 34,440 385,538 837 61,696 126,050 2,446 7 39,428 75,236 892 10,580 35,576 769 117 8,941 54 5,619 110 8 15,971 50,352 469 4,519 12,468 118 3 1,476 8,787 28 516 1,867 22 359 222,787 1,208,803 7,868 256,706 286,894 5,409 141 92,202 988,005 3,571 140,908 259,282 2,868 4 18,771 30,660 1,217 23,461 13,273 187 21 19,638 48,104 739 21,806 14,895 158 61 79,665 201,740 4,339 143,012 70,227 893 6 3,858 33,433 235 8,710 12,490 138 372 114,852 2,040,049 2.185 86,707 328,649 4,942 25 2,813 90,096 176\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":586916,\"end_offset\":591407,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6820\",\"chunk_id\":\"1255570\",\"chunk_index\":18,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6820/redirect?text=43%2C741%2047%2C734%20233%201%2C358%20Grand%20Tot%5C%20i%20384%2C694%20426%2C704%2011%20456%2C265%2018%2C181%20240%2C921%20No.%20of%20Comp's%209%209%20Total%20i%20Literature%2065%2C126%20146%2017%2C123%20Total%20Hours%20103%2C484%2084%2C412\",\"excerpt\":\"43,741 47,734 233 1,358 Grand Tot\\\\ i 384,694 426,704 11 456,265 18,181 240,921 No. of Comp's 9 9 Total i Literature 65,126 146 17,123 Total Hours 103,484 84,412 64,699 New Subs. 999 78 599 Individual Magazines 28,792 6,344 Av. Bible Back-Calls Studies 53,030 23,042 14,846 959 116 140 3 3,850 16,495 94 923 4,386 55 5 29 2 6 14 1 20 92 4 1,345 11,377 160 898 2,401 36 376 141,506 1,165,375 7,668 269,784 281,921 5,280 145 86,832 1,004,786 4,687 294,564 276,247 2,686 4 16,729 35,285 1,310 28,376 14,262 203 22 35,890 49,471 947 24,407 15,051 147 62 57,762 221,503 3,836 162,239 79,385 1,019 6 4,870 38,438 388 12,184 17,570 186 399 96,981 2,454,232 2,455 94,415 407,708 6,333 23 2,635 115,353 195 2,092 34,085 202 12 2,946 106,124 51 2,592 15,414 222 2 448 24,545 53 132 5,647 88 314 74,942 3,409,365 2,103 25,185 609,139 9,623 1 4,970 7 767 15 69 167 4 12 75 1 14 1,286 35,939 12 302 7,640 128 38 151 1 84 71 1 116 126,018 274,105 4,022 261,124 109,119 750 589 65,339 2,435,977 1,095 13,785 579,587 9,482 21 1,447 46,109 23 162 12,246 184 1 4,006 14,448 296 4,512 5,711 61 20 20,121 127,182 1,157 43,688 59,486 973 14 7,896 24,710 422 11,009 9,385 98 9 25,99\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1953\",\"publication_year\":1953,\"publication_month\":null,\"start_offset\":66525,\"end_offset\":70160,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.55,\"scores\":{\"vector\":0.61,\"phrase\":1,\"boost\":0,\"final\":1.55},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6820\",\"chunk_id\":\"1255647\",\"chunk_index\":95,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6820/redirect?text=Our%20maturity%20campaign%20was%20launched%20at%20the%20San%20Salvador%20assembly%20where%20the%20year%E2%80%99s%20problems%20with%20their%20proposed%20solutions%20were%20explained%20frankly%20and%20plainly%20to%20th\",\"excerpt\":\"Our maturity campaign was launched at the San Salvador assembly where the year\u2019s problems with their proposed solutions were explained frankly and plainly to the brothers. The assembly was an outstanding success. The brothers saw the point, and everyone left for his home satisfied and fully informed as to the 1952 republic-wide theme of action. Six hundred and forty had attended the public talk at the Follies theater, and much interest had been aroused. Then in January we had unexpected help. As Brother Knorr\u2019s personal representative, Brother T. H. Sieben-list and his wife paid us a welcome official visit as part of a tour of many Latin-American countries. He reviewed our problems, and put his finger on the cause immediately: our organization was not clean. Our brothers were still clinging to the old-world standards of marriage. Many were still living with marriage partners without troubling themselves to have the arrangement legalized. Red-faced, we had to admit it. As we sat around the long table in the branch home listening, we could see that we had been asleep at the switch! Of course, the situation had not been ignored through the history of pioneering the work here, but our talking had not been respected\u2014it had no teeth to it. Now was the time for the organization to put its foot down! We had been too fearful of losing numbers, to the hurt of the quality of our organization, but as of February 1, 1952, all persons not living right according to the Bible could no longer be counted as Jehovah\u2019s witnesses until such time as they should straighten out their lives. Those who sincerely turned around and changed their course were not disfellowshiped but were helped with their problems. Sometimes we had to rack our brains because of the profound complexity of the situations. El Salvador\u2019s report for February showed that we had dropped 100 publishers from our last peak, but we were determined to see the matter through. Brother Siebenlist did much actual field\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1953\",\"publication_year\":1953,\"publication_month\":null,\"start_offset\":345918,\"end_offset\":350375,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6820\",\"chunk_id\":\"1255663\",\"chunk_index\":111,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6820/redirect?text=These%20all-time%20peaks%20were%20exceeded%20only%20by%20the%20August%20field%20service%20report%2C%20which%20revealed%20the%20best%20increase%20in%20any%20one%20month%20for%20Haiti.%20Twenty-three%20more%20publi\",\"excerpt\":\"These all-time peaks were exceeded only by the August field service report, which revealed the best increase in any one month for Haiti. Twenty-three more publishers came into the field, bringing to a close a series of ten new peaks in the last thirteen months. Truly, Jehovah\u2019s blessing manifest on the prisonerreleasing and maturity-building prompts us to extend our love and rejoice with our brothers all over the world in anticipation of what another year will bring. HAWAII The report as found in the Yearbook is certainly a testimony to the peace and unity found in Jehovah\u2019s theocratic organization. Here again in Hawaii we find the peace and joy of the brothers as they work together, saying to the prisoners, \u201cGo forth.\u201d Excellent progress has been made, and what the brothers have studied in The Watchtower during the year has helped them gain greater maturity. They are taking advantage of their freedom to preach. It is good to see the excellent increase from 428 regular publishers in 1951 grow to 550 publishers on the average every month in 1952, with a peak of 629. The brothers in Hawaii enjoyed a 29 per cent increase in number of publishers, and at the same time they made great advances in number of hours devoted to field service. They made nearly 12,000 more back-calls than during the previous year, and conducted nearly 200 more Bible studies every month. These 550 publishers are now conducting 877 Bible studies in the homes of the people. Some of the extracts from the report of the branch servant are very interesting. During the 1951-52 service year it was suggested that maturity and not numbers be the goal toward which to strive. As one viewing the over-all picture here in Hawaii, I am very happy to report that maturity has been stressed and that positive results have been felt in better organization and co-operation among the brothers. Along with this increased maturity, there was a 29 per cent increase in number of publishers, with almost a steady in\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1953\",\"publication_year\":1953,\"publication_month\":null,\"start_offset\":405937,\"end_offset\":410271,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6821\",\"chunk_id\":\"1255845\",\"chunk_index\":18,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6821/redirect?text=400%20Paraguay%20141%20155%2010%20182%208%2055%20Peru%20260%20283%209%20323%2050%20230%20Philippines%2014%2C890%2018%2C053%2021%2020%2C120%20656%204%2C304%20Portugal%2046%2077%2067%2097%206%20Azores%2029%2028%2031%204%20Puerto%20Rico%2059\",\"excerpt\":\"400 Paraguay 141 155 10 182 8 55 Peru 260 283 9 323 50 230 Philippines 14,890 18,053 21 20,120 656 4,304 Portugal 46 77 67 97 6 Azores 29 28 31 4 Puerto Rico 590 637 8 710 68 381 No. of Total Total New Individual Av. Bible Cong\u2019s Literature Hours Subs. Magazines Back-Calls Studies 12 36 2 1 15 23,107 73,946 642 27,248 37,094 275 651 430 21 84 273 4 2,828 1,180 11 67 510 6 899 581,476 5,999,597 38,386 2,495,531 2,236,170 19,781 91 68,400 1,095,044 1,408 58,324 243,415 3,004 404 5 96 96 2 164 6,027 21 544 1,805 30 240 43,258 288,767 1,824 61,269 140,263 1,114 2 2,873 13,805 117 2,594 6,143 95 11 20,472 63,901 1,278 26,345 27,111 422 8 16,574 49,943 720 12,742 17,847 294 12 43,672 134,358 3,126 53,236 54,822 962 15 14,690 79,805 963 27,789 33,282 487 1 10,848 15,424 368 1,152 7,331 158 36 48,760 139,644 1,077 25,548 43,894 558 1 13,657 21,047 264 7,999 8,063 75 4 19,256 35,861 1,185 16,985 17,699 297 96 110,297 317,710 2,074 32,780 138,008 1,330 1 816 3,405 28 786 1,592 16 143 85,432 398,252 840 81,660 129,213 2,394 13 47,890 115,235 1,722 42,396 54,812 851 1 2,525 2,025 55 1,170 1,345 6 12 511 176,926 36 100 90,190 492 10 13,929 68,355 735 10,143 17,930 186 5 49 5 14 1 49 759 10 129 170 1 3 2,006 19,567 48 2,473 5,267 50 13 74 23 3 4 1,006 10,780 153 803 2,159 34 2 8,307 24,930 324 5,415 9,765 131 380 144,727 1,194,818 5,399 285,996 299,756 5,051 143 120,188 914,958 4,032 305,339 315,429 2,540 1 11,856 16,337 814 16,637 7,003 91 2 7,965 18,650 511 12,774 6,906 101 1 792 2,139 30 362 652 7 24 24,889 47,612 1,412 33,759 15,637 147 68 87,099 223,486 4,331 155,520 75,341 973 8 7,382 46,759 264 11,516 21,975 270 442 148,095 3,042,666 2,649 101,041 521,040 7,605 23 4,995 150,434 171 3.842 53,580 319 16 216 103,339 6 226 15,266 330 3 200 46,935 42 205 11,969 204 324 110,535 3,668,906 3,087 30,889 662,022 11,236 2 17 3,113 9 610 9 1 88 371 8 25 96 1 13 1,965 50,277 40 332 10,821 174 1 51 324 10 84 94 2 120 106,114 256,996 3,355 236,787 99,542 700 624 65,217 2,611,154 977\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1954\",\"publication_year\":1954,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.558,\"scores\":{\"vector\":0.612,\"phrase\":1,\"boost\":0,\"final\":1.558},\"matched_terms\":[\"peak\",\"pubs\"],\"matched_phrases\":[\"Peak Pubs.\",\"Av. Pubs.\"]},{\"article_id\":\"6821\",\"chunk_id\":\"1255842\",\"chunk_index\":15,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6821/redirect?text=free.%E2%80%99%20More%20and%20more%20let%20each%20of%20us%20%E2%80%9Cmake%20known%20to%20the%20sons%20of%20men%20his%20mighty%20acts%2C%20and%20the%20glory%20of%20the%20majesty%20of%20his%20kingdom.%E2%80%9D%20%E2%80%9CBECOME%20DOERS%20OF%20THE%20WORD%2C%20AND\",\"excerpt\":\"free.\u2019 More and more let each of us \u201cmake known to the sons of men his mighty acts, and the glory of the majesty of his kingdom.\u201d \u201cBECOME DOERS OF THE WORD, AND NOT HEARERS ONLY\u201d J EHOVAH\u2019S command to those in the New World society is to \u201cpreach the word.\u201d That word is the truth about Jehovah God and his Son, Christ Jesus, the new world of righteousness and all the (Continued on page 36) 1953 SERVICE YEAR REPORT OF 1952 1953 %Inc. Peak Av. No. Av. Av. over Pubs. Pio. Public Country Pubs. Pubs. 1952 1953 Pubs. Meet'gs U. S. of America 126,626 139,966 11 153,624 6,921 97,607 Alaska 72 101 40 109 8 53 Bermuda 15 17 13 21 3 12 Fr. Equ. Africa 83 235 183 416 1 10 Guadeloupe 77 86 12 109 2 143 Guam 13 23 8 27 1 Iceland 8 7 8 5 9 Islands <Sibia) 3 4 33 4 4 65 Israel IS 21 31 31 5 11 Korea 124 312 152 417 14 21 Morocco 1 New 1 St. Martin, F.W.I. 3 4 33 6 1 20 Argentina 2,232 2,579 16 2,742 96 1,393 Australia 5,716 6,302 10 7,141 320 4,739 American Samoa 1 1 1 1 Fiji Islands 30 36 20 51 4 24 Papua 2 5 150 11 1 Western Samoa 4 16 300 19 2 3 Austria 2,772 3,101 12 3,410 77 2,137 Bahamas 93 92 100 8 73 Belgium 3,120 3,406 9 3,623 96 1,644 Luxembourg 96 109 14 116 5 88 Bolivia 100 95 113 29 54 Brazil 5,103 5,774 13 6,429 194 3,546 British Guiana 284 325 14 376 39 263 British Honduras 78 76 87 10 52 British Isles 24,847 26,104 5 28.097 1,000 25,533 Eire 116 143 23 173 38 192 Malta 2 New 2 British W.I. (Trln.) 1,192 1,163 1,293 71 1,183 Anguilla 1 2 100 2 Antigua 35 37 6 46 3 55 Barbados 415 480 16 581 16 567 Carnacou 1 8 700 12 18 Dominica 45 53 18 62 2 54 Grenada 73 85 16 113 4 98 Montserrat 6 5 9 8 Nevis 13 20 54 22 2 32 St. Kitts 37 43 16 52 4 11 St. Lucia 27 28 4 33 4 57 St. Vincent 36 40 11 44 5 25 Tobago 35 29 47 2 23 Burma 109 108 123 9 52 Canada 20,338 22,350 10 24,882 994 12,914 Chile 720 824 14 913 79 464 China 24 20 25 3 Colombia 281 368 31 405 35 226 Costa Rica 1,583 1,551 1,714 38 600 Cuba 8,634 9,085 5 9,917 329 4,673 Cyprus 313 328 5 361 15 89 Denmark 6,056 6,765\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1954\",\"publication_year\":1954,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"U.S. of America\",\"Total Hours\"]},{\"article_id\":\"6821\",\"chunk_id\":\"1255827\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6821/redirect?text=1954%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201953%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT\",\"excerpt\":\"1954 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of 1953 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N. Y., U. S. A. Branch offices appear on last page Copyright, 1953, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Page Aden Alaska Algeria Angola Argentina Aruba, N.W.1 Australia Austria Azores Bahamas Basutoland Bechuanaland Belgian Congo Belgium Bermuda Bolivia Bonaire, N.W.1 Brazil British Guiana British Honduras British Isles British West Indies Bulgaria Burma Cameroun Canada Ceylon Chile China Colombia Costa Rica Cuba Cyprus Czechoslovakia Dahomey Denmark Dominican Republic Ecuador Egypt Eire (Ireland) El Salvador Ethiopia Faroe Islands Fiji Finland France French Equatorial Africa . 77 French Indo-China Gambia Germany, Eastern Germany, Western Gold Coast Greece Guadeloupe Guam Guatemala Haiti Hawaii Honduras Hong Kong Hungary Iceland India Indonesia Iran Iraq Islands (Sibia) Israel Italy Ivory Coast Page Page Jamaica ................185 Puerto Rico Japan ......................187 Romania Jordan ....................193 Saar\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1954\",\"publication_year\":1954,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4460,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.355,\"scores\":{\"vector\":0.62,\"boost\":0,\"final\":0.355}},{\"article_id\":\"6822\",\"chunk_id\":\"1256123\",\"chunk_index\":22,\"title\":\"1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6822/redirect?text=especially%20by%20Catholic%20and%20Prot-%20No.%20of%20Total%20Cong%E2%80%99s%20Literature%20Total%20Hours%2061%2C963%20295%20286%2C382%203%2C038%2C594%2039%2C073%20New%20Subs.%201%2070%2012%203%2C702%201%2C409%2012%20Individual%20Maga\",\"excerpt\":\"especially by Catholic and Prot- No. of Total Cong\u2019s Literature Total Hours 61,963 295 286,382 3,038,594 39,073 New Subs. 1 70 12 3,702 1,409 12 Individual Magazines B 329 98 230,530 23,181 74 Av. Bible ack-Calls Studies 12 1 121 306 15 2,844 96 97,073 47,407 377 11,031 99 103,568 825,086 9,519 222 1 687 11,047 117 2 8,482 28,976 766 7,439 10,738 90 29 34,686 146,818 1,660 54,790 61,393 827 13 9,113 33,877 689 17,137 12,235 139 8 47,124 117,450 1,668 63,172 51,319 668 539 261,542 3,001,852 10,626 293,443 661,302 13,908 2 7,659 19,089 126 1,197 7,124 51 1 316 1,780 6 133 1,079 20 1 136 883 5 120 398 9 22 84,597 152,500 6,271 121,269 62,917 797 2 2,507 7,253 232 5,293 4,022 47 1 626 4,838 102 3,883 1,938 23 68 1,483 1 215 339 3 3 7,289 31,977 268 17,142 16,340 134 3 18,198 20,488 892 6,456 9,393 135 1 35 131 1 1 105 3 485 278,400 2,964,391 20,512 432,884 680,612 8,349 1 90 4,888 1,812 47 8 957 31,483 32 396 7,595 92 6 216 36,942 8 333 8,532 92 3 10,775 7,759 304 4,215 3,817 51 2 199 4,662 6 317 1,549 27 1 4,661 14,373 301 5,364 5,394 62 10 157 32,149 10 161 6,394 115 248 124,676 3,022,442 3,518 93,400 764,880 12,680 8 6,114 41,416 211 4,778 29,04\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1955\",\"publication_year\":1955,\"publication_month\":null,\"start_offset\":73784,\"end_offset\":77101,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.546,\"scores\":{\"vector\":0.606,\"phrase\":1,\"boost\":0,\"final\":1.546},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6822\",\"chunk_id\":\"1256118\",\"chunk_index\":17,\"title\":\"1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6822/redirect?text=Jehovah%E2%80%99s%20witnesses%20know%20that%2C%20and%20because%20of%20their%20careful%20study%20of%20God%E2%80%99s%20Word%20they%20see%20that%20life%20comes%20through%20knowledge%20of%20the%20Sovereign%20Ruler%20of%20the%20univers\",\"excerpt\":\"Jehovah\u2019s witnesses know that, and because of their careful study of God\u2019s Word they see that life comes through knowledge of the Sovereign Ruler of the universe and of his Son Christ Jesus, and that life is a gift of God to them because of their obedience to his commands. Why should they seek anything less than life eternal? With life they can worship their God Jehovah. The Devil\u2019s world is all vanity. 1954 SERVICE YEAR REPORT OF 1953 1954 %Inc. Peak Av. No. Av. Av. over Pubs. Pio. Public Country Pubs. Pubs. 1953 1954 Pubs. Meet'gs U. S. of America 139,966 153,969 10 169,015 6,379 107,906 Alaska 101 129 28 139 9 47 Bermuda 17 18 6 22 2 21 Fr. Equ. Africa 235 582 148 666 3 66 Guam 23 32 30 36 2 1 Iceland 7 6 7 4 1 Israel 21 18 27 5 23 Other Islands (\u201cFaith\u201d) 4 4 4 4 133 Argentina 2,579 2,939 14 3,356 98 1,576 Australia 6,302 6,874 9 7,594 302 4,047 American Samoa 1 3 200 4 2 Fiji Islands 36 48 33 53 5 60 Papua 5 18 260 33 1 Solomon Islands 1 New 1 Western Samoa 16 18 13 24 1 3 Austria 3,101 3,443 11 3,769 85 2,333 Bahamas 92 95 4 104 10 87 Belgium 3,406 3,686 8 3,932 84 1,900 Luxembourg 109 116 6 124 \u25a1 88 Bolivia 95 146 54 177 33 94 Brazil 5,774 6,662 15 7,438 164 3,802 British Guiana 325 387 19 434 47 338 British Honduras 76 92 21 100 14 9\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1955\",\"publication_year\":1955,\"publication_month\":null,\"start_offset\":56839,\"end_offset\":60747,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"U.S. of America\",\"Total Hours\"]},{\"article_id\":\"6822\",\"chunk_id\":\"1256121\",\"chunk_index\":20,\"title\":\"1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6822/redirect?text=1%2C043%2061%201%2C629%2016%201%2C295%20Dahomey%20Northern%20Rhodesia%20349%20441%2026%20560%2011%20155%2020%2C373%2022%2C381%2010%2025%2C042%2072%202%2C142%20Belgian%20Congo%2016%2051%20219%20138%201%20Kenya%204%203%206%201%20No.%20of%20Tota\",\"excerpt\":\"1,043 61 1,629 16 1,295 Dahomey Northern Rhodesia 349 441 26 560 11 155 20,373 22,381 10 25,042 72 2,142 Belgian Congo 16 51 219 138 1 Kenya 4 3 6 1 No. of Total Total New Individual Av. Bible Cong\u2019s Literature Hours Subs. Magazines Back-Calls Studies 1 185 8,257 44 523 2,797 32 4 699 52,677 41 150 17,718 140 247 38,957 325,674 2,385 68,994 163,305 1,252 2 3,064 14,660 145 2,780 6,408 95 6 4,869 18,126 121 3,100 5,727 63 1 73 1,749 4 239 110 2 1,174 582 5 101 365 11 12 27,478 78,025 1,459 29,201 31,201 368 7 11,244 48,170 586 15,189 17,369 273 12 38,771 152,149 3,693 60,333 60,327 970 18 12,618 91,792 908 32,008 36,744 468 2 15.012 25,939 496 1,784 11,236 199 42 46,408 187,690 1,632 36,099 61,117 675 13 30 2 10 3 5 23.925 35,428 1,317 15,168 15,520 257 17 45 23 1 1 7,700 6,862 77 2,933 1,974 21 1 2,460 1,141 48 549 368 12 156 212 1 1 45 97 100,072 347,908 1,820 60,373 154,028 1,465 1 826 9,374 141 1,887 4,529 44 143 21,715 421,894 925 85,870 136,532 2,467 15 100,955 138,926 3,647 94,968 66,215 800 1 3,924 2,318 84 2,224 1,631 12 18 930 218,605 6 11 117,541 679 14 44,792 126,532 1,675 16,414 4\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1955\",\"publication_year\":1955,\"publication_month\":null,\"start_offset\":67074,\"end_offset\":70864,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.212,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.212},\"matched_terms\":[\"peak\",\"pubs\"],\"matched_phrases\":[\"Peak Pubs.\",\"Av. Pubs.\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256392\",\"chunk_index\":15,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=Ethiopia%2055%2061%2010%2078%2011%20235%20Eritrea%202%202%203%201%20Finland%205%2C516%205%2C810%205%206%2C665%20196%205%2C938%20France%208%2C056%208%2C512%206%209%2C883%20111%205%2C918%20Algeria%2039%2047%2021%2069%205%2051%20Morocco%202%203%2050%204\",\"excerpt\":\"Ethiopia 55 61 10 78 11 235 Eritrea 2 2 3 1 Finland 5,516 5,810 5 6,665 196 5,938 France 8,056 8,512 6 9,883 111 5,918 Algeria 39 47 21 69 5 51 Morocco 2 3 50 4 Saar 624 663 6 754 6 319 Senegal 5 10 100 12 2 1 Tunisia 15 29 93 35 3 16 Germany. West 44,492 48,446 9 54,635 949 30,982 Gold Coast 5,465 5,861 7 6,466 228 3,877 JEHOVAH\u2019S WITNESSES WORLD-WIDE No. of Total Total New Individual Av. Bible Cong's Literature Hours Subs. Magazines Back-Calls Studies 3,484 14,342,195 24,878,721 609,403 18,093,164 8,017,490 98,343 5 12,284 19,237 777 14,934 6,331 72 1 4,172 4,026 252 1,523 1,751 27 7 102,825 160,646 272 1 3,974 7,090 189 2,654 1,960 30 1 5,578 4,790 107 1,275 1,682 10 2,916 4,473 86 1,032 1,381 18 1 2,170 7,830 70 967 2,827 21 110 253,814 563,674 11,980 374,505 288,043 2,491 294 437,748 1,142,125 21,787 717,773 330,372 3,640 1 1,111 7,914 87 1,269 3,437 46 1 4,382 9,778 349 8,407 4,038 57 42 198 6 87 36 2 1 326 4,640 7 216 818 16 124 190 82 70 1 1 342 6,194 24 229 1,162 32 167\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":56840,\"end_offset\":61341,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.546,\"scores\":{\"vector\":0.605,\"phrase\":1,\"boost\":0,\"final\":1.546},\"matched_terms\":[\"pubs\"],\"matched_phrases\":[\"Av. Pubs.\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256395\",\"chunk_index\":18,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=206%20158%20192%204%20200%20Pakistan%2063%2064%201%2078%2011%20113%20Panama%20745%20906%2022%201%2C025%2052%20617%20Paraguay%20175%20188%207%20205%2012%2090%20Peru%20346%20460%2033%20563%2067%20467%20Philippines%2020%2C690%2022%2C898%2011\",\"excerpt\":\"206 158 192 4 200 Pakistan 63 64 1 78 11 113 Panama 745 906 22 1,025 52 617 Paraguay 175 188 7 205 12 90 Peru 346 460 33 563 67 467 Philippines 20,690 22,898 11 24,169 889 6,345 Portugal 111 147 32 188 9 Azores 22 18 22 Madeira Islands 3 9 200 12 1 Puerto Rico 672 834 24 1,024 70 485 St. Croix (V.I.) 34 33 37 2 28 St. John's (V.I.) 4 New 5 2 St. Thomas (V.I.) 35 27 32 9 Tortola (V.I.) 4 10 150 15 11 Sierra Leone 105 106 1 116 16 248 Singapore North Borneo 94 102 9 119 9 35 2 2 5 South Africa 11,668 12,253 5 13,835 689 9,784 Angola 21 26 24 30 1 325 Basutoland 66 76 15 103 17 166 Bechuanaland 121 93 137 7 105 Mauritius 21 23 10 30 4 17 St. Helena 42 43 2 46 1 27 South-West Africa 21 31 48 40 8 11 Swaziland 127 168 32 195 9 160 Southern Rhodesia 10,530 10,776 2 11,870 930 11,167 Spain 251 327 30 366 13 Surinam 107 134 25 173 12 100 Sweden 5,789 6,307 9 7,350 200 5,735 Switzerland 3,265 3,474 6 3,980 62 2,026 Thailand 171 194 13 213 28 175 Trinidad 1,218 1,321 8 1,454 71 1,221 Barbados\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":68538,\"end_offset\":71373,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256458\",\"chunk_index\":81,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=A%20short%20time%20before%20the%20date%20of%20her%20baptism%20the%20local%20priest%20had%20given%20instructions%20to%20the%20mother%20of%20the%20three%20sisters%20that%20unless%20she%20got%20rid%20of%20Orffa%20she%20woul\",\"excerpt\":\"A short time before the date of her baptism the local priest had given instructions to the mother of the three sisters that unless she got rid of Orffa she would be excommunicated from the church. So the result was that Orffa was sent away from home, a blessing in disguise of punishment. In the next city she found secular employment with which to sustain herself and devoted the remainder of her time, about seventy hours a month, to the service. With her newly found freedom she, too, could now travel to the forthcoming assembly to be baptized with her sister Lucia. So it was that Lucia and Orffa found themselves among the immersion candidates in the front row of the assembly hall less than two months later. But as they listened to the baptism discourse, who should tiptoe in but sister Yolanda. What a smile on her face! Knowing that the assembly had begun in the far distance on the previous day her parents had thought it safe to let her leave the house. But Yolanda, without even a\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":294672,\"end_offset\":298592,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.352,\"scores\":{\"vector\":0.617,\"boost\":0,\"final\":0.352}},{\"article_id\":\"6824\",\"chunk_id\":\"1256669\",\"chunk_index\":17,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=Add%20that%20to%20those%20baptized%20during%20the%20past%20seven%20years%20and%20you%20have%20673%2C445%20people%20that%20should%20be%20publishers%20of%20the%20Kingdom.%20But%20the%20record%20shows%20that%20there%20are\",\"excerpt\":\"Add that to those baptized during the past seven years and you have 673,445 people that should be publishers of the Kingdom. But the record shows that there are only 591,556 working ministers. Very easily the question can be asked: Where are the other 80,000? Have they died? No, not all of them; at least not physically. They are not in their graves. But some have become sick spiritually and they need the help of those who have come on to maturity. Remember what Jesus said: \u201cFeed my little sheep.\u201d The responsibility falls upon every one of Jehovah\u2019s witnesses world-wide to do that very thing. Are you doing it? Will you do it? Will the year 1957 be outstanding as far as you are concerned in doing the will of Jehovah God? Do you hear Jesus saying to you, \u201cFeed my little sheep\u201d? And will it bring real joy to your heart to have in mind and to live the text Jehovah\u2019s witnesses will keep before them during 1957: \u201cFrom day to day tell the good news of salvation by him\u201d? Do you appreciate\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":60064,\"end_offset\":64549,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\"]},{\"article_id\":\"6824\",\"chunk_id\":\"1256673\",\"chunk_index\":21,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=Meet%E2%80%99gs%20Nicaragua%20169%20183%208%20196%2027%20122%20Nigeria%2018%2C666%2019%2C590%205%2020%2C814%20606%2013%2C819%20Dahomey%20583%20690%2018%20798%2031%20459%20Northern%20Rhodesia%2024%2C377%2024%2C740%201%2026%2C838%20127%203%2C41\",\"excerpt\":\"Meet\u2019gs Nicaragua 169 183 8 196 27 122 Nigeria 18,666 19,590 5 20,814 606 13,819 Dahomey 583 690 18 798 31 459 Northern Rhodesia 24,377 24,740 1 26,838 127 3,412 Belgian Congo 67 156 133 250 Kenya 2 4 100 7 1 2 Tanganyika 266 281 6 349 6 72 Uganda 8 13 63 19 10 Norway 2,568 2,604 1 2,890 81 1,192 Nyasaland 12,137 12,012 12,531 389 10,698 Portuguese E. Air. 158 119 190 3 112 Pakistan 64 67 5 74 13 104 Panama 906 950 5 1,039 58 664 Paraguay 188 201 7 228 15 79 Peru 460 524 14 585 76 669 Philippines 22,898 21,473 23,011 640 5,650 Portugal 147 194 32 211 10 Azores 18 17 20 Madeira Islands 9 10 11 13 1 Puerto Rico 834 896 7 988 70 513 St. Croix (V.I.) 33 21 26 1 21 St. John\u2019s (V.I.) 4 3 3 5 St. Thomas (V.I.) 27 39 44 45 6 Tortola (V.I.) 10 10 2 21 Sierra Leone 106 107 1 117 14 253 Singapore North Borneo 102 2 93 4 100 105 9 9 42 South Africa 12,253 12,181 12,675 627 9,421 Angola 26 25 44 156 Basutoland 76 64 92 14 86 Bechuanaland 93 92 154 9 117 St. Helena 43 38 44 1 59 South-West Africa\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":75220,\"end_offset\":78549,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.207,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.207},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6824\",\"chunk_id\":\"1256663\",\"chunk_index\":11,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=Desiring%20to%20get%20a%20firm%20hold%20on%20the%20real%20life%2C%20we%20actually%20shall%20want%20to%20%E2%80%98stop%20storing%20up%20for%20ourselves%20treasures%20upon%20earth%2C%20where%20moth%20and%20rust%20consume%2C%20and%20wh\",\"excerpt\":\"Desiring to get a firm hold on the real life, we actually shall want to \u2018stop storing up for ourselves treasures upon earth, where moth and rust consume, and where thieves break in and steal.\u2019 \u201cRather, store up for yourselves treasures in heaven, where neither moth nor rust consume, and where thieves do not break in and steal. For where your treasure is, there your heart will be also.\u201d\u2014Matt. 6:19-21, NW. \u201cFEED MY LITTLE SHEEP\u201d The Master was alive. The great Preacher of Jehovah\u2019s kingdom was there on the seashore. Already Christ Jesus had built a fire and had fish broiling upon it; bread also there was for the disciples to break their fast. Peter, as usual, impulsive, had put on his garments (for he was naked) and had jumped off the boat and swum ashore. The others had rowed to shore in the small boat. To them Jesus spoke in the same manner that he had spoken before his resurrection. To those hungry disciples he said, \u201cCome, take your breakfast.\u201d Not one had courage or need to ask\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":39729,\"end_offset\":42767,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":0.347,\"scores\":{\"vector\":0.613,\"boost\":0,\"final\":0.347}},{\"article_id\":\"6825\",\"chunk_id\":\"1256972\",\"chunk_index\":23,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=3%203%203%202%202%20No.%20of%20Total%20Total%20New%20Individual%20Av.%20Bible%20Cong%E2%80%99s%20Literature%20Hours%20Subs.%20Magazines%20Back-Calls%20Studies%206%201%202%20734%203%2013%2C540%2074%2028%2C297%20975%2C648%2013%2C026%20102\",\"excerpt\":\"3 3 3 2 2 No. of Total Total New Individual Av. Bible Cong\u2019s Literature Hours Subs. Magazines Back-Calls Studies 6 1 2 734 3 13,540 74 28,297 975,648 13,026 102,164 442 44,364 3,734,733 45,671 325 5 1,222 59,069 796 56,902 422 48,809 3,480,673 27,458 33,861 248 16,746 1,104,674 15,845 267 3 185 12,218 162 39 49,584 293,940 4,530 276,105 122,337 1,720 1 661 3,257 1,981 39 26 37,643 247,775 1,173 157,343 103,492 1,201 48 16,597 239.956 905 85,527 73,324 1,136 313 90,859 1,416,039 6,324 778,599 488,645 7,766 10 7,188 59,532 553 20,061 21,826 242 2 1,545 7,913 72 903 2,264 24 187 214,930 887,442 5,644 698,566 344,572 3,144 1 2,481 6,144 139 7,022 2,375 21 609 1,739 8 1,414 818 1 19 11,143 119,113 156 49,021 52,335 806 13 21,736 107,940 1,080 95,398 45,652 464 10 19,950 77,579 670 21,495 27,430 261 1 515 2,059 132 1,107 653 8 12 14,460 112,241 882 72,288 39,839 487 7 \u2019 5,641 63,911 79 3,552 21,937 263 360 167,332 917,713 17,542 984,358 298,733 3,051 212 444,008 1,174,233 19,569 1.297,480\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":77841,\"end_offset\":81720,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.55,\"scores\":{\"vector\":0.605,\"phrase\":1,\"boost\":0,\"final\":1.55},\"matched_terms\":[\"peak\",\"pubs\"],\"matched_phrases\":[\"Peak Pubs.\",\"Av. Pubs.\"]},{\"article_id\":\"6825\",\"chunk_id\":\"1256976\",\"chunk_index\":27,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=No.%20of%20Cong%E2%80%99s%202%201%208%20349%2016%20Total%20Literature%20663%205%2C676%20571%20215%2C387%2044%2C405%20Total%20Hours%206%2C428%2017%2C369%2040%2C738%202%2C894%2C655%20127%2C606%20New%20Individual%20Subs.%20Magazines%20'%20Av.%20\",\"excerpt\":\"No. of Cong\u2019s 2 1 8 349 16 Total Literature 663 5,676 571 215,387 44,405 Total Hours 6,428 17,369 40,738 2,894,655 127,606 New Individual Subs. Magazines ' Av. Bible Back-Calls Studies 6 645 29 4,302 7 2,671 17,161 408 461,683 14,143 2,193 6,558 8,171 782,323 71,087 30 77 105 12,321 731 5 11,465 49,511 461 53,853 17,624 197 317 189,852 1,021,579 14,566 1,263,243 382,209 3,118 109 145,849 521,605 6,295 753,732 218,578 2,280 33 15,162 189,501 466 4,458 116,154 478 15 27,643 69,747 2,435 71,031 23,342 255 180 946 208 136 178 8 42 20,248 265,778 2,071 193,011 100,273 1,425 24 5,626 90,164 490 48,897 30,041 553 62 3,431 8 693 1,220 24 2 289 12,658 18 1,934 4,585 82 4 2,102 47,454 199 16,335 12,999 242 2 979 23,884 134 13,443 8,720 160 5 729 22,019 93 7,313 7,929 121 1 636 16,425 93 12,185 5,962 84 8 3,481 24,940 672 7,802 11,010 129 29 37,623 227,463 1,734 128,146 85,093 1,054 141 202 4 98 84 7 26 44,264 322,130 1,991 179,465 121,428 1,523 78 44,997 59,533 14 16,401 431 3,091 494,023\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":91298,\"end_offset\":95572,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.543,\"scores\":{\"vector\":0.605,\"phrase\":1,\"boost\":0,\"final\":1.543},\"matched_terms\":[\"total\",\"hours\"],\"matched_phrases\":[\"Total Hours\"]},{\"article_id\":\"6825\",\"chunk_id\":\"1256969\",\"chunk_index\":20,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=Learn%20about%20Jehovah%E2%80%99s%20purposes.%20Do%20not%20be%20afraid%20of%20being%20a%20Christian%20and%20of%20the%20endurance%20that%20one%20must%20show%20as%20a%20Christian%20in%20order%20to%20prove%20his%20integrity.%20An\",\"excerpt\":\"Learn about Jehovah\u2019s purposes. Do not be afraid of being a Christian and of the endurance that one must show as a Christian in order to prove his integrity. Anyone who is ever going to gain everlasting life is going to have to prove his loyalty and faith to the Sovereign Ruler of the universe. 1957 SERVICE YEAR REPORT OF Country 1956 Av. Pubs. 1957 Av. Pubs. %Inc. over 1956 Peak Pubs. 1957 Av. Pio. Pubs. No. Public Meet\u2019gs U.S. of America 169,835 187,762 11 208,260 7,467 159,263 Alaska 126 163 29 193 12 88 Bermuda 26 28 8 32 1 17 Eritrea 4 14 250 20 5 94 Guam 42 17 23 2 Iceland 11 13 18 17 3 Islands (Light) 4 4 4 4 74 Somalia 1 New 1 1 Argentina 3,757 4,339 15 4,700 218 2,414 Australia 8,244 9,359 14 10,290 382 5,342 American Samoa 19 26 37 32 7 12 Fiji Islands 51 73 43 84 3 118 New Caledonia 3 18 500 33 1 10 Papua and New Guinea 67 143 113 187 5 24 Solomon Islands 1 4 300 6 1 Western Samoa 27 29 7 41 1 26 Austria 4,122 4,467 8 4,865 115 3,250 Bahamas 116 133 15 146 15 108 Belgium\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":69809,\"end_offset\":72775,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Peak Pubs.\",\"Av. Pubs.\",\"Total Hours\"]},{\"article_id\":\"6826\",\"chunk_id\":\"1257283\",\"chunk_index\":31,\"title\":\"Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6826/redirect?text=That%20alone%20would%20require%20more%20than%2025%2C000%2C000%20hours%20and%2C%20in%20addition%20to%20that%2C%20much%20traveling%20time%20to%20and%20from%20the%20study%20is%20involved%2C%20but%20not%20counted.%20Would%20you%20\",\"excerpt\":\"That alone would require more than 25,000,000 hours and, in addition to that, much traveling time to and from the study is involved, but not counted. Would you not say that it takes love to do such kind of work? That is why Jehovah\u2019s witnesses believe the expression of Paul when he said: \u201cLet all your affairs take place with love.\u201d Be interested in people, regardless of race, color, creed, be it in good season or bad season. As you study the chart on pages 52 to 59 of the activity of Jehovah\u2019s witnesses in the Yearbook you will see that those of Jehovah\u2019s witnesses behind the Iron Curtain are working just as hard, if not harder, and are having better results in gathering other sheep than Christians living in the Western bloc of nations or in neutral countries. Look at the report! It is most truly amazing! For eight countries behind the Iron Curtain there has been a 21-percent increase in the number of those taking their stand for the Kingdom. Whereas throughout the whole world the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1959\",\"publication_year\":1959,\"publication_month\":null,\"start_offset\":104395,\"end_offset\":108890,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"america\"],\"matched_phrases\":[\"U.S. of America\",\"Peak Pubs.\",\"Av. Pubs.\"]},{\"article_id\":\"6826\",\"chunk_id\":\"1257285\",\"chunk_index\":33,\"title\":\"Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6826/redirect?text=769%2088%2C435%2042%2C406%20533%208%201%2C224%2059%2C877%2053%201%2C999%2014%2C077%20271%20360%20129%2C017%201%2C008%2C942%2015%2C801%201%2C158%2C120%20365%2C636%204%2C193%20235%20576%2C923%201%2C327%2C071%2019%2C524%201%2C668%2C115%20581%2C568%205%2C5\",\"excerpt\":\"769 88,435 42,406 533 8 1,224 59,877 53 1,999 14,077 271 360 129,017 1,008,942 15,801 1,158,120 365,636 4,193 235 576,923 1,327,071 19,524 1,668,115 581,568 5,524 2 23,315 20,260 876 39,318 11,770 89 42 24,748 858,448 7,998 319,016 2,413 120 215 1 60 1 4,398 5,574 35 895 2,276 22 Country 1957 Av. Pubs. 1958 Av. Pubs. %Inc. over 1957 Peak Pubs. 1958 Av. Pio. Pubs. No. Public Meet\u2019gs Tunisia 27 31 15 34 5 Fr. Equ. Africa 1,254 1,300 4 1,406 21 1,166 Germany, West 52,688 57,280 9 62,141 1,139 41,146 Ghana 6,379 6,595 3 7,232 225 5,415 Gambia 3 2 2 1 Ivory Coast 46 60 30 74 4 25 Togoland 132 124 158 8 104 Greece 5,441 5,857 8 6,730 48 1,452 Guadeloupe 159 187 18 197 7 192 Martinique 17 23 35 26 5 45 Guatemala 567 653 15 703 61 898 Haiti 325 430 32 479 52 478 Hawaii 923 1.033 12 1,201 71 545 Honduras 408 440 7 481 55 550 Hong Kong 107 137 28 147 27 275 India 1,076 1,222 14 1,262 131 685 Indonesia (Java) 254 262 3 286 23 166 Sulawesi 32 26 32 5 6 Sumatra 18 23 25 6 11 Italy 3,715 4,248 14\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1959\",\"publication_year\":1959,\"publication_month\":null,\"start_offset\":112590,\"end_offset\":116645,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.212,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.212},\"matched_terms\":[\"peak\",\"pubs\"],\"matched_phrases\":[\"Peak Pubs.\",\"Av. Pubs.\"]},{\"article_id\":\"6826\",\"chunk_id\":\"1257288\",\"chunk_index\":36,\"title\":\"Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6826/redirect?text=of%20Cong%E2%80%99s%20439%2021%20428%207%20Total%20Literature%20154%2C085%207%2C179%202%20112%2C717%20260%20Total%20Hours%205%2C193%2C075%20254%2C960%201%2C443%204%2C366%2C722%20141%2C625%20New%20%3A%20Subs.%205%2C975%20102%204%2C013%2013%20individ\",\"excerpt\":\"of Cong\u2019s 439 21 428 7 Total Literature 154,085 7,179 2 112,717 260 Total Hours 5,193,075 254,960 1,443 4,366,722 141,625 New : Subs. 5,975 102 4,013 13 individual Magazines 1 462,568 7,431 5 252,345 129 Av. Bible 3ack-Calls Studies 1,166,395 20,746 62,527 247 1,058,884 44,800 766 14 19.869 551 1 1,3-10 4,558 149 2,000 1,866 28 13 8,663 83,960 98 6,773 23,243 429 1 525 592 119 713 296 4 129 91,071 433,086 4,404 555,869 169,542 1,398 3ub 80.886 3,316,813 1,832 151,455 1,056,689 10,478 4 3,531 63.907 82 4,229 22,839 274 5 2,948 28,264 519 15,116 10,637 104 3 42 1 4 22 38 22,495 238,357 1,556 152,972 88,029 1,407 17 6,801 55,550 549 44,380 18,521 252 23 33,145 240,423 2,370 204,366 88,811 1,194 629 268,396 4,277,494 16,710 1,316,074 976,467 22,559 7 13,120 66,359 478 27,918 33,890 330 2 149 1,851 9 288 906 23 1 441 1,207 5 144 608 12 33 72,489 265,356 8,779 385,211 95,035 1,484 2 553 3,460 112 3,456 1,720 24 1 31 245 8 153 79 3 1 301 3,036 62 4,677 1,434 16 1 240 3,587 39 2,082 1,302 27\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1959\",\"publication_year\":1959,\"publication_month\":null,\"start_offset\":123136,\"end_offset\":127436,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.211,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.211},\"matched_terms\":[\"peak\",\"pubs\"],\"matched_phrases\":[\"Peak Pubs.\",\"Av. Pubs.\",\"Total Hours\"]}],\"result_count\":30,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"U.S. of America\" \"Peak Pubs.\" OR \"Av. Pubs.\" OR \"Total Hours\"",
+        "search_mode": "hybrid",
+        "sort": "oldest_first",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "6817",
+            "chunk_id": "1253982",
+            "chunk_index": 12,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=128%20216%2069%20274%20Ecuador%2029%2056%2093%2082%20Wvador%2014%2096%20151%20134%20171%2040%2014%20167%20207%20Finland%20305%20429%202%2C610%203%2C293%2026%203%2C723%20France%20447%20845%202%2C627%203%2C236%2023%203%2C571%20JEHOVAH%E2%80%99S%20WIT",
+            "excerpt": "128 216 69 274 Ecuador 29 56 93 82 Wvador 14 96 151 134 171 40 14 167 207 Finland 305 429 2,610 3,293 26 3,723 France 447 845 2,627 3,236 23 3,571 JEHOVAH\u2019S WITNESSES WORLD-WIDE No. of Comp\u2019s Total Literature Total Hours New Subs. Individual Magazines Back-Calls 1 Av. Bible Studies 2,905 7,316,373 16,749,899 291,296 7,453,310 5.043,956 61,193 3 5,613 10,704 423 6,302 3,958 42 1 5,647 15,204 206 5,436 6,797 116 1 185 1,024 4 10,319 334 34 3,278 2,042 41 657 564 12 7 370 2,215 82 1,680 39 1,095 579 44 77 305 8 2 2,836 11,630 53 1,521 2,631 40 1 7,069 2,896 444 3,363 1,114 8 1 562 721 2 105 11 8 8,325 26,284 146 5,546 5,958 72 1 2,078 8,251 92 1,031 3,286 53 2 21,251 15,868 777 12,471 6,238 56 2 1,288 4,441 128 511 2 1 4,031 4,597 91 306 2,290 10 1 1,873 3,516 15 1,389 672 6 6 2,356 8,685 61 441 3,443 29 2 7,890 12,443 602 3,098 6,593 114 48 129,381 255,142 3,941 79,007 87,917 754 210 223,616 738,384 8,098 339,106 219,595 2,286 1 3,411 3,725 63 1,745 1,507 14 1 4,732 8,018 731 1,925 3,868 60 1 8,436 5,541 23 349 1,413 19 140 275,403 342,597 3,346 103,253 153,061 903 58 150,008 334,920 2,505 60,591",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 41879,
+            "end_offset": 46379,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.55,
+            "scores": {
+              "vector": 0.604,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.55
+            },
+            "matched_terms": [
+              "peak",
+              "pubs"
+            ],
+            "matched_phrases": [
+              "Peak Pubs.",
+              "Av. Pubs.",
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6817",
+            "chunk_id": "1253970",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=1950%20YEARBOOK%20of%20Jehovah%E2%80%99s%20witnesses%20containing%20report%20for%20the%20service%20year%20of%201949%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT",
+            "excerpt": "1950 YEARBOOK of Jehovah\u2019s witnesses containing report for the service year of 1949 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 2, N.Y., U.S.A. Branch offices appear on last page Copyright, 1949, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Alaska ..................................... Argentina ................................. Australia .................................. Austria .................................... Bahamas .................................. Basutoland ................................ Bechuanaland ............................. Belgian Congo ............................. Belgium.................................... Bermuda ................................... Bolivia ..................................... Brazil ..................................... British Guiana ............................ British Honduras .......................... British Isles ............................... British West Indies ....................... Burma ..................................... Cameroon .................................. Canada .................................... Ceylon ..................................... Chile ....................................... China ...................................... Colombia\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4501,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.352,
+            "scores": {
+              "vector": 0.617,
+              "boost": 0,
+              "final": 0.352
+            }
+          },
+          {
+            "article_id": "6817",
+            "chunk_id": "1254182",
+            "chunk_index": 212,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=How%20belittling%2C%20how%20undignifying%20it%20is%20to%20God%20to%20represent%20him%20as%20like%20any%20created%20thing%20we%20know!%20Since%20he%20does%20not%20worship%20the%20things%20he%20creates%2C%20then%20for%20us%20t",
+            "excerpt": "How belittling, how undignifying it is to God to represent him as like any created thing we know! Since he does not worship the things he creates, then for us to be godlike we should not worship anything man makes. If it is disobedient to do honors to make-believe images of God, whom we have not seen, how much more insane and disobedient it is to render worship to an image of a creature we have seen! So let us not deify any visible creature. W 2/15 Then shall the King say unto them on his right hand, Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world.\u2014Matt. 25 : 34. What the \u201cother sheep\u201d inherit is not the kingdom of heaven which was predestined before the foundation of the new world. But it is styled a kingdom because to inherit it means for the sheep to become children of the King, his earthly children. He laid down his earthly life for them as his sheep. As he thus gives life to them he becomes their royal Father. Their faithful obedience to him as their King will make it everlasting life. The sheep will be the children of their invisible overlord, \u201cThe everlasting Father.\u201d (Isa. 9:6) This will be a new relationship for earth\u2019s inhabitants, for back in Eden Adam and Eve were not the children of the \u201ccovering cherub\u201d whom God made their invisible overlord.\u2014Ezek. 28:1316. W 5/15 Wednesday, June 7 Yield yourselves unto Cod, as those that are alive from the dead.\u2014Rom. 6: IS. Alive unto God and alive from the dead, yes, that we are, if we are conducting ourselves now by faith and in obedience to God. What if the world does hate us? Our true Christian brethren love us, and we love them. \u201cWe have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death.\u201d (1 John 3:14) If we thus live now as \u201cnew creatures\u201d in relation to Christ we shall not come into a judgment against us, but shall have the \u201cresurrection of life\u201d, to union with him in the heavenly\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 376293,
+            "end_offset": 380616,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.346,
+            "scores": {
+              "vector": 0.612,
+              "boost": 0,
+              "final": 0.346
+            }
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254250",
+            "chunk_index": 14,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=Thailand%2062%2071%2015%2089%2014%2060%20Uruguay%20304%20404%2033%20468%2035%20120%20Venezuela%2091%20224%20146%20353%2030%20333%20Yugoslavia%20460%20422%20517%20Miscellaneous%208%2C004%20Grand%20Totals%3A%20279%2C421%20328%2C57",
+            "excerpt": "Thailand 62 71 15 89 14 60 Uruguay 304 404 33 468 35 120 Venezuela 91 224 146 353 30 333 Yugoslavia 460 422 517 Miscellaneous 8,004 Grand Totals: 279,421 328,572 18 373,430 14,093 223,941 No. of Comp's Total Literature Total Hours New Subs. Individual Magazines I Av. Bible Jack-Calls Studies 5 10,451 26,174 199 4,844 10,283 180 9 37,460 64,452 2,192 26,033 29,030 539 7 6,923 31,805 326 5,224 12,838 212 251 19,797 307,643 115,504 1,990 30 31,117 87,446 1,283 25,353 26,618 388 1 6,141 12,705 355 7,965 5,194 55 114 193 7 93 61 1 1 8,104 10,005 483 4,245 3,876 37 87 90,283 157,107 1,116 12,581 60,309 665 131 36,251 364,206 1,357 61,825 114,235 2,264 5 36,345 50,148 51 2,626 16,889 401 4 227 22 128 2 7 13,484 35,768 322 4,238 8,323 85 3 526 5,276 15 444 851 12 344 220,660 983,218 7,727 164,664 231,538 4,541 134 78,822 822,195 3,285 141,766 237,956 2,532 2 16,614 18,465 933 18,273 9,066 112 15 11,704 33,992 696 16,910 10,910 137 60 79,019 159,630 3,834 119,738 57,774 769 4 6,461 27,245 264 6,548 9,875 117 337 84,320 1,441,451 1,983 103,378 211,747 2,685 14 2,492 35,887 101 1,744 6,355 110 5 598 50,488 15 466 6,745 126 1 113",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 52176,
+            "end_offset": 56462,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.546,
+            "scores": {
+              "vector": 0.606,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.546
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254248",
+            "chunk_index": 12,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=Czechoslovakia%201%2C290%202%2C403%2086%202%2C882%202%2036%20Denmark%203%2C774%204%2C552%2021%204%2C936%20137%202%2C786%20Dominican%20Republic%20216%20245%2013%20292%2042%20189%20Ecuador%2056%20100%2079%20160%2017%2020%20Egypt%20134%201",
+            "excerpt": "Czechoslovakia 1,290 2,403 86 2,882 2 36 Denmark 3,774 4,552 21 4,936 137 2,786 Dominican Republic 216 245 13 292 42 189 Ecuador 56 100 79 160 17 20 Egypt 134 184 37 221 9 190 Anglo-Egyptian Sudan 1 New 1 Libya 3 New 5 1 1 El Salvador 171 207 21 250 16 76 Finland 3,293 3,985 21 4,354 207 6,209 France 3,236 4,526 40 5,441 142 2,562 Saar 326 441 35 549 8 267 Germany 38,897 47,853 23 52,473 1,765 17,413 Gold Coast 1,412 2.120 50 2,856 73 2,211 Ivory Coast 2 New 2 1 Greece 2,299 2,676 16 3,441 21 1,139 Turkey 30 47 57 60 4 1 Guatemala 188 210 12 286 20 155 JEHOVAH\u2019S WITNESSES WORLD-WIDE No. of Comp\u2019s Total Literature Total Hours New Subs. Individual Magazines Av. Bible Back-Calls Studies 2,941 7,362,431 15,796,063 322,805 9,028,995 5,631,903 76,377 3 5,607 11,213 473 7,282 4,570 59 1 234 511 4 16 155 2 1 5,335 16,934 240 12,914 7,779 127 1 27 181 3 159 2 3 787 4,180 57 37 3,633 117 1,083 2,405 80 447 1,426 10 1 1,240 8,590 51 1,857 2,528 32 1 8,901 4,197 64 2,921 1,495 10 1 14,690 15,911 16 484 5,979 119 2 7,411 15,147 428 5,107 8,830 151 1 1,630 5,655 12 2,063 2,255 32 5 2,270 7,105 41 619 1,418 17",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 43984,
+            "end_offset": 48478,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254264",
+            "chunk_index": 28,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=Okpukpan%2C%20Efiong%20Okpan%20Olander%2C%20Werner%20Olllff%2C%20John%20William%20Olson%2C%20Nels%20Willis%20Olsson%2C%20Ake%20Oltmanns%2C%20Gerhard%20Oman%2C%20Enok%20Omuah%2C%20James%20Adarighova%20Oppermann%2C%20Harry",
+            "excerpt": "Okpukpan, Efiong Okpan Olander, Werner Olllff, John William Olson, Nels Willis Olsson, Ake Oltmanns, Gerhard Oman, Enok Omuah, James Adarighova Oppermann, Harry Orrell, Eugene Dallas Ortiz, Roman Oshunloye, Simon Ashaolu Osorio, Jorge Osterloh, Albert Henry (Jr.) Ott, Carlos Outten, Ernest C. Oyewole, Ladlpo Padilla, Arnaldo Paine, Robert Edward Paixao, Agenor da Pajasalmi, Esko Kalervo Pakathl, Dick Pallari, Vaino Jaakko Pann, Joseph Michael Pantas, Pacifico Elechoza Panting, James A. Papadem, George Drakos Papageorge, Demetrius Papargyropoulos, Aristotles P. Papp, Laszlo Parcell, Lowell Leon Parker, John Nathan Parkin. Ronald James Parr, George Wessel Parr, Glynn Parrish, William Roscoe Paschall, Arthur Lee Pate, Arden Paterakis, Emmanouel Paterson, Gabriel C. A. Paterson, Robert W. Pattison, Donald Horace Pearson, David Frederic Pellechia, Pasqual Percival. McKay D. Perez, Paul Peter Perez, Santos Perholtz, Michael Perry. John Alves Persson, Karl-Erik Peter, Egon Peter, Willi Peters, August Peterson, Charles Taze Russell Peterson, William Petersson, Viktor Pfuetzner, Johannes Phillips, Frederick Edward Phillips, George Ross Phillips, Llewelyn Phillips, Wendell Photinos, Peter Pietrangelo, Cesldio Pletzko, Ernst Pilet, Roger Pillars, Oscar Lawrence Plnda, James Pinder, Jack Pino, Rogelio del Platt, Frank Gordon Pletscher, Reinhard Plumhoff, Fred Henry Poggensee, Russell Taze Pohl, Willi Ponting, John Herbert Porsch, Otto Porsche, Franz Potzinger, Martin Powell, Grover C. Powers, Jack Daniel Pramberg, Jack Pratt, Orman Donald Prewitt, James Fred Price, William Frank Prighen, Matthew Prosser, Calvin Sheridan Przybysz, Wladyslaw Puckett, Joseph O. Pysh, John Quackenbush, Colin Dale Quackenbush, Myron Nell Quansah, Joseph Galton Queyrol, Jean Quick, Frederick Endicott Quintanilla, Josd Rainbow, Jean Charles Ralnold, Alfred Ramu, Donald Shepherd Ramu, Julio Shepherd Ranca, Petre Randall, Charles Alfred Rann, George Alexander Rantanen, Sulho Antero\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 105238,
+            "end_offset": 109079,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.355,
+            "scores": {
+              "vector": 0.62,
+              "boost": 0,
+              "final": 0.355
+            }
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254687",
+            "chunk_index": 154,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=Of%20the%2018%20brothers%20sentenced%20in%20February%201947%2C%209%20are%20still%20in%20prison.%20After%20these%2C%20other%20publishers%20got%20shorter%20or%20longer%20sentences%2C%20so%20that%20at%20present%20there%20ar",
+            "excerpt": "Of the 18 brothers sentenced in February 1947, 9 are still in prison. After these, other publishers got shorter or longer sentences, so that at present there are 20 of our brothers in prison. All these we regularly help with food packages. In this respect we were very grateful to the Lord that we received from abroad some food and a quantity of clothes, shoes, etc. With these we were able to help many destitute ones. It is our resolution to serve faithfully with the Lord's help under the direction of his \u201cfaithful and discreet slave\u201d and to thus participate with our feeble strength in the vindication of his holy name. We do not know what the Lord in his wisdom will permit to come upon us yet, but whatever may be our experiences in the future we will ask him to strengthen us so that we may endure faithfully to the end. For this we pray and thank Jehovah, to whom all praise is due. IN APPRECIATION Jehovah\u2019s witnesses are very grateful to their God for the undeserved kindness shown to them, for truly it is a privilege and honor to be one of those called to declare the good news to the nations. The congregation of the body of Christ, which had its beginning nineteen hundred years ago, was chosen especially by God to do this great work. Today there is a remnant of this body of Christ still upon the earth. But they are not alone in making this expression of appreciation, because today thousands upon thousands of \u201cother sheep\u201d are busying themselves with the Kingdom interests. Christ Jesus has informed us that he has \u201cother sheep\u201d, and these he will gather together so that there will be one Shepherd and one flock. The report of Jehovah\u2019s witnesses as set forth in this Yearbook for 1952 shows that there is one flock and that all of the flock have the one Shepherd. The report reveals their joy in service and the happiness they have in associating one with another in declaring the good news of the Kingdom in all parts of the world as they have opportunity. All o",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 574347,
+            "end_offset": 576970,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.213,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.213
+            },
+            "matched_terms": [
+              "peak",
+              "pubs"
+            ],
+            "matched_phrases": [
+              "Peak Pubs.",
+              "Av. Pubs."
+            ]
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254689",
+            "chunk_index": 156,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=6%2C465%20JEHOVAH%E2%80%99S%20WITNESSES%20WORLD-WIDE%20No.%20of%20Comp%E2%80%99s%203%2C015%205%201%201%20Total%20%2C%20Literature%208%2C976%2C598%208%2C169%20949%20604%20689%20Total%20Hours%2019%2C428%2C636%2014%2C022%203%2C118%202%2C523%203%2C191%20Ne",
+            "excerpt": "6,465 JEHOVAH\u2019S WITNESSES WORLD-WIDE No. of Comp\u2019s 3,015 5 1 1 Total , Literature 8,976,598 8,169 949 604 689 Total Hours 19,428,636 14,022 3,118 2,523 3,191 New Subs. 389,793 552 8 60 17 Individual Magazines 10,983,157 11,624 108 242 495 Av. Bible Back-Calls Studies 7,080,826 5,530 1,260 1,320 1,064 92,056 58 12 22 11 3 7,126 6 5,343 60 13 67 6 10 3 563 1,430 20 179 861 12 3 1,304 10,750 58 2,522 3,510 40 2 1,018 4,694 19 459 1,398 7 1 11,720 7,310 66 3,119 2,874 25 2,053 3,024 11 757 660 14 2 3,247 6,480 28 3,148 20 1 3,439 14,981 257 4,083 7,974 105 721 2,365 16 1,058 922 23 1 3,567 8,229 45 315 4,014 39 1 2,696 11,575 56 4,146 5,182 116 7 1,460 9,263 50 748 4,467 46 66 56,752 290,941 3,480 143,767 143,563 1,511 256 339,252 854,768 8,223 411,205 322,234 3,518 1 3,860 6,360 57 2,522 3,429 33 155 160,234 417,417 2,642 342,401 203,386 1,632 1 5,863 21,972 210 8,392 9,928 154 80 122,713 409,369 2,996 78,499 140,464 1,768 6 3,103 17,414 101 8,416 7,153 77 3 11,339 33,839 821 9,901 14,276 234 128 418 856 721,967 5,885 106,918 212,321 2,491 15 20,559 70,220 406 33,624 27,019 388 4 3,223 11,829 125 5,734 4,917 77 631 2,323,775 3,443,103 55,544 470,633 1,522,070",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 580023,
+            "end_offset": 584524,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254691",
+            "chunk_index": 158,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=1%2C073%2080%20Total%20Literature%20223%2C458%2024%2C041%2036%2C485%20953%2C885%2043%2C783%20Total%20Hours%20749%2C225%2084%2C473%201%2C317%2C863%206%2C252%2C619%20647%2C870%20New%20Subs.%206%2C732%20703%20777%2024%2C068%20840%20Individ",
+            "excerpt": "1,073 80 Total Literature 223,458 24,041 36,485 953,885 43,783 Total Hours 749,225 84,473 1,317,863 6,252,619 647,870 New Subs. 6,732 703 777 24,068 840 Individual Magazines i 219,581 27,209 91,673 1,529,226 45,099 Av. Bible Back-Calls Studies 294,708 47,281 624,770 2,447.446 122,581 2,750 304 9,288 23,517 1,983 205 2,793 8 255 1,130 16 236 49,062 283,368 2,145 51,725 116,061 904 6 18,776 52,163 1,212 14,159 26,020 443 7 9,814 36,743 263 5,691 14,694 267 11 32,619 86,199 2,533 31,495 37,868 688 11 15,643 48,764 480 12,138 23,586 342 288 9,064 280,960 94,403 1,721 33 31,223 94,585 1,059 19,640 26,600 376 1 8,008 10,415 230 4,528 4,008 45 445 366 20 161 79 2 97 91,392 231,572 1,254 18,261 94,218 947 133 34,440 385,538 837 61,696 126,050 2,446 7 39,428 75,236 892 10,580 35,576 769 117 8,941 54 5,619 110 8 15,971 50,352 469 4,519 12,468 118 3 1,476 8,787 28 516 1,867 22 359 222,787 1,208,803 7,868 256,706 286,894 5,409 141 92,202 988,005 3,571 140,908 259,282 2,868 4 18,771 30,660 1,217 23,461 13,273 187 21 19,638 48,104 739 21,806 14,895 158 61 79,665 201,740 4,339 143,012 70,227 893 6 3,858 33,433 235 8,710 12,490 138 372 114,852 2,040,049 2.185 86,707 328,649 4,942 25 2,813 90,096 176",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 586916,
+            "end_offset": 591407,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6820",
+            "chunk_id": "1255570",
+            "chunk_index": 18,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6820/redirect?text=43%2C741%2047%2C734%20233%201%2C358%20Grand%20Tot%5C%20i%20384%2C694%20426%2C704%2011%20456%2C265%2018%2C181%20240%2C921%20No.%20of%20Comp's%209%209%20Total%20i%20Literature%2065%2C126%20146%2017%2C123%20Total%20Hours%20103%2C484%2084%2C412",
+            "excerpt": "43,741 47,734 233 1,358 Grand Tot\\ i 384,694 426,704 11 456,265 18,181 240,921 No. of Comp's 9 9 Total i Literature 65,126 146 17,123 Total Hours 103,484 84,412 64,699 New Subs. 999 78 599 Individual Magazines 28,792 6,344 Av. Bible Back-Calls Studies 53,030 23,042 14,846 959 116 140 3 3,850 16,495 94 923 4,386 55 5 29 2 6 14 1 20 92 4 1,345 11,377 160 898 2,401 36 376 141,506 1,165,375 7,668 269,784 281,921 5,280 145 86,832 1,004,786 4,687 294,564 276,247 2,686 4 16,729 35,285 1,310 28,376 14,262 203 22 35,890 49,471 947 24,407 15,051 147 62 57,762 221,503 3,836 162,239 79,385 1,019 6 4,870 38,438 388 12,184 17,570 186 399 96,981 2,454,232 2,455 94,415 407,708 6,333 23 2,635 115,353 195 2,092 34,085 202 12 2,946 106,124 51 2,592 15,414 222 2 448 24,545 53 132 5,647 88 314 74,942 3,409,365 2,103 25,185 609,139 9,623 1 4,970 7 767 15 69 167 4 12 75 1 14 1,286 35,939 12 302 7,640 128 38 151 1 84 71 1 116 126,018 274,105 4,022 261,124 109,119 750 589 65,339 2,435,977 1,095 13,785 579,587 9,482 21 1,447 46,109 23 162 12,246 184 1 4,006 14,448 296 4,512 5,711 61 20 20,121 127,182 1,157 43,688 59,486 973 14 7,896 24,710 422 11,009 9,385 98 9 25,99",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1953",
+            "publication_year": 1953,
+            "publication_month": null,
+            "start_offset": 66525,
+            "end_offset": 70160,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.55,
+            "scores": {
+              "vector": 0.61,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.55
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6820",
+            "chunk_id": "1255647",
+            "chunk_index": 95,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6820/redirect?text=Our%20maturity%20campaign%20was%20launched%20at%20the%20San%20Salvador%20assembly%20where%20the%20year%E2%80%99s%20problems%20with%20their%20proposed%20solutions%20were%20explained%20frankly%20and%20plainly%20to%20th",
+            "excerpt": "Our maturity campaign was launched at the San Salvador assembly where the year\u2019s problems with their proposed solutions were explained frankly and plainly to the brothers. The assembly was an outstanding success. The brothers saw the point, and everyone left for his home satisfied and fully informed as to the 1952 republic-wide theme of action. Six hundred and forty had attended the public talk at the Follies theater, and much interest had been aroused. Then in January we had unexpected help. As Brother Knorr\u2019s personal representative, Brother T. H. Sieben-list and his wife paid us a welcome official visit as part of a tour of many Latin-American countries. He reviewed our problems, and put his finger on the cause immediately: our organization was not clean. Our brothers were still clinging to the old-world standards of marriage. Many were still living with marriage partners without troubling themselves to have the arrangement legalized. Red-faced, we had to admit it. As we sat around the long table in the branch home listening, we could see that we had been asleep at the switch! Of course, the situation had not been ignored through the history of pioneering the work here, but our talking had not been respected\u2014it had no teeth to it. Now was the time for the organization to put its foot down! We had been too fearful of losing numbers, to the hurt of the quality of our organization, but as of February 1, 1952, all persons not living right according to the Bible could no longer be counted as Jehovah\u2019s witnesses until such time as they should straighten out their lives. Those who sincerely turned around and changed their course were not disfellowshiped but were helped with their problems. Sometimes we had to rack our brains because of the profound complexity of the situations. El Salvador\u2019s report for February showed that we had dropped 100 publishers from our last peak, but we were determined to see the matter through. Brother Siebenlist did much actual field\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1953",
+            "publication_year": 1953,
+            "publication_month": null,
+            "start_offset": 345918,
+            "end_offset": 350375,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6820",
+            "chunk_id": "1255663",
+            "chunk_index": 111,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6820/redirect?text=These%20all-time%20peaks%20were%20exceeded%20only%20by%20the%20August%20field%20service%20report%2C%20which%20revealed%20the%20best%20increase%20in%20any%20one%20month%20for%20Haiti.%20Twenty-three%20more%20publi",
+            "excerpt": "These all-time peaks were exceeded only by the August field service report, which revealed the best increase in any one month for Haiti. Twenty-three more publishers came into the field, bringing to a close a series of ten new peaks in the last thirteen months. Truly, Jehovah\u2019s blessing manifest on the prisonerreleasing and maturity-building prompts us to extend our love and rejoice with our brothers all over the world in anticipation of what another year will bring. HAWAII The report as found in the Yearbook is certainly a testimony to the peace and unity found in Jehovah\u2019s theocratic organization. Here again in Hawaii we find the peace and joy of the brothers as they work together, saying to the prisoners, \u201cGo forth.\u201d Excellent progress has been made, and what the brothers have studied in The Watchtower during the year has helped them gain greater maturity. They are taking advantage of their freedom to preach. It is good to see the excellent increase from 428 regular publishers in 1951 grow to 550 publishers on the average every month in 1952, with a peak of 629. The brothers in Hawaii enjoyed a 29 per cent increase in number of publishers, and at the same time they made great advances in number of hours devoted to field service. They made nearly 12,000 more back-calls than during the previous year, and conducted nearly 200 more Bible studies every month. These 550 publishers are now conducting 877 Bible studies in the homes of the people. Some of the extracts from the report of the branch servant are very interesting. During the 1951-52 service year it was suggested that maturity and not numbers be the goal toward which to strive. As one viewing the over-all picture here in Hawaii, I am very happy to report that maturity has been stressed and that positive results have been felt in better organization and co-operation among the brothers. Along with this increased maturity, there was a 29 per cent increase in number of publishers, with almost a steady in",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1953",
+            "publication_year": 1953,
+            "publication_month": null,
+            "start_offset": 405937,
+            "end_offset": 410271,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6821",
+            "chunk_id": "1255845",
+            "chunk_index": 18,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6821/redirect?text=400%20Paraguay%20141%20155%2010%20182%208%2055%20Peru%20260%20283%209%20323%2050%20230%20Philippines%2014%2C890%2018%2C053%2021%2020%2C120%20656%204%2C304%20Portugal%2046%2077%2067%2097%206%20Azores%2029%2028%2031%204%20Puerto%20Rico%2059",
+            "excerpt": "400 Paraguay 141 155 10 182 8 55 Peru 260 283 9 323 50 230 Philippines 14,890 18,053 21 20,120 656 4,304 Portugal 46 77 67 97 6 Azores 29 28 31 4 Puerto Rico 590 637 8 710 68 381 No. of Total Total New Individual Av. Bible Cong\u2019s Literature Hours Subs. Magazines Back-Calls Studies 12 36 2 1 15 23,107 73,946 642 27,248 37,094 275 651 430 21 84 273 4 2,828 1,180 11 67 510 6 899 581,476 5,999,597 38,386 2,495,531 2,236,170 19,781 91 68,400 1,095,044 1,408 58,324 243,415 3,004 404 5 96 96 2 164 6,027 21 544 1,805 30 240 43,258 288,767 1,824 61,269 140,263 1,114 2 2,873 13,805 117 2,594 6,143 95 11 20,472 63,901 1,278 26,345 27,111 422 8 16,574 49,943 720 12,742 17,847 294 12 43,672 134,358 3,126 53,236 54,822 962 15 14,690 79,805 963 27,789 33,282 487 1 10,848 15,424 368 1,152 7,331 158 36 48,760 139,644 1,077 25,548 43,894 558 1 13,657 21,047 264 7,999 8,063 75 4 19,256 35,861 1,185 16,985 17,699 297 96 110,297 317,710 2,074 32,780 138,008 1,330 1 816 3,405 28 786 1,592 16 143 85,432 398,252 840 81,660 129,213 2,394 13 47,890 115,235 1,722 42,396 54,812 851 1 2,525 2,025 55 1,170 1,345 6 12 511 176,926 36 100 90,190 492 10 13,929 68,355 735 10,143 17,930 186 5 49 5 14 1 49 759 10 129 170 1 3 2,006 19,567 48 2,473 5,267 50 13 74 23 3 4 1,006 10,780 153 803 2,159 34 2 8,307 24,930 324 5,415 9,765 131 380 144,727 1,194,818 5,399 285,996 299,756 5,051 143 120,188 914,958 4,032 305,339 315,429 2,540 1 11,856 16,337 814 16,637 7,003 91 2 7,965 18,650 511 12,774 6,906 101 1 792 2,139 30 362 652 7 24 24,889 47,612 1,412 33,759 15,637 147 68 87,099 223,486 4,331 155,520 75,341 973 8 7,382 46,759 264 11,516 21,975 270 442 148,095 3,042,666 2,649 101,041 521,040 7,605 23 4,995 150,434 171 3.842 53,580 319 16 216 103,339 6 226 15,266 330 3 200 46,935 42 205 11,969 204 324 110,535 3,668,906 3,087 30,889 662,022 11,236 2 17 3,113 9 610 9 1 88 371 8 25 96 1 13 1,965 50,277 40 332 10,821 174 1 51 324 10 84 94 2 120 106,114 256,996 3,355 236,787 99,542 700 624 65,217 2,611,154 977\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1954",
+            "publication_year": 1954,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.558,
+            "scores": {
+              "vector": 0.612,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.558
+            },
+            "matched_terms": [
+              "peak",
+              "pubs"
+            ],
+            "matched_phrases": [
+              "Peak Pubs.",
+              "Av. Pubs."
+            ]
+          },
+          {
+            "article_id": "6821",
+            "chunk_id": "1255842",
+            "chunk_index": 15,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6821/redirect?text=free.%E2%80%99%20More%20and%20more%20let%20each%20of%20us%20%E2%80%9Cmake%20known%20to%20the%20sons%20of%20men%20his%20mighty%20acts%2C%20and%20the%20glory%20of%20the%20majesty%20of%20his%20kingdom.%E2%80%9D%20%E2%80%9CBECOME%20DOERS%20OF%20THE%20WORD%2C%20AND",
+            "excerpt": "free.\u2019 More and more let each of us \u201cmake known to the sons of men his mighty acts, and the glory of the majesty of his kingdom.\u201d \u201cBECOME DOERS OF THE WORD, AND NOT HEARERS ONLY\u201d J EHOVAH\u2019S command to those in the New World society is to \u201cpreach the word.\u201d That word is the truth about Jehovah God and his Son, Christ Jesus, the new world of righteousness and all the (Continued on page 36) 1953 SERVICE YEAR REPORT OF 1952 1953 %Inc. Peak Av. No. Av. Av. over Pubs. Pio. Public Country Pubs. Pubs. 1952 1953 Pubs. Meet'gs U. S. of America 126,626 139,966 11 153,624 6,921 97,607 Alaska 72 101 40 109 8 53 Bermuda 15 17 13 21 3 12 Fr. Equ. Africa 83 235 183 416 1 10 Guadeloupe 77 86 12 109 2 143 Guam 13 23 8 27 1 Iceland 8 7 8 5 9 Islands <Sibia) 3 4 33 4 4 65 Israel IS 21 31 31 5 11 Korea 124 312 152 417 14 21 Morocco 1 New 1 St. Martin, F.W.I. 3 4 33 6 1 20 Argentina 2,232 2,579 16 2,742 96 1,393 Australia 5,716 6,302 10 7,141 320 4,739 American Samoa 1 1 1 1 Fiji Islands 30 36 20 51 4 24 Papua 2 5 150 11 1 Western Samoa 4 16 300 19 2 3 Austria 2,772 3,101 12 3,410 77 2,137 Bahamas 93 92 100 8 73 Belgium 3,120 3,406 9 3,623 96 1,644 Luxembourg 96 109 14 116 5 88 Bolivia 100 95 113 29 54 Brazil 5,103 5,774 13 6,429 194 3,546 British Guiana 284 325 14 376 39 263 British Honduras 78 76 87 10 52 British Isles 24,847 26,104 5 28.097 1,000 25,533 Eire 116 143 23 173 38 192 Malta 2 New 2 British W.I. (Trln.) 1,192 1,163 1,293 71 1,183 Anguilla 1 2 100 2 Antigua 35 37 6 46 3 55 Barbados 415 480 16 581 16 567 Carnacou 1 8 700 12 18 Dominica 45 53 18 62 2 54 Grenada 73 85 16 113 4 98 Montserrat 6 5 9 8 Nevis 13 20 54 22 2 32 St. Kitts 37 43 16 52 4 11 St. Lucia 27 28 4 33 4 57 St. Vincent 36 40 11 44 5 25 Tobago 35 29 47 2 23 Burma 109 108 123 9 52 Canada 20,338 22,350 10 24,882 994 12,914 Chile 720 824 14 913 79 464 China 24 20 25 3 Colombia 281 368 31 405 35 226 Costa Rica 1,583 1,551 1,714 38 600 Cuba 8,634 9,085 5 9,917 329 4,673 Cyprus 313 328 5 361 15 89 Denmark 6,056 6,765\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1954",
+            "publication_year": 1954,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6821",
+            "chunk_id": "1255827",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6821/redirect?text=1954%20YEARBOOK%20of%20Jehovah%E2%80%99s%20Witnesses%20containing%20report%20for%20the%20service%20year%20of%201953%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT",
+            "excerpt": "1954 YEARBOOK of Jehovah\u2019s Witnesses containing report for the service year of 1953 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY WATCHTOWER BIBLE AND TRACT SOCIETY, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N. Y., U. S. A. Branch offices appear on last page Copyright, 1953, by Watch Tower Bible & Tract Society Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Page Aden Alaska Algeria Angola Argentina Aruba, N.W.1 Australia Austria Azores Bahamas Basutoland Bechuanaland Belgian Congo Belgium Bermuda Bolivia Bonaire, N.W.1 Brazil British Guiana British Honduras British Isles British West Indies Bulgaria Burma Cameroun Canada Ceylon Chile China Colombia Costa Rica Cuba Cyprus Czechoslovakia Dahomey Denmark Dominican Republic Ecuador Egypt Eire (Ireland) El Salvador Ethiopia Faroe Islands Fiji Finland France French Equatorial Africa . 77 French Indo-China Gambia Germany, Eastern Germany, Western Gold Coast Greece Guadeloupe Guam Guatemala Haiti Hawaii Honduras Hong Kong Hungary Iceland India Indonesia Iran Iraq Islands (Sibia) Israel Italy Ivory Coast Page Page Jamaica ................185 Puerto Rico Japan ......................187 Romania Jordan ....................193 Saar\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1954",
+            "publication_year": 1954,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4460,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.355,
+            "scores": {
+              "vector": 0.62,
+              "boost": 0,
+              "final": 0.355
+            }
+          },
+          {
+            "article_id": "6822",
+            "chunk_id": "1256123",
+            "chunk_index": 22,
+            "title": "1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6822/redirect?text=especially%20by%20Catholic%20and%20Prot-%20No.%20of%20Total%20Cong%E2%80%99s%20Literature%20Total%20Hours%2061%2C963%20295%20286%2C382%203%2C038%2C594%2039%2C073%20New%20Subs.%201%2070%2012%203%2C702%201%2C409%2012%20Individual%20Maga",
+            "excerpt": "especially by Catholic and Prot- No. of Total Cong\u2019s Literature Total Hours 61,963 295 286,382 3,038,594 39,073 New Subs. 1 70 12 3,702 1,409 12 Individual Magazines B 329 98 230,530 23,181 74 Av. Bible ack-Calls Studies 12 1 121 306 15 2,844 96 97,073 47,407 377 11,031 99 103,568 825,086 9,519 222 1 687 11,047 117 2 8,482 28,976 766 7,439 10,738 90 29 34,686 146,818 1,660 54,790 61,393 827 13 9,113 33,877 689 17,137 12,235 139 8 47,124 117,450 1,668 63,172 51,319 668 539 261,542 3,001,852 10,626 293,443 661,302 13,908 2 7,659 19,089 126 1,197 7,124 51 1 316 1,780 6 133 1,079 20 1 136 883 5 120 398 9 22 84,597 152,500 6,271 121,269 62,917 797 2 2,507 7,253 232 5,293 4,022 47 1 626 4,838 102 3,883 1,938 23 68 1,483 1 215 339 3 3 7,289 31,977 268 17,142 16,340 134 3 18,198 20,488 892 6,456 9,393 135 1 35 131 1 1 105 3 485 278,400 2,964,391 20,512 432,884 680,612 8,349 1 90 4,888 1,812 47 8 957 31,483 32 396 7,595 92 6 216 36,942 8 333 8,532 92 3 10,775 7,759 304 4,215 3,817 51 2 199 4,662 6 317 1,549 27 1 4,661 14,373 301 5,364 5,394 62 10 157 32,149 10 161 6,394 115 248 124,676 3,022,442 3,518 93,400 764,880 12,680 8 6,114 41,416 211 4,778 29,04",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1955",
+            "publication_year": 1955,
+            "publication_month": null,
+            "start_offset": 73784,
+            "end_offset": 77101,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.546,
+            "scores": {
+              "vector": 0.606,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.546
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6822",
+            "chunk_id": "1256118",
+            "chunk_index": 17,
+            "title": "1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6822/redirect?text=Jehovah%E2%80%99s%20witnesses%20know%20that%2C%20and%20because%20of%20their%20careful%20study%20of%20God%E2%80%99s%20Word%20they%20see%20that%20life%20comes%20through%20knowledge%20of%20the%20Sovereign%20Ruler%20of%20the%20univers",
+            "excerpt": "Jehovah\u2019s witnesses know that, and because of their careful study of God\u2019s Word they see that life comes through knowledge of the Sovereign Ruler of the universe and of his Son Christ Jesus, and that life is a gift of God to them because of their obedience to his commands. Why should they seek anything less than life eternal? With life they can worship their God Jehovah. The Devil\u2019s world is all vanity. 1954 SERVICE YEAR REPORT OF 1953 1954 %Inc. Peak Av. No. Av. Av. over Pubs. Pio. Public Country Pubs. Pubs. 1953 1954 Pubs. Meet'gs U. S. of America 139,966 153,969 10 169,015 6,379 107,906 Alaska 101 129 28 139 9 47 Bermuda 17 18 6 22 2 21 Fr. Equ. Africa 235 582 148 666 3 66 Guam 23 32 30 36 2 1 Iceland 7 6 7 4 1 Israel 21 18 27 5 23 Other Islands (\u201cFaith\u201d) 4 4 4 4 133 Argentina 2,579 2,939 14 3,356 98 1,576 Australia 6,302 6,874 9 7,594 302 4,047 American Samoa 1 3 200 4 2 Fiji Islands 36 48 33 53 5 60 Papua 5 18 260 33 1 Solomon Islands 1 New 1 Western Samoa 16 18 13 24 1 3 Austria 3,101 3,443 11 3,769 85 2,333 Bahamas 92 95 4 104 10 87 Belgium 3,406 3,686 8 3,932 84 1,900 Luxembourg 109 116 6 124 \u25a1 88 Bolivia 95 146 54 177 33 94 Brazil 5,774 6,662 15 7,438 164 3,802 British Guiana 325 387 19 434 47 338 British Honduras 76 92 21 100 14 9",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1955",
+            "publication_year": 1955,
+            "publication_month": null,
+            "start_offset": 56839,
+            "end_offset": 60747,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6822",
+            "chunk_id": "1256121",
+            "chunk_index": 20,
+            "title": "1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6822/redirect?text=1%2C043%2061%201%2C629%2016%201%2C295%20Dahomey%20Northern%20Rhodesia%20349%20441%2026%20560%2011%20155%2020%2C373%2022%2C381%2010%2025%2C042%2072%202%2C142%20Belgian%20Congo%2016%2051%20219%20138%201%20Kenya%204%203%206%201%20No.%20of%20Tota",
+            "excerpt": "1,043 61 1,629 16 1,295 Dahomey Northern Rhodesia 349 441 26 560 11 155 20,373 22,381 10 25,042 72 2,142 Belgian Congo 16 51 219 138 1 Kenya 4 3 6 1 No. of Total Total New Individual Av. Bible Cong\u2019s Literature Hours Subs. Magazines Back-Calls Studies 1 185 8,257 44 523 2,797 32 4 699 52,677 41 150 17,718 140 247 38,957 325,674 2,385 68,994 163,305 1,252 2 3,064 14,660 145 2,780 6,408 95 6 4,869 18,126 121 3,100 5,727 63 1 73 1,749 4 239 110 2 1,174 582 5 101 365 11 12 27,478 78,025 1,459 29,201 31,201 368 7 11,244 48,170 586 15,189 17,369 273 12 38,771 152,149 3,693 60,333 60,327 970 18 12,618 91,792 908 32,008 36,744 468 2 15.012 25,939 496 1,784 11,236 199 42 46,408 187,690 1,632 36,099 61,117 675 13 30 2 10 3 5 23.925 35,428 1,317 15,168 15,520 257 17 45 23 1 1 7,700 6,862 77 2,933 1,974 21 1 2,460 1,141 48 549 368 12 156 212 1 1 45 97 100,072 347,908 1,820 60,373 154,028 1,465 1 826 9,374 141 1,887 4,529 44 143 21,715 421,894 925 85,870 136,532 2,467 15 100,955 138,926 3,647 94,968 66,215 800 1 3,924 2,318 84 2,224 1,631 12 18 930 218,605 6 11 117,541 679 14 44,792 126,532 1,675 16,414 4",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1955",
+            "publication_year": 1955,
+            "publication_month": null,
+            "start_offset": 67074,
+            "end_offset": 70864,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.212,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.212
+            },
+            "matched_terms": [
+              "peak",
+              "pubs"
+            ],
+            "matched_phrases": [
+              "Peak Pubs.",
+              "Av. Pubs."
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256392",
+            "chunk_index": 15,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=Ethiopia%2055%2061%2010%2078%2011%20235%20Eritrea%202%202%203%201%20Finland%205%2C516%205%2C810%205%206%2C665%20196%205%2C938%20France%208%2C056%208%2C512%206%209%2C883%20111%205%2C918%20Algeria%2039%2047%2021%2069%205%2051%20Morocco%202%203%2050%204",
+            "excerpt": "Ethiopia 55 61 10 78 11 235 Eritrea 2 2 3 1 Finland 5,516 5,810 5 6,665 196 5,938 France 8,056 8,512 6 9,883 111 5,918 Algeria 39 47 21 69 5 51 Morocco 2 3 50 4 Saar 624 663 6 754 6 319 Senegal 5 10 100 12 2 1 Tunisia 15 29 93 35 3 16 Germany. West 44,492 48,446 9 54,635 949 30,982 Gold Coast 5,465 5,861 7 6,466 228 3,877 JEHOVAH\u2019S WITNESSES WORLD-WIDE No. of Total Total New Individual Av. Bible Cong's Literature Hours Subs. Magazines Back-Calls Studies 3,484 14,342,195 24,878,721 609,403 18,093,164 8,017,490 98,343 5 12,284 19,237 777 14,934 6,331 72 1 4,172 4,026 252 1,523 1,751 27 7 102,825 160,646 272 1 3,974 7,090 189 2,654 1,960 30 1 5,578 4,790 107 1,275 1,682 10 2,916 4,473 86 1,032 1,381 18 1 2,170 7,830 70 967 2,827 21 110 253,814 563,674 11,980 374,505 288,043 2,491 294 437,748 1,142,125 21,787 717,773 330,372 3,640 1 1,111 7,914 87 1,269 3,437 46 1 4,382 9,778 349 8,407 4,038 57 42 198 6 87 36 2 1 326 4,640 7 216 818 16 124 190 82 70 1 1 342 6,194 24 229 1,162 32 167\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 56840,
+            "end_offset": 61341,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.546,
+            "scores": {
+              "vector": 0.605,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.546
+            },
+            "matched_terms": [
+              "pubs"
+            ],
+            "matched_phrases": [
+              "Av. Pubs."
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256395",
+            "chunk_index": 18,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=206%20158%20192%204%20200%20Pakistan%2063%2064%201%2078%2011%20113%20Panama%20745%20906%2022%201%2C025%2052%20617%20Paraguay%20175%20188%207%20205%2012%2090%20Peru%20346%20460%2033%20563%2067%20467%20Philippines%2020%2C690%2022%2C898%2011",
+            "excerpt": "206 158 192 4 200 Pakistan 63 64 1 78 11 113 Panama 745 906 22 1,025 52 617 Paraguay 175 188 7 205 12 90 Peru 346 460 33 563 67 467 Philippines 20,690 22,898 11 24,169 889 6,345 Portugal 111 147 32 188 9 Azores 22 18 22 Madeira Islands 3 9 200 12 1 Puerto Rico 672 834 24 1,024 70 485 St. Croix (V.I.) 34 33 37 2 28 St. John's (V.I.) 4 New 5 2 St. Thomas (V.I.) 35 27 32 9 Tortola (V.I.) 4 10 150 15 11 Sierra Leone 105 106 1 116 16 248 Singapore North Borneo 94 102 9 119 9 35 2 2 5 South Africa 11,668 12,253 5 13,835 689 9,784 Angola 21 26 24 30 1 325 Basutoland 66 76 15 103 17 166 Bechuanaland 121 93 137 7 105 Mauritius 21 23 10 30 4 17 St. Helena 42 43 2 46 1 27 South-West Africa 21 31 48 40 8 11 Swaziland 127 168 32 195 9 160 Southern Rhodesia 10,530 10,776 2 11,870 930 11,167 Spain 251 327 30 366 13 Surinam 107 134 25 173 12 100 Sweden 5,789 6,307 9 7,350 200 5,735 Switzerland 3,265 3,474 6 3,980 62 2,026 Thailand 171 194 13 213 28 175 Trinidad 1,218 1,321 8 1,454 71 1,221 Barbados\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 68538,
+            "end_offset": 71373,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256458",
+            "chunk_index": 81,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=A%20short%20time%20before%20the%20date%20of%20her%20baptism%20the%20local%20priest%20had%20given%20instructions%20to%20the%20mother%20of%20the%20three%20sisters%20that%20unless%20she%20got%20rid%20of%20Orffa%20she%20woul",
+            "excerpt": "A short time before the date of her baptism the local priest had given instructions to the mother of the three sisters that unless she got rid of Orffa she would be excommunicated from the church. So the result was that Orffa was sent away from home, a blessing in disguise of punishment. In the next city she found secular employment with which to sustain herself and devoted the remainder of her time, about seventy hours a month, to the service. With her newly found freedom she, too, could now travel to the forthcoming assembly to be baptized with her sister Lucia. So it was that Lucia and Orffa found themselves among the immersion candidates in the front row of the assembly hall less than two months later. But as they listened to the baptism discourse, who should tiptoe in but sister Yolanda. What a smile on her face! Knowing that the assembly had begun in the far distance on the previous day her parents had thought it safe to let her leave the house. But Yolanda, without even a\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 294672,
+            "end_offset": 298592,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.352,
+            "scores": {
+              "vector": 0.617,
+              "boost": 0,
+              "final": 0.352
+            }
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256669",
+            "chunk_index": 17,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=Add%20that%20to%20those%20baptized%20during%20the%20past%20seven%20years%20and%20you%20have%20673%2C445%20people%20that%20should%20be%20publishers%20of%20the%20Kingdom.%20But%20the%20record%20shows%20that%20there%20are",
+            "excerpt": "Add that to those baptized during the past seven years and you have 673,445 people that should be publishers of the Kingdom. But the record shows that there are only 591,556 working ministers. Very easily the question can be asked: Where are the other 80,000? Have they died? No, not all of them; at least not physically. They are not in their graves. But some have become sick spiritually and they need the help of those who have come on to maturity. Remember what Jesus said: \u201cFeed my little sheep.\u201d The responsibility falls upon every one of Jehovah\u2019s witnesses world-wide to do that very thing. Are you doing it? Will you do it? Will the year 1957 be outstanding as far as you are concerned in doing the will of Jehovah God? Do you hear Jesus saying to you, \u201cFeed my little sheep\u201d? And will it bring real joy to your heart to have in mind and to live the text Jehovah\u2019s witnesses will keep before them during 1957: \u201cFrom day to day tell the good news of salvation by him\u201d? Do you appreciate\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 60064,
+            "end_offset": 64549,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America"
+            ]
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256673",
+            "chunk_index": 21,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=Meet%E2%80%99gs%20Nicaragua%20169%20183%208%20196%2027%20122%20Nigeria%2018%2C666%2019%2C590%205%2020%2C814%20606%2013%2C819%20Dahomey%20583%20690%2018%20798%2031%20459%20Northern%20Rhodesia%2024%2C377%2024%2C740%201%2026%2C838%20127%203%2C41",
+            "excerpt": "Meet\u2019gs Nicaragua 169 183 8 196 27 122 Nigeria 18,666 19,590 5 20,814 606 13,819 Dahomey 583 690 18 798 31 459 Northern Rhodesia 24,377 24,740 1 26,838 127 3,412 Belgian Congo 67 156 133 250 Kenya 2 4 100 7 1 2 Tanganyika 266 281 6 349 6 72 Uganda 8 13 63 19 10 Norway 2,568 2,604 1 2,890 81 1,192 Nyasaland 12,137 12,012 12,531 389 10,698 Portuguese E. Air. 158 119 190 3 112 Pakistan 64 67 5 74 13 104 Panama 906 950 5 1,039 58 664 Paraguay 188 201 7 228 15 79 Peru 460 524 14 585 76 669 Philippines 22,898 21,473 23,011 640 5,650 Portugal 147 194 32 211 10 Azores 18 17 20 Madeira Islands 9 10 11 13 1 Puerto Rico 834 896 7 988 70 513 St. Croix (V.I.) 33 21 26 1 21 St. John\u2019s (V.I.) 4 3 3 5 St. Thomas (V.I.) 27 39 44 45 6 Tortola (V.I.) 10 10 2 21 Sierra Leone 106 107 1 117 14 253 Singapore North Borneo 102 2 93 4 100 105 9 9 42 South Africa 12,253 12,181 12,675 627 9,421 Angola 26 25 44 156 Basutoland 76 64 92 14 86 Bechuanaland 93 92 154 9 117 St. Helena 43 38 44 1 59 South-West Africa\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 75220,
+            "end_offset": 78549,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.207,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.207
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256663",
+            "chunk_index": 11,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=Desiring%20to%20get%20a%20firm%20hold%20on%20the%20real%20life%2C%20we%20actually%20shall%20want%20to%20%E2%80%98stop%20storing%20up%20for%20ourselves%20treasures%20upon%20earth%2C%20where%20moth%20and%20rust%20consume%2C%20and%20wh",
+            "excerpt": "Desiring to get a firm hold on the real life, we actually shall want to \u2018stop storing up for ourselves treasures upon earth, where moth and rust consume, and where thieves break in and steal.\u2019 \u201cRather, store up for yourselves treasures in heaven, where neither moth nor rust consume, and where thieves do not break in and steal. For where your treasure is, there your heart will be also.\u201d\u2014Matt. 6:19-21, NW. \u201cFEED MY LITTLE SHEEP\u201d The Master was alive. The great Preacher of Jehovah\u2019s kingdom was there on the seashore. Already Christ Jesus had built a fire and had fish broiling upon it; bread also there was for the disciples to break their fast. Peter, as usual, impulsive, had put on his garments (for he was naked) and had jumped off the boat and swum ashore. The others had rowed to shore in the small boat. To them Jesus spoke in the same manner that he had spoken before his resurrection. To those hungry disciples he said, \u201cCome, take your breakfast.\u201d Not one had courage or need to ask\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 39729,
+            "end_offset": 42767,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 0.347,
+            "scores": {
+              "vector": 0.613,
+              "boost": 0,
+              "final": 0.347
+            }
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1256972",
+            "chunk_index": 23,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=3%203%203%202%202%20No.%20of%20Total%20Total%20New%20Individual%20Av.%20Bible%20Cong%E2%80%99s%20Literature%20Hours%20Subs.%20Magazines%20Back-Calls%20Studies%206%201%202%20734%203%2013%2C540%2074%2028%2C297%20975%2C648%2013%2C026%20102",
+            "excerpt": "3 3 3 2 2 No. of Total Total New Individual Av. Bible Cong\u2019s Literature Hours Subs. Magazines Back-Calls Studies 6 1 2 734 3 13,540 74 28,297 975,648 13,026 102,164 442 44,364 3,734,733 45,671 325 5 1,222 59,069 796 56,902 422 48,809 3,480,673 27,458 33,861 248 16,746 1,104,674 15,845 267 3 185 12,218 162 39 49,584 293,940 4,530 276,105 122,337 1,720 1 661 3,257 1,981 39 26 37,643 247,775 1,173 157,343 103,492 1,201 48 16,597 239.956 905 85,527 73,324 1,136 313 90,859 1,416,039 6,324 778,599 488,645 7,766 10 7,188 59,532 553 20,061 21,826 242 2 1,545 7,913 72 903 2,264 24 187 214,930 887,442 5,644 698,566 344,572 3,144 1 2,481 6,144 139 7,022 2,375 21 609 1,739 8 1,414 818 1 19 11,143 119,113 156 49,021 52,335 806 13 21,736 107,940 1,080 95,398 45,652 464 10 19,950 77,579 670 21,495 27,430 261 1 515 2,059 132 1,107 653 8 12 14,460 112,241 882 72,288 39,839 487 7 \u2019 5,641 63,911 79 3,552 21,937 263 360 167,332 917,713 17,542 984,358 298,733 3,051 212 444,008 1,174,233 19,569 1.297,480\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 77841,
+            "end_offset": 81720,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.55,
+            "scores": {
+              "vector": 0.605,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.55
+            },
+            "matched_terms": [
+              "peak",
+              "pubs"
+            ],
+            "matched_phrases": [
+              "Peak Pubs.",
+              "Av. Pubs."
+            ]
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1256976",
+            "chunk_index": 27,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=No.%20of%20Cong%E2%80%99s%202%201%208%20349%2016%20Total%20Literature%20663%205%2C676%20571%20215%2C387%2044%2C405%20Total%20Hours%206%2C428%2017%2C369%2040%2C738%202%2C894%2C655%20127%2C606%20New%20Individual%20Subs.%20Magazines%20'%20Av.%20",
+            "excerpt": "No. of Cong\u2019s 2 1 8 349 16 Total Literature 663 5,676 571 215,387 44,405 Total Hours 6,428 17,369 40,738 2,894,655 127,606 New Individual Subs. Magazines ' Av. Bible Back-Calls Studies 6 645 29 4,302 7 2,671 17,161 408 461,683 14,143 2,193 6,558 8,171 782,323 71,087 30 77 105 12,321 731 5 11,465 49,511 461 53,853 17,624 197 317 189,852 1,021,579 14,566 1,263,243 382,209 3,118 109 145,849 521,605 6,295 753,732 218,578 2,280 33 15,162 189,501 466 4,458 116,154 478 15 27,643 69,747 2,435 71,031 23,342 255 180 946 208 136 178 8 42 20,248 265,778 2,071 193,011 100,273 1,425 24 5,626 90,164 490 48,897 30,041 553 62 3,431 8 693 1,220 24 2 289 12,658 18 1,934 4,585 82 4 2,102 47,454 199 16,335 12,999 242 2 979 23,884 134 13,443 8,720 160 5 729 22,019 93 7,313 7,929 121 1 636 16,425 93 12,185 5,962 84 8 3,481 24,940 672 7,802 11,010 129 29 37,623 227,463 1,734 128,146 85,093 1,054 141 202 4 98 84 7 26 44,264 322,130 1,991 179,465 121,428 1,523 78 44,997 59,533 14 16,401 431 3,091 494,023\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 91298,
+            "end_offset": 95572,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.543,
+            "scores": {
+              "vector": 0.605,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.543
+            },
+            "matched_terms": [
+              "total",
+              "hours"
+            ],
+            "matched_phrases": [
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1256969",
+            "chunk_index": 20,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=Learn%20about%20Jehovah%E2%80%99s%20purposes.%20Do%20not%20be%20afraid%20of%20being%20a%20Christian%20and%20of%20the%20endurance%20that%20one%20must%20show%20as%20a%20Christian%20in%20order%20to%20prove%20his%20integrity.%20An",
+            "excerpt": "Learn about Jehovah\u2019s purposes. Do not be afraid of being a Christian and of the endurance that one must show as a Christian in order to prove his integrity. Anyone who is ever going to gain everlasting life is going to have to prove his loyalty and faith to the Sovereign Ruler of the universe. 1957 SERVICE YEAR REPORT OF Country 1956 Av. Pubs. 1957 Av. Pubs. %Inc. over 1956 Peak Pubs. 1957 Av. Pio. Pubs. No. Public Meet\u2019gs U.S. of America 169,835 187,762 11 208,260 7,467 159,263 Alaska 126 163 29 193 12 88 Bermuda 26 28 8 32 1 17 Eritrea 4 14 250 20 5 94 Guam 42 17 23 2 Iceland 11 13 18 17 3 Islands (Light) 4 4 4 4 74 Somalia 1 New 1 1 Argentina 3,757 4,339 15 4,700 218 2,414 Australia 8,244 9,359 14 10,290 382 5,342 American Samoa 19 26 37 32 7 12 Fiji Islands 51 73 43 84 3 118 New Caledonia 3 18 500 33 1 10 Papua and New Guinea 67 143 113 187 5 24 Solomon Islands 1 4 300 6 1 Western Samoa 27 29 7 41 1 26 Austria 4,122 4,467 8 4,865 115 3,250 Bahamas 116 133 15 146 15 108 Belgium\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 69809,
+            "end_offset": 72775,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Peak Pubs.",
+              "Av. Pubs.",
+              "Total Hours"
+            ]
+          },
+          {
+            "article_id": "6826",
+            "chunk_id": "1257283",
+            "chunk_index": 31,
+            "title": "Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6826/redirect?text=That%20alone%20would%20require%20more%20than%2025%2C000%2C000%20hours%20and%2C%20in%20addition%20to%20that%2C%20much%20traveling%20time%20to%20and%20from%20the%20study%20is%20involved%2C%20but%20not%20counted.%20Would%20you%20",
+            "excerpt": "That alone would require more than 25,000,000 hours and, in addition to that, much traveling time to and from the study is involved, but not counted. Would you not say that it takes love to do such kind of work? That is why Jehovah\u2019s witnesses believe the expression of Paul when he said: \u201cLet all your affairs take place with love.\u201d Be interested in people, regardless of race, color, creed, be it in good season or bad season. As you study the chart on pages 52 to 59 of the activity of Jehovah\u2019s witnesses in the Yearbook you will see that those of Jehovah\u2019s witnesses behind the Iron Curtain are working just as hard, if not harder, and are having better results in gathering other sheep than Christians living in the Western bloc of nations or in neutral countries. Look at the report! It is most truly amazing! For eight countries behind the Iron Curtain there has been a 21-percent increase in the number of those taking their stand for the Kingdom. Whereas throughout the whole world the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1959",
+            "publication_year": 1959,
+            "publication_month": null,
+            "start_offset": 104395,
+            "end_offset": 108890,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "america"
+            ],
+            "matched_phrases": [
+              "U.S. of America",
+              "Peak Pubs.",
+              "Av. Pubs."
+            ]
+          },
+          {
+            "article_id": "6826",
+            "chunk_id": "1257285",
+            "chunk_index": 33,
+            "title": "Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6826/redirect?text=769%2088%2C435%2042%2C406%20533%208%201%2C224%2059%2C877%2053%201%2C999%2014%2C077%20271%20360%20129%2C017%201%2C008%2C942%2015%2C801%201%2C158%2C120%20365%2C636%204%2C193%20235%20576%2C923%201%2C327%2C071%2019%2C524%201%2C668%2C115%20581%2C568%205%2C5",
+            "excerpt": "769 88,435 42,406 533 8 1,224 59,877 53 1,999 14,077 271 360 129,017 1,008,942 15,801 1,158,120 365,636 4,193 235 576,923 1,327,071 19,524 1,668,115 581,568 5,524 2 23,315 20,260 876 39,318 11,770 89 42 24,748 858,448 7,998 319,016 2,413 120 215 1 60 1 4,398 5,574 35 895 2,276 22 Country 1957 Av. Pubs. 1958 Av. Pubs. %Inc. over 1957 Peak Pubs. 1958 Av. Pio. Pubs. No. Public Meet\u2019gs Tunisia 27 31 15 34 5 Fr. Equ. Africa 1,254 1,300 4 1,406 21 1,166 Germany, West 52,688 57,280 9 62,141 1,139 41,146 Ghana 6,379 6,595 3 7,232 225 5,415 Gambia 3 2 2 1 Ivory Coast 46 60 30 74 4 25 Togoland 132 124 158 8 104 Greece 5,441 5,857 8 6,730 48 1,452 Guadeloupe 159 187 18 197 7 192 Martinique 17 23 35 26 5 45 Guatemala 567 653 15 703 61 898 Haiti 325 430 32 479 52 478 Hawaii 923 1.033 12 1,201 71 545 Honduras 408 440 7 481 55 550 Hong Kong 107 137 28 147 27 275 India 1,076 1,222 14 1,262 131 685 Indonesia (Java) 254 262 3 286 23 166 Sulawesi 32 26 32 5 6 Sumatra 18 23 25 6 11 Italy 3,715 4,248 14\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1959",
+            "publication_year": 1959,
+            "publication_month": null,
+            "start_offset": 112590,
+            "end_offset": 116645,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.212,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.212
+            },
+            "matched_terms": [
+              "peak",
+              "pubs"
+            ],
+            "matched_phrases": [
+              "Peak Pubs.",
+              "Av. Pubs."
+            ]
+          },
+          {
+            "article_id": "6826",
+            "chunk_id": "1257288",
+            "chunk_index": 36,
+            "title": "Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6826/redirect?text=of%20Cong%E2%80%99s%20439%2021%20428%207%20Total%20Literature%20154%2C085%207%2C179%202%20112%2C717%20260%20Total%20Hours%205%2C193%2C075%20254%2C960%201%2C443%204%2C366%2C722%20141%2C625%20New%20%3A%20Subs.%205%2C975%20102%204%2C013%2013%20individ",
+            "excerpt": "of Cong\u2019s 439 21 428 7 Total Literature 154,085 7,179 2 112,717 260 Total Hours 5,193,075 254,960 1,443 4,366,722 141,625 New : Subs. 5,975 102 4,013 13 individual Magazines 1 462,568 7,431 5 252,345 129 Av. Bible 3ack-Calls Studies 1,166,395 20,746 62,527 247 1,058,884 44,800 766 14 19.869 551 1 1,3-10 4,558 149 2,000 1,866 28 13 8,663 83,960 98 6,773 23,243 429 1 525 592 119 713 296 4 129 91,071 433,086 4,404 555,869 169,542 1,398 3ub 80.886 3,316,813 1,832 151,455 1,056,689 10,478 4 3,531 63.907 82 4,229 22,839 274 5 2,948 28,264 519 15,116 10,637 104 3 42 1 4 22 38 22,495 238,357 1,556 152,972 88,029 1,407 17 6,801 55,550 549 44,380 18,521 252 23 33,145 240,423 2,370 204,366 88,811 1,194 629 268,396 4,277,494 16,710 1,316,074 976,467 22,559 7 13,120 66,359 478 27,918 33,890 330 2 149 1,851 9 288 906 23 1 441 1,207 5 144 608 12 33 72,489 265,356 8,779 385,211 95,035 1,484 2 553 3,460 112 3,456 1,720 24 1 31 245 8 153 79 3 1 301 3,036 62 4,677 1,434 16 1 240 3,587 39 2,082 1,302 27\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1959",
+            "publication_year": 1959,
+            "publication_month": null,
+            "start_offset": 123136,
+            "end_offset": 127436,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.211,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.211
+            },
+            "matched_terms": [
+              "peak",
+              "pubs"
+            ],
+            "matched_phrases": [
+              "Peak Pubs.",
+              "Av. Pubs.",
+              "Total Hours"
+            ]
+          }
+        ],
+        "result_count": 30,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 30
+  }
+]

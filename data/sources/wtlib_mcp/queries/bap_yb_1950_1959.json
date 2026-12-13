@@ -1,0 +1,817 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"United States\\\" baptized OR immersed OR dedicated\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"6826\",\"chunk_id\":\"1257410\",\"chunk_index\":158,\"title\":\"Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6826/redirect?text=n%20published%20in%20a%20local%20magazine.%20Another%20person%20in%20the%20shop%20showed%20interest%20in%20the%20photo%20and%20inquired%20if%20that%20was%20the%20true%20baptism.%20On%20being%20assured%20that%20it%20was\",\"excerpt\":\"n published in a local magazine. Another person in the shop showed interest in the photo and inquired if that was the true baptism. On being assured that it was, and having the matter explained to her, she expressed a desire to know more, and a study was started with her and her husband. After about one month they both began to attend meetings, were soon immersed and are now regular publishers. Two publishers working from house to house one day came to a shop. It is not customary to enter business premises here, but the publishers decided on this occasion to do so, and they began talking to the assistant. This person said she was a Catholic and would never leave her church. The publisher asked if she had confidence in the Bible, and on receiving an affirmative reply he began to show a number of scriptures. The owner of the shop came into the conversation, and the publisher eventually left them both some literature. Returning the following week with Bibles they had both asked for, the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1959\",\"publication_year\":1959,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.677,\"scores\":{\"vector\":0.668,\"keyword\":0.278,\"phrase\":1,\"boost\":0,\"final\":1.677},\"matched_terms\":[\"immersed\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6818\",\"chunk_id\":\"1254467\",\"chunk_index\":231,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=Our%20taking%20in%20knowledge%20of%20God%20and%20of%20his%20Son%20can%20never%20stop.%20We%20must%20advance%20to%20perfection.%20What%20knowledge%20we%20have%20already%20gained%20has%20been%20by%20studying%20God%E2%80%99s%20Bo\",\"excerpt\":\"Our taking in knowledge of God and of his Son can never stop. We must advance to perfection. What knowledge we have already gained has been by studying God\u2019s Book. But to continue in the knowledge and fear of him and his Son Jesus Christ we need to keep on studying that Book, and to do so with all the faithful helps which the heavenly Father provides through his theocratic Thursday, June 14 From infancy you have known the holy writings which are able to make you wise for salvation through the faith in connection with Christ Jesus. \u20142 Tim. 3:15, NW. If you have children, help them to develop and hold the desire to serve their Creator. Make it possible for them to respond to the call for Kingdom publishers. Many will respond if they are properly taught at home and taken to the Kingdom Hall studies regularly and, with you, into the field service. Doing this they will not become a part of this the people free and enable them to join in praising Goa for salvation. With this truth from God\u2019s Word he had filled his heart. So Jesus could not refrain from doing that which he knew was to the highest good of humankind and, more importantly, to God\u2019s eternal glory and the vindication of Jehovah\u2019s name. The desire to praise God was like a burning fire within him and he could not keep still. He did not make an effort to withhold his praise: \u201che went journeying from city to city and from village to village, preaching.\u201d\u2014 Luke 8:1, W. W 3/1 organization. We are in most perilous times, and living now is a great problem. We must keep on studying God\u2019s Word in order to learn how to live right and how to show love that is godlike. The new world is still a hope, but this old world is a present reality. We must yet face it, and this creates difficulties for us. We have to meet these without compromising God\u2019s cause. So we must know how to meet them, and this calls for knowledge right now. Hence the need for us to study the Bible further to be found worthy of life. W 9/1 world\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":834486,\"end_offset\":838201,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.59,\"scores\":{\"vector\":0.67,\"phrase\":1,\"boost\":0,\"final\":1.59},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6817\",\"chunk_id\":\"1253989\",\"chunk_index\":19,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=Not%20all%20of%20these%2C%20however%2C%20have%20been%20preaching%20the%20gospel%20to%20the%20extent%20that%20they%20have%20been%20making%20reports%20to%20the%20Society%20of%20what%20they%20are%20doing%20in%20this%20respect\",\"excerpt\":\"Not all of these, however, have been preaching the gospel to the extent that they have been making reports to the Society of what they are doing in this respect; but we firmly believe that in time they will take their stand and preach, because they will soon believe with their hearts that the greatest work that must be done in these last days is to make known the salvation of our God. During 1949 there were 42,524 persons who consecrated their lives to God\u2019s service, symbolizing that covenant with water immersion. They accepted the charge, along with all others of Jehovah\u2019s witnesses, to \u201cpreach the word\u201d. By so doing, they will \u201cbe rich in good deeds, open-handed and generous, storing up a valuable treasure for themselves for the future, so as to grasp the life that is life indeed\u201d. (1 Tim. 6:18,19, An Amer. Trans.) With joy and gladness Jehovah\u2019s witnesses enter the 1950 service year, thankful for the honor of service under Christ the King. They are not worried about the persecutions, trials and difficulties. These they will face as they come day by day. The thing of greatest interest to them is the praising of Jehovah\u2019s name and the vindication of His sovereign position in the universe. To prove it, Jehovah\u2019s witnesses will \u201cpreach the word\u201d. HEADQUARTERS OF THE SOCIETY Jehovah\u2019s witnesses, being a world-wide organization, of necessity have a central headquarters. The Bethel home at 124 Columbia Heights, Brooklyn, New York, is the location of the central office where the work of the many Branches and the activities of all of Jehovah\u2019s witnesses are co-ordinated. The printing of literature in so many languages is no small task, and the efforts of everyone concerned with the production of a publication in a foreign tongue should be utilized to the best advantage. If each Branch office decided what publications it wanted to translate into the native language of the land in which it is located, it might happen that ten different Branches where the Spanish\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":65581,\"end_offset\":69800,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.581,\"scores\":{\"vector\":0.666,\"phrase\":1,\"boost\":0,\"final\":1.581},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6824\",\"chunk_id\":\"1256690\",\"chunk_index\":38,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=This%20they%20have%20been%20doing%20and%20they%20can%20prove%20that%20they%20have%20been%20doing%20it%20by%20the%20report%20that%20follows%20from%20all%20the%20branches%20in%20the%20world.%20Once%20a%20year%20the%20Watch%20T\",\"excerpt\":\"This they have been doing and they can prove that they have been doing it by the report that follows from all the branches in the world. Once a year the Watch Tower Bible and Tract Society publishes the Yearbook, which sets out the activity of Jehovah\u2019s witnesses. Jehovah\u2019s witnesses everywhere delight to review the blessing of Jehovah upon their service, and they look forward to a new year with joy and gladness, confidently expecting a like blessing. THE UNITED STATES OF AMERICA Another year of intensive witnessing was carried on in the United States. In examining the report we find there were 5,960 more publishers working every month than during the previous year. While this is a good increase the expansion is not so great as the previous year, when there were 9,906. It is good to see more of the other sheep coming into Jehovah\u2019s organization, even though it is not so rapid. However, we are concerned as to why the increase is not so rapid. In the year 1955 there were 13,910 persons\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":133206,\"end_offset\":137360,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.318,\"scores\":{\"vector\":0,\"keyword\":0.333,\"phrase\":1,\"boost\":0,\"final\":1.318},\"matched_terms\":[\"baptized\",\"dedicated\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6817\",\"chunk_id\":\"1254007\",\"chunk_index\":37,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=The%20program%20was%20substantially%20the%20same%20at%20all%20the%20assemblies%20except%20for%20the%20fact%20that%20five%20of%20the%20cities%20had%20four-day%20programs%20and%20hence%20additional%20features.%20Fr\",\"excerpt\":\"The program was substantially the same at all the assemblies except for the fact that five of the cities had four-day programs and hence additional features. From beginning to end the sessions presented thought-provoking, instructive counsel. No feature of the service was left untouched, and the discourses dealt with a great variety of important subjects. Christian conduct, company problems and remedies, the progress made by Jehovah\u2019s people over past years, and the need for fearlessly sticking with the work left for us before Armageddon, were among the points discussed. The public talk \u201cIt Is Later than You Think!\u201d aroused much interest and was widely and effectively advertised by means of 2,600,000 handbills as well as thousands of placards, window signs and other advertising means in the various cities. Collectively, 85,441 persons heard the timely message relative to the lateness of the day in which we live. Furthermore, in recognition of the importance of the time, 1,644 symbolized their consecration by water immersion at the 14 assemblies. The enthusiasm aroused by these assemblies, not only among the Lord\u2019s people who attended, but also among the residents of the convention cities who came to know us and our message better, undoubtedly played a large part in the gathering momentum of service activity during the latter part of the service year. Along with the district assemblies, circuit assemblies continued to play an important role in the progress of individual publishers and companies throughout the country. Particularly gratifying is the response of the public. During the latter half of the service year 106,509 individuals attended the circuit assembly public meeting, to compare with 59,172 attending the Saturday-night meeting. The majority of those making up the difference beween these two figures were undoubtedly persons of good-will. There was a 99-percent Increase in the number immersed at circuit assemblies in the latter half of the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":130788,\"end_offset\":133974,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.292,\"scores\":{\"vector\":0,\"keyword\":0.222,\"phrase\":1,\"boost\":0,\"final\":1.292},\"matched_terms\":[\"baptized\",\"immersed\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6819\",\"chunk_id\":\"1254676\",\"chunk_index\":143,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=And%20he%20has%20had%20success.%20A%20young%20man%20with%20whom%20he%20had%20placed%20literature%20traveled%20four%20hours%20by%20boat%20to%20contact%20him%20again.%20A%20conversation%3B%20a%20Bible%20study%20arranged.\",\"excerpt\":\"And he has had success. A young man with whom he had placed literature traveled four hours by boat to contact him again. A conversation; a Bible study arranged. Now short months later and the young man is getting ready to come to the circuit assembly in Meerzorg to be immersed. He has begun to go in the field service, the first time alone. His being baptized will be a good example for others, too, as the good will here are inclined to delay too long before being immersed. The publishers enjoy very much taking advantage of holidays to take a witnessing trip in a group outside the city. Lunches are brought, people are witnessed to, songs are sung, and on one such trip a public lecture was held. Many from that country section came to listen, including South American Indians from a nearby village, who listened very attentively. A good witness was given before the bus brought all back to town later in the afternoon. Circuit assemblies, however small, are quite nice. We had one a few months ago in Nieuw Nickerie. Six were able to come from Paramaribo and there were ten at that time in Nickerie itself. Placard witnessing was done for the first time in that town, posters were painted, and 87 listened to the public talk. There is practically an inexhaustible source of potential Bible studies here. It remains only to be purposefully tapped in order to yield a rich supply of new publishers. As in many places, perhaps, the vast majority of studies among the company publishers are being conducted by just a few. In the past year they have resulted in a fairly good increase in publishers. What would happen if a greater number of publishers would apply themselves to conducting lively, theocratic studies, staying with the good will until he is ready to take part in the service and then going with him regularly each week in the service until he has formed a hard-to-break habit of regularity and is capable of holding his own in the field? When that happens things will\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":533120,\"end_offset\":536721,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.269,\"scores\":{\"vector\":0,\"keyword\":0.167,\"phrase\":1,\"boost\":0,\"final\":1.269},\"matched_terms\":[\"baptized\",\"immersed\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6819\",\"chunk_id\":\"1254548\",\"chunk_index\":15,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=Thus%20the%20organization%20functions%20and%20good%20results%20are%20forthcoming.%20As%20the%20years%20roll%20on%2C%20the%20persons%20interested%20in%20the%20true%20Word%20of%20God%20associate%20themselves%20with\",\"excerpt\":\"Thus the organization functions and good results are forthcoming. As the years roll on, the persons interested in the true Word of God associate themselves with Jehovah\u2019s witnesses and become part of this peaceful, life-loving new world society. As stated, not only do they pray and look forward to life in a paradise earth, but they work for it. They spend their time and energy and funds in the interests of God\u2019s kingdom; they devote themselves wholeheartedly to that work now. They believe it with all their heart and they preach it. Jehovah\u2019s witnesses world-wide constitute a society of ministers. There is no clergy class or laity class; all of them are one society of people happy in the glorious treasure of service they have received from the Most High God. These Kingdom workers use many corporations throughout the world to earry on their work, as in the state of Pennsylvania, in the United States, they use the Watch Tower Bible & Tract Society. This corporation deals primarily with the foreign branch activity and the missionary service. In America the Lord\u2019s people have another corporation, known as the Watchtower Bible and Tract Society, Incorporated, of New York state. This Society operates the Bethel home and the large printing plant located in Brooklyn, New York. Also, it directs the general activity of the witnesses of Jehovah throughout the United States. It also operates radio station WBBR and directs the Watchtower Bible School of Gilead, where missionaries are specially trained for foreign service. Having been trained under the supervision of the Watchtower Bible School of Gilead, the missionaries are then sent forth to lands throughout the world by the Watch Tower Bible & Tract Society, a Pennsylvania corporation. In many other countries of the earth there are corporations formed, such as the International Bible Students Association of Great Britain and Canada. There are other corporations in Cuba, Brazil, France, Switzerland, Sweden and other\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":54815,\"end_offset\":58498,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.268,\"scores\":{\"vector\":0,\"keyword\":0.167,\"phrase\":1,\"boost\":0,\"final\":1.268},\"matched_terms\":[\"dedicated\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6819\",\"chunk_id\":\"1254564\",\"chunk_index\":31,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6819/redirect?text=At%20the%20close%20of%20the%20year%20there%20were%20393%20members%20of%20the%20Bethel%20family%20sharing%20in%20this%20glorious%20production.%20Some%20are%20working%20in%20the%20administrative%20offices%2C%20some%20a\",\"excerpt\":\"At the close of the year there were 393 members of the Bethel family sharing in this glorious production. Some are working in the administrative offices, some are writing, others run machinery producing the literature, and still others work at taking care of our needs in the Bethel home, such as in the dining room and kitchen and in taking care of our private rooms. In addition to that, all have the privilege of engaging in field service activity as publishers of the Kingdom. Excerpts from all the branch servants\u2019 reports to the president follow. THE MINISTRY UNDER THE AMERICAN BRANCH OFFICE God's servants were \u2018increase conscious\u2019 throughout the entire 1951 service year, as the invitation to \u201cpraise Jah\u201d resounded through the land and liberty was proclaimed to those in bondage. The spiritually sick were aided by the \u2018leaves for the curing of the nations\u2019 and the \u2018life-saving waters of truth\u2019 to become a part of the increase. And Theocracy\u2019s increase will continue, as the Word of God assures us, until its blessings fill the entire inhabited earth. To have a share In this increase was the joyful experience of the ministers of Jehovah In the United States. Jehovah blessed their faithful planting and watering of the Word of truth by Increasing their average number of publishers 20 per cent. How that stirs within all of us heartfelt thanks to Jehovah our God! But where do these new witnesses of Jehovah come from? Actually, they are people in all walks of life who meekly and sincerely permit GodWord, the Bible, to direct their paths. The following examples serve to illustrate this: One new witness is a woman in Nebraska who wrote this letter to the Watchtower Society: \u201cI have been a reader of The Watchtoicer for many years. Now I want to go in the field work and I need instructions. Will you please send by return mail, if possible, instructions and forms I need? I am the mother of 17 children and I have hopes that they too will come into the truth.\u201d He\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1952\",\"publication_year\":1952,\"publication_month\":null,\"start_offset\":115189,\"end_offset\":119238,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.264,\"scores\":{\"vector\":0,\"keyword\":0.167,\"phrase\":1,\"boost\":0,\"final\":1.264},\"matched_terms\":[\"baptized\",\"immersed\",\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256530\",\"chunk_index\":153,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=But%20good%20progress%20has%20been%20made%20and%20the%20following%20report%20has%20to%20do%20with%20Portugal%2C%20the%20Azores%20and%20Madeira.%20The%20outstanding%20event%20of%20the%20year%20was%20the%20series%20of%20Eu\",\"excerpt\":\"But good progress has been made and the following report has to do with Portugal, the Azores and Madeira. The outstanding event of the year was the series of European assemblies, particularly those in London and Paris. For the first time ever, brothers were able to leave Portugal and attend these assemblies. A few of these brothers traveled to London, and thirteen attended the Paris assembly, indeed a wonderful experience for them in spite of not knowing the language. Recently a gentleman called at the branch office to obtain all the Society\u2019s literature in Portuguese, and to take out subscriptions for The Watchtower and Awake! It appears that this gentleman purchased the book Life when it was first published, but owing to his secular work that took him to many different countries of the world he never had any contact with Jehovah\u2019s witnesses. However, he always carried this book around with him, and as soon as he retired and came to live in Lisbon he made efforts to contact the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":559336,\"end_offset\":563653,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.261,\"scores\":{\"vector\":0,\"keyword\":0.167,\"phrase\":1,\"boost\":0,\"final\":1.261},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6825\",\"chunk_id\":\"1257251\",\"chunk_index\":302,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=NORWAY%3A%20In-kognitogaten%2028%20B%2C%20Oslo.%20NYASALAND%3A%20Box%2083%2C%20Blantyre.%20PAKISTAN%3A%208-E%20Habibullah%20Rd.%2C%20Lahore.%20PANAMA%3B%20Apartado%201386%2C%20Panama.%20PARAGUAY%3A%20Ayolas%20394%2C%20Asun\",\"excerpt\":\"NORWAY: In-kognitogaten 28 B, Oslo. NYASALAND: Box 83, Blantyre. PAKISTAN: 8-E Habibullah Rd., Lahore. PANAMA; Apartado 1386, Panama. PARAGUAY: Ayolas 394, Asuncion. PERU: Pasaje Velarde 165, Lima. PHILIPPINE REPUBLIC: 186 Roosevelt Ave., San Francisco del Monte, Quezon City. PUERTO RICO: 704 Calle Lafayette, Pda. 21, Urb. Hip., San-turce34. SIERRA LEONE: Box 136,Freetown. SINGAPORE 15: 33 Poole Road. SOUTH AFRICA: Private Bag, P.O. Elandsfon-tein, Transvaal. SOUTHERN RHODESIA: P.O. Box 1462, Salisbury. SURINAM: Box 49, Weidestraat 82 B, Paramaribo. SWEDEN: Jakobsberg. SWITZERLAND: Allmendstrasse 39, Berne 22. THAILAND: Box 67, Bangkok. TRINIDAD, B.W.I.: 21 Taylor St., Woodbrook, Port of Spain. UNITED STATES OF AMERICA: 117 Adams St., Brooklyn 1, N.Y. URUGUAY: Joaquin de Salterain 1264, Montevideo. VENEZUELA: Avda. Honduras, Quinta Luz, Urb. Las Acacias, Caracas, D.F.\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":1067916,\"end_offset\":1068791,\"offsets_trusted\":true,\"offset_recovery_method\":\"exact\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256400\",\"chunk_index\":23,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=Eastward%20then%20to%20Europe.%20Not%20only%20the%20principal%20speakers%20this%20time%2C%20but%20thousands%20of%20Jehovah%E2%80%99s%20witnesses%20from%20the%20United%20States%20and%20Canada%20and%20from%20all%20parts%20of\",\"excerpt\":\"Eastward then to Europe. Not only the principal speakers this time, but thousands of Jehovah\u2019s witnesses from the United States and Canada and from all parts of the world converged on London, England. Upward of 5,000 delegates from more than fifty countries settled themselves in the stadium at Twickenham with their British brothers, there to enjoy the greatest convention Jehovah\u2019s witnesses had ever held in Britain. The peak attendance was 41,970. Conventions at Paris, France, and Rome, Italy, were held simultaneously the following week. Then on to Nuremberg, Germany, where the largest gathering of all was held in the Zeppelinwiese Stadium. Paralleling this gathering at Nuremberg, Jehovah\u2019s witnesses met at Berlin, Germany; and more than sixty nations were represented in this massive assembly in Germany. At Nuremberg, spread out in the great field before the speakers\u2019 platform, there were gathered 107,423 on Sunday afternoon (August 14) to hear the discussion on Jehovah\u2019s kingdom,\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":84071,\"end_offset\":86511,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6820\",\"chunk_id\":\"1255595\",\"chunk_index\":43,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6820/redirect?text=Many%20home%20Bible%20studies%20have%20been%20arranged%20by%20the%20few%20publishers%20there%2C%20and%20it%20is%20very%20interesting%20to%20note%20that%20the%20average%20number%20of%20hours%20these%20publishers%20spe\",\"excerpt\":\"Many home Bible studies have been arranged by the few publishers there, and it is very interesting to note that the average number of hours these publishers spend in the field is 11.4 per month. The work still needs to be better organized, but those who have received a knowledge of Jehovah\u2019s purposes are anxious to keep on pushing until this good news is heard in all parts of French Equatorial Africa. GAMBIA The Society sent missionaries into Gambia some time ago, but only little progress has been made. In the city of Bathurst, it has been found that very few people will listen to the truth. At least that is the experience of the two missionaries who have worked there for quite a while. During the year, however, the message of God\u2019s kingdom penetrated deep into the land of Gambia, because the two missionaries traveled by a river steamer, visiting the inland towns and villages. The trip was up the Gambia river and required six days to cover the distance of 500 miles. While the steamer would discharge and load cargo the publishers would go throughout the city and witness, and many very interesting experiences were enjoyed. In one trip it was possible to witness to people in every home in the little towns along the river while the steamer was docked. On the return trip, many back-calls were made, and persons were called on who had not been at home during the previous visit. During the six days, 200 items of literature were placed along the way. In Bathurst itself there are four publishers now, and since the missionaries have returned to the United States because of their health, it is hoped that the local publishers will continue to preach the good news of the Kingdom. The report for the year shows four publishers devoting 1,177 hours to field service. Even in this little spot on the earth the truth has also been preached. GUADELOUPE Guadeloupe is one of the islands in the Caribbean and is controlled by the French government. The Roman Catholic Church exerc\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1953\",\"publication_year\":1953,\"publication_month\":null,\"start_offset\":159751,\"end_offset\":162635,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6817\",\"chunk_id\":\"1254002\",\"chunk_index\":32,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6817/redirect?text=This%20country%20needs%20the%20Word%20of%20God%20preached%20to%20it%20as%20much%20as%20any%20other%20in%20the%20world.%20Here%20approximately%20one%20half%20of%20the%20population%20have%20no%20church%20affiliations%2C%20\",\"excerpt\":\"This country needs the Word of God preached to it as much as any other in the world. Here approximately one half of the population have no church affiliations, and of the remaining half only about 50 percent go to church once in a while. The American people are not very regular in their Bible study, nor are their minds turned toward God. The things of this old world which is passing out hold an attraction and lure for them. Jehovah\u2019s witnesses, however, are proclaiming far and wide throughout the forty-eight states the good news which must be preached to them. When one reflects on the work in the United States over a period of the last thirty years, he can rejoice and be glad to see that the Lord has prospered the efforts of Jehovah\u2019s witnesses. Back in 1918 there were only 746 publishers proclaiming this good news of the Kingdom. Ten years later there were 6,040 heralding the news that the Kingdom is the only hope for the world. By 1938 there were 25,596 persons preaching the Word. Through the years of the Second World War and great persecution these few did not slack their hand, but by 1948, there were 72,945 going from door to door and from town to town, telling the people of the only hope for mankind. To these witnesses thirty years did not seem a long time to preach after the Lord had come to his temple for judgment; but knowing of Jehovah\u2019s patience in these last days, these brethren, too, showed their patience by continuing to preach. Now as we look back over the last service year we find an increase of another 10,000 publishers, preachers of the Kingdom\u2014people who have forsaken the old world, consecrated their lives to God, and are now standing shoulder to shoulder with Jehovah\u2019s witnesses, singing the praises of the Most High. It certainly makes our hearts glad to note that 82,958 publishers have been in the field regularly throughout the year, and in the last month of the year a peak of 91,463 was reached. By the Lord\u2019s grace, the American brethren a\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1950\",\"publication_year\":1950,\"publication_month\":null,\"start_offset\":113990,\"end_offset\":116898,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6818\",\"chunk_id\":\"1254251\",\"chunk_index\":15,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=784%2019%2C394%2038%2C842%20597%207%2035%2C560%2064%2C730%20357%2015%2C129%2024%2C770%20271%203%2C940%2015%2C611%202%2C761%20322%2013%2C238%2015%2C954%2C418%2054%2C707%2C445%20622%2C094%2017%2C376%2C611%2018%2C782%2C972%20234%2C952%20one%20made%20i\",\"excerpt\":\"784 19,394 38,842 597 7 35,560 64,730 357 15,129 24,770 271 3,940 15,611 2,761 322 13,238 15,954,418 54,707,445 622,094 17,376,611 18,782,972 234,952 one made it his goal, regardless of in what land, territory, city, village or countryside he lives, the number of publishers would be doubled by the end of the service year. Every company will continue to strive for the quota of a 10 per cent increase as it has in previous years, but it should not stop at that. Why not, in addition, have every company, by the Lord\u2019s grace, strive for at least a 34 per cent increase on its peak number of publishers? In other words, let every company take the peak of publishers that it had during last year and add 34 per cent to that and make that your quota for your peak to be reached during your 1951 service year. If every organization, company, country or branch, can accomplish this, it will mean that by the end of 1951 we will have over a half million ministers interested in preaching this good news of the Kingdom. That will mean 500,396 persons, to be exact; surely a great crowd whose voice will sound like many waters and like heavy thunder, proclaiming that \u201cJehovah our God, the Almighty, has begun to rule as king\u201d. Can we expect such things to happen as we draw nearer to the battle of Armageddon? There is no reason why we should not, if all the good-will people are to be gathered into God\u2019s organization. Take last year\u2019s Memorial figures for example. There were 511,203 persons who assembled to celebrate the Lord\u2019s death. Why not aid one and all to proclaim him as King? When the prophet Zechariah said, \u201cThus says the Lord of hosts: Tn those days, ten men, from nations of every language, shall lay hold of him who is a Jew, saying \u201cLet us go with you; for we have heard that God is with you!\u201d \u2019 \u201d what did he mean? (Zech. 8 : 23, AT) He meant a greater crowd would manifest themselves. Ten men would take hol\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":56062,\"end_offset\":59143,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6825\",\"chunk_id\":\"1257041\",\"chunk_index\":92,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=Jehovah%E2%80%99s%20witnesses%20in%20Denmark%20are%20grateful%20for%20this%20provision%20from%20Jehovah%20and%20grateful%20also%20to%20their%20brothers%20in%20Switzerland%2C%20Germany%20and%20the%20United%20States%20fo\",\"excerpt\":\"Jehovah\u2019s witnesses in Denmark are grateful for this provision from Jehovah and grateful also to their brothers in Switzerland, Germany and the United States for the help they have given in equipment and funds. FAROE ISLANDS During the summer the brothers had opportunity to show the film \u201cThe Happiness of the New World Society.\u201d At one showing a teacher was present who was much impressed with the world-wide extent of the organization. He immediately subscribed for Awake! and a publisher now holds a Bible study with him. Tact and good discernment are necessary if a publisher is to be best able to help good-will people grow. A brother had a study with a woman who had progressed to the point of going to meetings very regularly, but because of opposition from her husband she seemed to lose interest and gradually stopped coming to meetings. The brother, sensing that something was wrong, decided to send a sister to see what she could do to help this person. She immediately started the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":328976,\"end_offset\":332167,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6818\",\"chunk_id\":\"1254273\",\"chunk_index\":37,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6818/redirect?text=sent%20out%20of%20the%20factory%20this%20year%20than%20during%20the%20previous%20year%2C%20an%20increase%20of%204%2C412%2C019%20magazines%20in%20one%20year%2C%20reaching%20a%20grand%20total%20of%2034%2C010%2C355%20Watchtower\",\"excerpt\":\"sent out of the factory this year than during the previous year, an increase of 4,412,019 magazines in one year, reaching a grand total of 34,010,355 Watchtower and Awake! magazines mailed out of the factory during the 1950 service year. Surely now, equipped with a new magazine press, both magazines standardized in size, a new spacious factory and a devoted, ever-increasing, efficient field organization for dis-trlbution, the coming years should witness a tremendous expansion in magazine distribution. In 1946 Jehovah\u2019s witnesses expressed their uncompromising stand for the supremacy of Jehovah God by producing a book entitled \\\"Let God Be True\u201d. It proved to be an effective instrument for conveying happiness to those hungering and thirsting for righteousness. Even in its fourth year it is still a very timely, widely used publication, and Its production during this past year alone came within 22,447 copies of reaching one million. Each of you who had a part in distributing or studying this book will doubtless rejoice to know that thus far its production has rocketed to a grand total of 8,733,000 copies. Not to one language nor to one country is the preaching of the Word by this book confined. No, It reaches world-wide, as indicated by its being published at the factory in 24 languages. For your convenience in grasping quickly an over-all picture of the factory\u2019s total production, a condensed report for the past three years is here submitted: PRODUCTION REPORT 1950 Books and Bibles 3,742,420 Booklets 6,806,775 \\\"The Watchtower\u201d 18,038,800 \u201cAwake!\u201d 16,493,600 Convention reports (16-page) 500,000 (32-page) 130,000 1949 4.019.326 10,697,588 15,706,400 14,077,000 1948 3,802.920 14,592,450 14,701,250 12,439,900 Total 45,711,595 44,500,314 45,536,520 Advertising leaflets Calendars Miscellaneous printing Magazine bags 95,061,000 132,361 26,061,440 26,322 78,876,025 118,657 21,197,846 8,081\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1951\",\"publication_year\":1951,\"publication_month\":null,\"start_offset\":137886,\"end_offset\":141303,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6821\",\"chunk_id\":\"1255871\",\"chunk_index\":44,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6821/redirect?text=Jehovah%20for%20the%20privilege%20of%20using%20our%20enlarged%20facilities%20here%20at%20the%20United%20States%20headquarters%20to%20be%20of%20assistance%20to%20our%20fellow%20ministers%20overseas.%20May%20this\",\"excerpt\":\"Jehovah for the privilege of using our enlarged facilities here at the United States headquarters to be of assistance to our fellow ministers overseas. May this binding tie of love grow stronger and stronger as we all, with confidence in Jehovah and in the unconquerable forward march of his purposes, continue to apply ourselves to our ministry. COUNTRIES REPORTING TO UNITED STATES BRANCH During the 1953 service year the Brooklyn branch looked after ten outlying territories, to compare with seventeen small groups last year. A number of territories that Brooklyn supervised in 1952 have now been made into branches and local supervision by an appointed branch servant helps in the expansion work. The progress made in these ten countries this year is excellent, for the publishers have increased from 767 to 949 on the average. More literature was distributed, more hours were devoted to the work, and now 30 congregations are established in these territories. There is certainly a wonderful prospect for increase, because 2,314 attended the Memorial service and these, of course, are showing interest in the message that is being proclaimed. In fact, 1,278 of these have gone out in field service already, and that is their peak for the year. Brief reports are set out here for each of the territories where the expansion work is being pushed. ALASKA 1942 1947 1952 1953 Publishers Preaching 7 28 89 109 Along with many lands Alaska was happy to be able to say \u201cWe made it\u201d in 1953. The number of Kingdom publishers increased from an average of 72 a year ago to 101 proclaimers of the good news. Alaska is a hard country in which to work, but the people that live there are sturdy and when you can get local people serving Jehovah God they are able to extend the truth in many directions. A fine convention was arranged in Fairbanks, but the big thing that the folks in Alaska were looking forward to was the New York assembly. Sixty persons made the trip from Alaska to New York. Not only is\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1954\",\"publication_year\":1954,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6822\",\"chunk_id\":\"1256144\",\"chunk_index\":43,\"title\":\"1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6822/redirect?text=Surely%2C%20as%20we%20look%20over%20the%20past%20years%2C%20it%20is%20very%20evident%20that%20Jehovah%20has%20richly%20blessed%20the%20use%20of%20these%20two%20magazines%20in%20the%20world-wide%20spreading%20of%20the%20Wor\",\"excerpt\":\"Surely, as we look over the past years, it is very evident that Jehovah has richly blessed the use of these two magazines in the world-wide spreading of the Word of truth. The following chart gives a very interesting picture of the steady, rapid growth and circulation of the Watchtower and Awake! magazines in the Brooklyn printing plant alone. MAGAZINE PRODUCTION FOR THE PAST 20 YEARS AT BROOKLYN 1934 3,738,545 1939 9,369,050 1944 17,897,998 1949 29,783,400 1954 57,396,810 Just for this past year alone, there was an amazing increase in magazine production of 8,410,000! Think of it! How thrilling beyond words it is to see such a tremendous increase in the magazines in just one year! We give all thanks to Jehovah and realize that it is tangible evidence of his blessing upon the work of these two magazines. So, to our dear faithful brothers and sisters in the field throughout the world, we would like to say, \u201cKeep up the good work in using these two instruments, the Watchtower and Awake! magazines, in carrying the life-giving truths to spiritually starving mankind. As your demands for the magazines increase, we here in the Bethel family, Brooklyn, will count it a precious privilege to increase our production output.\u201d Not only has the magazine production increased, but because of the newly developed arrangement for using the Bible in three- to eight-minute sermons in door-to-door work, the demand for Bibles has increased. Responding to this need we have had the privilege this past year of producing 678,326 copies of the various translations of the Bible. To give you an overall picture of production at the factory during the past year, to compare with the previous two years, you will find the following chart interesting. BROOKLYN FACTORY PRODUCTION REPORT Books and Bibles Booklets \u201cThe Watchtower\u201d \u201cAwake!\u201d Convention Reports 1952 5,281,878 7,376,041 26,135,600 19,999,824\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1955\",\"publication_year\":1955,\"publication_month\":null,\"start_offset\":150986,\"end_offset\":154557,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6820\",\"chunk_id\":\"1255708\",\"chunk_index\":156,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6820/redirect?text=They%20were%20quickly%20informed%20that%20Puerto%20Rico%20was%20still%20a%20free%20country%20ana%20that%20if%20the%20speaker%20had%20decided%20to%20speak%20from%20a%20soapbox%20out%20in%20the%20street%20then%20they%2C%20th\",\"excerpt\":\"They were quickly informed that Puerto Rico was still a free country ana that if the speaker had decided to speak from a soapbox out in the street then they, the policemen, would be out there directing traffic around him to avoid interference with the talk. They finished up by saying, \u201cTake it to court if you want, but you might as well realize you\u2019ll get beat, because these people know their rights.\u201d Another question of rights involves one of our major problems: that of women who are interested in the truth but who have husbands who are not. The position of most Puerto Rican women is not like that of women in the United States. Invitations to go to meetings or in the service frequently bring replies such as, \u201cBut my husband never allows me to go out unless he goes with me\u201d; \u201cMy husband is so jealous I can\u2019t even go to the grocery alone\u201d; \u201cNo, I couldn\u2019t possibly go, I have to be here to serve my husband his food.\u201d One said, \u201cIt's a carry-over from Spain; we are just slaves.\u201d Nevertheless many women are realizing that their obligations before God are first in importance. One of the missionaries in Caguas writes of expressions she overheard while going to a district assembly with eleven women all packed in one car. The trip was only twenty miles but it was quite an event for most of them. One said, \u201cBefore I studied the Bible with the americanas I never, never left the house. I was so nervous and afraid to meet people. Now I have gone to several assemblies.\u201d Another, mother of six children, said, \u201cI\u2019ve never been anywhere before. I used to be Evangelical and went to a church nearby and that was all. But today my husband is keeping the children for me.\u201d Such new-found freedom is a wonderful thing to them. VIRGIN ISLANDS Like to take a trip? Then come along with our brother over on the green little island of St. John (population 700) as he starts out Sunday morning to witness. First we climb into his boat and he rows the two miles across the bay to a point\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1953\",\"publication_year\":1953,\"publication_month\":null,\"start_offset\":572089,\"end_offset\":575489,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6823\",\"chunk_id\":\"1256413\",\"chunk_index\":36,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6823/redirect?text=Gunther%2C%20Charles%20Dares%20Gunther%2C%20Addleen%20Marguerite%20(Mrs.%20C.%20D.)%20Hagen%2C%20Maurice%20Hagen%2C%20Sharon%20Joan%20(Mrs.%20M.)%20Hagensen%2C%20Leonard%20Kenneth%20Hagensen%2C%20Estella%20Emma%20(Mr\",\"excerpt\":\"Gunther, Charles Dares Gunther, Addleen Marguerite (Mrs. C. D.) Hagen, Maurice Hagen, Sharon Joan (Mrs. M.) Hagensen, Leonard Kenneth Hagensen, Estella Emma (Mrs. L. K.) Halbrook, Winfred Clarence Halbrook, Wanda Louise (Mrs. W. C.) Halvorsen, Grethe Harriman, Volney Allen Harriman, Bernetta Marion (Mrs. V. A.) Higgs, John Girling Higgs, Emma Julia (Mrs. J. G.) Hinkle, Dwight David Hinkle. Delena Geneva (Mrs. D. D.) Hodgson, John George Hodgson, Vivian Martha (Mrs. J. G.) Howe, Harold William Howe, Ethel Hope (Mrs. H. W.) Hunick, Hollister Alfred Hunick, Esther Martha (Mrs. H. A.) Jarvis, Elizabeth Eva Johnson, Robert Hess (Jr.) Johnston, Paul Ezra Johnston, Frances Jean (Mrs. P. E.) Jones, Roscoe Jones, Thelma Ireatha (Mrs. R.) Kennedy, Edgar Claire Kennedy, Marian Jessie (Mrs. E. C.) Landier, Jeannette Constance Larsen, Edith Llndboe Larsen, Jergen Henri Lees, Larry Ferguson L\u2019Her, Lucienne Marie LeRoux, Carl Christiaan Logan, William Harvey Logan, Kathleen Margaret (Mrs. W. H.)\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1956\",\"publication_year\":1956,\"publication_month\":null,\"start_offset\":132536,\"end_offset\":136206,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6821\",\"chunk_id\":\"1255869\",\"chunk_index\":42,\"title\":\"Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6821/redirect?text=ople%20we%20contact%20will%20take%20an%20interest%20in%20the%20Kingdom%20message%3B%20but%20I%20am%20determined%20to%20continue%20on%20to%20my%20last%20breath.%E2%80%9D%20Another%20brother%2C%20handicapped%20by%20blindness%2C%20\",\"excerpt\":\"ople we contact will take an interest in the Kingdom message; but I am determined to continue on to my last breath.\u201d Another brother, handicapped by blindness, does house-to-house preaching regularly. He gets in the business section and goes from store to store. His report shows a regular placement of 400 to 700 magazines every month. His average hours for the past year, 105 hours per month. With these two examples before our minds, certainly our regular-publisher report for 1954 should go up well past our previous peak of 153,624. It is a pleasure to report, too, that the new method of studying The Watchtower is going well in the United States field. One congregation reports on its first study under the new arrangement that now 41 brothers participate in the discussions instead of the usual 15 to 18. The Watchtower study is looked forward to. We have not gone along in this country without some difficulties. The publishers in the United States have kept the legal department quite busy. There were only a few arrests because of door-to-door witnessing. Most of these did not even reach the courts. They were dropped without a trial. Others have used the booklet Defending and Legally Establishing the Good News. Many prosecutors were handed the booklet by the brothers involved, so the matter was not carried through. The continued source of trouble is the type of law that prohibits calling at a home without an invitation to visit. The law is called the Green River ordinance. The name comes from the town of Green River, Wyoming, which first passed it. A brother was prosecuted in the town that fathered the nationally known law. His conviction was taken to the Supreme Court of the state. The court voided the conviction. To this date the officials of the town have not tried to repeat the process of arresting another witness under that law. Several Green River law cases were started in other states, but these have not reached the higher courts. They were either won in the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1954\",\"publication_year\":1954,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6824\",\"chunk_id\":\"1256652\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=%3E%2FJehovah%E2%80%99s%20witnesses%20containing%20report%20for%20the%20service%20year%20of%201956%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT%20SOCIETY%20OF%20PEN\",\"excerpt\":\">/Jehovah\u2019s witnesses containing report for the service year of 1956 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1956, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Alaska Algeria Angola Anguilla Argentina Aruba Australia Austria Azores Bahamas\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4132,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6825\",\"chunk_id\":\"1257119\",\"chunk_index\":170,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6825/redirect?text=But%20I%20am%20a%20free%20man%20and%20I%20want%20to%20examine%20these%20things%2C%20and%20that%E2%80%99s%20why%20I%20listened%20to%20you.%E2%80%9D%20That%20was%20in%20November%2C%201956.%20Two%20months%20later%20this%20couple%20was%20attendin\",\"excerpt\":\"But I am a free man and I want to examine these things, and that\u2019s why I listened to you.\u201d That was in November, 1956. Two months later this couple was attending the public lectures and the study in The Watchtower. In April they had their first experience in the field service, and in July they symbolized their dedication to Jehovah at the district assembly in Zurich. Both are now regular publishers. Thus, once again, a malediction was turned into a blessing. There are still legal difficulties to cope with. A case developed in the famous canton of Vaud and had to be brought before court. In October, 1956, three publishers were denounced by the police. This time the main charge was not for peddling without a license, but for violation of the federal law on traveling salesmen. Thus the attack came from another side. It was aimed at the offering of magazine subscriptions. The publishers were fined 30 francs each. The fines were opposed and the case referred to the district court. To make\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1958\",\"publication_year\":1958,\"publication_month\":null,\"start_offset\":609660,\"end_offset\":613219,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6826\",\"chunk_id\":\"1257324\",\"chunk_index\":72,\"title\":\"Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6826/redirect?text=in%201955%20one%20was%20able%20to%20get%20to%20a%20large%20assembly%20in%20the%20United%20States.%20But%20in%201958%20all%20rejoiced%20that%20thirty-one%20were%20able%20to%20make%20their%20way%20from%20British%20Guiana%20t\",\"excerpt\":\"in 1955 one was able to get to a large assembly in the United States. But in 1958 all rejoiced that thirty-one were able to make their way from British Guiana to the great gathering of God\u2019s people in New York city. This is having a very stimulating effect on the publishers of the entire country and they expect to have many more experiences like those reported this year from the Branch office. One man had for years practiced his worship at a church eighty miles from his home, making the journey regularly by train. His family of wife and three daughters shared his beliefs and for many years they celebrated the \u201cLord\u2019s day,\u201d especially set apart by their religion for the worship of Jesus. One day the man was contacted by one of our Indian brothers. He accepted a copy of the booklet \u201cThis Good News of the Kingdom.\u201d A few pages were read, a back-call was arranged and a home Bible study started. Bible proof of the supremacy of Jehovah was accepted into a meek heart. Convinced of the error\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1959\",\"publication_year\":1959,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.214,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.214},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6824\",\"chunk_id\":\"1256655\",\"chunk_index\":3,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6824/redirect?text=But%20what%20about%20child%20delinquency%20and%20crime%20in%20the%20United%20States%3F%20Such%20things%20too%20have%20increased.%20According%20to%20news%20reports%20day%20by%20day%20the%20moral%20standard%20is%20very\",\"excerpt\":\"But what about child delinquency and crime in the United States? Such things too have increased. According to news reports day by day the moral standard is very low. To quote from the New York Times (September 27,1956, page 37): \u201cThe Federal Bureau of Investigation predicted today [Sept. 26] that if present trends continued 2,500,000 major crimes would be committed in the country this year. It would be the highest total in history. \u201cOn the basis of current records, 1956 will be the fifth consecutive year in which major crimes have exceeded the 2,000,000 figure, according to J. Edgar Hoover, Director of the F. B. I. \u201cHe made public reports showing a 14.4 per cent increase in major crimes in the first six months of the year, the largest recorded since the corresponding period in 1946. \u201cMajor crimes, in the F. B. I. lexicon, are murder, negligent manslaughter, rape, robbery, aggravated assault, burglary, larceny and automobile theft. There were 1,191,120 offenses in these categories in\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1957\",\"publication_year\":1957,\"publication_month\":null,\"start_offset\":11883,\"end_offset\":15577,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.213,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.213},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]}],\"result_count\":25,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"United States\" baptized OR immersed OR dedicated",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "6826",
+            "chunk_id": "1257410",
+            "chunk_index": 158,
+            "title": "Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6826/redirect?text=n%20published%20in%20a%20local%20magazine.%20Another%20person%20in%20the%20shop%20showed%20interest%20in%20the%20photo%20and%20inquired%20if%20that%20was%20the%20true%20baptism.%20On%20being%20assured%20that%20it%20was",
+            "excerpt": "n published in a local magazine. Another person in the shop showed interest in the photo and inquired if that was the true baptism. On being assured that it was, and having the matter explained to her, she expressed a desire to know more, and a study was started with her and her husband. After about one month they both began to attend meetings, were soon immersed and are now regular publishers. Two publishers working from house to house one day came to a shop. It is not customary to enter business premises here, but the publishers decided on this occasion to do so, and they began talking to the assistant. This person said she was a Catholic and would never leave her church. The publisher asked if she had confidence in the Bible, and on receiving an affirmative reply he began to show a number of scriptures. The owner of the shop came into the conversation, and the publisher eventually left them both some literature. Returning the following week with Bibles they had both asked for, the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1959",
+            "publication_year": 1959,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.677,
+            "scores": {
+              "vector": 0.668,
+              "keyword": 0.278,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.677
+            },
+            "matched_terms": [
+              "immersed",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254467",
+            "chunk_index": 231,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=Our%20taking%20in%20knowledge%20of%20God%20and%20of%20his%20Son%20can%20never%20stop.%20We%20must%20advance%20to%20perfection.%20What%20knowledge%20we%20have%20already%20gained%20has%20been%20by%20studying%20God%E2%80%99s%20Bo",
+            "excerpt": "Our taking in knowledge of God and of his Son can never stop. We must advance to perfection. What knowledge we have already gained has been by studying God\u2019s Book. But to continue in the knowledge and fear of him and his Son Jesus Christ we need to keep on studying that Book, and to do so with all the faithful helps which the heavenly Father provides through his theocratic Thursday, June 14 From infancy you have known the holy writings which are able to make you wise for salvation through the faith in connection with Christ Jesus. \u20142 Tim. 3:15, NW. If you have children, help them to develop and hold the desire to serve their Creator. Make it possible for them to respond to the call for Kingdom publishers. Many will respond if they are properly taught at home and taken to the Kingdom Hall studies regularly and, with you, into the field service. Doing this they will not become a part of this the people free and enable them to join in praising Goa for salvation. With this truth from God\u2019s Word he had filled his heart. So Jesus could not refrain from doing that which he knew was to the highest good of humankind and, more importantly, to God\u2019s eternal glory and the vindication of Jehovah\u2019s name. The desire to praise God was like a burning fire within him and he could not keep still. He did not make an effort to withhold his praise: \u201che went journeying from city to city and from village to village, preaching.\u201d\u2014 Luke 8:1, W. W 3/1 organization. We are in most perilous times, and living now is a great problem. We must keep on studying God\u2019s Word in order to learn how to live right and how to show love that is godlike. The new world is still a hope, but this old world is a present reality. We must yet face it, and this creates difficulties for us. We have to meet these without compromising God\u2019s cause. So we must know how to meet them, and this calls for knowledge right now. Hence the need for us to study the Bible further to be found worthy of life. W 9/1 world",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 834486,
+            "end_offset": 838201,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.59,
+            "scores": {
+              "vector": 0.67,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.59
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6817",
+            "chunk_id": "1253989",
+            "chunk_index": 19,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=Not%20all%20of%20these%2C%20however%2C%20have%20been%20preaching%20the%20gospel%20to%20the%20extent%20that%20they%20have%20been%20making%20reports%20to%20the%20Society%20of%20what%20they%20are%20doing%20in%20this%20respect",
+            "excerpt": "Not all of these, however, have been preaching the gospel to the extent that they have been making reports to the Society of what they are doing in this respect; but we firmly believe that in time they will take their stand and preach, because they will soon believe with their hearts that the greatest work that must be done in these last days is to make known the salvation of our God. During 1949 there were 42,524 persons who consecrated their lives to God\u2019s service, symbolizing that covenant with water immersion. They accepted the charge, along with all others of Jehovah\u2019s witnesses, to \u201cpreach the word\u201d. By so doing, they will \u201cbe rich in good deeds, open-handed and generous, storing up a valuable treasure for themselves for the future, so as to grasp the life that is life indeed\u201d. (1 Tim. 6:18,19, An Amer. Trans.) With joy and gladness Jehovah\u2019s witnesses enter the 1950 service year, thankful for the honor of service under Christ the King. They are not worried about the persecutions, trials and difficulties. These they will face as they come day by day. The thing of greatest interest to them is the praising of Jehovah\u2019s name and the vindication of His sovereign position in the universe. To prove it, Jehovah\u2019s witnesses will \u201cpreach the word\u201d. HEADQUARTERS OF THE SOCIETY Jehovah\u2019s witnesses, being a world-wide organization, of necessity have a central headquarters. The Bethel home at 124 Columbia Heights, Brooklyn, New York, is the location of the central office where the work of the many Branches and the activities of all of Jehovah\u2019s witnesses are co-ordinated. The printing of literature in so many languages is no small task, and the efforts of everyone concerned with the production of a publication in a foreign tongue should be utilized to the best advantage. If each Branch office decided what publications it wanted to translate into the native language of the land in which it is located, it might happen that ten different Branches where the Spanish\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 65581,
+            "end_offset": 69800,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.581,
+            "scores": {
+              "vector": 0.666,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.581
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256690",
+            "chunk_index": 38,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=This%20they%20have%20been%20doing%20and%20they%20can%20prove%20that%20they%20have%20been%20doing%20it%20by%20the%20report%20that%20follows%20from%20all%20the%20branches%20in%20the%20world.%20Once%20a%20year%20the%20Watch%20T",
+            "excerpt": "This they have been doing and they can prove that they have been doing it by the report that follows from all the branches in the world. Once a year the Watch Tower Bible and Tract Society publishes the Yearbook, which sets out the activity of Jehovah\u2019s witnesses. Jehovah\u2019s witnesses everywhere delight to review the blessing of Jehovah upon their service, and they look forward to a new year with joy and gladness, confidently expecting a like blessing. THE UNITED STATES OF AMERICA Another year of intensive witnessing was carried on in the United States. In examining the report we find there were 5,960 more publishers working every month than during the previous year. While this is a good increase the expansion is not so great as the previous year, when there were 9,906. It is good to see more of the other sheep coming into Jehovah\u2019s organization, even though it is not so rapid. However, we are concerned as to why the increase is not so rapid. In the year 1955 there were 13,910 persons\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 133206,
+            "end_offset": 137360,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.318,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.333,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.318
+            },
+            "matched_terms": [
+              "baptized",
+              "dedicated",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6817",
+            "chunk_id": "1254007",
+            "chunk_index": 37,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=The%20program%20was%20substantially%20the%20same%20at%20all%20the%20assemblies%20except%20for%20the%20fact%20that%20five%20of%20the%20cities%20had%20four-day%20programs%20and%20hence%20additional%20features.%20Fr",
+            "excerpt": "The program was substantially the same at all the assemblies except for the fact that five of the cities had four-day programs and hence additional features. From beginning to end the sessions presented thought-provoking, instructive counsel. No feature of the service was left untouched, and the discourses dealt with a great variety of important subjects. Christian conduct, company problems and remedies, the progress made by Jehovah\u2019s people over past years, and the need for fearlessly sticking with the work left for us before Armageddon, were among the points discussed. The public talk \u201cIt Is Later than You Think!\u201d aroused much interest and was widely and effectively advertised by means of 2,600,000 handbills as well as thousands of placards, window signs and other advertising means in the various cities. Collectively, 85,441 persons heard the timely message relative to the lateness of the day in which we live. Furthermore, in recognition of the importance of the time, 1,644 symbolized their consecration by water immersion at the 14 assemblies. The enthusiasm aroused by these assemblies, not only among the Lord\u2019s people who attended, but also among the residents of the convention cities who came to know us and our message better, undoubtedly played a large part in the gathering momentum of service activity during the latter part of the service year. Along with the district assemblies, circuit assemblies continued to play an important role in the progress of individual publishers and companies throughout the country. Particularly gratifying is the response of the public. During the latter half of the service year 106,509 individuals attended the circuit assembly public meeting, to compare with 59,172 attending the Saturday-night meeting. The majority of those making up the difference beween these two figures were undoubtedly persons of good-will. There was a 99-percent Increase in the number immersed at circuit assemblies in the latter half of the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 130788,
+            "end_offset": 133974,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.292,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.222,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.292
+            },
+            "matched_terms": [
+              "baptized",
+              "immersed",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254676",
+            "chunk_index": 143,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=And%20he%20has%20had%20success.%20A%20young%20man%20with%20whom%20he%20had%20placed%20literature%20traveled%20four%20hours%20by%20boat%20to%20contact%20him%20again.%20A%20conversation%3B%20a%20Bible%20study%20arranged.",
+            "excerpt": "And he has had success. A young man with whom he had placed literature traveled four hours by boat to contact him again. A conversation; a Bible study arranged. Now short months later and the young man is getting ready to come to the circuit assembly in Meerzorg to be immersed. He has begun to go in the field service, the first time alone. His being baptized will be a good example for others, too, as the good will here are inclined to delay too long before being immersed. The publishers enjoy very much taking advantage of holidays to take a witnessing trip in a group outside the city. Lunches are brought, people are witnessed to, songs are sung, and on one such trip a public lecture was held. Many from that country section came to listen, including South American Indians from a nearby village, who listened very attentively. A good witness was given before the bus brought all back to town later in the afternoon. Circuit assemblies, however small, are quite nice. We had one a few months ago in Nieuw Nickerie. Six were able to come from Paramaribo and there were ten at that time in Nickerie itself. Placard witnessing was done for the first time in that town, posters were painted, and 87 listened to the public talk. There is practically an inexhaustible source of potential Bible studies here. It remains only to be purposefully tapped in order to yield a rich supply of new publishers. As in many places, perhaps, the vast majority of studies among the company publishers are being conducted by just a few. In the past year they have resulted in a fairly good increase in publishers. What would happen if a greater number of publishers would apply themselves to conducting lively, theocratic studies, staying with the good will until he is ready to take part in the service and then going with him regularly each week in the service until he has formed a hard-to-break habit of regularity and is capable of holding his own in the field? When that happens things will\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 533120,
+            "end_offset": 536721,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.269,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.167,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.269
+            },
+            "matched_terms": [
+              "baptized",
+              "immersed",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254548",
+            "chunk_index": 15,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=Thus%20the%20organization%20functions%20and%20good%20results%20are%20forthcoming.%20As%20the%20years%20roll%20on%2C%20the%20persons%20interested%20in%20the%20true%20Word%20of%20God%20associate%20themselves%20with",
+            "excerpt": "Thus the organization functions and good results are forthcoming. As the years roll on, the persons interested in the true Word of God associate themselves with Jehovah\u2019s witnesses and become part of this peaceful, life-loving new world society. As stated, not only do they pray and look forward to life in a paradise earth, but they work for it. They spend their time and energy and funds in the interests of God\u2019s kingdom; they devote themselves wholeheartedly to that work now. They believe it with all their heart and they preach it. Jehovah\u2019s witnesses world-wide constitute a society of ministers. There is no clergy class or laity class; all of them are one society of people happy in the glorious treasure of service they have received from the Most High God. These Kingdom workers use many corporations throughout the world to earry on their work, as in the state of Pennsylvania, in the United States, they use the Watch Tower Bible & Tract Society. This corporation deals primarily with the foreign branch activity and the missionary service. In America the Lord\u2019s people have another corporation, known as the Watchtower Bible and Tract Society, Incorporated, of New York state. This Society operates the Bethel home and the large printing plant located in Brooklyn, New York. Also, it directs the general activity of the witnesses of Jehovah throughout the United States. It also operates radio station WBBR and directs the Watchtower Bible School of Gilead, where missionaries are specially trained for foreign service. Having been trained under the supervision of the Watchtower Bible School of Gilead, the missionaries are then sent forth to lands throughout the world by the Watch Tower Bible & Tract Society, a Pennsylvania corporation. In many other countries of the earth there are corporations formed, such as the International Bible Students Association of Great Britain and Canada. There are other corporations in Cuba, Brazil, France, Switzerland, Sweden and other\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 54815,
+            "end_offset": 58498,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.268,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.167,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.268
+            },
+            "matched_terms": [
+              "dedicated",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6819",
+            "chunk_id": "1254564",
+            "chunk_index": 31,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1952 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6819/redirect?text=At%20the%20close%20of%20the%20year%20there%20were%20393%20members%20of%20the%20Bethel%20family%20sharing%20in%20this%20glorious%20production.%20Some%20are%20working%20in%20the%20administrative%20offices%2C%20some%20a",
+            "excerpt": "At the close of the year there were 393 members of the Bethel family sharing in this glorious production. Some are working in the administrative offices, some are writing, others run machinery producing the literature, and still others work at taking care of our needs in the Bethel home, such as in the dining room and kitchen and in taking care of our private rooms. In addition to that, all have the privilege of engaging in field service activity as publishers of the Kingdom. Excerpts from all the branch servants\u2019 reports to the president follow. THE MINISTRY UNDER THE AMERICAN BRANCH OFFICE God's servants were \u2018increase conscious\u2019 throughout the entire 1951 service year, as the invitation to \u201cpraise Jah\u201d resounded through the land and liberty was proclaimed to those in bondage. The spiritually sick were aided by the \u2018leaves for the curing of the nations\u2019 and the \u2018life-saving waters of truth\u2019 to become a part of the increase. And Theocracy\u2019s increase will continue, as the Word of God assures us, until its blessings fill the entire inhabited earth. To have a share In this increase was the joyful experience of the ministers of Jehovah In the United States. Jehovah blessed their faithful planting and watering of the Word of truth by Increasing their average number of publishers 20 per cent. How that stirs within all of us heartfelt thanks to Jehovah our God! But where do these new witnesses of Jehovah come from? Actually, they are people in all walks of life who meekly and sincerely permit GodWord, the Bible, to direct their paths. The following examples serve to illustrate this: One new witness is a woman in Nebraska who wrote this letter to the Watchtower Society: \u201cI have been a reader of The Watchtoicer for many years. Now I want to go in the field work and I need instructions. Will you please send by return mail, if possible, instructions and forms I need? I am the mother of 17 children and I have hopes that they too will come into the truth.\u201d He",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1952",
+            "publication_year": 1952,
+            "publication_month": null,
+            "start_offset": 115189,
+            "end_offset": 119238,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.264,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.167,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.264
+            },
+            "matched_terms": [
+              "baptized",
+              "immersed",
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256530",
+            "chunk_index": 153,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=But%20good%20progress%20has%20been%20made%20and%20the%20following%20report%20has%20to%20do%20with%20Portugal%2C%20the%20Azores%20and%20Madeira.%20The%20outstanding%20event%20of%20the%20year%20was%20the%20series%20of%20Eu",
+            "excerpt": "But good progress has been made and the following report has to do with Portugal, the Azores and Madeira. The outstanding event of the year was the series of European assemblies, particularly those in London and Paris. For the first time ever, brothers were able to leave Portugal and attend these assemblies. A few of these brothers traveled to London, and thirteen attended the Paris assembly, indeed a wonderful experience for them in spite of not knowing the language. Recently a gentleman called at the branch office to obtain all the Society\u2019s literature in Portuguese, and to take out subscriptions for The Watchtower and Awake! It appears that this gentleman purchased the book Life when it was first published, but owing to his secular work that took him to many different countries of the world he never had any contact with Jehovah\u2019s witnesses. However, he always carried this book around with him, and as soon as he retired and came to live in Lisbon he made efforts to contact the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 559336,
+            "end_offset": 563653,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.261,
+            "scores": {
+              "vector": 0,
+              "keyword": 0.167,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.261
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1257251",
+            "chunk_index": 302,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=NORWAY%3A%20In-kognitogaten%2028%20B%2C%20Oslo.%20NYASALAND%3A%20Box%2083%2C%20Blantyre.%20PAKISTAN%3A%208-E%20Habibullah%20Rd.%2C%20Lahore.%20PANAMA%3B%20Apartado%201386%2C%20Panama.%20PARAGUAY%3A%20Ayolas%20394%2C%20Asun",
+            "excerpt": "NORWAY: In-kognitogaten 28 B, Oslo. NYASALAND: Box 83, Blantyre. PAKISTAN: 8-E Habibullah Rd., Lahore. PANAMA; Apartado 1386, Panama. PARAGUAY: Ayolas 394, Asuncion. PERU: Pasaje Velarde 165, Lima. PHILIPPINE REPUBLIC: 186 Roosevelt Ave., San Francisco del Monte, Quezon City. PUERTO RICO: 704 Calle Lafayette, Pda. 21, Urb. Hip., San-turce34. SIERRA LEONE: Box 136,Freetown. SINGAPORE 15: 33 Poole Road. SOUTH AFRICA: Private Bag, P.O. Elandsfon-tein, Transvaal. SOUTHERN RHODESIA: P.O. Box 1462, Salisbury. SURINAM: Box 49, Weidestraat 82 B, Paramaribo. SWEDEN: Jakobsberg. SWITZERLAND: Allmendstrasse 39, Berne 22. THAILAND: Box 67, Bangkok. TRINIDAD, B.W.I.: 21 Taylor St., Woodbrook, Port of Spain. UNITED STATES OF AMERICA: 117 Adams St., Brooklyn 1, N.Y. URUGUAY: Joaquin de Salterain 1264, Montevideo. VENEZUELA: Avda. Honduras, Quinta Luz, Urb. Las Acacias, Caracas, D.F.",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 1067916,
+            "end_offset": 1068791,
+            "offsets_trusted": true,
+            "offset_recovery_method": "exact",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256400",
+            "chunk_index": 23,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=Eastward%20then%20to%20Europe.%20Not%20only%20the%20principal%20speakers%20this%20time%2C%20but%20thousands%20of%20Jehovah%E2%80%99s%20witnesses%20from%20the%20United%20States%20and%20Canada%20and%20from%20all%20parts%20of",
+            "excerpt": "Eastward then to Europe. Not only the principal speakers this time, but thousands of Jehovah\u2019s witnesses from the United States and Canada and from all parts of the world converged on London, England. Upward of 5,000 delegates from more than fifty countries settled themselves in the stadium at Twickenham with their British brothers, there to enjoy the greatest convention Jehovah\u2019s witnesses had ever held in Britain. The peak attendance was 41,970. Conventions at Paris, France, and Rome, Italy, were held simultaneously the following week. Then on to Nuremberg, Germany, where the largest gathering of all was held in the Zeppelinwiese Stadium. Paralleling this gathering at Nuremberg, Jehovah\u2019s witnesses met at Berlin, Germany; and more than sixty nations were represented in this massive assembly in Germany. At Nuremberg, spread out in the great field before the speakers\u2019 platform, there were gathered 107,423 on Sunday afternoon (August 14) to hear the discussion on Jehovah\u2019s kingdom,\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 84071,
+            "end_offset": 86511,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6820",
+            "chunk_id": "1255595",
+            "chunk_index": 43,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6820/redirect?text=Many%20home%20Bible%20studies%20have%20been%20arranged%20by%20the%20few%20publishers%20there%2C%20and%20it%20is%20very%20interesting%20to%20note%20that%20the%20average%20number%20of%20hours%20these%20publishers%20spe",
+            "excerpt": "Many home Bible studies have been arranged by the few publishers there, and it is very interesting to note that the average number of hours these publishers spend in the field is 11.4 per month. The work still needs to be better organized, but those who have received a knowledge of Jehovah\u2019s purposes are anxious to keep on pushing until this good news is heard in all parts of French Equatorial Africa. GAMBIA The Society sent missionaries into Gambia some time ago, but only little progress has been made. In the city of Bathurst, it has been found that very few people will listen to the truth. At least that is the experience of the two missionaries who have worked there for quite a while. During the year, however, the message of God\u2019s kingdom penetrated deep into the land of Gambia, because the two missionaries traveled by a river steamer, visiting the inland towns and villages. The trip was up the Gambia river and required six days to cover the distance of 500 miles. While the steamer would discharge and load cargo the publishers would go throughout the city and witness, and many very interesting experiences were enjoyed. In one trip it was possible to witness to people in every home in the little towns along the river while the steamer was docked. On the return trip, many back-calls were made, and persons were called on who had not been at home during the previous visit. During the six days, 200 items of literature were placed along the way. In Bathurst itself there are four publishers now, and since the missionaries have returned to the United States because of their health, it is hoped that the local publishers will continue to preach the good news of the Kingdom. The report for the year shows four publishers devoting 1,177 hours to field service. Even in this little spot on the earth the truth has also been preached. GUADELOUPE Guadeloupe is one of the islands in the Caribbean and is controlled by the French government. The Roman Catholic Church exerc",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1953",
+            "publication_year": 1953,
+            "publication_month": null,
+            "start_offset": 159751,
+            "end_offset": 162635,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6817",
+            "chunk_id": "1254002",
+            "chunk_index": 32,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1950 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6817/redirect?text=This%20country%20needs%20the%20Word%20of%20God%20preached%20to%20it%20as%20much%20as%20any%20other%20in%20the%20world.%20Here%20approximately%20one%20half%20of%20the%20population%20have%20no%20church%20affiliations%2C%20",
+            "excerpt": "This country needs the Word of God preached to it as much as any other in the world. Here approximately one half of the population have no church affiliations, and of the remaining half only about 50 percent go to church once in a while. The American people are not very regular in their Bible study, nor are their minds turned toward God. The things of this old world which is passing out hold an attraction and lure for them. Jehovah\u2019s witnesses, however, are proclaiming far and wide throughout the forty-eight states the good news which must be preached to them. When one reflects on the work in the United States over a period of the last thirty years, he can rejoice and be glad to see that the Lord has prospered the efforts of Jehovah\u2019s witnesses. Back in 1918 there were only 746 publishers proclaiming this good news of the Kingdom. Ten years later there were 6,040 heralding the news that the Kingdom is the only hope for the world. By 1938 there were 25,596 persons preaching the Word. Through the years of the Second World War and great persecution these few did not slack their hand, but by 1948, there were 72,945 going from door to door and from town to town, telling the people of the only hope for mankind. To these witnesses thirty years did not seem a long time to preach after the Lord had come to his temple for judgment; but knowing of Jehovah\u2019s patience in these last days, these brethren, too, showed their patience by continuing to preach. Now as we look back over the last service year we find an increase of another 10,000 publishers, preachers of the Kingdom\u2014people who have forsaken the old world, consecrated their lives to God, and are now standing shoulder to shoulder with Jehovah\u2019s witnesses, singing the praises of the Most High. It certainly makes our hearts glad to note that 82,958 publishers have been in the field regularly throughout the year, and in the last month of the year a peak of 91,463 was reached. By the Lord\u2019s grace, the American brethren a",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1950",
+            "publication_year": 1950,
+            "publication_month": null,
+            "start_offset": 113990,
+            "end_offset": 116898,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254251",
+            "chunk_index": 15,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=784%2019%2C394%2038%2C842%20597%207%2035%2C560%2064%2C730%20357%2015%2C129%2024%2C770%20271%203%2C940%2015%2C611%202%2C761%20322%2013%2C238%2015%2C954%2C418%2054%2C707%2C445%20622%2C094%2017%2C376%2C611%2018%2C782%2C972%20234%2C952%20one%20made%20i",
+            "excerpt": "784 19,394 38,842 597 7 35,560 64,730 357 15,129 24,770 271 3,940 15,611 2,761 322 13,238 15,954,418 54,707,445 622,094 17,376,611 18,782,972 234,952 one made it his goal, regardless of in what land, territory, city, village or countryside he lives, the number of publishers would be doubled by the end of the service year. Every company will continue to strive for the quota of a 10 per cent increase as it has in previous years, but it should not stop at that. Why not, in addition, have every company, by the Lord\u2019s grace, strive for at least a 34 per cent increase on its peak number of publishers? In other words, let every company take the peak of publishers that it had during last year and add 34 per cent to that and make that your quota for your peak to be reached during your 1951 service year. If every organization, company, country or branch, can accomplish this, it will mean that by the end of 1951 we will have over a half million ministers interested in preaching this good news of the Kingdom. That will mean 500,396 persons, to be exact; surely a great crowd whose voice will sound like many waters and like heavy thunder, proclaiming that \u201cJehovah our God, the Almighty, has begun to rule as king\u201d. Can we expect such things to happen as we draw nearer to the battle of Armageddon? There is no reason why we should not, if all the good-will people are to be gathered into God\u2019s organization. Take last year\u2019s Memorial figures for example. There were 511,203 persons who assembled to celebrate the Lord\u2019s death. Why not aid one and all to proclaim him as King? When the prophet Zechariah said, \u201cThus says the Lord of hosts: Tn those days, ten men, from nations of every language, shall lay hold of him who is a Jew, saying \u201cLet us go with you; for we have heard that God is with you!\u201d \u2019 \u201d what did he mean? (Zech. 8 : 23, AT) He meant a greater crowd would manifest themselves. Ten men would take hol",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 56062,
+            "end_offset": 59143,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1257041",
+            "chunk_index": 92,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=Jehovah%E2%80%99s%20witnesses%20in%20Denmark%20are%20grateful%20for%20this%20provision%20from%20Jehovah%20and%20grateful%20also%20to%20their%20brothers%20in%20Switzerland%2C%20Germany%20and%20the%20United%20States%20fo",
+            "excerpt": "Jehovah\u2019s witnesses in Denmark are grateful for this provision from Jehovah and grateful also to their brothers in Switzerland, Germany and the United States for the help they have given in equipment and funds. FAROE ISLANDS During the summer the brothers had opportunity to show the film \u201cThe Happiness of the New World Society.\u201d At one showing a teacher was present who was much impressed with the world-wide extent of the organization. He immediately subscribed for Awake! and a publisher now holds a Bible study with him. Tact and good discernment are necessary if a publisher is to be best able to help good-will people grow. A brother had a study with a woman who had progressed to the point of going to meetings very regularly, but because of opposition from her husband she seemed to lose interest and gradually stopped coming to meetings. The brother, sensing that something was wrong, decided to send a sister to see what she could do to help this person. She immediately started the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 328976,
+            "end_offset": 332167,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6818",
+            "chunk_id": "1254273",
+            "chunk_index": 37,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1951 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6818/redirect?text=sent%20out%20of%20the%20factory%20this%20year%20than%20during%20the%20previous%20year%2C%20an%20increase%20of%204%2C412%2C019%20magazines%20in%20one%20year%2C%20reaching%20a%20grand%20total%20of%2034%2C010%2C355%20Watchtower",
+            "excerpt": "sent out of the factory this year than during the previous year, an increase of 4,412,019 magazines in one year, reaching a grand total of 34,010,355 Watchtower and Awake! magazines mailed out of the factory during the 1950 service year. Surely now, equipped with a new magazine press, both magazines standardized in size, a new spacious factory and a devoted, ever-increasing, efficient field organization for dis-trlbution, the coming years should witness a tremendous expansion in magazine distribution. In 1946 Jehovah\u2019s witnesses expressed their uncompromising stand for the supremacy of Jehovah God by producing a book entitled \"Let God Be True\u201d. It proved to be an effective instrument for conveying happiness to those hungering and thirsting for righteousness. Even in its fourth year it is still a very timely, widely used publication, and Its production during this past year alone came within 22,447 copies of reaching one million. Each of you who had a part in distributing or studying this book will doubtless rejoice to know that thus far its production has rocketed to a grand total of 8,733,000 copies. Not to one language nor to one country is the preaching of the Word by this book confined. No, It reaches world-wide, as indicated by its being published at the factory in 24 languages. For your convenience in grasping quickly an over-all picture of the factory\u2019s total production, a condensed report for the past three years is here submitted: PRODUCTION REPORT 1950 Books and Bibles 3,742,420 Booklets 6,806,775 \"The Watchtower\u201d 18,038,800 \u201cAwake!\u201d 16,493,600 Convention reports (16-page) 500,000 (32-page) 130,000 1949 4.019.326 10,697,588 15,706,400 14,077,000 1948 3,802.920 14,592,450 14,701,250 12,439,900 Total 45,711,595 44,500,314 45,536,520 Advertising leaflets Calendars Miscellaneous printing Magazine bags 95,061,000 132,361 26,061,440 26,322 78,876,025 118,657 21,197,846 8,081\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1951",
+            "publication_year": 1951,
+            "publication_month": null,
+            "start_offset": 137886,
+            "end_offset": 141303,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6821",
+            "chunk_id": "1255871",
+            "chunk_index": 44,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6821/redirect?text=Jehovah%20for%20the%20privilege%20of%20using%20our%20enlarged%20facilities%20here%20at%20the%20United%20States%20headquarters%20to%20be%20of%20assistance%20to%20our%20fellow%20ministers%20overseas.%20May%20this",
+            "excerpt": "Jehovah for the privilege of using our enlarged facilities here at the United States headquarters to be of assistance to our fellow ministers overseas. May this binding tie of love grow stronger and stronger as we all, with confidence in Jehovah and in the unconquerable forward march of his purposes, continue to apply ourselves to our ministry. COUNTRIES REPORTING TO UNITED STATES BRANCH During the 1953 service year the Brooklyn branch looked after ten outlying territories, to compare with seventeen small groups last year. A number of territories that Brooklyn supervised in 1952 have now been made into branches and local supervision by an appointed branch servant helps in the expansion work. The progress made in these ten countries this year is excellent, for the publishers have increased from 767 to 949 on the average. More literature was distributed, more hours were devoted to the work, and now 30 congregations are established in these territories. There is certainly a wonderful prospect for increase, because 2,314 attended the Memorial service and these, of course, are showing interest in the message that is being proclaimed. In fact, 1,278 of these have gone out in field service already, and that is their peak for the year. Brief reports are set out here for each of the territories where the expansion work is being pushed. ALASKA 1942 1947 1952 1953 Publishers Preaching 7 28 89 109 Along with many lands Alaska was happy to be able to say \u201cWe made it\u201d in 1953. The number of Kingdom publishers increased from an average of 72 a year ago to 101 proclaimers of the good news. Alaska is a hard country in which to work, but the people that live there are sturdy and when you can get local people serving Jehovah God they are able to extend the truth in many directions. A fine convention was arranged in Fairbanks, but the big thing that the folks in Alaska were looking forward to was the New York assembly. Sixty persons made the trip from Alaska to New York. Not only is\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1954",
+            "publication_year": 1954,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6822",
+            "chunk_id": "1256144",
+            "chunk_index": 43,
+            "title": "1955 Yearbook Of \u2014 1955 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6822/redirect?text=Surely%2C%20as%20we%20look%20over%20the%20past%20years%2C%20it%20is%20very%20evident%20that%20Jehovah%20has%20richly%20blessed%20the%20use%20of%20these%20two%20magazines%20in%20the%20world-wide%20spreading%20of%20the%20Wor",
+            "excerpt": "Surely, as we look over the past years, it is very evident that Jehovah has richly blessed the use of these two magazines in the world-wide spreading of the Word of truth. The following chart gives a very interesting picture of the steady, rapid growth and circulation of the Watchtower and Awake! magazines in the Brooklyn printing plant alone. MAGAZINE PRODUCTION FOR THE PAST 20 YEARS AT BROOKLYN 1934 3,738,545 1939 9,369,050 1944 17,897,998 1949 29,783,400 1954 57,396,810 Just for this past year alone, there was an amazing increase in magazine production of 8,410,000! Think of it! How thrilling beyond words it is to see such a tremendous increase in the magazines in just one year! We give all thanks to Jehovah and realize that it is tangible evidence of his blessing upon the work of these two magazines. So, to our dear faithful brothers and sisters in the field throughout the world, we would like to say, \u201cKeep up the good work in using these two instruments, the Watchtower and Awake! magazines, in carrying the life-giving truths to spiritually starving mankind. As your demands for the magazines increase, we here in the Bethel family, Brooklyn, will count it a precious privilege to increase our production output.\u201d Not only has the magazine production increased, but because of the newly developed arrangement for using the Bible in three- to eight-minute sermons in door-to-door work, the demand for Bibles has increased. Responding to this need we have had the privilege this past year of producing 678,326 copies of the various translations of the Bible. To give you an overall picture of production at the factory during the past year, to compare with the previous two years, you will find the following chart interesting. BROOKLYN FACTORY PRODUCTION REPORT Books and Bibles Booklets \u201cThe Watchtower\u201d \u201cAwake!\u201d Convention Reports 1952 5,281,878 7,376,041 26,135,600 19,999,824\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1955",
+            "publication_year": 1955,
+            "publication_month": null,
+            "start_offset": 150986,
+            "end_offset": 154557,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6820",
+            "chunk_id": "1255708",
+            "chunk_index": 156,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1953 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6820/redirect?text=They%20were%20quickly%20informed%20that%20Puerto%20Rico%20was%20still%20a%20free%20country%20ana%20that%20if%20the%20speaker%20had%20decided%20to%20speak%20from%20a%20soapbox%20out%20in%20the%20street%20then%20they%2C%20th",
+            "excerpt": "They were quickly informed that Puerto Rico was still a free country ana that if the speaker had decided to speak from a soapbox out in the street then they, the policemen, would be out there directing traffic around him to avoid interference with the talk. They finished up by saying, \u201cTake it to court if you want, but you might as well realize you\u2019ll get beat, because these people know their rights.\u201d Another question of rights involves one of our major problems: that of women who are interested in the truth but who have husbands who are not. The position of most Puerto Rican women is not like that of women in the United States. Invitations to go to meetings or in the service frequently bring replies such as, \u201cBut my husband never allows me to go out unless he goes with me\u201d; \u201cMy husband is so jealous I can\u2019t even go to the grocery alone\u201d; \u201cNo, I couldn\u2019t possibly go, I have to be here to serve my husband his food.\u201d One said, \u201cIt's a carry-over from Spain; we are just slaves.\u201d Nevertheless many women are realizing that their obligations before God are first in importance. One of the missionaries in Caguas writes of expressions she overheard while going to a district assembly with eleven women all packed in one car. The trip was only twenty miles but it was quite an event for most of them. One said, \u201cBefore I studied the Bible with the americanas I never, never left the house. I was so nervous and afraid to meet people. Now I have gone to several assemblies.\u201d Another, mother of six children, said, \u201cI\u2019ve never been anywhere before. I used to be Evangelical and went to a church nearby and that was all. But today my husband is keeping the children for me.\u201d Such new-found freedom is a wonderful thing to them. VIRGIN ISLANDS Like to take a trip? Then come along with our brother over on the green little island of St. John (population 700) as he starts out Sunday morning to witness. First we climb into his boat and he rows the two miles across the bay to a point\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1953",
+            "publication_year": 1953,
+            "publication_month": null,
+            "start_offset": 572089,
+            "end_offset": 575489,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6823",
+            "chunk_id": "1256413",
+            "chunk_index": 36,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1956 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6823/redirect?text=Gunther%2C%20Charles%20Dares%20Gunther%2C%20Addleen%20Marguerite%20(Mrs.%20C.%20D.)%20Hagen%2C%20Maurice%20Hagen%2C%20Sharon%20Joan%20(Mrs.%20M.)%20Hagensen%2C%20Leonard%20Kenneth%20Hagensen%2C%20Estella%20Emma%20(Mr",
+            "excerpt": "Gunther, Charles Dares Gunther, Addleen Marguerite (Mrs. C. D.) Hagen, Maurice Hagen, Sharon Joan (Mrs. M.) Hagensen, Leonard Kenneth Hagensen, Estella Emma (Mrs. L. K.) Halbrook, Winfred Clarence Halbrook, Wanda Louise (Mrs. W. C.) Halvorsen, Grethe Harriman, Volney Allen Harriman, Bernetta Marion (Mrs. V. A.) Higgs, John Girling Higgs, Emma Julia (Mrs. J. G.) Hinkle, Dwight David Hinkle. Delena Geneva (Mrs. D. D.) Hodgson, John George Hodgson, Vivian Martha (Mrs. J. G.) Howe, Harold William Howe, Ethel Hope (Mrs. H. W.) Hunick, Hollister Alfred Hunick, Esther Martha (Mrs. H. A.) Jarvis, Elizabeth Eva Johnson, Robert Hess (Jr.) Johnston, Paul Ezra Johnston, Frances Jean (Mrs. P. E.) Jones, Roscoe Jones, Thelma Ireatha (Mrs. R.) Kennedy, Edgar Claire Kennedy, Marian Jessie (Mrs. E. C.) Landier, Jeannette Constance Larsen, Edith Llndboe Larsen, Jergen Henri Lees, Larry Ferguson L\u2019Her, Lucienne Marie LeRoux, Carl Christiaan Logan, William Harvey Logan, Kathleen Margaret (Mrs. W. H.)\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1956",
+            "publication_year": 1956,
+            "publication_month": null,
+            "start_offset": 132536,
+            "end_offset": 136206,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6821",
+            "chunk_id": "1255869",
+            "chunk_index": 42,
+            "title": "Watchtower Bible And Tract Society, Inc \u2014 1954 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6821/redirect?text=ople%20we%20contact%20will%20take%20an%20interest%20in%20the%20Kingdom%20message%3B%20but%20I%20am%20determined%20to%20continue%20on%20to%20my%20last%20breath.%E2%80%9D%20Another%20brother%2C%20handicapped%20by%20blindness%2C%20",
+            "excerpt": "ople we contact will take an interest in the Kingdom message; but I am determined to continue on to my last breath.\u201d Another brother, handicapped by blindness, does house-to-house preaching regularly. He gets in the business section and goes from store to store. His report shows a regular placement of 400 to 700 magazines every month. His average hours for the past year, 105 hours per month. With these two examples before our minds, certainly our regular-publisher report for 1954 should go up well past our previous peak of 153,624. It is a pleasure to report, too, that the new method of studying The Watchtower is going well in the United States field. One congregation reports on its first study under the new arrangement that now 41 brothers participate in the discussions instead of the usual 15 to 18. The Watchtower study is looked forward to. We have not gone along in this country without some difficulties. The publishers in the United States have kept the legal department quite busy. There were only a few arrests because of door-to-door witnessing. Most of these did not even reach the courts. They were dropped without a trial. Others have used the booklet Defending and Legally Establishing the Good News. Many prosecutors were handed the booklet by the brothers involved, so the matter was not carried through. The continued source of trouble is the type of law that prohibits calling at a home without an invitation to visit. The law is called the Green River ordinance. The name comes from the town of Green River, Wyoming, which first passed it. A brother was prosecuted in the town that fathered the nationally known law. His conviction was taken to the Supreme Court of the state. The court voided the conviction. To this date the officials of the town have not tried to repeat the process of arresting another witness under that law. Several Green River law cases were started in other states, but these have not reached the higher courts. They were either won in the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1954",
+            "publication_year": 1954,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256652",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=%3E%2FJehovah%E2%80%99s%20witnesses%20containing%20report%20for%20the%20service%20year%20of%201956%20Also%20daily%20texts%20and%20comments%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT%20SOCIETY%20OF%20PEN",
+            "excerpt": ">/Jehovah\u2019s witnesses containing report for the service year of 1956 Also daily texts and comments Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1956, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary and Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary GRANT SUITER Ass\u2019t Secretary and Treasurer Page Alaska Algeria Angola Anguilla Argentina Aruba Australia Austria Azores Bahamas\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4132,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6825",
+            "chunk_id": "1257119",
+            "chunk_index": 170,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1958 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6825/redirect?text=But%20I%20am%20a%20free%20man%20and%20I%20want%20to%20examine%20these%20things%2C%20and%20that%E2%80%99s%20why%20I%20listened%20to%20you.%E2%80%9D%20That%20was%20in%20November%2C%201956.%20Two%20months%20later%20this%20couple%20was%20attendin",
+            "excerpt": "But I am a free man and I want to examine these things, and that\u2019s why I listened to you.\u201d That was in November, 1956. Two months later this couple was attending the public lectures and the study in The Watchtower. In April they had their first experience in the field service, and in July they symbolized their dedication to Jehovah at the district assembly in Zurich. Both are now regular publishers. Thus, once again, a malediction was turned into a blessing. There are still legal difficulties to cope with. A case developed in the famous canton of Vaud and had to be brought before court. In October, 1956, three publishers were denounced by the police. This time the main charge was not for peddling without a license, but for violation of the federal law on traveling salesmen. Thus the attack came from another side. It was aimed at the offering of magazine subscriptions. The publishers were fined 30 francs each. The fines were opposed and the case referred to the district court. To make\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1958",
+            "publication_year": 1958,
+            "publication_month": null,
+            "start_offset": 609660,
+            "end_offset": 613219,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6826",
+            "chunk_id": "1257324",
+            "chunk_index": 72,
+            "title": "Grant Suiter \u2014 1959 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6826/redirect?text=in%201955%20one%20was%20able%20to%20get%20to%20a%20large%20assembly%20in%20the%20United%20States.%20But%20in%201958%20all%20rejoiced%20that%20thirty-one%20were%20able%20to%20make%20their%20way%20from%20British%20Guiana%20t",
+            "excerpt": "in 1955 one was able to get to a large assembly in the United States. But in 1958 all rejoiced that thirty-one were able to make their way from British Guiana to the great gathering of God\u2019s people in New York city. This is having a very stimulating effect on the publishers of the entire country and they expect to have many more experiences like those reported this year from the Branch office. One man had for years practiced his worship at a church eighty miles from his home, making the journey regularly by train. His family of wife and three daughters shared his beliefs and for many years they celebrated the \u201cLord\u2019s day,\u201d especially set apart by their religion for the worship of Jesus. One day the man was contacted by one of our Indian brothers. He accepted a copy of the booklet \u201cThis Good News of the Kingdom.\u201d A few pages were read, a back-call was arranged and a home Bible study started. Bible proof of the supremacy of Jehovah was accepted into a meek heart. Convinced of the error\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1959",
+            "publication_year": 1959,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.214,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.214
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6824",
+            "chunk_id": "1256655",
+            "chunk_index": 3,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1957 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6824/redirect?text=But%20what%20about%20child%20delinquency%20and%20crime%20in%20the%20United%20States%3F%20Such%20things%20too%20have%20increased.%20According%20to%20news%20reports%20day%20by%20day%20the%20moral%20standard%20is%20very",
+            "excerpt": "But what about child delinquency and crime in the United States? Such things too have increased. According to news reports day by day the moral standard is very low. To quote from the New York Times (September 27,1956, page 37): \u201cThe Federal Bureau of Investigation predicted today [Sept. 26] that if present trends continued 2,500,000 major crimes would be committed in the country this year. It would be the highest total in history. \u201cOn the basis of current records, 1956 will be the fifth consecutive year in which major crimes have exceeded the 2,000,000 figure, according to J. Edgar Hoover, Director of the F. B. I. \u201cHe made public reports showing a 14.4 per cent increase in major crimes in the first six months of the year, the largest recorded since the corresponding period in 1946. \u201cMajor crimes, in the F. B. I. lexicon, are murder, negligent manslaughter, rape, robbery, aggravated assault, burglary, larceny and automobile theft. There were 1,191,120 offenses in these categories in\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1957",
+            "publication_year": 1957,
+            "publication_month": null,
+            "start_offset": 11883,
+            "end_offset": 15577,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.213,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.213
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          }
+        ],
+        "result_count": 25,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

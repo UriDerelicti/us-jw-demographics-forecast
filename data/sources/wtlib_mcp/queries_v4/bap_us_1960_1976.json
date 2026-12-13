@@ -1,0 +1,960 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"baptized\\\" \\\"United States\\\" \\\"service year\\\" OR \\\"Memorial\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"oldest_first\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"6827\",\"chunk_id\":\"1257566\",\"chunk_index\":1,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6827/redirect?text=Qatar%20....................%20200%20Union%20of%20Soviet%20Socialist%20Romania%20.................%20308%20Republics%20St.%20Croix%2C%20V.1.............%20253%20United%20Arab%20Republic%20....%20St.%20E\",\"excerpt\":\"Qatar .................... 200 Union of Soviet Socialist Romania ................. 308 Republics St. Croix, V.1............. 253 United Arab Republic .... St. Eustatius, N.W.1......201 United States of America . St. Helena ................261 Uruguay St. John, V.l.............. 253 Venezuela St. Kitts ............ 204 Vietnam St. Lucia ................. 237 Yugoslavia Service year chart, page 36 Pictures: new addition to Brooklyn Bethel home, and new branch office in London, England, insert after page 64; new branch offices in Paris, France, and Wiesbaden, Germany, insert after day\u2019s text and comment for June 25 I960 YEARBOOK of Jehovah's Witnesses Religious organizations, such as the Protestant and the Catholic, make much ado about ordaining their clergy. A pastor of a congregation must have first studied in a theological seminary for a number of years, and after he graduates then he is presumed ready to enter the clergy class. Now comes an elaborate ceremony with much pomp and\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1960\",\"publication_year\":1960,\"publication_month\":null,\"start_offset\":4098,\"end_offset\":8496,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.584,\"scores\":{\"vector\":0.632,\"phrase\":1,\"boost\":0,\"final\":1.584},\"matched_terms\":[\"baptized\"],\"matched_phrases\":[\"baptized\",\"United States\",\"service year\"]},{\"article_id\":\"6827\",\"chunk_id\":\"1257574\",\"chunk_index\":9,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6827/redirect?text=You%20cannot%20hide%20that%20city%20any%20more%20than%20you%20can%20hide%20the%20light%20of%20a%20true%20Christian.%20An%20ordained%20minister%E2%80%99s%20light%20shines%20continually.%20It%20is%20always%20aglow%2C%20unless%20\",\"excerpt\":\"You cannot hide that city any more than you can hide the light of a true Christian. An ordained minister\u2019s light shines continually. It is always aglow, unless the minister deliberately smothers the light by the way he eats, drinks, talks, works or preaches the good news of God\u2019s kingdom. But never let that happen! Let people of all kinds see your right works, because when they see your right works all kinds of men will give glory to your Father who is in the heavens. The house-to-house preaching that the kingdom of God is at hand is vital, very important; and this good news helps people to see more clearly the great blessings God has in store for believers. But let them also observe the Christian\u2019s right works, the way he lives, how he conducts himself at work and at play, the way his children behave themselves, the way he mixes with people in the congregation, along with his teaching ability. Yes, all this tells if he lets his light shine. An individual who has dedicated himself to\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1960\",\"publication_year\":1960,\"publication_month\":null,\"start_offset\":32482,\"end_offset\":36764,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.57,\"scores\":{\"vector\":0.617,\"phrase\":1,\"boost\":0,\"final\":1.57},\"matched_terms\":[\"baptized\"],\"matched_phrases\":[\"baptized\"]},{\"article_id\":\"6827\",\"chunk_id\":\"1257569\",\"chunk_index\":4,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6827/redirect?text=His%20vocation%20was%20now%20%E2%80%9Cseeking%20first%20the%20kingdom%20and%20his%20righteousness.%E2%80%9D%20(Matt.%206%3A33)%20So%2C%20too%2C%20any%20individual%20becoming%20an%20ordained%20follower%20of%20Christ%20Jesus%20must%20\",\"excerpt\":\"His vocation was now \u201cseeking first the kingdom and his righteousness.\u201d (Matt. 6:33) So, too, any individual becoming an ordained follower of Christ Jesus must henceforth live a Christian life in that way. Jesus\u2019 apostles had to do this in order to prove that their vocation was that of an ordained minister before God, even though before worldly governments men looked upon them as fishermen, tax collectors or tentmakers. Being a dedicated Christian today is not a parttime occupation any more than it was then. It is a full-time vocation. A true Christian is not just a Christian on Sunday for a few hours while he is in his church or at a prayer meeting. A truly dedicated person, an ordained minister before God, must be a Christian his whole life from the time he takes up following Christ Jesus and walking in his footsteps. In the world an individual may say that his vocation is that of a carpenter, a mason, an engineer, a doctor, and that he does make his living by such occupation. But\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1960\",\"publication_year\":1960,\"publication_month\":null,\"start_offset\":15081,\"end_offset\":18382,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.567,\"scores\":{\"vector\":0.615,\"phrase\":1,\"boost\":0,\"final\":1.567},\"matched_terms\":[\"baptized\"],\"matched_phrases\":[\"baptized\"]},{\"article_id\":\"6828\",\"chunk_id\":\"1258004\",\"chunk_index\":227,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6828/redirect?text=came%20spiritual%20Jews%2C%20specially%20anointed%20to%20be%20the%20spiritual%20nation%20of%20Jehovah's%20servants%20and%20witnesses.%20Today%2C%20in%20addition%20to%20the%20remnant%20of%20these%2C%20a%20great%20crow\",\"excerpt\":\"came spiritual Jews, specially anointed to be the spiritual nation of Jehovah's servants and witnesses. Today, in addition to the remnant of these, a great crowd of \u201cother sheep\u201d also have the privilege of being Jehovah's witnesses. W 10/1 35, 36 Saturday, May 6 Seek Jehovah, all you meek ones of the earth, who have practiced His own judicial decision. Seek righteousness. \u2014Zeph. 2 : 3. It is to these that Jehovah\u2019s safety instructions are addressed. To show ourselves meek or humble before him we must undertake to practice his judicial decision. It ia handed down to us in his Word, and if wo are truly his witnesses we will practice it. We know what God has decided is his will for us to do in this most critical time. If we pray to the heavenly Father, \u2018Your will be done on earth as it is in heaven,\u2019 then let us make an honest effort to find out what his will is now and then do it lovingly, iu faith and obedience. Seeking Jehovah today means taking steps also to come into harmony with\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1961\",\"publication_year\":1961,\"publication_month\":null,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.548,\"scores\":{\"vector\":0.61,\"phrase\":1,\"boost\":0,\"final\":1.548},\"matched_terms\":[\"baptized\"],\"matched_phrases\":[\"baptized\"]},{\"article_id\":\"6828\",\"chunk_id\":\"1257780\",\"chunk_index\":3,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6828/redirect?text=There%20they%20would%20be%20secure%2C%20under%20the%20guidance%20of%20the%20Master%2C%20and%20especially%20under%20the%20protection%20of%20their%20God%2C%20Jehovah.%20Having%20brought%20them%20together%2C%20he%20was%20he\",\"excerpt\":\"There they would be secure, under the guidance of the Master, and especially under the protection of their God, Jehovah. Having brought them together, he was here able to teach them and feed them with spiritual food, building them up so that they, too, could go out into the world and be ministers themselves and still be at unity or together like a drove in a pasture or a flock in a pen. They would always be one flock no matter where each individual would be. AN ENDURING, UNIFIED ORGANIZATION Jesus finished his earthly work. He died upon the torture stake at the hands of those opposed to God\u2019s kingdom, both the religious and political rulers. On the third day after his death he was raised from the dead by Jehovah\u2019s power as an immortal heavenly creature. What would happen to this new organization that he had built up around himself? They had been invited into a new covenant. They would be the first ones of a little flock of whom Jesus said: \u201cHave no fear, little flock, because your\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1961\",\"publication_year\":1961,\"publication_month\":null,\"start_offset\":11597,\"end_offset\":14999,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.21,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.21},\"matched_terms\":[\"baptized\"],\"matched_phrases\":[\"baptized\"]},{\"article_id\":\"6828\",\"chunk_id\":\"1257790\",\"chunk_index\":13,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6828/redirect?text=So%20all%20ate%20and%20were%20satisfied%2C%20and%20they%20took%20up%20the%20surplus%20of%20fragments%2C%20twelve%20baskets%20full.%20Yet%20those%20eating%20comprised%20about%20five%20thousand%20men%2C%20besides%20women\",\"excerpt\":\"So all ate and were satisfied, and they took up the surplus of fragments, twelve baskets full. Yet those eating comprised about five thousand men, besides women and children.\u201d (Matt. 14:16-20) Jesus was very generous in his giving. He started out with five loaves and two fishes along with Jehovah\u2019s blessing. So he could keep on giving, and after he had given them all they wanted he had more left than when he started. In fact, he had left over twelve baskets full of food! Jehovah has provided the Holy Scriptures full of knowledge and wisdom and he has given his servants this written Word. The more we give out to others of what we learn from Jehovah\u2019s Word, the more there is left for us to keep on giving. The more we work with the truth, the richer we become. God\u2019s Word says: \u201cThe good man out of his good treasure sends out good things.\u2019\u2019 (Matt. 12:35) What a great, inexhaustible treasure the truth is! Of those who are faithful and use what they have, Jesus says: \u201cTo everyone that has,\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1961\",\"publication_year\":1961,\"publication_month\":null,\"start_offset\":47643,\"end_offset\":52058,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.209,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.209},\"matched_terms\":[\"baptized\"],\"matched_phrases\":[\"baptized\",\"service year\",\"Memorial\"]},{\"article_id\":\"6829\",\"chunk_id\":\"1258080\",\"chunk_index\":1,\"title\":\"1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6829/redirect?text=Thailand%20Tobago%20Togoiand%20Republic%20Tortola%20(V.I.)%20Trinidad%20Tunisia%2C%20Republic%20of%20....%20145%20Turkey%20Turks%20and%20Caicos%20Islands%20.%20173%20Uganda%20Union%20of%20Soviet%20Socialist%20R\",\"excerpt\":\"Thailand Tobago Togoiand Republic Tortola (V.I.) Trinidad Tunisia, Republic of .... 145 Turkey Turks and Caicos Islands . 173 Uganda Union of Soviet Socialist Republics United States of America . 70 Uruguay Venezuela Vietnam Virgin Islands (U.S.) ... 235 Yugoslavia Zanzibar Service year chart, page 34 1962 YEARBOOK OF JEHOVAH\u2019S WITNESSES It was Nisan 14, A.D. 33, passover night. At Jerusalem treachery was in the air at that late hour of night. The betrayer had his plans well laid. Nothing was left to chance. Yes, there was a full moon, but, thought the betrayer, it could be cloudy, and in that garden of beautiful olive trees the Master might be sitting in the shadow of their leaves. So there must be torches and burning lamps to light the way up the hillside of the Mount of Olives, where Jesus was sure to be. The betrayer \u201cJudas took the soldier band and officers of the chief priests and of the Pharisees and came there with torches and lamps and weapons.\u201d As the Devil\u2019s agent Judas at\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1962\",\"publication_year\":1962,\"publication_month\":null,\"start_offset\":3461,\"end_offset\":7767,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.541,\"scores\":{\"vector\":0.604,\"phrase\":1,\"boost\":0,\"final\":1.541},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\",\"service year\"]},{\"article_id\":\"6829\",\"chunk_id\":\"1258092\",\"chunk_index\":13,\"title\":\"1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6829/redirect?text=Many%20have%20conquered%2C%20and%20your%20brothers%20will%20help%20you%20even%20though%20the%20situation%20at%20times%20looks%20dark.%20When%20Paul%20was%20on%20his%20way%20to%20prison%20in%20Rome%20the%20congregation%20\",\"excerpt\":\"Many have conquered, and your brothers will help you even though the situation at times looks dark. When Paul was on his way to prison in Rome the congregation went out to meet him, and the record in Acts 28:14, 15 says: \u201cFrom there the brothers, when they heard the news about us, came to meet us as far as the Market Place of Appius and Three Taverns and, upon catching sight of them, Paul thanked God and took courage.\u201d These brothers from Rome came out to meet a stranger to them, but he was a brother in bonds. They had never seen Paul before; but they remembered Jesus\u2019 words: \u201cI was a stranger and you received me hospitably; naked, and you clothed me. I fell sick and you looked after me. I was in prison and you came to me.\u201d (Matt. 25: 35, 36) The dedicated Christians in Rome never had the opportunity to wait on Christ Jesus as the apostles and Mary and Martha and many others had waited on Jesus and taken care of his needs in Palestine. But Jesus said: \u201cTruly I say to you, To the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1962\",\"publication_year\":1962,\"publication_month\":null,\"start_offset\":45958,\"end_offset\":50440,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"baptized\"],\"matched_phrases\":[\"baptized\"]},{\"article_id\":\"6829\",\"chunk_id\":\"1258104\",\"chunk_index\":25,\"title\":\"1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6829/redirect?text=The%20New%20York%20corporation%20of%20the%20Society%20directs%20the%20work%20throughout%20New%20York%20state%20and%20all%20the%20United%20States%20primarily%2C%20and%20the%20Pennsylvania%20corporation%20gives%20i\",\"excerpt\":\"The New York corporation of the Society directs the work throughout New York state and all the United States primarily, and the Pennsylvania corporation gives its special attention to the eighty-five branch offices in the different parts of the world. They are two separate societies, but their interests are the same in seeing to it that the good news of God\u2019s kingdom is preached in all the world for a witness as Jehovah has commanded. One might divide the work of the Bethel family into three divisions. The first one is the devoting of about eight and three quarters hours a day to the printing of Bibles, books, booklets and magazines and to taking care of all the work necessary to see that that is done, which means not only running presses and bindery equipment and a shipping department but also an office, housekeeping, cooking, laundry and everything else needed to make a good, regulated home. These 653 Christians who have come from all parts of the United States have volunteered\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1962\",\"publication_year\":1962,\"publication_month\":null,\"start_offset\":89745,\"end_offset\":94027,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.205,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.205},\"matched_terms\":[\"baptized\"],\"matched_phrases\":[\"baptized\",\"United States\"]},{\"article_id\":\"6830\",\"chunk_id\":\"1258264\",\"chunk_index\":0,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6830/redirect?text=o%7B%20%5Eekovak%E2%80%99s%20%5EWitnesses%20CONTAINING%20REPORT%20FOR%20THE%20SERVICE%20YEAR%20OF%201962%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT%20SOCIETY%20OF%20PENNSYLVANIA%20WATCHTOWER%20BIBLE%20A\",\"excerpt\":\"o{ ^ekovak\u2019s ^Witnesses CONTAINING REPORT FOR THE SERVICE YEAR OF 1962 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1962, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice -Presiden t GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A, PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer Page Aden K-22 Afghanistan G-24 Alaska A-49 Albania F-19 Algeria H-17 Angola M-19 Anguilla J-IO.........\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1963\",\"publication_year\":1963,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4494,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.556,\"scores\":{\"vector\":0.618,\"phrase\":1,\"boost\":0,\"final\":1.556},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\",\"service year\"]},{\"article_id\":\"6830\",\"chunk_id\":\"1258272\",\"chunk_index\":8,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6830/redirect?text=Paul%20was%20convinced%20that%20Jehovah%20was%20behind%20the%20writing%20of%20the%20Scriptures.%20He%20told%20a%20young%20Christian%20full%20of%20faith%3A%20%E2%80%9CAll%20Scripture%20is%20inspired%20of%20God%20and%20benefic\",\"excerpt\":\"Paul was convinced that Jehovah was behind the writing of the Scriptures. He told a young Christian full of faith: \u201cAll Scripture is inspired of God and beneficial for teaching, for reproving, for setting things straight, for disciplining in righteousness, that the man of God may be fully competent, completely equipped for every good work.\u201d (2 Tim. 3:16, 17) Paul believed the Bible. He had faith in its teachings. In these last days it takes strong faith to be a Christian, and to believe what is written in the Bible; but some people have it, and equip themselves to proclaim a message of God\u2019s kingdom in spite of clergy ridicule. Paul knew that Christians would be having a hard time keeping in the ministry not only in his day but through all ages, due to governments and faithless religious leaders. So he admonished Christians, saying: \u201cHowever, keep on remembering the former days in which, after you were enlightened, you endured a great contest under sufferings, sometimes while you\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1963\",\"publication_year\":1963,\"publication_month\":null,\"start_offset\":30219,\"end_offset\":34554,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"6830\",\"chunk_id\":\"1258289\",\"chunk_index\":25,\"title\":\"Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses\",\"url\":\"https://thewt.org/api/rag/article/6830/redirect?text=In%20addition%20to%20the%20Pennsylvania%20corporation%20there%20is%20also%20the%20Watchtower%20Bible%20and%20Tract%20Society%20of%20New%20York%2C%20Inc.%2C%20and%20the%20headquarters%20of%20this%20corporation%20are\",\"excerpt\":\"In addition to the Pennsylvania corporation there is also the Watchtower Bible and Tract Society of New York, Inc., and the headquarters of this corporation are located at 124 Columbia Heights, Brooklyn, New York. The Pennsylvania corporation also has an office at this same address in addition to its Pennsylvania address, and from the headquarters building in Brooklyn the work of Jehovah\u2019s witnesses is supervised. The Pennsylvania corporation looks after the work in all the countries and islands of the earth. The New York corporation owns the property in New York city. It has two large twelve-story buildings, one across the street from the other, and a few blocks away it has a large printing plant, covering two New York city blocks. As Jehovah\u2019s witnesses increase their demands for literature for distribution in order to carry on Bible studies, the printing organization continues to expand too. Some years the expansion of printing facilities is in the United States, at other times\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1963\",\"publication_year\":1963,\"publication_month\":null,\"start_offset\":91781,\"end_offset\":95483,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8308\",\"chunk_id\":\"1258474\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8308/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201964%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201964%20YEARBOOK%20JEHOVAH'S%20WITNESSES%20Containing%20Report%20for%20the%20Service%20Year%20of%201963%20Corporate%20\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1964 YEARBOOK OF JEHOVAH'S WITNESSES 1964 YEARBOOK JEHOVAH'S WITNESSES Containing Report for the Service Year of 1963 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1963, by Watch Tower Bible and Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. N. H. KNORR President INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNOER President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page Aden K-22 110 Afghanistan G-24 225 Alaska A-49 92 Albania F-19 274 Algeria\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1964\",\"publication_year\":1964,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4476,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.551,\"scores\":{\"vector\":0.614,\"phrase\":1,\"boost\":0,\"final\":1.551},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\",\"service year\"]},{\"article_id\":\"8308\",\"chunk_id\":\"1258486\",\"chunk_index\":12,\"title\":\"Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8308/redirect?text=What%20proof%20do%20you%20have%20that%20you%20are%20a%20Christian%20if%20you%20do%20not%20preach%20and%20teach%20pure%20Christianity.%20If%20you%20do%20last%20try%20to%20perform%20or%20take%20up%20Christian%20activity%2C%20l\",\"excerpt\":\"What proof do you have that you are a Christian if you do not preach and teach pure Christianity. If you do last try to perform or take up Christian activity, like preaching the good news of God's kingdom to others? Or, when did you even direct someone's attention to God's written Word the Bible so that he could take a firm stand for right principles? But you say: 'The way I live my moral life proves I am a Christian. I do not have to talk it.' Interestingly, \\\"all the things I have commanded you\\\" takes in the high moral standard of God too. Do you join in the spirit of this world, which revolts against the teachings of Christ on sex morality? Do you in your church close your eyes to adultery, fornication and other sins? Do you not speak against the not! He spoke out, saying: \\\"You the on preaching! Do not steal, do you steal? You, the one saying 'Do not commit adultery,' do you commit adultery?' After pointing out the \\\"disgraceful sexual appetites\\\" of both the males and females of his\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1964\",\"publication_year\":1964,\"publication_month\":null,\"start_offset\":46064,\"end_offset\":49945,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.546,\"scores\":{\"vector\":0.612,\"phrase\":1,\"boost\":0,\"final\":1.546},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8308\",\"chunk_id\":\"1258616\",\"chunk_index\":142,\"title\":\"Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8308/redirect?text=The%20oldest%20was%20baptized%20after%20five%20months%20of%20stint%20at%20age%20seven%2C%20a%20pioneer%20service%20mediated%20in%20completing%20six%20months%20as%20a%20regular%20publisher%2C%20and%20his%20goal%20now%20is\",\"excerpt\":\"The oldest was baptized after five months of stint at age seven, a pioneer service mediated in completing six months as a regular publisher, and his goal now is the regular and special pioneer service. His younger brother and sister, too, are making fine progress. The father? He is happy and proud that his children can now give an answer to those who ask about their hope. The missionary brother? He is happy that nine years ago he planted the seed that is now bearing fruit. PERU Peak Publishers: 1,824 Population: 12,014,000 Ratio: 1 to 6,587 The fourth class of the Kingdom Ministry School was held in Peru this year, and the branch servant feels certain that the good progress during the year has been made possible by the excellent training and counsel that this school has provided for the overseers. Jehovah's witnesses have worked hard in Peru, both overseers and publishers together, and the harvest was good. They enjoyed a 15-percent increase and we are very grateful that twenty-seven\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1964\",\"publication_year\":1964,\"publication_month\":null,\"start_offset\":526091,\"end_offset\":530558,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.54,\"scores\":{\"vector\":0.604,\"phrase\":1,\"boost\":0,\"final\":1.54},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8309\",\"chunk_id\":\"1254816\",\"chunk_index\":14,\"title\":\"Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8309/redirect?text=(Ps.%206%3A5)%20The%20psalmist%20said%3A%20%22Hear%20this%2C%20all%20you%20peoples.%20Give%20ear%2C%20.%20.%20.%20Sheol%20rather%20than%20a%20lofty%20abode%20is%20for%20each%20one.%22%20%22From%20the%20hand%20of%20Sheol%20I%20shall%20rede\",\"excerpt\":\"(Ps. 6:5) The psalmist said: \\\"Hear this, all you peoples. Give ear, . . . Sheol rather than a lofty abode is for each one.\\\" \\\"From the hand of Sheol I shall redeem them; from death I shall recover them.\\\" (Ps. 49:1, 14; Hos. 13:14) A thousand years later the apostle Peter knew that David was still in the grave resting as in sleep, awaiting the resurrection. Read Acts 2:29, 34, 35 and Hebrews 11:35. David was sure his God Jehovah would redeem him from the grave. Jehovah made provision for this through his Son Christ Jesus, who gave himself a ransom for all. (1 Tim. 2:5, 6) In due time David along with billions of others, including the three Hebrews and Daniel, will stand up and live in the new system of things after the battle of Armageddon. The last words of Daniel's prophetic book are: \\\"And as for you yourself, go toward the end; and you will rest, but you will stand up for your lot at the end of the days.\\\" (Dan. 12:13) Daniel and the three Hebrews knew that, while one is living, this\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1965\",\"publication_year\":1965,\"publication_month\":null,\"start_offset\":52811,\"end_offset\":56834,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.548,\"scores\":{\"vector\":0.613,\"phrase\":1,\"boost\":0,\"final\":1.548},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8309\",\"chunk_id\":\"1254803\",\"chunk_index\":1,\"title\":\"Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8309/redirect?text=Papua%20Q-10%20206%20Papua%20N-8%20207%20Philippine%20Republic%20E-32%20209%20Potelain%20E-19%20211%20Portugal%20F-16%20211%20Puerto%20Rico%20I-9%20216%20Reunion%20O-23%20177%20Rodrigues%20N-24%20177%20Romania%20F-\",\"excerpt\":\"Papua Q-10 206 Papua N-8 207 Philippine Republic E-32 209 Potelain E-19 211 Portugal F-16 211 Puerto Rico I-9 216 Reunion O-23 177 Rodrigues N-24 177 Romania F-20 263 St. Eustachia J-10 165 St. Kitts J-10 166 St. Lucia J-14 247 Page Sapan F-36 19 Sapan G-34 59 Saman, American N-40 111 Saman, Western N-40 115 S\u00e3o Tom\u00e9 L-17 216 Senegal, U.S. N-12 Sierra Leone K-15 219 Salomon Islands L-36 195 South Africa P-19 222 Southern Rhodesia N-20 127 Spain F-16 229 Sudan K-10 59 Surinam K-10 232 Swaziland D-20 126 Swaziland G-9 129 Switzerland E-18 235 Syria G-21 161 Tahiti Q-43 114 Taiwan D-33 238 Taiwan M-20 154 Tchad Republic J-19 89 Thailand G-29 299 Tobago K-10 248 Togoland K-17 126 Tunisia M-30 115 Totola J-9 219 Trinidad J-10 249 Turkey G-21 264 Uganda L-20 154 Union of Soviet Socialist Republics D-22 265 United Arab Republic H-20 268 United States of America G-5 269 Urgregy P-19 248 Venezuela K-9 250 Vietnam D-30 242 Vietnam M-20 142 Yugoslavia F-19 253 Zanzibar M-21 153 Service year\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1965\",\"publication_year\":1965,\"publication_month\":null,\"start_offset\":4083,\"end_offset\":8386,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.54,\"scores\":{\"vector\":0.604,\"phrase\":1,\"boost\":0,\"final\":1.54},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\",\"service year\"]},{\"article_id\":\"8309\",\"chunk_id\":\"1254826\",\"chunk_index\":24,\"title\":\"Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8309/redirect?text=There%20is%20work%20to%20be%20done%20today%20and%2C%20by%20Jehovah's%20undeserved%20kindness%2C%20Jehovah's%20witnesses%20want%20to%20do%20that%20work%20of%20spreading%20the%20good%20news%20everywhere.%20Now%20is%20the\",\"excerpt\":\"There is work to be done today and, by Jehovah's undeserved kindness, Jehovah's witnesses want to do that work of spreading the good news everywhere. Now is the day of salvation. Now is the time to take your stand just as the three Hebrews did when they said to Nebuchadnezzar: \\\"Your gods are not the ones we are serving.\\\" (Dan. 3:18) Be like the apostles who walked in the footsteps of Christ Jesus. They were bold and said: \\\"We must obey God as ruler rather than men.\\\"\u2014Acts 5:29. Everyone who hears the everlasting good news should get well acquainted with it and study God's Word and then share in the declaration of it \\\"to every nation and tribe and tongue and people, saying in a loud voice: 'The Lord is my shepherd, I will not die; judgment by him has arrived, and so worship the One who made the heaven and the earth and sea and fountains of waters.'\\\" (Rev. 14:6, 7) This is not the time to put off your decision as to whom you will worship because of fear of pressure, persecution,\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1965\",\"publication_year\":1965,\"publication_month\":null,\"start_offset\":81786,\"end_offset\":85897,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"baptized\",\"United States\",\"Memorial\"]},{\"article_id\":\"8310\",\"chunk_id\":\"1255108\",\"chunk_index\":131,\"title\":\"Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8310/redirect?text=The%20town%20guards%20arrested%20them%20and%20after%20searching%20in%20vain%20to%20get%20something%20to%20convict%20them%20of%2C%20they%20were%20falsely%20charged%20with%20being%20in%20possession%20of%20some%20drugs.\",\"excerpt\":\"The town guards arrested them and after searching in vain to get something to convict them of, they were falsely charged with being in possession of some drugs. But soon they were freed at the police office. They enjoyed the Memorial celebration and returned to the farm greatly strengthened to continue their service to Jehovah despite losing two days' pay and receiving twenty-four strokes from the farm manager. NIGER Peak Publishers: 5 Population: 2,870,000 Ratio: 1 to 574,000 The need is great in this vast territory where the Moslem religion prevails. The few who profess Christianity have been blinded by the image-worshiping religion of Christendom. A publisher reports: \\\"In witnessing I met a Catholic who was greatly disturbed because, the night before, thieves broke into his home and cleared away all his property. With many maledictions he was invoking the 'Virgin Mary' to punish the thieves. I drew nearer and sympathized with him, telling him that the Bible foretold the present\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1966\",\"publication_year\":1966,\"publication_month\":null,\"start_offset\":478137,\"end_offset\":482267,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.538,\"scores\":{\"vector\":0.604,\"phrase\":1,\"boost\":0,\"final\":1.538},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"service year\",\"Memorial\"]},{\"article_id\":\"8310\",\"chunk_id\":\"1254977\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8310/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201966%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201966%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201965%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1966 YEARBOOK OF JEHOVAH'S WITNESSES 1966 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1965 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1655, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page Aden K-22 85 Afghanistan G-24 216\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1966\",\"publication_year\":1966,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4316,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\",\"service year\"]},{\"article_id\":\"8310\",\"chunk_id\":\"1255004\",\"chunk_index\":27,\"title\":\"Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8310/redirect?text=A%20revised%20edition%20of%20the%20booklet%20%22This%20Good%20News%20of%20the%20Kingdom%22%20was%20also%20released%20in%20English%20and%20Spanish%20at%20the%20New%20York%20assembly.%20This%20too%20was%20greatly%20appreci\",\"excerpt\":\"A revised edition of the booklet \\\"This Good News of the Kingdom\\\" was also released in English and Spanish at the New York assembly. This too was greatly appreciated by those in attendance. The series of conventions throughout the Northern Hemisphere that began in June of 1965 and ended in August revealed that 614,334 persons attended the public meeting and 11,126 individuals were baptized in symbol of having dedicated their lives to the doing of Jehovah's will. This series of \\\"Word of Truth\\\" conventions will now continue throughout other parts of the world, and by next spring all of Jehovah's witnesses around the earth will have had the opportunity of learning the fine truths that were brought out by the talks and demonstrations. All will have a greater appreciation of the Word of truth, the Holy Bible, and will know that it is sharper than any two-eledged sword. They will realize, too, that it is their responsibility to use the Word of God daily in preaching the good news of the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1966\",\"publication_year\":1966,\"publication_month\":null,\"start_offset\":94173,\"end_offset\":98356,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.204,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.204},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"baptized\",\"United States\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255159\",\"chunk_index\":0,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201967%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201967%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201966%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1967 YEARBOOK OF JEHOVAH'S WITNESSES 1967 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1966 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1966, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 . . . . . Page Ecouard L-8 132 Eire D-16 135 El Salvador J-7 136 Ethiopia K-12 306 Gambia Islands R-10 295 Faroe Islands C-16 129 Fernando\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4275,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.545,\"scores\":{\"vector\":0.609,\"phrase\":1,\"boost\":0,\"final\":1.545},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\",\"service year\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255169\",\"chunk_index\":10,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=If%20you%20do%2C%20you%20will%20not%20agree%20with%20clergymen%20who%20say%20that%20they%20know%20which%20parts%20of%20the%20Bible%20are%20myth%20and%20which%20are%20not.%20If%20Paul%20were%20here%20today%20he%20would%20say%3A%20%22\",\"excerpt\":\"If you do, you will not agree with clergymen who say that they know which parts of the Bible are myth and which are not. If Paul were here today he would say: \\\"Let God be found true, though every man be found a liar.\\\" -Rom. 3:4. Paul believed there was an Adam who violated God's law in the garden of Eden, and he knew there was a need for a ransom sacrifice in order to take away the sin of the world, and he believed Christ Jesus was that one who did redeem man. So did all the apostles and the faithful followers of Christ Jesus back there 1,900 years ago. The question is, Do you? What do some of your clergymen say? \\\"A rector told the government of the Anglican church of southern England Thursday the Old Testament contains passages of 'spiritual junk' and 'poison' for the people. Reverend J. C. Wansey of Woodford, near London, called the attention of the Convocation of Canterbury to some of the lessons set down for reading in church for daily use and on Sundays.\\\" (Reported from London\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":37334,\"end_offset\":41591,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.203,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.203},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8311\",\"chunk_id\":\"1255184\",\"chunk_index\":25,\"title\":\"1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8311/redirect?text=The%20time%20must%20come%20in%20each%20one's%20life%20for%20him%20to%20make%20a%20decision%2C%20especially%20after%20reading%20and%20studying%20the%20Holy%20Scriptures.%20When%20you%20hear%20the%20call%2C%20%22Come%20after\",\"excerpt\":\"The time must come in each one's life for him to make a decision, especially after reading and studying the Holy Scriptures. When you hear the call, \\\"Come after me, and I will make you fishers of men,\\\" what will your answer be? All of Jehovah's baptized witnesses have made this decision; they want to be fishers of men, and they will be if 'they follow him.' \u2014Matt. 4:19. \\\"GOD'S SONS OF LIBERTY\\\" DISTRICT ASSEMBLY OF JEHOVAH'S WITNESSES In 1964 it was decided by the Society that Canada would be given special attention in 1966 by our arranging for a series of conventions from coast to coast. So for two years preparation was made for big Canadian assemblies, and Jehovah's witnesses were informed so that if they desired they could visit Canada during the summer of 1966. People from all parts of the United States showed they were happy that Canada was chosen as one of the principal countries in which to have international assemblies. Jehovah's witnesses came by the thousands! There was no\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1967\",\"publication_year\":1967,\"publication_month\":null,\"start_offset\":86859,\"end_offset\":90807,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.203,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.203},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"baptized\",\"United States\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255523\",\"chunk_index\":160,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=They%20don't%20fight%20with%20others%20or%20gamble%2C%20nor%20do%20they%20sneak%20liquor%20into%20the%20prison%20against%20the%20regulations.%20If%20you%20would%20give%20me%20the%20choice%20between%20twenty%20prisone\",\"excerpt\":\"They don't fight with others or gamble, nor do they sneak liquor into the prison against the regulations. If you would give me the choice between twenty prisoners who are carpenters and twenty Witnesses who know nothing about carpentry, I would choose the Witnesses, for with just a little instruction they would be doing better and more work than the others!\\\" ANDORRA Population: 15,560 Ratio: 1 to 1,729 Andorra is a semiautonomous republic perched high in the eastern Pyrenees, with joint sovereignty being shared between the French and Spanish governments, the latter by means of the Roman Catholic bishop of Urgel. Long hours of secular work and transportation problems to and from the various small villages in order to attend meetings regularly are among the obstacles faced by Andorranis who desire to share fully in theocratic activities. And to make the necessary arrangements to travel to another country in order to attend Christian assemblies requires additional planning and effort.\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":579406,\"end_offset\":583783,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.545,\"scores\":{\"vector\":0.611,\"phrase\":1,\"boost\":0,\"final\":1.545},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255363\",\"chunk_index\":0,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201968%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201968%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201967%20Corpora\",\"excerpt\":\"Yearbook of Jehovah's Witnesses 1968 YEARBOOK OF JEHOVAH'S WITNESSES 1968 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1967 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1967, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 95 Afghanistan G-24 213 Alaska A-99 14 Alaska F-19 272\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":0,\"end_offset\":4485,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.542,\"scores\":{\"vector\":0.606,\"phrase\":1,\"boost\":0,\"final\":1.542},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\",\"service year\"]},{\"article_id\":\"8312\",\"chunk_id\":\"1255366\",\"chunk_index\":3,\"title\":\"Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8312/redirect?text=3%3A13.%20Do%20you%20not%20see%20that%20this%20generation%20in%20which%20we%20are%20living%20is%20experiencing%20what%20Jesus%20said%20about%20wars%2C%20famine%2C%20earthquakes%20and%20other%20troubles%2C%20and%20that%20%22w\",\"excerpt\":\"3:13. Do you not see that this generation in which we are living is experiencing what Jesus said about wars, famine, earthquakes and other troubles, and that \\\"with all these things the birthpangs of the new age begin\\\"? Revelation 21:1-4 records what this new order of things will do: \\\"I saw a new heaven and a new earth; for the former heaven and the former earth had passed away . . . I heard a loud voice from the throne say: 'Look! The tent of God is with mankind, and he will reside with them, and they will be his peoples. And God himself will be with them. And he will wipe out every tear from their eyes, and death will be no more, neither will mourning nor outcry nor pain be any more. The former things have passed away.'\\\" A kingdom that will do that for mankind is worth proclaiming to all the inhabited earth! But this kingdom will do more than that. When the King Jesus Christ speaks to those in their graves, the scripture tells us, \\\"all those in the memorial tombs will hear his voice\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1968\",\"publication_year\":1968,\"publication_month\":null,\"start_offset\":12043,\"end_offset\":16500,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.539,\"scores\":{\"vector\":0.605,\"phrase\":1,\"boost\":0,\"final\":1.539},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258815\",\"chunk_index\":161,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=Could%20the%20parents%20and%20remaining%20teenage%20son%20now%20also%20expand%20their%20service%20privileges%3F%20Pursuing%20their%20goal%20until%20it%20was%20finally%20realized%2C%20this%20theocratic%20family%20\",\"excerpt\":\"Could the parents and remaining teenage son now also expand their service privileges? Pursuing their goal until it was finally realized, this theocratic family is once again serving in a large city where there is a great need for workers. But now they are special pioneers, and they hope that still another congregation will be formed in the near future. So even if one finds himself at the moment with Biblical obligations that impede pioneering, how important it is to cultivate the spirit of maximum service in all the members of the family. In many cases special pioneer sisters are able to open up the work in new areas, thus preparing the foundation for a future congregation; but what a help it is when a family can move in to give a helping hand with the congregation's formation. In one case pioneer sisters had gathered a group of twelve publishers in a large city, when a theocratic family was able to move to the territory. What blessings have been enjoyed by both the family and the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":581175,\"end_offset\":585649,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.552,\"scores\":{\"vector\":0.616,\"phrase\":1,\"boost\":0,\"final\":1.552},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258787\",\"chunk_index\":133,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=A%20great%20distance%20was%20separating%20these%20three%20women%2C%20but%20the%20two%20of%20them%20traveled%20this%20distance%20to%20visit%20the%20third%20woman.%20After%20a%20while%20the%20woman%20I%20was%20studying%20w\",\"excerpt\":\"A great distance was separating these three women, but the two of them traveled this distance to visit the third woman. After a while the woman I was studying with moved to the city because of her husband's employment, and this city had a congregation. She is now attending the meetings and continues to preach the 'good news.' She wrote to me expressing her gratitude for what she has learned during our studies by correspondence.\\\" OKINAWA Peak Publishers: 318 Population: 943,000 Ratio: 1 to 2,965 God's Word of truth can change lives. A young man from Yaeama spirit most of his time seeking all kinds of things for his own pleasure. When a special pioneer called on him with the \\\"good news\\\" he showed a contemptuous attitude. Seeing the special pioneer's zeal in explaining the Bible and her warm, kind manner, the man decided that perhaps he could learn something from the Bible and agreed to a study. He made steady progress and soon started changing his pattern of life, now seeking the\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":481485,\"end_offset\":485841,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.547,\"scores\":{\"vector\":0.612,\"phrase\":1,\"boost\":0,\"final\":1.547},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"baptized\",\"United States\"]},{\"article_id\":\"8313\",\"chunk_id\":\"1258691\",\"chunk_index\":37,\"title\":\"Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses\",\"url\":\"https://thewt.org/api/rag/article/8313/redirect?text=For%20example%20you%20have%20just%20finished%20reading%20the%20report%20for%20the%20United%20States%2C%20where%20the%20main%20offices%20of%20the%20Watch%20Tower%20Bible%20and%20Tract%20Society%20of%20Pennsylvania%20a\",\"excerpt\":\"For example you have just finished reading the report for the United States, where the main offices of the Watch Tower Bible and Tract Society of Pennsylvania are located. From here, too, oversight is given to a number of places, such as Bermuda, Guam, Palau, Ponau, Saipan and Truk. So we will set out reports on these places and then go ahead with the branch office in Alaska. BERMUDA Population: 50,000 Peak Publishers: 104 Ratio: 1 to 480 The 1968 service year certainly brought us much happiness and has been a cause for rejoicing in these islands, because we have, once more, seen an increase in the number of workers in the field, in contrast to the decreases of the two previous years. Along with this we have evidence of a greater degree of spirituality and maturity among the brothers and a stronger organizational arrangement. It was upbuilding to have a district assembly in Bermuda again, with its fine program to strengthen and stimulate us for future activity. The peak attendance of\u2026\",\"section\":\"Yearbooks\",\"language\":\"en\",\"published_at\":\"1969\",\"publication_year\":1969,\"publication_month\":null,\"start_offset\":133050,\"end_offset\":137448,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.542,\"scores\":{\"vector\":0.607,\"phrase\":1,\"boost\":0,\"final\":1.542},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\",\"service year\"]}],\"result_count\":30,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"baptized\" \"United States\" \"service year\" OR \"Memorial\"",
+        "search_mode": "hybrid",
+        "sort": "oldest_first",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "6827",
+            "chunk_id": "1257566",
+            "chunk_index": 1,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6827/redirect?text=Qatar%20....................%20200%20Union%20of%20Soviet%20Socialist%20Romania%20.................%20308%20Republics%20St.%20Croix%2C%20V.1.............%20253%20United%20Arab%20Republic%20....%20St.%20E",
+            "excerpt": "Qatar .................... 200 Union of Soviet Socialist Romania ................. 308 Republics St. Croix, V.1............. 253 United Arab Republic .... St. Eustatius, N.W.1......201 United States of America . St. Helena ................261 Uruguay St. John, V.l.............. 253 Venezuela St. Kitts ............ 204 Vietnam St. Lucia ................. 237 Yugoslavia Service year chart, page 36 Pictures: new addition to Brooklyn Bethel home, and new branch office in London, England, insert after page 64; new branch offices in Paris, France, and Wiesbaden, Germany, insert after day\u2019s text and comment for June 25 I960 YEARBOOK of Jehovah's Witnesses Religious organizations, such as the Protestant and the Catholic, make much ado about ordaining their clergy. A pastor of a congregation must have first studied in a theological seminary for a number of years, and after he graduates then he is presumed ready to enter the clergy class. Now comes an elaborate ceremony with much pomp and\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1960",
+            "publication_year": 1960,
+            "publication_month": null,
+            "start_offset": 4098,
+            "end_offset": 8496,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.584,
+            "scores": {
+              "vector": 0.632,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.584
+            },
+            "matched_terms": [
+              "baptized"
+            ],
+            "matched_phrases": [
+              "baptized",
+              "United States",
+              "service year"
+            ]
+          },
+          {
+            "article_id": "6827",
+            "chunk_id": "1257574",
+            "chunk_index": 9,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6827/redirect?text=You%20cannot%20hide%20that%20city%20any%20more%20than%20you%20can%20hide%20the%20light%20of%20a%20true%20Christian.%20An%20ordained%20minister%E2%80%99s%20light%20shines%20continually.%20It%20is%20always%20aglow%2C%20unless%20",
+            "excerpt": "You cannot hide that city any more than you can hide the light of a true Christian. An ordained minister\u2019s light shines continually. It is always aglow, unless the minister deliberately smothers the light by the way he eats, drinks, talks, works or preaches the good news of God\u2019s kingdom. But never let that happen! Let people of all kinds see your right works, because when they see your right works all kinds of men will give glory to your Father who is in the heavens. The house-to-house preaching that the kingdom of God is at hand is vital, very important; and this good news helps people to see more clearly the great blessings God has in store for believers. But let them also observe the Christian\u2019s right works, the way he lives, how he conducts himself at work and at play, the way his children behave themselves, the way he mixes with people in the congregation, along with his teaching ability. Yes, all this tells if he lets his light shine. An individual who has dedicated himself to\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1960",
+            "publication_year": 1960,
+            "publication_month": null,
+            "start_offset": 32482,
+            "end_offset": 36764,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.57,
+            "scores": {
+              "vector": 0.617,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.57
+            },
+            "matched_terms": [
+              "baptized"
+            ],
+            "matched_phrases": [
+              "baptized"
+            ]
+          },
+          {
+            "article_id": "6827",
+            "chunk_id": "1257569",
+            "chunk_index": 4,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1960 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6827/redirect?text=His%20vocation%20was%20now%20%E2%80%9Cseeking%20first%20the%20kingdom%20and%20his%20righteousness.%E2%80%9D%20(Matt.%206%3A33)%20So%2C%20too%2C%20any%20individual%20becoming%20an%20ordained%20follower%20of%20Christ%20Jesus%20must%20",
+            "excerpt": "His vocation was now \u201cseeking first the kingdom and his righteousness.\u201d (Matt. 6:33) So, too, any individual becoming an ordained follower of Christ Jesus must henceforth live a Christian life in that way. Jesus\u2019 apostles had to do this in order to prove that their vocation was that of an ordained minister before God, even though before worldly governments men looked upon them as fishermen, tax collectors or tentmakers. Being a dedicated Christian today is not a parttime occupation any more than it was then. It is a full-time vocation. A true Christian is not just a Christian on Sunday for a few hours while he is in his church or at a prayer meeting. A truly dedicated person, an ordained minister before God, must be a Christian his whole life from the time he takes up following Christ Jesus and walking in his footsteps. In the world an individual may say that his vocation is that of a carpenter, a mason, an engineer, a doctor, and that he does make his living by such occupation. But\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1960",
+            "publication_year": 1960,
+            "publication_month": null,
+            "start_offset": 15081,
+            "end_offset": 18382,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.567,
+            "scores": {
+              "vector": 0.615,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.567
+            },
+            "matched_terms": [
+              "baptized"
+            ],
+            "matched_phrases": [
+              "baptized"
+            ]
+          },
+          {
+            "article_id": "6828",
+            "chunk_id": "1258004",
+            "chunk_index": 227,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6828/redirect?text=came%20spiritual%20Jews%2C%20specially%20anointed%20to%20be%20the%20spiritual%20nation%20of%20Jehovah's%20servants%20and%20witnesses.%20Today%2C%20in%20addition%20to%20the%20remnant%20of%20these%2C%20a%20great%20crow",
+            "excerpt": "came spiritual Jews, specially anointed to be the spiritual nation of Jehovah's servants and witnesses. Today, in addition to the remnant of these, a great crowd of \u201cother sheep\u201d also have the privilege of being Jehovah's witnesses. W 10/1 35, 36 Saturday, May 6 Seek Jehovah, all you meek ones of the earth, who have practiced His own judicial decision. Seek righteousness. \u2014Zeph. 2 : 3. It is to these that Jehovah\u2019s safety instructions are addressed. To show ourselves meek or humble before him we must undertake to practice his judicial decision. It ia handed down to us in his Word, and if wo are truly his witnesses we will practice it. We know what God has decided is his will for us to do in this most critical time. If we pray to the heavenly Father, \u2018Your will be done on earth as it is in heaven,\u2019 then let us make an honest effort to find out what his will is now and then do it lovingly, iu faith and obedience. Seeking Jehovah today means taking steps also to come into harmony with\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1961",
+            "publication_year": 1961,
+            "publication_month": null,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.548,
+            "scores": {
+              "vector": 0.61,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.548
+            },
+            "matched_terms": [
+              "baptized"
+            ],
+            "matched_phrases": [
+              "baptized"
+            ]
+          },
+          {
+            "article_id": "6828",
+            "chunk_id": "1257780",
+            "chunk_index": 3,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6828/redirect?text=There%20they%20would%20be%20secure%2C%20under%20the%20guidance%20of%20the%20Master%2C%20and%20especially%20under%20the%20protection%20of%20their%20God%2C%20Jehovah.%20Having%20brought%20them%20together%2C%20he%20was%20he",
+            "excerpt": "There they would be secure, under the guidance of the Master, and especially under the protection of their God, Jehovah. Having brought them together, he was here able to teach them and feed them with spiritual food, building them up so that they, too, could go out into the world and be ministers themselves and still be at unity or together like a drove in a pasture or a flock in a pen. They would always be one flock no matter where each individual would be. AN ENDURING, UNIFIED ORGANIZATION Jesus finished his earthly work. He died upon the torture stake at the hands of those opposed to God\u2019s kingdom, both the religious and political rulers. On the third day after his death he was raised from the dead by Jehovah\u2019s power as an immortal heavenly creature. What would happen to this new organization that he had built up around himself? They had been invited into a new covenant. They would be the first ones of a little flock of whom Jesus said: \u201cHave no fear, little flock, because your\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1961",
+            "publication_year": 1961,
+            "publication_month": null,
+            "start_offset": 11597,
+            "end_offset": 14999,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.21,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.21
+            },
+            "matched_terms": [
+              "baptized"
+            ],
+            "matched_phrases": [
+              "baptized"
+            ]
+          },
+          {
+            "article_id": "6828",
+            "chunk_id": "1257790",
+            "chunk_index": 13,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1961 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6828/redirect?text=So%20all%20ate%20and%20were%20satisfied%2C%20and%20they%20took%20up%20the%20surplus%20of%20fragments%2C%20twelve%20baskets%20full.%20Yet%20those%20eating%20comprised%20about%20five%20thousand%20men%2C%20besides%20women",
+            "excerpt": "So all ate and were satisfied, and they took up the surplus of fragments, twelve baskets full. Yet those eating comprised about five thousand men, besides women and children.\u201d (Matt. 14:16-20) Jesus was very generous in his giving. He started out with five loaves and two fishes along with Jehovah\u2019s blessing. So he could keep on giving, and after he had given them all they wanted he had more left than when he started. In fact, he had left over twelve baskets full of food! Jehovah has provided the Holy Scriptures full of knowledge and wisdom and he has given his servants this written Word. The more we give out to others of what we learn from Jehovah\u2019s Word, the more there is left for us to keep on giving. The more we work with the truth, the richer we become. God\u2019s Word says: \u201cThe good man out of his good treasure sends out good things.\u2019\u2019 (Matt. 12:35) What a great, inexhaustible treasure the truth is! Of those who are faithful and use what they have, Jesus says: \u201cTo everyone that has,\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1961",
+            "publication_year": 1961,
+            "publication_month": null,
+            "start_offset": 47643,
+            "end_offset": 52058,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.209,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.209
+            },
+            "matched_terms": [
+              "baptized"
+            ],
+            "matched_phrases": [
+              "baptized",
+              "service year",
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "6829",
+            "chunk_id": "1258080",
+            "chunk_index": 1,
+            "title": "1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6829/redirect?text=Thailand%20Tobago%20Togoiand%20Republic%20Tortola%20(V.I.)%20Trinidad%20Tunisia%2C%20Republic%20of%20....%20145%20Turkey%20Turks%20and%20Caicos%20Islands%20.%20173%20Uganda%20Union%20of%20Soviet%20Socialist%20R",
+            "excerpt": "Thailand Tobago Togoiand Republic Tortola (V.I.) Trinidad Tunisia, Republic of .... 145 Turkey Turks and Caicos Islands . 173 Uganda Union of Soviet Socialist Republics United States of America . 70 Uruguay Venezuela Vietnam Virgin Islands (U.S.) ... 235 Yugoslavia Zanzibar Service year chart, page 34 1962 YEARBOOK OF JEHOVAH\u2019S WITNESSES It was Nisan 14, A.D. 33, passover night. At Jerusalem treachery was in the air at that late hour of night. The betrayer had his plans well laid. Nothing was left to chance. Yes, there was a full moon, but, thought the betrayer, it could be cloudy, and in that garden of beautiful olive trees the Master might be sitting in the shadow of their leaves. So there must be torches and burning lamps to light the way up the hillside of the Mount of Olives, where Jesus was sure to be. The betrayer \u201cJudas took the soldier band and officers of the chief priests and of the Pharisees and came there with torches and lamps and weapons.\u201d As the Devil\u2019s agent Judas at\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1962",
+            "publication_year": 1962,
+            "publication_month": null,
+            "start_offset": 3461,
+            "end_offset": 7767,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.541,
+            "scores": {
+              "vector": 0.604,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.541
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States",
+              "service year"
+            ]
+          },
+          {
+            "article_id": "6829",
+            "chunk_id": "1258092",
+            "chunk_index": 13,
+            "title": "1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6829/redirect?text=Many%20have%20conquered%2C%20and%20your%20brothers%20will%20help%20you%20even%20though%20the%20situation%20at%20times%20looks%20dark.%20When%20Paul%20was%20on%20his%20way%20to%20prison%20in%20Rome%20the%20congregation%20",
+            "excerpt": "Many have conquered, and your brothers will help you even though the situation at times looks dark. When Paul was on his way to prison in Rome the congregation went out to meet him, and the record in Acts 28:14, 15 says: \u201cFrom there the brothers, when they heard the news about us, came to meet us as far as the Market Place of Appius and Three Taverns and, upon catching sight of them, Paul thanked God and took courage.\u201d These brothers from Rome came out to meet a stranger to them, but he was a brother in bonds. They had never seen Paul before; but they remembered Jesus\u2019 words: \u201cI was a stranger and you received me hospitably; naked, and you clothed me. I fell sick and you looked after me. I was in prison and you came to me.\u201d (Matt. 25: 35, 36) The dedicated Christians in Rome never had the opportunity to wait on Christ Jesus as the apostles and Mary and Martha and many others had waited on Jesus and taken care of his needs in Palestine. But Jesus said: \u201cTruly I say to you, To the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1962",
+            "publication_year": 1962,
+            "publication_month": null,
+            "start_offset": 45958,
+            "end_offset": 50440,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "baptized"
+            ],
+            "matched_phrases": [
+              "baptized"
+            ]
+          },
+          {
+            "article_id": "6829",
+            "chunk_id": "1258104",
+            "chunk_index": 25,
+            "title": "1962 Yearbook \u2014 1962 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6829/redirect?text=The%20New%20York%20corporation%20of%20the%20Society%20directs%20the%20work%20throughout%20New%20York%20state%20and%20all%20the%20United%20States%20primarily%2C%20and%20the%20Pennsylvania%20corporation%20gives%20i",
+            "excerpt": "The New York corporation of the Society directs the work throughout New York state and all the United States primarily, and the Pennsylvania corporation gives its special attention to the eighty-five branch offices in the different parts of the world. They are two separate societies, but their interests are the same in seeing to it that the good news of God\u2019s kingdom is preached in all the world for a witness as Jehovah has commanded. One might divide the work of the Bethel family into three divisions. The first one is the devoting of about eight and three quarters hours a day to the printing of Bibles, books, booklets and magazines and to taking care of all the work necessary to see that that is done, which means not only running presses and bindery equipment and a shipping department but also an office, housekeeping, cooking, laundry and everything else needed to make a good, regulated home. These 653 Christians who have come from all parts of the United States have volunteered\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1962",
+            "publication_year": 1962,
+            "publication_month": null,
+            "start_offset": 89745,
+            "end_offset": 94027,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.205,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.205
+            },
+            "matched_terms": [
+              "baptized"
+            ],
+            "matched_phrases": [
+              "baptized",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6830",
+            "chunk_id": "1258264",
+            "chunk_index": 0,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6830/redirect?text=o%7B%20%5Eekovak%E2%80%99s%20%5EWitnesses%20CONTAINING%20REPORT%20FOR%20THE%20SERVICE%20YEAR%20OF%201962%20Corporate%20Publishers%20WATCH%20TOWER%20BIBLE%20%26%20TRACT%20SOCIETY%20OF%20PENNSYLVANIA%20WATCHTOWER%20BIBLE%20A",
+            "excerpt": "o{ ^ekovak\u2019s ^Witnesses CONTAINING REPORT FOR THE SERVICE YEAR OF 1962 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn 1, N.Y., U.S.A. Branch offices appear on last page Copyright, 1962, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice -Presiden t GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A, PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer Page Aden K-22 Afghanistan G-24 Alaska A-49 Albania F-19 Algeria H-17 Angola M-19 Anguilla J-IO.........\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1963",
+            "publication_year": 1963,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4494,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.556,
+            "scores": {
+              "vector": 0.618,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.556
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States",
+              "service year"
+            ]
+          },
+          {
+            "article_id": "6830",
+            "chunk_id": "1258272",
+            "chunk_index": 8,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6830/redirect?text=Paul%20was%20convinced%20that%20Jehovah%20was%20behind%20the%20writing%20of%20the%20Scriptures.%20He%20told%20a%20young%20Christian%20full%20of%20faith%3A%20%E2%80%9CAll%20Scripture%20is%20inspired%20of%20God%20and%20benefic",
+            "excerpt": "Paul was convinced that Jehovah was behind the writing of the Scriptures. He told a young Christian full of faith: \u201cAll Scripture is inspired of God and beneficial for teaching, for reproving, for setting things straight, for disciplining in righteousness, that the man of God may be fully competent, completely equipped for every good work.\u201d (2 Tim. 3:16, 17) Paul believed the Bible. He had faith in its teachings. In these last days it takes strong faith to be a Christian, and to believe what is written in the Bible; but some people have it, and equip themselves to proclaim a message of God\u2019s kingdom in spite of clergy ridicule. Paul knew that Christians would be having a hard time keeping in the ministry not only in his day but through all ages, due to governments and faithless religious leaders. So he admonished Christians, saying: \u201cHowever, keep on remembering the former days in which, after you were enlightened, you endured a great contest under sufferings, sometimes while you\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1963",
+            "publication_year": 1963,
+            "publication_month": null,
+            "start_offset": 30219,
+            "end_offset": 34554,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "6830",
+            "chunk_id": "1258289",
+            "chunk_index": 25,
+            "title": "Watchtower Bible And Tract Society Of New York, Inc \u2014 1963 Yearbook of Jehovah\u2019s Witnesses",
+            "url": "https://thewt.org/api/rag/article/6830/redirect?text=In%20addition%20to%20the%20Pennsylvania%20corporation%20there%20is%20also%20the%20Watchtower%20Bible%20and%20Tract%20Society%20of%20New%20York%2C%20Inc.%2C%20and%20the%20headquarters%20of%20this%20corporation%20are",
+            "excerpt": "In addition to the Pennsylvania corporation there is also the Watchtower Bible and Tract Society of New York, Inc., and the headquarters of this corporation are located at 124 Columbia Heights, Brooklyn, New York. The Pennsylvania corporation also has an office at this same address in addition to its Pennsylvania address, and from the headquarters building in Brooklyn the work of Jehovah\u2019s witnesses is supervised. The Pennsylvania corporation looks after the work in all the countries and islands of the earth. The New York corporation owns the property in New York city. It has two large twelve-story buildings, one across the street from the other, and a few blocks away it has a large printing plant, covering two New York city blocks. As Jehovah\u2019s witnesses increase their demands for literature for distribution in order to carry on Bible studies, the printing organization continues to expand too. Some years the expansion of printing facilities is in the United States, at other times\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1963",
+            "publication_year": 1963,
+            "publication_month": null,
+            "start_offset": 91781,
+            "end_offset": 95483,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8308",
+            "chunk_id": "1258474",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8308/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201964%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201964%20YEARBOOK%20JEHOVAH'S%20WITNESSES%20Containing%20Report%20for%20the%20Service%20Year%20of%201963%20Corporate%20",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1964 YEARBOOK OF JEHOVAH'S WITNESSES 1964 YEARBOOK JEHOVAH'S WITNESSES Containing Report for the Service Year of 1963 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1963, by Watch Tower Bible and Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. N. H. KNORR President INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNOER President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page Aden K-22 110 Afghanistan G-24 225 Alaska A-49 92 Albania F-19 274 Algeria\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1964",
+            "publication_year": 1964,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4476,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.551,
+            "scores": {
+              "vector": 0.614,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.551
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States",
+              "service year"
+            ]
+          },
+          {
+            "article_id": "8308",
+            "chunk_id": "1258486",
+            "chunk_index": 12,
+            "title": "Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8308/redirect?text=What%20proof%20do%20you%20have%20that%20you%20are%20a%20Christian%20if%20you%20do%20not%20preach%20and%20teach%20pure%20Christianity.%20If%20you%20do%20last%20try%20to%20perform%20or%20take%20up%20Christian%20activity%2C%20l",
+            "excerpt": "What proof do you have that you are a Christian if you do not preach and teach pure Christianity. If you do last try to perform or take up Christian activity, like preaching the good news of God's kingdom to others? Or, when did you even direct someone's attention to God's written Word the Bible so that he could take a firm stand for right principles? But you say: 'The way I live my moral life proves I am a Christian. I do not have to talk it.' Interestingly, \"all the things I have commanded you\" takes in the high moral standard of God too. Do you join in the spirit of this world, which revolts against the teachings of Christ on sex morality? Do you in your church close your eyes to adultery, fornication and other sins? Do you not speak against the not! He spoke out, saying: \"You the on preaching! Do not steal, do you steal? You, the one saying 'Do not commit adultery,' do you commit adultery?' After pointing out the \"disgraceful sexual appetites\" of both the males and females of his\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1964",
+            "publication_year": 1964,
+            "publication_month": null,
+            "start_offset": 46064,
+            "end_offset": 49945,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.546,
+            "scores": {
+              "vector": 0.612,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.546
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8308",
+            "chunk_id": "1258616",
+            "chunk_index": 142,
+            "title": "Jehovah'S Witnesses \u2014 1964 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8308/redirect?text=The%20oldest%20was%20baptized%20after%20five%20months%20of%20stint%20at%20age%20seven%2C%20a%20pioneer%20service%20mediated%20in%20completing%20six%20months%20as%20a%20regular%20publisher%2C%20and%20his%20goal%20now%20is",
+            "excerpt": "The oldest was baptized after five months of stint at age seven, a pioneer service mediated in completing six months as a regular publisher, and his goal now is the regular and special pioneer service. His younger brother and sister, too, are making fine progress. The father? He is happy and proud that his children can now give an answer to those who ask about their hope. The missionary brother? He is happy that nine years ago he planted the seed that is now bearing fruit. PERU Peak Publishers: 1,824 Population: 12,014,000 Ratio: 1 to 6,587 The fourth class of the Kingdom Ministry School was held in Peru this year, and the branch servant feels certain that the good progress during the year has been made possible by the excellent training and counsel that this school has provided for the overseers. Jehovah's witnesses have worked hard in Peru, both overseers and publishers together, and the harvest was good. They enjoyed a 15-percent increase and we are very grateful that twenty-seven\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1964",
+            "publication_year": 1964,
+            "publication_month": null,
+            "start_offset": 526091,
+            "end_offset": 530558,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.54,
+            "scores": {
+              "vector": 0.604,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.54
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8309",
+            "chunk_id": "1254816",
+            "chunk_index": 14,
+            "title": "Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8309/redirect?text=(Ps.%206%3A5)%20The%20psalmist%20said%3A%20%22Hear%20this%2C%20all%20you%20peoples.%20Give%20ear%2C%20.%20.%20.%20Sheol%20rather%20than%20a%20lofty%20abode%20is%20for%20each%20one.%22%20%22From%20the%20hand%20of%20Sheol%20I%20shall%20rede",
+            "excerpt": "(Ps. 6:5) The psalmist said: \"Hear this, all you peoples. Give ear, . . . Sheol rather than a lofty abode is for each one.\" \"From the hand of Sheol I shall redeem them; from death I shall recover them.\" (Ps. 49:1, 14; Hos. 13:14) A thousand years later the apostle Peter knew that David was still in the grave resting as in sleep, awaiting the resurrection. Read Acts 2:29, 34, 35 and Hebrews 11:35. David was sure his God Jehovah would redeem him from the grave. Jehovah made provision for this through his Son Christ Jesus, who gave himself a ransom for all. (1 Tim. 2:5, 6) In due time David along with billions of others, including the three Hebrews and Daniel, will stand up and live in the new system of things after the battle of Armageddon. The last words of Daniel's prophetic book are: \"And as for you yourself, go toward the end; and you will rest, but you will stand up for your lot at the end of the days.\" (Dan. 12:13) Daniel and the three Hebrews knew that, while one is living, this\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1965",
+            "publication_year": 1965,
+            "publication_month": null,
+            "start_offset": 52811,
+            "end_offset": 56834,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.548,
+            "scores": {
+              "vector": 0.613,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.548
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8309",
+            "chunk_id": "1254803",
+            "chunk_index": 1,
+            "title": "Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8309/redirect?text=Papua%20Q-10%20206%20Papua%20N-8%20207%20Philippine%20Republic%20E-32%20209%20Potelain%20E-19%20211%20Portugal%20F-16%20211%20Puerto%20Rico%20I-9%20216%20Reunion%20O-23%20177%20Rodrigues%20N-24%20177%20Romania%20F-",
+            "excerpt": "Papua Q-10 206 Papua N-8 207 Philippine Republic E-32 209 Potelain E-19 211 Portugal F-16 211 Puerto Rico I-9 216 Reunion O-23 177 Rodrigues N-24 177 Romania F-20 263 St. Eustachia J-10 165 St. Kitts J-10 166 St. Lucia J-14 247 Page Sapan F-36 19 Sapan G-34 59 Saman, American N-40 111 Saman, Western N-40 115 S\u00e3o Tom\u00e9 L-17 216 Senegal, U.S. N-12 Sierra Leone K-15 219 Salomon Islands L-36 195 South Africa P-19 222 Southern Rhodesia N-20 127 Spain F-16 229 Sudan K-10 59 Surinam K-10 232 Swaziland D-20 126 Swaziland G-9 129 Switzerland E-18 235 Syria G-21 161 Tahiti Q-43 114 Taiwan D-33 238 Taiwan M-20 154 Tchad Republic J-19 89 Thailand G-29 299 Tobago K-10 248 Togoland K-17 126 Tunisia M-30 115 Totola J-9 219 Trinidad J-10 249 Turkey G-21 264 Uganda L-20 154 Union of Soviet Socialist Republics D-22 265 United Arab Republic H-20 268 United States of America G-5 269 Urgregy P-19 248 Venezuela K-9 250 Vietnam D-30 242 Vietnam M-20 142 Yugoslavia F-19 253 Zanzibar M-21 153 Service year\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1965",
+            "publication_year": 1965,
+            "publication_month": null,
+            "start_offset": 4083,
+            "end_offset": 8386,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.54,
+            "scores": {
+              "vector": 0.604,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.54
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States",
+              "service year"
+            ]
+          },
+          {
+            "article_id": "8309",
+            "chunk_id": "1254826",
+            "chunk_index": 24,
+            "title": "Jehovah'S Witnesses \u2014 1965 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8309/redirect?text=There%20is%20work%20to%20be%20done%20today%20and%2C%20by%20Jehovah's%20undeserved%20kindness%2C%20Jehovah's%20witnesses%20want%20to%20do%20that%20work%20of%20spreading%20the%20good%20news%20everywhere.%20Now%20is%20the",
+            "excerpt": "There is work to be done today and, by Jehovah's undeserved kindness, Jehovah's witnesses want to do that work of spreading the good news everywhere. Now is the day of salvation. Now is the time to take your stand just as the three Hebrews did when they said to Nebuchadnezzar: \"Your gods are not the ones we are serving.\" (Dan. 3:18) Be like the apostles who walked in the footsteps of Christ Jesus. They were bold and said: \"We must obey God as ruler rather than men.\"\u2014Acts 5:29. Everyone who hears the everlasting good news should get well acquainted with it and study God's Word and then share in the declaration of it \"to every nation and tribe and tongue and people, saying in a loud voice: 'The Lord is my shepherd, I will not die; judgment by him has arrived, and so worship the One who made the heaven and the earth and sea and fountains of waters.'\" (Rev. 14:6, 7) This is not the time to put off your decision as to whom you will worship because of fear of pressure, persecution,\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1965",
+            "publication_year": 1965,
+            "publication_month": null,
+            "start_offset": 81786,
+            "end_offset": 85897,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "baptized",
+              "United States",
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8310",
+            "chunk_id": "1255108",
+            "chunk_index": 131,
+            "title": "Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8310/redirect?text=The%20town%20guards%20arrested%20them%20and%20after%20searching%20in%20vain%20to%20get%20something%20to%20convict%20them%20of%2C%20they%20were%20falsely%20charged%20with%20being%20in%20possession%20of%20some%20drugs.",
+            "excerpt": "The town guards arrested them and after searching in vain to get something to convict them of, they were falsely charged with being in possession of some drugs. But soon they were freed at the police office. They enjoyed the Memorial celebration and returned to the farm greatly strengthened to continue their service to Jehovah despite losing two days' pay and receiving twenty-four strokes from the farm manager. NIGER Peak Publishers: 5 Population: 2,870,000 Ratio: 1 to 574,000 The need is great in this vast territory where the Moslem religion prevails. The few who profess Christianity have been blinded by the image-worshiping religion of Christendom. A publisher reports: \"In witnessing I met a Catholic who was greatly disturbed because, the night before, thieves broke into his home and cleared away all his property. With many maledictions he was invoking the 'Virgin Mary' to punish the thieves. I drew nearer and sympathized with him, telling him that the Bible foretold the present\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1966",
+            "publication_year": 1966,
+            "publication_month": null,
+            "start_offset": 478137,
+            "end_offset": 482267,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.538,
+            "scores": {
+              "vector": 0.604,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.538
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "service year",
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8310",
+            "chunk_id": "1254977",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8310/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201966%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201966%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201965%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1966 YEARBOOK OF JEHOVAH'S WITNESSES 1966 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1965 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1655, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Page Aden K-22 85 Afghanistan G-24 216\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1966",
+            "publication_year": 1966,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4316,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States",
+              "service year"
+            ]
+          },
+          {
+            "article_id": "8310",
+            "chunk_id": "1255004",
+            "chunk_index": 27,
+            "title": "Jehovah'S Witnesses \u2014 1966 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8310/redirect?text=A%20revised%20edition%20of%20the%20booklet%20%22This%20Good%20News%20of%20the%20Kingdom%22%20was%20also%20released%20in%20English%20and%20Spanish%20at%20the%20New%20York%20assembly.%20This%20too%20was%20greatly%20appreci",
+            "excerpt": "A revised edition of the booklet \"This Good News of the Kingdom\" was also released in English and Spanish at the New York assembly. This too was greatly appreciated by those in attendance. The series of conventions throughout the Northern Hemisphere that began in June of 1965 and ended in August revealed that 614,334 persons attended the public meeting and 11,126 individuals were baptized in symbol of having dedicated their lives to the doing of Jehovah's will. This series of \"Word of Truth\" conventions will now continue throughout other parts of the world, and by next spring all of Jehovah's witnesses around the earth will have had the opportunity of learning the fine truths that were brought out by the talks and demonstrations. All will have a greater appreciation of the Word of truth, the Holy Bible, and will know that it is sharper than any two-eledged sword. They will realize, too, that it is their responsibility to use the Word of God daily in preaching the good news of the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1966",
+            "publication_year": 1966,
+            "publication_month": null,
+            "start_offset": 94173,
+            "end_offset": 98356,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.204,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.204
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "baptized",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255159",
+            "chunk_index": 0,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201967%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201967%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201966%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1967 YEARBOOK OF JEHOVAH'S WITNESSES 1967 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1966 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1966, by Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. GRANT SUITER Secretary-Treasurer INTERNATIONAL BIBLE STUDENTS ASSOCIATION A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 . . . . . Page Ecouard L-8 132 Eire D-16 135 El Salvador J-7 136 Ethiopia K-12 306 Gambia Islands R-10 295 Faroe Islands C-16 129 Fernando\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4275,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.545,
+            "scores": {
+              "vector": 0.609,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.545
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States",
+              "service year"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255169",
+            "chunk_index": 10,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=If%20you%20do%2C%20you%20will%20not%20agree%20with%20clergymen%20who%20say%20that%20they%20know%20which%20parts%20of%20the%20Bible%20are%20myth%20and%20which%20are%20not.%20If%20Paul%20were%20here%20today%20he%20would%20say%3A%20%22",
+            "excerpt": "If you do, you will not agree with clergymen who say that they know which parts of the Bible are myth and which are not. If Paul were here today he would say: \"Let God be found true, though every man be found a liar.\" -Rom. 3:4. Paul believed there was an Adam who violated God's law in the garden of Eden, and he knew there was a need for a ransom sacrifice in order to take away the sin of the world, and he believed Christ Jesus was that one who did redeem man. So did all the apostles and the faithful followers of Christ Jesus back there 1,900 years ago. The question is, Do you? What do some of your clergymen say? \"A rector told the government of the Anglican church of southern England Thursday the Old Testament contains passages of 'spiritual junk' and 'poison' for the people. Reverend J. C. Wansey of Woodford, near London, called the attention of the Convocation of Canterbury to some of the lessons set down for reading in church for daily use and on Sundays.\" (Reported from London\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 37334,
+            "end_offset": 41591,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.203,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.203
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8311",
+            "chunk_id": "1255184",
+            "chunk_index": 25,
+            "title": "1967 Yearbook Of Jehovah'S Witnesses 1967 Yearbook \u2014 1967 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8311/redirect?text=The%20time%20must%20come%20in%20each%20one's%20life%20for%20him%20to%20make%20a%20decision%2C%20especially%20after%20reading%20and%20studying%20the%20Holy%20Scriptures.%20When%20you%20hear%20the%20call%2C%20%22Come%20after",
+            "excerpt": "The time must come in each one's life for him to make a decision, especially after reading and studying the Holy Scriptures. When you hear the call, \"Come after me, and I will make you fishers of men,\" what will your answer be? All of Jehovah's baptized witnesses have made this decision; they want to be fishers of men, and they will be if 'they follow him.' \u2014Matt. 4:19. \"GOD'S SONS OF LIBERTY\" DISTRICT ASSEMBLY OF JEHOVAH'S WITNESSES In 1964 it was decided by the Society that Canada would be given special attention in 1966 by our arranging for a series of conventions from coast to coast. So for two years preparation was made for big Canadian assemblies, and Jehovah's witnesses were informed so that if they desired they could visit Canada during the summer of 1966. People from all parts of the United States showed they were happy that Canada was chosen as one of the principal countries in which to have international assemblies. Jehovah's witnesses came by the thousands! There was no\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1967",
+            "publication_year": 1967,
+            "publication_month": null,
+            "start_offset": 86859,
+            "end_offset": 90807,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.203,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.203
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "baptized",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255523",
+            "chunk_index": 160,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=They%20don't%20fight%20with%20others%20or%20gamble%2C%20nor%20do%20they%20sneak%20liquor%20into%20the%20prison%20against%20the%20regulations.%20If%20you%20would%20give%20me%20the%20choice%20between%20twenty%20prisone",
+            "excerpt": "They don't fight with others or gamble, nor do they sneak liquor into the prison against the regulations. If you would give me the choice between twenty prisoners who are carpenters and twenty Witnesses who know nothing about carpentry, I would choose the Witnesses, for with just a little instruction they would be doing better and more work than the others!\" ANDORRA Population: 15,560 Ratio: 1 to 1,729 Andorra is a semiautonomous republic perched high in the eastern Pyrenees, with joint sovereignty being shared between the French and Spanish governments, the latter by means of the Roman Catholic bishop of Urgel. Long hours of secular work and transportation problems to and from the various small villages in order to attend meetings regularly are among the obstacles faced by Andorranis who desire to share fully in theocratic activities. And to make the necessary arrangements to travel to another country in order to attend Christian assemblies requires additional planning and effort.\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 579406,
+            "end_offset": 583783,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.545,
+            "scores": {
+              "vector": 0.611,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.545
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255363",
+            "chunk_index": 0,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=Yearbook%20of%20Jehovah's%20Witnesses%201968%20YEARBOOK%20OF%20JEHOVAH'S%20WITNESSES%201968%20YEARBOOK%20of%20Jehovah's%20Witnesses%20Containing%20Report%20for%20the%20Service%20Year%20of%201967%20Corpora",
+            "excerpt": "Yearbook of Jehovah's Witnesses 1968 YEARBOOK OF JEHOVAH'S WITNESSES 1968 YEARBOOK of Jehovah's Witnesses Containing Report for the Service Year of 1967 Corporate Publishers WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. INTERNATIONAL BIBLE STUDENTS ASSOCIATION 124 Columbia Heights Brooklyn, N.Y. 11201, U.S.A. Branch offices appear on last page Copyright, 1967, by Watch Tower Bible & Tract Society of Pennsylvania Made in the United States of America WATCH TOWER BIBLE & TRACT SOCIETY OF PENNSYLVANIA OFFICERS N. H. KNORR President F. W. FRANZ Vice-President GRANT SUITER Secretary-Treasurer WATCHTOWER BIBLE AND TRACT SOCIETY OF NEW YORK, INC. OFFICERS N. H. KNORR President INTERNATIONAL BIBLE STUDENTS ASSOCIATION OFFICERS N. H. KNORR President A. PRYCE HUGHES Vice-President E. C. CHITTY Secretary-Treasurer GRANT SUITER Asst. Secretary-Treasurer INDEX OF COUNTRIES Aden K-22 95 Afghanistan G-24 213 Alaska A-99 14 Alaska F-19 272\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 0,
+            "end_offset": 4485,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.542,
+            "scores": {
+              "vector": 0.606,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.542
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States",
+              "service year"
+            ]
+          },
+          {
+            "article_id": "8312",
+            "chunk_id": "1255366",
+            "chunk_index": 3,
+            "title": "Jehovah'S Witnesses \u2014 1968 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8312/redirect?text=3%3A13.%20Do%20you%20not%20see%20that%20this%20generation%20in%20which%20we%20are%20living%20is%20experiencing%20what%20Jesus%20said%20about%20wars%2C%20famine%2C%20earthquakes%20and%20other%20troubles%2C%20and%20that%20%22w",
+            "excerpt": "3:13. Do you not see that this generation in which we are living is experiencing what Jesus said about wars, famine, earthquakes and other troubles, and that \"with all these things the birthpangs of the new age begin\"? Revelation 21:1-4 records what this new order of things will do: \"I saw a new heaven and a new earth; for the former heaven and the former earth had passed away . . . I heard a loud voice from the throne say: 'Look! The tent of God is with mankind, and he will reside with them, and they will be his peoples. And God himself will be with them. And he will wipe out every tear from their eyes, and death will be no more, neither will mourning nor outcry nor pain be any more. The former things have passed away.'\" A kingdom that will do that for mankind is worth proclaiming to all the inhabited earth! But this kingdom will do more than that. When the King Jesus Christ speaks to those in their graves, the scripture tells us, \"all those in the memorial tombs will hear his voice\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1968",
+            "publication_year": 1968,
+            "publication_month": null,
+            "start_offset": 12043,
+            "end_offset": 16500,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.539,
+            "scores": {
+              "vector": 0.605,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.539
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258815",
+            "chunk_index": 161,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=Could%20the%20parents%20and%20remaining%20teenage%20son%20now%20also%20expand%20their%20service%20privileges%3F%20Pursuing%20their%20goal%20until%20it%20was%20finally%20realized%2C%20this%20theocratic%20family%20",
+            "excerpt": "Could the parents and remaining teenage son now also expand their service privileges? Pursuing their goal until it was finally realized, this theocratic family is once again serving in a large city where there is a great need for workers. But now they are special pioneers, and they hope that still another congregation will be formed in the near future. So even if one finds himself at the moment with Biblical obligations that impede pioneering, how important it is to cultivate the spirit of maximum service in all the members of the family. In many cases special pioneer sisters are able to open up the work in new areas, thus preparing the foundation for a future congregation; but what a help it is when a family can move in to give a helping hand with the congregation's formation. In one case pioneer sisters had gathered a group of twelve publishers in a large city, when a theocratic family was able to move to the territory. What blessings have been enjoyed by both the family and the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 581175,
+            "end_offset": 585649,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.552,
+            "scores": {
+              "vector": 0.616,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.552
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258787",
+            "chunk_index": 133,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=A%20great%20distance%20was%20separating%20these%20three%20women%2C%20but%20the%20two%20of%20them%20traveled%20this%20distance%20to%20visit%20the%20third%20woman.%20After%20a%20while%20the%20woman%20I%20was%20studying%20w",
+            "excerpt": "A great distance was separating these three women, but the two of them traveled this distance to visit the third woman. After a while the woman I was studying with moved to the city because of her husband's employment, and this city had a congregation. She is now attending the meetings and continues to preach the 'good news.' She wrote to me expressing her gratitude for what she has learned during our studies by correspondence.\" OKINAWA Peak Publishers: 318 Population: 943,000 Ratio: 1 to 2,965 God's Word of truth can change lives. A young man from Yaeama spirit most of his time seeking all kinds of things for his own pleasure. When a special pioneer called on him with the \"good news\" he showed a contemptuous attitude. Seeing the special pioneer's zeal in explaining the Bible and her warm, kind manner, the man decided that perhaps he could learn something from the Bible and agreed to a study. He made steady progress and soon started changing his pattern of life, now seeking the\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 481485,
+            "end_offset": 485841,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.547,
+            "scores": {
+              "vector": 0.612,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.547
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "baptized",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8313",
+            "chunk_id": "1258691",
+            "chunk_index": 37,
+            "title": "Jehovah'S Witnesses \u2014 1969 Yearbook of Jehovah's Witnesses",
+            "url": "https://thewt.org/api/rag/article/8313/redirect?text=For%20example%20you%20have%20just%20finished%20reading%20the%20report%20for%20the%20United%20States%2C%20where%20the%20main%20offices%20of%20the%20Watch%20Tower%20Bible%20and%20Tract%20Society%20of%20Pennsylvania%20a",
+            "excerpt": "For example you have just finished reading the report for the United States, where the main offices of the Watch Tower Bible and Tract Society of Pennsylvania are located. From here, too, oversight is given to a number of places, such as Bermuda, Guam, Palau, Ponau, Saipan and Truk. So we will set out reports on these places and then go ahead with the branch office in Alaska. BERMUDA Population: 50,000 Peak Publishers: 104 Ratio: 1 to 480 The 1968 service year certainly brought us much happiness and has been a cause for rejoicing in these islands, because we have, once more, seen an increase in the number of workers in the field, in contrast to the decreases of the two previous years. Along with this we have evidence of a greater degree of spirituality and maturity among the brothers and a stronger organizational arrangement. It was upbuilding to have a district assembly in Bermuda again, with its fine program to strengthen and stimulate us for future activity. The peak attendance of\u2026",
+            "section": "Yearbooks",
+            "language": "en",
+            "published_at": "1969",
+            "publication_year": 1969,
+            "publication_month": null,
+            "start_offset": 133050,
+            "end_offset": 137448,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.542,
+            "scores": {
+              "vector": 0.607,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.542
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States",
+              "service year"
+            ]
+          }
+        ],
+        "result_count": 30,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 40
+  }
+]

@@ -1,0 +1,810 @@
+[
+  {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"query\":\"\\\"Memorial\\\" \\\"partakers\\\" \\\"United States\\\" OR \\\"Memorial\\\"\",\"search_mode\":\"hybrid\",\"sort\":\"relevance\",\"group_by_article\":false,\"offset\":0,\"results\":[{\"article_id\":\"7787\",\"chunk_id\":\"1227713\",\"chunk_index\":5,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7787/redirect?text=It%20will%20get%20at%20the%20very%20root%20of%20all%20man's%20ills%20and%20troubles%20by%20removing%20their%20source%3A%20sin%2C%20which%20is%20the%20failure%20to%20reach%20and%20comply%20with%20God's%20perfect%20standards\",\"excerpt\":\"It will get at the very root of all man's ills and troubles by removing their source: sin, which is the failure to reach and comply with God's perfect standards and which is every man's inheritance. Thus, whereas today in some countries one-third of all hospital facilities are occupied by mental patients, those living under Kingdom rule will all be happy individuals, free from guilt and free from harmful thoughts, anxieties and selfish emotions that upset and block the proper functioning of the human organism.\u2014Rom. 5:12, 21; 6:21-23; Prov. 14:30. On that same basis of the ransom, Christ as King will do what no man or human government could dare to offer. He will restore to life earth's dead millions whose bodies have long since returned to the dusty elements. What prospect could be more thrilling or more heartwarming than that of seeing the fulfillment of the King's promise that \\\"all those in the memorial tombs will hear his voice and come out\\\"? (John 5:28, 29) What could be more\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-03-15\",\"publication_year\":1966,\"publication_month\":3,\"publication_day\":15,\"start_offset\":19318,\"end_offset\":23313,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.564,\"scores\":{\"vector\":0.62,\"phrase\":1,\"boost\":0,\"final\":1.564},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8333\",\"chunk_id\":\"1229695\",\"chunk_index\":5,\"title\":\"December 8.1968 \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/8333/redirect?text=But%20there%20are%20others%20who%20sincerely%20desire%20to%20do%20what%20is%20right%20and%20to%20keep%20their%20worship%20clean%20because%20of%20their%20respect%20for%20his%20judgment%20of%20what%20is%20good%20and%20bad.\",\"excerpt\":\"But there are others who sincerely desire to do what is right and to keep their worship clean because of their respect for his judgment of what is good and bad. So, will a true Christian join the crowds of non-Christians and professed Christians when they celebrate Christmas each year near the winter solstice? Or will he follow the Scriptural advice to \\\"quit touching the unclean thing\\\" by keeping away from popular revelries and celebrations adopted from pagans? The decision is not an easy one, because of the pressure of popular opinion.\u2014Rom. 13:13. There is only one memorial occasion that a true Christian is Scripturally required to observe, and that is the death of Jesus Christ. This is what he specifically told his followers to commemorate. (Luke 22:19, 20) This does not mean that a family cannot have a reunion or just a day of enjoyment together on any day of the year. But how could the family that is sensitive to how God feels about things take part in any celebration that is\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-12-08\",\"publication_year\":1968,\"publication_month\":12,\"publication_day\":8,\"start_offset\":19246,\"end_offset\":23337,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.56,\"scores\":{\"vector\":0.618,\"phrase\":1,\"boost\":0,\"final\":1.56},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7854\",\"chunk_id\":\"1229404\",\"chunk_index\":1,\"title\":\"April 8, 1968 \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/7854/redirect?text=A%20Date%20to%20Check%20on%20Your%20Calendar%20Dear%20Reader%3A%20Of%20all%20the%20anniversaries%20that%20men%20observe%2C%20did%20you%20know%20that%20there%20is%20one%20that%20is%20of%20far%20greater%20importance%20than%20a\",\"excerpt\":\"A Date to Check on Your Calendar Dear Reader: Of all the anniversaries that men observe, did you know that there is one that is of far greater importance than all others? It is the memorial of the death of God's only-begotten Son, Christ Jesus. While worldly men give honor to the memory of imperfect fellow creatures, true Christians memorialize the death that constituted the \\\"one sacrifice for sins perpetually.\\\"\u2014Heb. 10:12. What makes this commemoration even more outstanding is the fact that it happens to be the only day of the year that Jesus commanded his followers to observe. Nowhere in the Bible can you find any indication of Jesus' authorizing the many \\\"holy\\\" days that have been observed in Christendom for hundreds of years. No, not even the day of his birth was to be celebrated; just the day of his death. \u20141 Cor. 11:26. Why not, then, check your calendar of coming events at April 12, and share with the Christian witnesses of Jehovah in marking this anniversary as a special\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-04-08\",\"publication_year\":1968,\"publication_month\":4,\"publication_day\":8,\"start_offset\":4012,\"end_offset\":8133,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.557,\"scores\":{\"vector\":0.616,\"phrase\":1,\"boost\":0,\"final\":1.557},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7945\",\"chunk_id\":\"1231713\",\"chunk_index\":19,\"title\":\"August 1,1970 \u2014 The Watchtower\u20141970\",\"url\":\"https://thewt.org/api/rag/article/7945/redirect?text=God's%20eventual%20selection%20of%20him%20as%20the%20one%20charged%20with%20fulfilling%20the%20prophecies%20likewise%20was%20not%20made%20without%20prior%20basis.%20The%20period%20of%20intimate%20association%20\",\"excerpt\":\"God's eventual selection of him as the one charged with fulfilling the prophecies likewise was not made without prior basis. The period of intimate association between God and his Son previous to the Son's being sent to earth undoubtedly resulted in Jehovah's 'knowing' his Son to an extent that He could be certain of his Son's faithful fulfillment of the prophetic promises and pictures. \u2014Compare Romans 15:5; Philippians 2: 5-8; Matthew 11:27; John 10:14, 15. THE 'CALLED AND CHOSEN ONES' There remain those texts that deal with the Christian \\\"called ones\\\" or \\\"chosen ones.\\\" (Jude 1; Matt. 24:24) They are described as \\\"chosen according to the foreknowledge of God\\\" (1 Pet. 1:1, 2), 'chosen before the founding of the world,' 'foreordained to the adoption as sons of God' (Eph. 1:3-5, 11), 'selected from the beginning for salvation and called to this very destiny.' (2 Thess. 2:13, 14) The understanding of these texts depends upon whether they refer to the foreordination of certain individual\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1970-08-01\",\"publication_year\":1970,\"publication_month\":8,\"publication_day\":1,\"start_offset\":88826,\"end_offset\":93324,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.555,\"scores\":{\"vector\":0.62,\"phrase\":1,\"boost\":0,\"final\":1.555},\"matched_terms\":[\"partakers\"],\"matched_phrases\":[\"partakers\"]},{\"article_id\":\"8343\",\"chunk_id\":\"1231096\",\"chunk_index\":20,\"title\":\"April 8, 1970 \u2014 Awake!\u20141970\",\"url\":\"https://thewt.org/api/rag/article/8343/redirect?text=For%20example%2C%20does%20your%20religion%20use%20the%20name%20of%20God%20and%20magnify%20its%20importance%3F%20The%20Bible%20does.%20It%20says%3A%20%22That%20people%20may%20know%20that%20you%2C%20whose%20name%20is%20Jehovah%2C%20\",\"excerpt\":\"For example, does your religion use the name of God and magnify its importance? The Bible does. It says: \\\"That people may know that you, whose name is Jehovah, you alone are the Most High over all the earth.\\\" (Ps. 83:18)* Jesus made known God's name Jehovah. In fact, he taught his followers to pray: \\\"Our Father which art in heaven, Hallowed be thy name.\\\" (Matt. 6:9, AV) And Jesus said in prayer to his Father: \\\"I have made your name manifest to the men you gave me out of the world.\\\" (John 17:6) Does your religion make known God's name Jehovah? Examine your religion further. Does it teach that ministers should preach from house to house? Jesus called right at the homes of people and instructed his disciples to do the same. (Matt. 10:12-14) The apostle Paul said of his ministry: \\\"I did not hold back from ... teaching you publicly and from house to house.\\\" (Acts 20:20) Do your ministers preach and teach from house to house? Ministers of the right religion do. Is your religion an integral\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1970-04-08\",\"publication_year\":1970,\"publication_month\":4,\"publication_day\":8,\"start_offset\":81164,\"end_offset\":84977,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.554,\"scores\":{\"vector\":0.62,\"phrase\":1,\"boost\":0,\"final\":1.554},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8326\",\"chunk_id\":\"1229510\",\"chunk_index\":25,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/8326/redirect?text=Pigsty%20Replaces%20Church%20A%20published%20Associated%20Press%20dispatch%20stated%20that%20a%20group%20of%20men%20east%20of%20Moscow%20knocked%20down%20an%20old%20vacant%20Russian%20church%20to%20make%20way%20for\",\"excerpt\":\"Pigsty Replaces Church A published Associated Press dispatch stated that a group of men east of Moscow knocked down an old vacant Russian church to make way for a new pigsty. A Soviet newspaper criticized the move, stating that now-vacant churches should be preserved as historical monuments and tourist attractions. The local farmers, however, thought the area would prove more useful as a pigsty. World's Births and Deaths On an average, 324,000 new babies are born into the world every day. During that same day, 10,000 persons, on an average, will have starved to death or died from malnutrition. In addition, 123,000 persons will die from other reasons, leaving a net gain of about 191,000 each day in the world. Barring any major catastrophe, the Population Reference Bureau predicted that the world's total population would double to 7,000,000,000 before the year 2000. But a catastrophe foretold in the Bible may well prevent that, because we live in the \\\"last days.\\\" DON'T BE A DROPOUT! Do\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-05-22\",\"publication_year\":1968,\"publication_month\":5,\"publication_day\":22,\"start_offset\":95488,\"end_offset\":98978,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.552,\"scores\":{\"vector\":0.618,\"phrase\":1,\"boost\":0,\"final\":1.552},\"matched_terms\":[\"united\",\"states\"],\"matched_phrases\":[\"United States\"]},{\"article_id\":\"8346\",\"chunk_id\":\"1231205\",\"chunk_index\":30,\"title\":\"June 22,1970 \u2014 Awake!\u20141970\",\"url\":\"https://thewt.org/api/rag/article/8346/redirect?text=Fresno%2C%20Calif.%2C%20Freeso%20Convention%20Center%20Arena%2C%2070%20%22M%22%20St.%20Hilo%2C%20Hawaii%2C%20Ter.%20202%2C%20Alamo%20Carter%20So.%20Fresno%2C%20Calif.%2C%20Freeso%20Convention%20Center%20Arena%2C%2070%20%22M%22%20St.%20H\",\"excerpt\":\"Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 202, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 203, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 204, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 205, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 206, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 207, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 208, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 209, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 210, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \\\"M\\\" St. Hilo, Hawaii, Ter. 211, Alamo Carter\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1970-06-22\",\"publication_year\":1970,\"publication_month\":6,\"publication_day\":22,\"start_offset\":116189,\"end_offset\":117694,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.22,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.22},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7894\",\"chunk_id\":\"1112630\",\"chunk_index\":25,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141969\",\"url\":\"https://thewt.org/api/rag/article/7894/redirect?text=icago%2C%20Ill.%20(English%20and%20Spanish).%20White%20Sox%20Park%2C%20324%20Wekt%2035th%20St.%20Rooming%3A%206317%20S.%20Western%20Ave.%2C%20Chicago%2C%20Ill.%2060555.%20JULY%2029-AUGUST%203%3A%20London%2C%20England%2C%20Wemb\",\"excerpt\":\"icago, Ill. (English and Spanish). White Sox Park, 324 Wekt 35th St. Rooming: 6317 S. Western Ave., Chicago, Ill. 60555. JULY 29-AUGUST 3: London, England, Wembley Stadium. Rooming: Watch Tower House, The Ridgeway, London N.W. 7, England. OCTOBER 12-15: Seoul, Korea, Changchoong Gymnasium. Rooming: P.O. Box 7, Sodasmun-ku P.O. Seoul, Korea. OCTOBER 14-19: Tokyo, Japan, Tokyo Korakuen Cycling Stadium. Rooming: 6-5-8 Mita Minato-Ku, Tokyo, 108, Japan. OCTOBER 18-21: Taipei, Taiwan, The National Taiwan. No. 1 Lance Tse, Chao Chou St., Taipei, Taiwan. Hong Kong, China, City Hall Theater, Room 21; Hong Kong Edward St., 2nd Floor, Kowloon, Hong Kong. OCTOBER 22-26: Manila, Philippine Republic, Rizal Memorial Stadium. Rooming: P.O. Box 2044, Manila D-466, Philippine Republic. OCTOBER 24-27: Port Moresby, Papua. Rooming: Box 113. Port Moresby, Papua. OCTOBER 25-31: Melbourne, Australia, Melbourne Showgrounds. Rooming: 11 Beresford Rd., Strath- field, N.S.W., Australia. NOVJMBER 4-9:\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1969-07-08\",\"publication_year\":1969,\"publication_month\":7,\"publication_day\":8,\"start_offset\":null,\"end_offset\":null,\"offsets_trusted\":false,\"offset_recovery_method\":\"unresolved\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7790\",\"chunk_id\":\"1109857\",\"chunk_index\":28,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7790/redirect?text=Candlestick%20Park%20Stadium%2C%20San%20Francisco%2C%20Calif.%20Rooming%3A%203435%20Alemany%20Blvd.%2C%20San%20Francisco.%20inrg%3A%201483%20Medfra%20St.%2C%20Anchorage%2C%20Alaska%2098501.%20(Hotel%20and%20motel%20acc\",\"excerpt\":\"Candlestick Park Stadium, San Francisco, Calif. Rooming: 3435 Alemany Blvd., San Francisco. inrg: 1483 Medfra St., Anchorage, Alaska 98501. (Hotel and motel accommodations cost approximately continental United States. Requests for accommodations should be mailed not later than May 1.) AUGUST 17-21: Baltimore, Md., Baltimore Memorial Stadium, 33d & Ellerslie Ave. Rooming: 7824 Eddylnch Rd., Baltimore, Md. 21222. AUGUST 24-28: Miami Beach, Fla. (English and Spanish), Miami Beach Convention Hall, 1700 Washington Ave. Rooming: 6620 N. Miami Ave., Miami, Fla. 33150, Mobile, Ala. Municipal Auditorium-Theater, 401 Auditorium Dr. Rooming: 4059 Halls Mill Rd, Mobile, Ala. 36609. BRITISH ISLES JUNE 8-12: Blackpool, Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W., Cleveland, Blackpool. JULY 6-10: Cardiff, Football Ground, Ninian Park. Roaming: Kingdom Hall, York St., Canton, Cardiff. JULY 27-31: Glasgow, The Ice Rink, off Glasgow Rd., Calif. $4182. Vancouver, B.C.,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-05-01\",\"publication_year\":1966,\"publication_month\":5,\"publication_day\":1,\"start_offset\":105231,\"end_offset\":107556,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7903\",\"chunk_id\":\"1230658\",\"chunk_index\":20,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141969\",\"url\":\"https://thewt.org/api/rag/article/7903/redirect?text=2%2050%2048%2016%2016%201%201%2C535%207%2C767%2050%2020%2051%20Madeira%2037%2042%2014%2048%2016%201%2C535%207%2C767%20683%203%2C812%2050%20Puerto%20Rico%203%2C749%203%2C749%2014%2C555%204%2C555%20241%203%2C754%2079%20206%2C934%20860%2C899%2025%2C857%201%2C\",\"excerpt\":\"2 50 48 16 16 1 1,535 7,767 50 20 51 Madeira 37 42 14 48 16 1,535 7,767 683 3,812 50 Puerto Rico 3,749 3,749 14,555 4,555 241 3,754 79 206,934 860,899 25,857 1,109,031 363,320 5,461 Tortola 19 22 16 19 1 17 1 8,438 27,021 1,101 41,436 12,729 169 Virgin Islands (U.S.) 154 173 12 187 1 211 1 8,398 20,721 1,101 41,436 12,729 169 Rhodesia 9,384 9,645 10 10,090 587 11,950 333 96,980 2,060,335 3,637 268,065 701,661 8,681 Malawi 17,338 13,588 -22* 18,549 669 3,833 400 15,619 20,181 441 23,931 688,255 6,368 Mozambique 1,419 1,588 10 2,093 52 815 24 3,114 320,953 108 3,702 127,245 1261 Senegal 100 122 13 130 26 134 2 8,376 74,588 964 50,194 25,691 269 Gambia 8 8 10 10 15 15 1 1,882 74,588 57 514 47,545 38 Mali 5 5 6 2 7 45 2,889 144 2,284 978 14 184 Mauritania 2 150* 1 10 15 5 45 2,889 144 2,284 978 14 Sierra Leone 526 592 16 674 131 1,278 24 25,334 161 1,933 108,443 120,682 1,305 Guinea 61 70 10 107 19 127 3 1,839 38,246 47 6,490 14,687 161 Singapore 179 183 2 189 17 120 4 5,891 42,249 1,802\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1969-01-01\",\"publication_year\":1969,\"publication_month\":1,\"publication_day\":1,\"start_offset\":75959,\"end_offset\":79670,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.219,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.219},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"partakers\"]},{\"article_id\":\"7591\",\"chunk_id\":\"1227841\",\"chunk_index\":26,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7591/redirect?text=and%20Preach%20a%20Release%20to%20the%20Captives.%20Then%20too%2C%20there%20will%20be%20the%20widely%20advertised%20public%20talk%2C%20%22What%20Has%20God's%20Kingdom%20Been%20Doing%20Since%201914%3F%22%20Be%20sure%20to%20come\",\"excerpt\":\"and Preach a Release to the Captives. Then too, there will be the widely advertised public talk, \\\"What Has God's Kingdom Been Doing Since 1914?\\\" Be sure to come early and reap the benefit of each day's full and informative program. BRITISH ISLES JUNE 8-12: Blackpool. Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W., Cleveland, Blackpool. JULY 5-16: Cardiff. Football Ground, Ninian Park. Rooming: Kingdom Hall, York Street, Canton, Cardiff. JULY 27-31: Glasgow. The Ice Rink, off Glasgow Rd.. Paisley. Rooming: Kingdom Hall, 21 School Wynd, Paisley, Glasgow. AUGUST 24-28: London. Rugby Union Football Ground, Whitton Rd., Twickenham, Middx. Rooming 1357 St. Catherine St. W., Montreal 25, Que. JULY 27-31: Honolulu, Hawaii. McKinley High School Auditorium. Rooming: 3840 Kalmuki Ave., Honolulu, Hawaii 96816. Winnipeg, Man. Winnipeg Arena, Empress St. & Rapele Ave. Rooming: 1338 Main St., Winnipeg 4, Man. AUGUST 3-7: Dallas, Tex. (English & Spanish) Market Hall, 2200\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-06-01\",\"publication_year\":1966,\"publication_month\":6,\"publication_day\":1,\"start_offset\":98690,\"end_offset\":101985,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7768\",\"chunk_id\":\"1227225\",\"chunk_index\":26,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7768/redirect?text=Post%20Town%20Street%20and%20Number%20or%20Route%20and%20Box%20Postal%20District%20No.%20County%20%22GOD'S%20SONS%20OF%20LIBERTY%22%20DISTRICT%20ASSEMBLIES%20of%20Jehovah's%20Witnesses%20Once%20again%20a%20period%20o\",\"excerpt\":\"Post Town Street and Number or Route and Box Postal District No. County \\\"GOD'S SONS OF LIBERTY\\\" DISTRICT ASSEMBLIES of Jehovah's Witnesses Once again a period of spiritual refreshment is scheduled for Jehovah's witnesses and all their friends who enjoy and appreciate happy fellowship and stimulating up-to-date Bible discussions concerning God's will for man on earth. Have you selected the location where you plan to attend? See the list below for the time and place you prefer. The same special public talk will be featured at all assemblies: \\\"What Has God's Kingdom Been Doing Since 1914?\\\" Does that question stir anticipation? So will the rest of the program. Write now for assistance in obtaining your rooming accommodations and spend the entire assembly in profitable, upbuilding association with thousands of other God-fearing persons like yourself. You are certain to receive a rich blessing. June 8-12: Blackpool, Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W.,\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-05-22\",\"publication_year\":1966,\"publication_month\":5,\"publication_day\":22,\"start_offset\":100996,\"end_offset\":104446,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7788\",\"chunk_id\":\"1227760\",\"chunk_index\":25,\"title\":\"Completing The Work Of Making Disciples \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7788/redirect?text=4%3A3)%20Since%20Paul%20wrote%20under%20divine%20inspiration%2C%20there%20is%20no%20reason%20to%20conclude%20that%20he%20erred%20in%20giving%20the%20number%20of%20those%20who%20fell%20because%20of%20their%20wrongdoing%20\",\"excerpt\":\"4:3) Since Paul wrote under divine inspiration, there is no reason to conclude that he erred in giving the number of those who fell because of their wrongdoing in the incident involving the Baal of Peor. Who was the father of Zerubbabel? The Bible seems to indicate both Pedaiah and Shealtiel.\u2014J.B., U.S.A. Pedalia was the fleshly father of Zerubbabel. This is indicated by 1 Chronicle: 31:17-19, which states: \\\"And the sons of Jeconiah [Jeholachin] as prisoner [in Babylon] were Shealtl his son and Malchiram and Pedalia . . . And the sons of Pedalia were Zerubbabel and Shimei.\\\" However, Zerubbabel is called the son of Sheatiel elsewhere in the Bible, as at Ezra 3:2, 8 and in the genealogies of Jesus Christ at Matthew 1:12 and Luke 3:27. Why is this so? According to First Chronicles, chapter three, Pedalah was Zerubbabel's father, whereas Shealtiel was his uncle, his father's brother. Yet, for some reason that is not disclosed in the Bible, Zerubbabel was reckoned as the son of Shealtiel.\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-04-01\",\"publication_year\":1966,\"publication_month\":4,\"publication_day\":1,\"start_offset\":97664,\"end_offset\":101097,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7845\",\"chunk_id\":\"1229077\",\"chunk_index\":17,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141967\",\"url\":\"https://thewt.org/api/rag/article/7845/redirect?text=The%20organization%20of%20these%20dedicated%2C%20baptized%20Christians%2C%20which%20was%20badly%20crippled%20world%20wide%20during%20World%20War%20I%20by%20religious%20persecution%20and%20militarized%20govern\",\"excerpt\":\"The organization of these dedicated, baptized Christians, which was badly crippled world wide during World War I by religious persecution and militarized governing elements, was repaired. It was as if, like the prophet Jonah, they had been disgorged from the belly of a big fish, to prophesy further. Why was there a spiritual resurrection of these dedicated Christians? To continue fishing! Even though the Gentile Times had ended in the early autumn of 1914, the worldwide fishing for men was not yet over. Down the nets must go again! To that end, articles on \\\"Blessed Are the Fearless\\\" were published in the issues of August 1 and 15, 1919, of the Watch Tower magazine; the first general assembly attended by thousands was held at Cedar Point, Ohio, U.S.A., at the beginning of September, and the new magazine The Golden Age began to be published on October 1, 1919. In effect, there was a command to these dedicated Christian Bible students: \\\"Let down your nets for a catch.\\\" Obediently, and\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1967-11-15\",\"publication_year\":1967,\"publication_month\":11,\"publication_day\":15,\"start_offset\":62624,\"end_offset\":66241,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.218,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.218},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7868\",\"chunk_id\":\"1111942\",\"chunk_index\":19,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141968\",\"url\":\"https://thewt.org/api/rag/article/7868/redirect?text=Hitler%20and%20his%20partner%20in%20signing%20the%20Concordat%2C%20Cardinal%20Pacelli%20(Pope%20Pius%20XII)%2C%20are%20now%20dead%2C%20but%20the%208%2C000%20Jehovah's%20witnesses%20that%20survived%20the%20Nazi-Cathol\",\"excerpt\":\"Hitler and his partner in signing the Concordat, Cardinal Pacelli (Pope Pius XII), are now dead, but the 8,000 Jehovah's witnesses that survived the Nazi-Catholic Action concentration camps have now increased to over 80,000 in Western Germany and Berlin, together with many more thousands in East Germany. \\\"The people in any area will have the right to say-'Jehovah's Witnesses, pack up.' And if the Jehovah's Witnesses do not pack up, well the Government comes in, arrests them and takes them to prison.\\\" According to the Malawi News, printed in the Cinyanja language, of November 10, Mr. J. D. Gunda, a member of the Malawi Parliament, warned \\\"people who belong to the Jehovah's Witness religion which was banned by the government, that if any of them continued to be a Christian of this religion he will be severely punished by the government.\\\" He explained \\\"the government's aim to end this religion and went on to tell them that if they were really repentant they should buy Malawi (political)\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-03-01\",\"publication_year\":1968,\"publication_month\":3,\"publication_day\":1,\"start_offset\":73283,\"end_offset\":76905,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7592\",\"chunk_id\":\"1227875\",\"chunk_index\":5,\"title\":\"Gaining Maturity \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7592/redirect?text=Yet%20what%20man%20has%20failed%20to%20do%2C%20God%20will%20soon%20accomplish.%20How%20so%3F%20First%2C%20by%20bringing%20about%20the%20destruction%20of%20this%20wicked%20system%20of%20things%20and%20preserving%20alive%20o\",\"excerpt\":\"Yet what man has failed to do, God will soon accomplish. How so? First, by bringing about the destruction of this wicked system of things and preserving alive only prejudice-free servants of God into his new order. Then the promise of Jesus Christ, recorded in God's Word, will be fulfilled: \\\"All those in the memorial tombs [regardless of race or nationality] will hear his voice and come out.\\\" (John 5:28, 29) Under the righteous rule of God's kingdom these multiracial, multinational resurrected ones will learn to live with one another in peace, free from previous hatreds and strife. That an administration operated in harmony with the principles of God's Word can bring about this effect is apparent by examining the present-day organization of Jehovah's witnesses. It is a matter of public record that Jehovah's witnesses practice brotherhood of all races and nationalities, and do not merely preach it. With genuine affection they call one another \\\"Brother\\\" or \\\"Sister,\\\" and they also treat\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-07-01\",\"publication_year\":1966,\"publication_month\":7,\"publication_day\":1,\"start_offset\":19308,\"end_offset\":22975,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7827\",\"chunk_id\":\"1228615\",\"chunk_index\":6,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141967\",\"url\":\"https://thewt.org/api/rag/article/7827/redirect?text=half%20to%20select%20these%20twelve%20men%20as%20his%20apostles.%20He%20had%20gathered%20many%20disciples%20around%20himself%2C%20many%20followed%20him%2C%20many%20put%20faith%20in%20him%2C%20but%20out%20of%20all%20of%20thes\",\"excerpt\":\"half to select these twelve men as his apostles. He had gathered many disciples around himself, many followed him, many put faith in him, but out of all of these, after a year and a half of work, he decided on twelve men that he taught, called and prepared for a special work. He did not appoint them to this work of apostleship on his first calling them to follow him, even though they at once left their fishing or tax collecting work. First the implanting of knowledge was necessary! 17 How interesting all this information is! It took Jesus well over a year and a 18 So it is today. Jehovah's witnesses find many persons in their house-to-house work who become interested in the message of God's kingdom. Studies in the Bible are often started and conducted in the homes of the people, sometimes for a year or much longer. A Christian teacher should not be discouraged because some do not make their minds up to walk in the footsteps of Christ Jesus in a short period of time, say a year.\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1967-01-01\",\"publication_year\":1967,\"publication_month\":1,\"publication_day\":1,\"start_offset\":23536,\"end_offset\":27187,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7935\",\"chunk_id\":\"1231410\",\"chunk_index\":20,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141970\",\"url\":\"https://thewt.org/api/rag/article/7935/redirect?text=173%20195%2015%20219%208%208%2010%2C028%2031%2C890%20964%2046%2C519%2014%2C963%20Brazil%20194%20195%2015%20194%20171%20731%20304%2010%2C788%2021%2C967%2C741%204%2C026%2029%2C913%2C943%201220%20Mozambique%201%2C565%202%2C090%203%202%2C838%20278%20\",\"excerpt\":\"173 195 15 219 8 8 10,028 31,890 964 46,519 14,963 Brazil 194 195 15 194 171 731 304 10,788 21,967,741 4,026 29,913,943 1220 Mozambique 1,565 2,090 3 2,838 278 56 324 3,228 359,857 53 1,229 849,767 Senegal 123 141 15 158 30 30 8,988 63,930 739 2,438 154,266 Gambia 8 6 -25* 7 3 3 1776 5,743 71 4,883 30,366 Mali 5 4 -20* 6 1 1 115 2,347 25 1,683 182 Mauritania 1 2 2 2 174 245 44 14 184 Sierra Leone 592 744 26 819 96 151 25 31,274 306,311 2039 8,731 20,932 Guinea 774 98 40 118 101 26 3,534 50,791 99 8,731 20,932 Singapore 183 189 3 201 18 21 7,702 49,349 2,218 55,891 18,530 Malaysia 1834 142 6 104 17 30 6,653 51,829 191 15,494 23,306 South Africa 1923 1923 5 104 153 1,213 403 468,553 407,021 29,020 20,233 144,733 Ascension Island 1 140 7* 187 9 19 198 742 144 144 187 Botswana 179 167 -7* 187 9 19 4,910 46,212 64 6,635 14,651 Lesotho 35 304 19 343 43 85 5,679 88,329 252 8,780 31,620 St. Helena 30 28 -7* 36 1 1 175 3,950 65 2,763 20,010 South-West Africa 150 162 8 179 13 16 10,442 44,065\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1970-01-01\",\"publication_year\":1970,\"publication_month\":1,\"publication_day\":1,\"start_offset\":74839,\"end_offset\":78697,\"offsets_trusted\":true,\"offset_recovery_method\":\"prefix_suffix\",\"score\":1.217,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.217},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"partakers\",\"United States\"]},{\"article_id\":\"7762\",\"chunk_id\":\"1227058\",\"chunk_index\":20,\"title\":\"February 22.1966 \u2014 Awake!\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7762/redirect?text=The%20police%20confiscated%20all%20Bibles%20of%20those%20present%20as%20well%20as%20other%20religious%20literature%20and%20then%20decided%20to%20remove%20all%20equipment%20in%20the%20room.%20The%20G.N.R.%20(Repub\",\"excerpt\":\"The police confiscated all Bibles of those present as well as other religious literature and then decided to remove all equipment in the room. The G.N.R. (Republican National Guard) undertook this, and curious onlookers were invited by the police to lend a hand. This invitation from the police let loose an outburst of ridicule and defamatory language against the Witnesses. Quickly the crowd began to assume mob characteristics. Over twenty-five chairs were finally removed along with a table. After the police identified all who were present, Mr. Cordelro, a full-time pioneer minister, was taken prisoner to the P.S.P. Post and the others were ordered to appear at 7 p.m. for questioning. The group obediently conformed to this request. They were then transferred to the P.I.D.E. headquarters, where the authorities demanded 2.000 00 Escudos bail (about 70 U.S.A. currency) for each of the eleven men detained. The following day all the women were called to the police station to post ball to\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-02-22\",\"publication_year\":1966,\"publication_month\":2,\"publication_day\":22,\"start_offset\":76738,\"end_offset\":80427,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7883\",\"chunk_id\":\"1230074\",\"chunk_index\":8,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141968\",\"url\":\"https://thewt.org/api/rag/article/7883/redirect?text=In%20that%20he%20stated%20that%20the%20preaching%20of%20this%20good%20news%20was%20part%20of%20the%20great%20sign%20indicating%20his%20presence%20and%20the%20nearness%20of%20the%20end%20of%20this%20system%20of%20things.%20\",\"excerpt\":\"In that he stated that the preaching of this good news was part of the great sign indicating his presence and the nearness of the end of this system of things. It has been in particular since 1919 that this good news has been preached. This good news tells the people that God's kingdom has been established in the heavens, that Satan has been cast out of heaven, that God's war of Armageddon is near, that soon the blessings of God's kingdom will make this earth into a paradise and that then even the dead in the memorial tombs will arise. By foretelling that this good news of the established kingdom must first be preached, Jesus indicated urgency. And so Jehovah's witnesses must be urgent about preaching the good news, for the remaining time is reduced. Satan is working hard, for he knows that he has but a short period of time left. (Rev. 12:12) How much more so should Jesus' true followers be working extra hard, since they too know that the time left for preaching this good news of the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-12-01\",\"publication_year\":1968,\"publication_month\":12,\"publication_day\":1,\"start_offset\":31390,\"end_offset\":35155,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7783\",\"chunk_id\":\"1227693\",\"chunk_index\":15,\"title\":\"What Is Your Religious Custom? \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7783/redirect?text=(John%203%3A16)%20With%20regard%20to%20faith%2C%20Jesus%20said%20to%20Martha%20at%20the%20time%20her%20brother%20Lazarus%20died%3A%20%22Your%20brother%20will%20rise.'%20Martha%20said%20to%20him%3A%20'I%20know%20he%20will%20rise%20\",\"excerpt\":\"(John 3:16) With regard to faith, Jesus said to Martha at the time her brother Lazarus died: \\\"Your brother will rise.' Martha said to him: 'I know he will rise in the resurrection on the last day.' Jesus said to her: 'I am the resurrection and the life. He that exercises faith in me, even though he dies, will come to life; and everyone that is living and exercises faith in me will never die at all. Do you believe this?'\\\"\u2014John 11: 23-26. Lazarus was raised from the dead, and Jesus accomplished this wonderful miracle by the power of God before a great crowd. Jesus said to Martha at Lazarus' tomb: \\\"Did I not tell you that if you would believe you would see the glory of God?\\\" \\\"Therefore they took the stone away. Now Jesus raised his eyes heavenward and said: 'Father, I thank you that you have heard me. True, I knew that you always hear me; but on account of the crowd standing around I spoke, in order that they might believe that you sent me forth.' And when he had said these things, he\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-01-01\",\"publication_year\":1966,\"publication_month\":1,\"publication_day\":1,\"start_offset\":51815,\"end_offset\":55628,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7793\",\"chunk_id\":\"1227923\",\"chunk_index\":25,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141966\",\"url\":\"https://thewt.org/api/rag/article/7793/redirect?text=(Gen.%2044%3A1%2C%202)%20Joseph's%20brothers%20had%20not%20gone%20far%20when%20he%20told%20his%20servant%3A%20%22Get%20up!%20Chase%20after%20the%20men%20and%20be%20certain%20to%20overtake%20them%20and%20to%20say%20to%20them.%20Why\",\"excerpt\":\"(Gen. 44:1, 2) Joseph's brothers had not gone far when he told his servant: \\\"Get up! Chase after the men and be certain to overtake them and to say to them. Why have you repaid bad for good? Is not this the thing that my master drinks from and by means of which he expertly reads omens? It is a bad deed you have committed.\\\" (Gen. 44:35) Joseph, acting from and by means of which he expertly reads omens,\\\" possibly in order to show the great value of this particular cup and thus heighten the seriousness of the event. When Joseph confronted his brothers, he continued with his subterfuge, asking them: \\\"Did you not know that such a man as I am can expertly read omens?\\\" (Gen. 44:15) Later, no longer able to control himself, Joseph revealed his true identity.\u2014Gen. 45:1-15. Hence, the cup was evidently all part of in a manner consistent with what he sought to achieve, told the man who was over his house what to say. He had him describe the cup as \\\"the thing that my master drinks the\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1966-07-15\",\"publication_year\":1966,\"publication_month\":7,\"publication_day\":15,\"start_offset\":98971,\"end_offset\":102872,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\",\"United States\"]},{\"article_id\":\"7913\",\"chunk_id\":\"1230879\",\"chunk_index\":4,\"title\":\"The Purpose Of \\\"The Watchtower\\\" \u2014 The Watchtower\u20141969\",\"url\":\"https://thewt.org/api/rag/article/7913/redirect?text=So%20he%20turned%20his%20attention%20to%20his%20faithful%20followers%20for%20a%20harvesting%20work%20on%20earth.%20As%20Jesus%20showed%20in%20his%20parable%20of%20the%20sower%2C%20he%20himself%20is%20the%20sower%2C%20and%20h\",\"excerpt\":\"So he turned his attention to his faithful followers for a harvesting work on earth. As Jesus showed in his parable of the sower, he himself is the sower, and he began to sow this seed at his first presence in the first century C.E. Then at the conclusion of this system of things he would do a harvesting work by means of his angels. (Matt. 13:36-43) This is in keeping with his promise that he would return and receive his followers to himself.\u2014John 14:2, 3. There is reason to believe, from Biblical parallels, such as Jesus' cleansing the temple three and a half years after his being anointed as King, that it was three and a half years after Jesus was installed as King, or in 1918, that Jesus in heaven turned his attention to the judging of his faithful followers who make up the spiritual temple. At that time he rewarded those sleeping in death with a resurrection to heavenly glory. As the apostle Paul foretold, when Christ returned then \\\"those who are dead in union with Christ will\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1969-08-15\",\"publication_year\":1969,\"publication_month\":8,\"publication_day\":15,\"start_offset\":13596,\"end_offset\":17453,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.216,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.216},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"8327\",\"chunk_id\":\"1229531\",\"chunk_index\":20,\"title\":\"The Reason For This Magazine \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/8327/redirect?text=Sickness%2C%20suffering%20and%20death%20were%20not%20part%20of%20God's%20original%20purpose%20for%20humankind.%20His%20creation%2C%20upon%20completion%2C%20was%20%22very%20good.%22%20Regarding%20God's%20work%20the%20pr\",\"excerpt\":\"Sickness, suffering and death were not part of God's original purpose for humankind. His creation, upon completion, was \\\"very good.\\\" Regarding God's work the prophet Moses wrote: \\\"The Rock, perfect is his activity, for all his ways are justice. A God of faithfulness . . . is he.\\\" When he created the first human pair and placed them in the garden of Eden, they enjoyed perfect health of mind and body, and all their inclinations were toward doing good.-Gen. 1:31; Deut. 32:4. What happened to bring about the sorry state in which their offspring, all humankind, finds itself today? Our first parents chose to disobey God and as a result, not only were they sentenced to death, but they also sindfulness on to their children, even as we read: \\\"Through one man sin entered into the world and death through sin, and thus death spread to all men because they had all sinned.\\\" Yes, Adam forfeited, not only his own right to life, but also the right to life of all his offspring; for how could his\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-06-08\",\"publication_year\":1968,\"publication_month\":6,\"publication_day\":8,\"start_offset\":77181,\"end_offset\":81076,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]},{\"article_id\":\"7854\",\"chunk_id\":\"1229426\",\"chunk_index\":23,\"title\":\"April 8, 1968 \u2014 Awake!\u20141968\",\"url\":\"https://thewt.org/api/rag/article/7854/redirect?text=The%20165-ton%20Mountbatten-class%20hovercraft%20had%20a%20successful%20launching%20at%20the%20Isle%20of%20Wight%20in%20the%20early%20part%20of%20February.%20The%20first%20sea%20trials%20were%20made%20in%20heavy%20\",\"excerpt\":\"The 165-ton Mountbatten-class hovercraft had a successful launching at the Isle of Wight in the early part of February. The first sea trials were made in heavy winds and six-foot waves. The sight of the huge craft\u2014130 feet long and nearly 50 feet high\u2014speeding across choppy seas at some 60 knots viewers a thrill. In August it is scheduled to start on regular service across the English Channel between Dover and Boulogne. The craft can carry 254 passengers and 30 cars. Hipples in Church Many clergymen have catered to the hippies and their conga drums. At Glide Methodist Memorial Church in downtown San Francisco, hippies beat their conga drums and shouted foultter obscenities during the Sunday worship service. They were protesting what they called the \\\"hypocrisy of the church.\\\" They said they want all churches open 24 hours a day for meditation, music, dancing and eating. However, when the minister was asked for comment regarding what went on in his church, he merely stat ed: \\\"The\u2026\",\"section\":\"Magazines\",\"language\":\"en\",\"published_at\":\"1968-04-08\",\"publication_year\":1968,\"publication_month\":4,\"publication_day\":8,\"start_offset\":88503,\"end_offset\":92416,\"offsets_trusted\":true,\"offset_recovery_method\":\"normalized_exact\",\"score\":1.215,\"scores\":{\"vector\":0,\"phrase\":1,\"boost\":0,\"final\":1.215},\"matched_terms\":[\"memorial\"],\"matched_phrases\":[\"Memorial\"]}],\"result_count\":25,\"has_more\":true}"
+        }
+      ],
+      "structuredContent": {
+        "query": "\"Memorial\" \"partakers\" \"United States\" OR \"Memorial\"",
+        "search_mode": "hybrid",
+        "sort": "relevance",
+        "group_by_article": false,
+        "offset": 0,
+        "results": [
+          {
+            "article_id": "7787",
+            "chunk_id": "1227713",
+            "chunk_index": 5,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7787/redirect?text=It%20will%20get%20at%20the%20very%20root%20of%20all%20man's%20ills%20and%20troubles%20by%20removing%20their%20source%3A%20sin%2C%20which%20is%20the%20failure%20to%20reach%20and%20comply%20with%20God's%20perfect%20standards",
+            "excerpt": "It will get at the very root of all man's ills and troubles by removing their source: sin, which is the failure to reach and comply with God's perfect standards and which is every man's inheritance. Thus, whereas today in some countries one-third of all hospital facilities are occupied by mental patients, those living under Kingdom rule will all be happy individuals, free from guilt and free from harmful thoughts, anxieties and selfish emotions that upset and block the proper functioning of the human organism.\u2014Rom. 5:12, 21; 6:21-23; Prov. 14:30. On that same basis of the ransom, Christ as King will do what no man or human government could dare to offer. He will restore to life earth's dead millions whose bodies have long since returned to the dusty elements. What prospect could be more thrilling or more heartwarming than that of seeing the fulfillment of the King's promise that \"all those in the memorial tombs will hear his voice and come out\"? (John 5:28, 29) What could be more\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-03-15",
+            "publication_year": 1966,
+            "publication_month": 3,
+            "publication_day": 15,
+            "start_offset": 19318,
+            "end_offset": 23313,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.564,
+            "scores": {
+              "vector": 0.62,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.564
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8333",
+            "chunk_id": "1229695",
+            "chunk_index": 5,
+            "title": "December 8.1968 \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/8333/redirect?text=But%20there%20are%20others%20who%20sincerely%20desire%20to%20do%20what%20is%20right%20and%20to%20keep%20their%20worship%20clean%20because%20of%20their%20respect%20for%20his%20judgment%20of%20what%20is%20good%20and%20bad.",
+            "excerpt": "But there are others who sincerely desire to do what is right and to keep their worship clean because of their respect for his judgment of what is good and bad. So, will a true Christian join the crowds of non-Christians and professed Christians when they celebrate Christmas each year near the winter solstice? Or will he follow the Scriptural advice to \"quit touching the unclean thing\" by keeping away from popular revelries and celebrations adopted from pagans? The decision is not an easy one, because of the pressure of popular opinion.\u2014Rom. 13:13. There is only one memorial occasion that a true Christian is Scripturally required to observe, and that is the death of Jesus Christ. This is what he specifically told his followers to commemorate. (Luke 22:19, 20) This does not mean that a family cannot have a reunion or just a day of enjoyment together on any day of the year. But how could the family that is sensitive to how God feels about things take part in any celebration that is\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-12-08",
+            "publication_year": 1968,
+            "publication_month": 12,
+            "publication_day": 8,
+            "start_offset": 19246,
+            "end_offset": 23337,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.56,
+            "scores": {
+              "vector": 0.618,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.56
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7854",
+            "chunk_id": "1229404",
+            "chunk_index": 1,
+            "title": "April 8, 1968 \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/7854/redirect?text=A%20Date%20to%20Check%20on%20Your%20Calendar%20Dear%20Reader%3A%20Of%20all%20the%20anniversaries%20that%20men%20observe%2C%20did%20you%20know%20that%20there%20is%20one%20that%20is%20of%20far%20greater%20importance%20than%20a",
+            "excerpt": "A Date to Check on Your Calendar Dear Reader: Of all the anniversaries that men observe, did you know that there is one that is of far greater importance than all others? It is the memorial of the death of God's only-begotten Son, Christ Jesus. While worldly men give honor to the memory of imperfect fellow creatures, true Christians memorialize the death that constituted the \"one sacrifice for sins perpetually.\"\u2014Heb. 10:12. What makes this commemoration even more outstanding is the fact that it happens to be the only day of the year that Jesus commanded his followers to observe. Nowhere in the Bible can you find any indication of Jesus' authorizing the many \"holy\" days that have been observed in Christendom for hundreds of years. No, not even the day of his birth was to be celebrated; just the day of his death. \u20141 Cor. 11:26. Why not, then, check your calendar of coming events at April 12, and share with the Christian witnesses of Jehovah in marking this anniversary as a special\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-04-08",
+            "publication_year": 1968,
+            "publication_month": 4,
+            "publication_day": 8,
+            "start_offset": 4012,
+            "end_offset": 8133,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.557,
+            "scores": {
+              "vector": 0.616,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.557
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7945",
+            "chunk_id": "1231713",
+            "chunk_index": 19,
+            "title": "August 1,1970 \u2014 The Watchtower\u20141970",
+            "url": "https://thewt.org/api/rag/article/7945/redirect?text=God's%20eventual%20selection%20of%20him%20as%20the%20one%20charged%20with%20fulfilling%20the%20prophecies%20likewise%20was%20not%20made%20without%20prior%20basis.%20The%20period%20of%20intimate%20association%20",
+            "excerpt": "God's eventual selection of him as the one charged with fulfilling the prophecies likewise was not made without prior basis. The period of intimate association between God and his Son previous to the Son's being sent to earth undoubtedly resulted in Jehovah's 'knowing' his Son to an extent that He could be certain of his Son's faithful fulfillment of the prophetic promises and pictures. \u2014Compare Romans 15:5; Philippians 2: 5-8; Matthew 11:27; John 10:14, 15. THE 'CALLED AND CHOSEN ONES' There remain those texts that deal with the Christian \"called ones\" or \"chosen ones.\" (Jude 1; Matt. 24:24) They are described as \"chosen according to the foreknowledge of God\" (1 Pet. 1:1, 2), 'chosen before the founding of the world,' 'foreordained to the adoption as sons of God' (Eph. 1:3-5, 11), 'selected from the beginning for salvation and called to this very destiny.' (2 Thess. 2:13, 14) The understanding of these texts depends upon whether they refer to the foreordination of certain individual\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1970-08-01",
+            "publication_year": 1970,
+            "publication_month": 8,
+            "publication_day": 1,
+            "start_offset": 88826,
+            "end_offset": 93324,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.555,
+            "scores": {
+              "vector": 0.62,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.555
+            },
+            "matched_terms": [
+              "partakers"
+            ],
+            "matched_phrases": [
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "8343",
+            "chunk_id": "1231096",
+            "chunk_index": 20,
+            "title": "April 8, 1970 \u2014 Awake!\u20141970",
+            "url": "https://thewt.org/api/rag/article/8343/redirect?text=For%20example%2C%20does%20your%20religion%20use%20the%20name%20of%20God%20and%20magnify%20its%20importance%3F%20The%20Bible%20does.%20It%20says%3A%20%22That%20people%20may%20know%20that%20you%2C%20whose%20name%20is%20Jehovah%2C%20",
+            "excerpt": "For example, does your religion use the name of God and magnify its importance? The Bible does. It says: \"That people may know that you, whose name is Jehovah, you alone are the Most High over all the earth.\" (Ps. 83:18)* Jesus made known God's name Jehovah. In fact, he taught his followers to pray: \"Our Father which art in heaven, Hallowed be thy name.\" (Matt. 6:9, AV) And Jesus said in prayer to his Father: \"I have made your name manifest to the men you gave me out of the world.\" (John 17:6) Does your religion make known God's name Jehovah? Examine your religion further. Does it teach that ministers should preach from house to house? Jesus called right at the homes of people and instructed his disciples to do the same. (Matt. 10:12-14) The apostle Paul said of his ministry: \"I did not hold back from ... teaching you publicly and from house to house.\" (Acts 20:20) Do your ministers preach and teach from house to house? Ministers of the right religion do. Is your religion an integral\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1970-04-08",
+            "publication_year": 1970,
+            "publication_month": 4,
+            "publication_day": 8,
+            "start_offset": 81164,
+            "end_offset": 84977,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.554,
+            "scores": {
+              "vector": 0.62,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.554
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8326",
+            "chunk_id": "1229510",
+            "chunk_index": 25,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/8326/redirect?text=Pigsty%20Replaces%20Church%20A%20published%20Associated%20Press%20dispatch%20stated%20that%20a%20group%20of%20men%20east%20of%20Moscow%20knocked%20down%20an%20old%20vacant%20Russian%20church%20to%20make%20way%20for",
+            "excerpt": "Pigsty Replaces Church A published Associated Press dispatch stated that a group of men east of Moscow knocked down an old vacant Russian church to make way for a new pigsty. A Soviet newspaper criticized the move, stating that now-vacant churches should be preserved as historical monuments and tourist attractions. The local farmers, however, thought the area would prove more useful as a pigsty. World's Births and Deaths On an average, 324,000 new babies are born into the world every day. During that same day, 10,000 persons, on an average, will have starved to death or died from malnutrition. In addition, 123,000 persons will die from other reasons, leaving a net gain of about 191,000 each day in the world. Barring any major catastrophe, the Population Reference Bureau predicted that the world's total population would double to 7,000,000,000 before the year 2000. But a catastrophe foretold in the Bible may well prevent that, because we live in the \"last days.\" DON'T BE A DROPOUT! Do\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-05-22",
+            "publication_year": 1968,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": 95488,
+            "end_offset": 98978,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.552,
+            "scores": {
+              "vector": 0.618,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.552
+            },
+            "matched_terms": [
+              "united",
+              "states"
+            ],
+            "matched_phrases": [
+              "United States"
+            ]
+          },
+          {
+            "article_id": "8346",
+            "chunk_id": "1231205",
+            "chunk_index": 30,
+            "title": "June 22,1970 \u2014 Awake!\u20141970",
+            "url": "https://thewt.org/api/rag/article/8346/redirect?text=Fresno%2C%20Calif.%2C%20Freeso%20Convention%20Center%20Arena%2C%2070%20%22M%22%20St.%20Hilo%2C%20Hawaii%2C%20Ter.%20202%2C%20Alamo%20Carter%20So.%20Fresno%2C%20Calif.%2C%20Freeso%20Convention%20Center%20Arena%2C%2070%20%22M%22%20St.%20H",
+            "excerpt": "Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 202, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 203, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 204, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 205, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 206, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 207, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 208, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 209, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 210, Alamo Carter So. Fresno, Calif., Freeso Convention Center Arena, 70 \"M\" St. Hilo, Hawaii, Ter. 211, Alamo Carter\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1970-06-22",
+            "publication_year": 1970,
+            "publication_month": 6,
+            "publication_day": 22,
+            "start_offset": 116189,
+            "end_offset": 117694,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.22,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.22
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7894",
+            "chunk_id": "1112630",
+            "chunk_index": 25,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141969",
+            "url": "https://thewt.org/api/rag/article/7894/redirect?text=icago%2C%20Ill.%20(English%20and%20Spanish).%20White%20Sox%20Park%2C%20324%20Wekt%2035th%20St.%20Rooming%3A%206317%20S.%20Western%20Ave.%2C%20Chicago%2C%20Ill.%2060555.%20JULY%2029-AUGUST%203%3A%20London%2C%20England%2C%20Wemb",
+            "excerpt": "icago, Ill. (English and Spanish). White Sox Park, 324 Wekt 35th St. Rooming: 6317 S. Western Ave., Chicago, Ill. 60555. JULY 29-AUGUST 3: London, England, Wembley Stadium. Rooming: Watch Tower House, The Ridgeway, London N.W. 7, England. OCTOBER 12-15: Seoul, Korea, Changchoong Gymnasium. Rooming: P.O. Box 7, Sodasmun-ku P.O. Seoul, Korea. OCTOBER 14-19: Tokyo, Japan, Tokyo Korakuen Cycling Stadium. Rooming: 6-5-8 Mita Minato-Ku, Tokyo, 108, Japan. OCTOBER 18-21: Taipei, Taiwan, The National Taiwan. No. 1 Lance Tse, Chao Chou St., Taipei, Taiwan. Hong Kong, China, City Hall Theater, Room 21; Hong Kong Edward St., 2nd Floor, Kowloon, Hong Kong. OCTOBER 22-26: Manila, Philippine Republic, Rizal Memorial Stadium. Rooming: P.O. Box 2044, Manila D-466, Philippine Republic. OCTOBER 24-27: Port Moresby, Papua. Rooming: Box 113. Port Moresby, Papua. OCTOBER 25-31: Melbourne, Australia, Melbourne Showgrounds. Rooming: 11 Beresford Rd., Strath- field, N.S.W., Australia. NOVJMBER 4-9:\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1969-07-08",
+            "publication_year": 1969,
+            "publication_month": 7,
+            "publication_day": 8,
+            "start_offset": null,
+            "end_offset": null,
+            "offsets_trusted": false,
+            "offset_recovery_method": "unresolved",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7790",
+            "chunk_id": "1109857",
+            "chunk_index": 28,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7790/redirect?text=Candlestick%20Park%20Stadium%2C%20San%20Francisco%2C%20Calif.%20Rooming%3A%203435%20Alemany%20Blvd.%2C%20San%20Francisco.%20inrg%3A%201483%20Medfra%20St.%2C%20Anchorage%2C%20Alaska%2098501.%20(Hotel%20and%20motel%20acc",
+            "excerpt": "Candlestick Park Stadium, San Francisco, Calif. Rooming: 3435 Alemany Blvd., San Francisco. inrg: 1483 Medfra St., Anchorage, Alaska 98501. (Hotel and motel accommodations cost approximately continental United States. Requests for accommodations should be mailed not later than May 1.) AUGUST 17-21: Baltimore, Md., Baltimore Memorial Stadium, 33d & Ellerslie Ave. Rooming: 7824 Eddylnch Rd., Baltimore, Md. 21222. AUGUST 24-28: Miami Beach, Fla. (English and Spanish), Miami Beach Convention Hall, 1700 Washington Ave. Rooming: 6620 N. Miami Ave., Miami, Fla. 33150, Mobile, Ala. Municipal Auditorium-Theater, 401 Auditorium Dr. Rooming: 4059 Halls Mill Rd, Mobile, Ala. 36609. BRITISH ISLES JUNE 8-12: Blackpool, Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W., Cleveland, Blackpool. JULY 6-10: Cardiff, Football Ground, Ninian Park. Roaming: Kingdom Hall, York St., Canton, Cardiff. JULY 27-31: Glasgow, The Ice Rink, off Glasgow Rd., Calif. $4182. Vancouver, B.C.,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-05-01",
+            "publication_year": 1966,
+            "publication_month": 5,
+            "publication_day": 1,
+            "start_offset": 105231,
+            "end_offset": 107556,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7903",
+            "chunk_id": "1230658",
+            "chunk_index": 20,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141969",
+            "url": "https://thewt.org/api/rag/article/7903/redirect?text=2%2050%2048%2016%2016%201%201%2C535%207%2C767%2050%2020%2051%20Madeira%2037%2042%2014%2048%2016%201%2C535%207%2C767%20683%203%2C812%2050%20Puerto%20Rico%203%2C749%203%2C749%2014%2C555%204%2C555%20241%203%2C754%2079%20206%2C934%20860%2C899%2025%2C857%201%2C",
+            "excerpt": "2 50 48 16 16 1 1,535 7,767 50 20 51 Madeira 37 42 14 48 16 1,535 7,767 683 3,812 50 Puerto Rico 3,749 3,749 14,555 4,555 241 3,754 79 206,934 860,899 25,857 1,109,031 363,320 5,461 Tortola 19 22 16 19 1 17 1 8,438 27,021 1,101 41,436 12,729 169 Virgin Islands (U.S.) 154 173 12 187 1 211 1 8,398 20,721 1,101 41,436 12,729 169 Rhodesia 9,384 9,645 10 10,090 587 11,950 333 96,980 2,060,335 3,637 268,065 701,661 8,681 Malawi 17,338 13,588 -22* 18,549 669 3,833 400 15,619 20,181 441 23,931 688,255 6,368 Mozambique 1,419 1,588 10 2,093 52 815 24 3,114 320,953 108 3,702 127,245 1261 Senegal 100 122 13 130 26 134 2 8,376 74,588 964 50,194 25,691 269 Gambia 8 8 10 10 15 15 1 1,882 74,588 57 514 47,545 38 Mali 5 5 6 2 7 45 2,889 144 2,284 978 14 184 Mauritania 2 150* 1 10 15 5 45 2,889 144 2,284 978 14 Sierra Leone 526 592 16 674 131 1,278 24 25,334 161 1,933 108,443 120,682 1,305 Guinea 61 70 10 107 19 127 3 1,839 38,246 47 6,490 14,687 161 Singapore 179 183 2 189 17 120 4 5,891 42,249 1,802\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1969-01-01",
+            "publication_year": 1969,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 75959,
+            "end_offset": 79670,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.219,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.219
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "partakers"
+            ]
+          },
+          {
+            "article_id": "7591",
+            "chunk_id": "1227841",
+            "chunk_index": 26,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7591/redirect?text=and%20Preach%20a%20Release%20to%20the%20Captives.%20Then%20too%2C%20there%20will%20be%20the%20widely%20advertised%20public%20talk%2C%20%22What%20Has%20God's%20Kingdom%20Been%20Doing%20Since%201914%3F%22%20Be%20sure%20to%20come",
+            "excerpt": "and Preach a Release to the Captives. Then too, there will be the widely advertised public talk, \"What Has God's Kingdom Been Doing Since 1914?\" Be sure to come early and reap the benefit of each day's full and informative program. BRITISH ISLES JUNE 8-12: Blackpool. Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W., Cleveland, Blackpool. JULY 5-16: Cardiff. Football Ground, Ninian Park. Rooming: Kingdom Hall, York Street, Canton, Cardiff. JULY 27-31: Glasgow. The Ice Rink, off Glasgow Rd.. Paisley. Rooming: Kingdom Hall, 21 School Wynd, Paisley, Glasgow. AUGUST 24-28: London. Rugby Union Football Ground, Whitton Rd., Twickenham, Middx. Rooming 1357 St. Catherine St. W., Montreal 25, Que. JULY 27-31: Honolulu, Hawaii. McKinley High School Auditorium. Rooming: 3840 Kalmuki Ave., Honolulu, Hawaii 96816. Winnipeg, Man. Winnipeg Arena, Empress St. & Rapele Ave. Rooming: 1338 Main St., Winnipeg 4, Man. AUGUST 3-7: Dallas, Tex. (English & Spanish) Market Hall, 2200\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-06-01",
+            "publication_year": 1966,
+            "publication_month": 6,
+            "publication_day": 1,
+            "start_offset": 98690,
+            "end_offset": 101985,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7768",
+            "chunk_id": "1227225",
+            "chunk_index": 26,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7768/redirect?text=Post%20Town%20Street%20and%20Number%20or%20Route%20and%20Box%20Postal%20District%20No.%20County%20%22GOD'S%20SONS%20OF%20LIBERTY%22%20DISTRICT%20ASSEMBLIES%20of%20Jehovah's%20Witnesses%20Once%20again%20a%20period%20o",
+            "excerpt": "Post Town Street and Number or Route and Box Postal District No. County \"GOD'S SONS OF LIBERTY\" DISTRICT ASSEMBLIES of Jehovah's Witnesses Once again a period of spiritual refreshment is scheduled for Jehovah's witnesses and all their friends who enjoy and appreciate happy fellowship and stimulating up-to-date Bible discussions concerning God's will for man on earth. Have you selected the location where you plan to attend? See the list below for the time and place you prefer. The same special public talk will be featured at all assemblies: \"What Has God's Kingdom Been Doing Since 1914?\" Does that question stir anticipation? So will the rest of the program. Write now for assistance in obtaining your rooming accommodations and spend the entire assembly in profitable, upbuilding association with thousands of other God-fearing persons like yourself. You are certain to receive a rich blessing. June 8-12: Blackpool, Football Ground, Bloomfield Rd. Rooming: Kingdom Hall, Victoria Road W.,\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-05-22",
+            "publication_year": 1966,
+            "publication_month": 5,
+            "publication_day": 22,
+            "start_offset": 100996,
+            "end_offset": 104446,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7788",
+            "chunk_id": "1227760",
+            "chunk_index": 25,
+            "title": "Completing The Work Of Making Disciples \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7788/redirect?text=4%3A3)%20Since%20Paul%20wrote%20under%20divine%20inspiration%2C%20there%20is%20no%20reason%20to%20conclude%20that%20he%20erred%20in%20giving%20the%20number%20of%20those%20who%20fell%20because%20of%20their%20wrongdoing%20",
+            "excerpt": "4:3) Since Paul wrote under divine inspiration, there is no reason to conclude that he erred in giving the number of those who fell because of their wrongdoing in the incident involving the Baal of Peor. Who was the father of Zerubbabel? The Bible seems to indicate both Pedaiah and Shealtiel.\u2014J.B., U.S.A. Pedalia was the fleshly father of Zerubbabel. This is indicated by 1 Chronicle: 31:17-19, which states: \"And the sons of Jeconiah [Jeholachin] as prisoner [in Babylon] were Shealtl his son and Malchiram and Pedalia . . . And the sons of Pedalia were Zerubbabel and Shimei.\" However, Zerubbabel is called the son of Sheatiel elsewhere in the Bible, as at Ezra 3:2, 8 and in the genealogies of Jesus Christ at Matthew 1:12 and Luke 3:27. Why is this so? According to First Chronicles, chapter three, Pedalah was Zerubbabel's father, whereas Shealtiel was his uncle, his father's brother. Yet, for some reason that is not disclosed in the Bible, Zerubbabel was reckoned as the son of Shealtiel.\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-04-01",
+            "publication_year": 1966,
+            "publication_month": 4,
+            "publication_day": 1,
+            "start_offset": 97664,
+            "end_offset": 101097,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7845",
+            "chunk_id": "1229077",
+            "chunk_index": 17,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141967",
+            "url": "https://thewt.org/api/rag/article/7845/redirect?text=The%20organization%20of%20these%20dedicated%2C%20baptized%20Christians%2C%20which%20was%20badly%20crippled%20world%20wide%20during%20World%20War%20I%20by%20religious%20persecution%20and%20militarized%20govern",
+            "excerpt": "The organization of these dedicated, baptized Christians, which was badly crippled world wide during World War I by religious persecution and militarized governing elements, was repaired. It was as if, like the prophet Jonah, they had been disgorged from the belly of a big fish, to prophesy further. Why was there a spiritual resurrection of these dedicated Christians? To continue fishing! Even though the Gentile Times had ended in the early autumn of 1914, the worldwide fishing for men was not yet over. Down the nets must go again! To that end, articles on \"Blessed Are the Fearless\" were published in the issues of August 1 and 15, 1919, of the Watch Tower magazine; the first general assembly attended by thousands was held at Cedar Point, Ohio, U.S.A., at the beginning of September, and the new magazine The Golden Age began to be published on October 1, 1919. In effect, there was a command to these dedicated Christian Bible students: \"Let down your nets for a catch.\" Obediently, and\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1967-11-15",
+            "publication_year": 1967,
+            "publication_month": 11,
+            "publication_day": 15,
+            "start_offset": 62624,
+            "end_offset": 66241,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.218,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.218
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7868",
+            "chunk_id": "1111942",
+            "chunk_index": 19,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141968",
+            "url": "https://thewt.org/api/rag/article/7868/redirect?text=Hitler%20and%20his%20partner%20in%20signing%20the%20Concordat%2C%20Cardinal%20Pacelli%20(Pope%20Pius%20XII)%2C%20are%20now%20dead%2C%20but%20the%208%2C000%20Jehovah's%20witnesses%20that%20survived%20the%20Nazi-Cathol",
+            "excerpt": "Hitler and his partner in signing the Concordat, Cardinal Pacelli (Pope Pius XII), are now dead, but the 8,000 Jehovah's witnesses that survived the Nazi-Catholic Action concentration camps have now increased to over 80,000 in Western Germany and Berlin, together with many more thousands in East Germany. \"The people in any area will have the right to say-'Jehovah's Witnesses, pack up.' And if the Jehovah's Witnesses do not pack up, well the Government comes in, arrests them and takes them to prison.\" According to the Malawi News, printed in the Cinyanja language, of November 10, Mr. J. D. Gunda, a member of the Malawi Parliament, warned \"people who belong to the Jehovah's Witness religion which was banned by the government, that if any of them continued to be a Christian of this religion he will be severely punished by the government.\" He explained \"the government's aim to end this religion and went on to tell them that if they were really repentant they should buy Malawi (political)\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-03-01",
+            "publication_year": 1968,
+            "publication_month": 3,
+            "publication_day": 1,
+            "start_offset": 73283,
+            "end_offset": 76905,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7592",
+            "chunk_id": "1227875",
+            "chunk_index": 5,
+            "title": "Gaining Maturity \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7592/redirect?text=Yet%20what%20man%20has%20failed%20to%20do%2C%20God%20will%20soon%20accomplish.%20How%20so%3F%20First%2C%20by%20bringing%20about%20the%20destruction%20of%20this%20wicked%20system%20of%20things%20and%20preserving%20alive%20o",
+            "excerpt": "Yet what man has failed to do, God will soon accomplish. How so? First, by bringing about the destruction of this wicked system of things and preserving alive only prejudice-free servants of God into his new order. Then the promise of Jesus Christ, recorded in God's Word, will be fulfilled: \"All those in the memorial tombs [regardless of race or nationality] will hear his voice and come out.\" (John 5:28, 29) Under the righteous rule of God's kingdom these multiracial, multinational resurrected ones will learn to live with one another in peace, free from previous hatreds and strife. That an administration operated in harmony with the principles of God's Word can bring about this effect is apparent by examining the present-day organization of Jehovah's witnesses. It is a matter of public record that Jehovah's witnesses practice brotherhood of all races and nationalities, and do not merely preach it. With genuine affection they call one another \"Brother\" or \"Sister,\" and they also treat\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-07-01",
+            "publication_year": 1966,
+            "publication_month": 7,
+            "publication_day": 1,
+            "start_offset": 19308,
+            "end_offset": 22975,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7827",
+            "chunk_id": "1228615",
+            "chunk_index": 6,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141967",
+            "url": "https://thewt.org/api/rag/article/7827/redirect?text=half%20to%20select%20these%20twelve%20men%20as%20his%20apostles.%20He%20had%20gathered%20many%20disciples%20around%20himself%2C%20many%20followed%20him%2C%20many%20put%20faith%20in%20him%2C%20but%20out%20of%20all%20of%20thes",
+            "excerpt": "half to select these twelve men as his apostles. He had gathered many disciples around himself, many followed him, many put faith in him, but out of all of these, after a year and a half of work, he decided on twelve men that he taught, called and prepared for a special work. He did not appoint them to this work of apostleship on his first calling them to follow him, even though they at once left their fishing or tax collecting work. First the implanting of knowledge was necessary! 17 How interesting all this information is! It took Jesus well over a year and a 18 So it is today. Jehovah's witnesses find many persons in their house-to-house work who become interested in the message of God's kingdom. Studies in the Bible are often started and conducted in the homes of the people, sometimes for a year or much longer. A Christian teacher should not be discouraged because some do not make their minds up to walk in the footsteps of Christ Jesus in a short period of time, say a year.\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1967-01-01",
+            "publication_year": 1967,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 23536,
+            "end_offset": 27187,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7935",
+            "chunk_id": "1231410",
+            "chunk_index": 20,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141970",
+            "url": "https://thewt.org/api/rag/article/7935/redirect?text=173%20195%2015%20219%208%208%2010%2C028%2031%2C890%20964%2046%2C519%2014%2C963%20Brazil%20194%20195%2015%20194%20171%20731%20304%2010%2C788%2021%2C967%2C741%204%2C026%2029%2C913%2C943%201220%20Mozambique%201%2C565%202%2C090%203%202%2C838%20278%20",
+            "excerpt": "173 195 15 219 8 8 10,028 31,890 964 46,519 14,963 Brazil 194 195 15 194 171 731 304 10,788 21,967,741 4,026 29,913,943 1220 Mozambique 1,565 2,090 3 2,838 278 56 324 3,228 359,857 53 1,229 849,767 Senegal 123 141 15 158 30 30 8,988 63,930 739 2,438 154,266 Gambia 8 6 -25* 7 3 3 1776 5,743 71 4,883 30,366 Mali 5 4 -20* 6 1 1 115 2,347 25 1,683 182 Mauritania 1 2 2 2 174 245 44 14 184 Sierra Leone 592 744 26 819 96 151 25 31,274 306,311 2039 8,731 20,932 Guinea 774 98 40 118 101 26 3,534 50,791 99 8,731 20,932 Singapore 183 189 3 201 18 21 7,702 49,349 2,218 55,891 18,530 Malaysia 1834 142 6 104 17 30 6,653 51,829 191 15,494 23,306 South Africa 1923 1923 5 104 153 1,213 403 468,553 407,021 29,020 20,233 144,733 Ascension Island 1 140 7* 187 9 19 198 742 144 144 187 Botswana 179 167 -7* 187 9 19 4,910 46,212 64 6,635 14,651 Lesotho 35 304 19 343 43 85 5,679 88,329 252 8,780 31,620 St. Helena 30 28 -7* 36 1 1 175 3,950 65 2,763 20,010 South-West Africa 150 162 8 179 13 16 10,442 44,065\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1970-01-01",
+            "publication_year": 1970,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 74839,
+            "end_offset": 78697,
+            "offsets_trusted": true,
+            "offset_recovery_method": "prefix_suffix",
+            "score": 1.217,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.217
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "partakers",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7762",
+            "chunk_id": "1227058",
+            "chunk_index": 20,
+            "title": "February 22.1966 \u2014 Awake!\u20141966",
+            "url": "https://thewt.org/api/rag/article/7762/redirect?text=The%20police%20confiscated%20all%20Bibles%20of%20those%20present%20as%20well%20as%20other%20religious%20literature%20and%20then%20decided%20to%20remove%20all%20equipment%20in%20the%20room.%20The%20G.N.R.%20(Repub",
+            "excerpt": "The police confiscated all Bibles of those present as well as other religious literature and then decided to remove all equipment in the room. The G.N.R. (Republican National Guard) undertook this, and curious onlookers were invited by the police to lend a hand. This invitation from the police let loose an outburst of ridicule and defamatory language against the Witnesses. Quickly the crowd began to assume mob characteristics. Over twenty-five chairs were finally removed along with a table. After the police identified all who were present, Mr. Cordelro, a full-time pioneer minister, was taken prisoner to the P.S.P. Post and the others were ordered to appear at 7 p.m. for questioning. The group obediently conformed to this request. They were then transferred to the P.I.D.E. headquarters, where the authorities demanded 2.000 00 Escudos bail (about 70 U.S.A. currency) for each of the eleven men detained. The following day all the women were called to the police station to post ball to\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-02-22",
+            "publication_year": 1966,
+            "publication_month": 2,
+            "publication_day": 22,
+            "start_offset": 76738,
+            "end_offset": 80427,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7883",
+            "chunk_id": "1230074",
+            "chunk_index": 8,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141968",
+            "url": "https://thewt.org/api/rag/article/7883/redirect?text=In%20that%20he%20stated%20that%20the%20preaching%20of%20this%20good%20news%20was%20part%20of%20the%20great%20sign%20indicating%20his%20presence%20and%20the%20nearness%20of%20the%20end%20of%20this%20system%20of%20things.%20",
+            "excerpt": "In that he stated that the preaching of this good news was part of the great sign indicating his presence and the nearness of the end of this system of things. It has been in particular since 1919 that this good news has been preached. This good news tells the people that God's kingdom has been established in the heavens, that Satan has been cast out of heaven, that God's war of Armageddon is near, that soon the blessings of God's kingdom will make this earth into a paradise and that then even the dead in the memorial tombs will arise. By foretelling that this good news of the established kingdom must first be preached, Jesus indicated urgency. And so Jehovah's witnesses must be urgent about preaching the good news, for the remaining time is reduced. Satan is working hard, for he knows that he has but a short period of time left. (Rev. 12:12) How much more so should Jesus' true followers be working extra hard, since they too know that the time left for preaching this good news of the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-12-01",
+            "publication_year": 1968,
+            "publication_month": 12,
+            "publication_day": 1,
+            "start_offset": 31390,
+            "end_offset": 35155,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7783",
+            "chunk_id": "1227693",
+            "chunk_index": 15,
+            "title": "What Is Your Religious Custom? \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7783/redirect?text=(John%203%3A16)%20With%20regard%20to%20faith%2C%20Jesus%20said%20to%20Martha%20at%20the%20time%20her%20brother%20Lazarus%20died%3A%20%22Your%20brother%20will%20rise.'%20Martha%20said%20to%20him%3A%20'I%20know%20he%20will%20rise%20",
+            "excerpt": "(John 3:16) With regard to faith, Jesus said to Martha at the time her brother Lazarus died: \"Your brother will rise.' Martha said to him: 'I know he will rise in the resurrection on the last day.' Jesus said to her: 'I am the resurrection and the life. He that exercises faith in me, even though he dies, will come to life; and everyone that is living and exercises faith in me will never die at all. Do you believe this?'\"\u2014John 11: 23-26. Lazarus was raised from the dead, and Jesus accomplished this wonderful miracle by the power of God before a great crowd. Jesus said to Martha at Lazarus' tomb: \"Did I not tell you that if you would believe you would see the glory of God?\" \"Therefore they took the stone away. Now Jesus raised his eyes heavenward and said: 'Father, I thank you that you have heard me. True, I knew that you always hear me; but on account of the crowd standing around I spoke, in order that they might believe that you sent me forth.' And when he had said these things, he\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-01-01",
+            "publication_year": 1966,
+            "publication_month": 1,
+            "publication_day": 1,
+            "start_offset": 51815,
+            "end_offset": 55628,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7793",
+            "chunk_id": "1227923",
+            "chunk_index": 25,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141966",
+            "url": "https://thewt.org/api/rag/article/7793/redirect?text=(Gen.%2044%3A1%2C%202)%20Joseph's%20brothers%20had%20not%20gone%20far%20when%20he%20told%20his%20servant%3A%20%22Get%20up!%20Chase%20after%20the%20men%20and%20be%20certain%20to%20overtake%20them%20and%20to%20say%20to%20them.%20Why",
+            "excerpt": "(Gen. 44:1, 2) Joseph's brothers had not gone far when he told his servant: \"Get up! Chase after the men and be certain to overtake them and to say to them. Why have you repaid bad for good? Is not this the thing that my master drinks from and by means of which he expertly reads omens? It is a bad deed you have committed.\" (Gen. 44:35) Joseph, acting from and by means of which he expertly reads omens,\" possibly in order to show the great value of this particular cup and thus heighten the seriousness of the event. When Joseph confronted his brothers, he continued with his subterfuge, asking them: \"Did you not know that such a man as I am can expertly read omens?\" (Gen. 44:15) Later, no longer able to control himself, Joseph revealed his true identity.\u2014Gen. 45:1-15. Hence, the cup was evidently all part of in a manner consistent with what he sought to achieve, told the man who was over his house what to say. He had him describe the cup as \"the thing that my master drinks the\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1966-07-15",
+            "publication_year": 1966,
+            "publication_month": 7,
+            "publication_day": 15,
+            "start_offset": 98971,
+            "end_offset": 102872,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial",
+              "United States"
+            ]
+          },
+          {
+            "article_id": "7913",
+            "chunk_id": "1230879",
+            "chunk_index": 4,
+            "title": "The Purpose Of \"The Watchtower\" \u2014 The Watchtower\u20141969",
+            "url": "https://thewt.org/api/rag/article/7913/redirect?text=So%20he%20turned%20his%20attention%20to%20his%20faithful%20followers%20for%20a%20harvesting%20work%20on%20earth.%20As%20Jesus%20showed%20in%20his%20parable%20of%20the%20sower%2C%20he%20himself%20is%20the%20sower%2C%20and%20h",
+            "excerpt": "So he turned his attention to his faithful followers for a harvesting work on earth. As Jesus showed in his parable of the sower, he himself is the sower, and he began to sow this seed at his first presence in the first century C.E. Then at the conclusion of this system of things he would do a harvesting work by means of his angels. (Matt. 13:36-43) This is in keeping with his promise that he would return and receive his followers to himself.\u2014John 14:2, 3. There is reason to believe, from Biblical parallels, such as Jesus' cleansing the temple three and a half years after his being anointed as King, that it was three and a half years after Jesus was installed as King, or in 1918, that Jesus in heaven turned his attention to the judging of his faithful followers who make up the spiritual temple. At that time he rewarded those sleeping in death with a resurrection to heavenly glory. As the apostle Paul foretold, when Christ returned then \"those who are dead in union with Christ will\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1969-08-15",
+            "publication_year": 1969,
+            "publication_month": 8,
+            "publication_day": 15,
+            "start_offset": 13596,
+            "end_offset": 17453,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.216,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.216
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "8327",
+            "chunk_id": "1229531",
+            "chunk_index": 20,
+            "title": "The Reason For This Magazine \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/8327/redirect?text=Sickness%2C%20suffering%20and%20death%20were%20not%20part%20of%20God's%20original%20purpose%20for%20humankind.%20His%20creation%2C%20upon%20completion%2C%20was%20%22very%20good.%22%20Regarding%20God's%20work%20the%20pr",
+            "excerpt": "Sickness, suffering and death were not part of God's original purpose for humankind. His creation, upon completion, was \"very good.\" Regarding God's work the prophet Moses wrote: \"The Rock, perfect is his activity, for all his ways are justice. A God of faithfulness . . . is he.\" When he created the first human pair and placed them in the garden of Eden, they enjoyed perfect health of mind and body, and all their inclinations were toward doing good.-Gen. 1:31; Deut. 32:4. What happened to bring about the sorry state in which their offspring, all humankind, finds itself today? Our first parents chose to disobey God and as a result, not only were they sentenced to death, but they also sindfulness on to their children, even as we read: \"Through one man sin entered into the world and death through sin, and thus death spread to all men because they had all sinned.\" Yes, Adam forfeited, not only his own right to life, but also the right to life of all his offspring; for how could his\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-06-08",
+            "publication_year": 1968,
+            "publication_month": 6,
+            "publication_day": 8,
+            "start_offset": 77181,
+            "end_offset": 81076,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          },
+          {
+            "article_id": "7854",
+            "chunk_id": "1229426",
+            "chunk_index": 23,
+            "title": "April 8, 1968 \u2014 Awake!\u20141968",
+            "url": "https://thewt.org/api/rag/article/7854/redirect?text=The%20165-ton%20Mountbatten-class%20hovercraft%20had%20a%20successful%20launching%20at%20the%20Isle%20of%20Wight%20in%20the%20early%20part%20of%20February.%20The%20first%20sea%20trials%20were%20made%20in%20heavy%20",
+            "excerpt": "The 165-ton Mountbatten-class hovercraft had a successful launching at the Isle of Wight in the early part of February. The first sea trials were made in heavy winds and six-foot waves. The sight of the huge craft\u2014130 feet long and nearly 50 feet high\u2014speeding across choppy seas at some 60 knots viewers a thrill. In August it is scheduled to start on regular service across the English Channel between Dover and Boulogne. The craft can carry 254 passengers and 30 cars. Hipples in Church Many clergymen have catered to the hippies and their conga drums. At Glide Methodist Memorial Church in downtown San Francisco, hippies beat their conga drums and shouted foultter obscenities during the Sunday worship service. They were protesting what they called the \"hypocrisy of the church.\" They said they want all churches open 24 hours a day for meditation, music, dancing and eating. However, when the minister was asked for comment regarding what went on in his church, he merely stat ed: \"The\u2026",
+            "section": "Magazines",
+            "language": "en",
+            "published_at": "1968-04-08",
+            "publication_year": 1968,
+            "publication_month": 4,
+            "publication_day": 8,
+            "start_offset": 88503,
+            "end_offset": 92416,
+            "offsets_trusted": true,
+            "offset_recovery_method": "normalized_exact",
+            "score": 1.215,
+            "scores": {
+              "vector": 0,
+              "phrase": 1,
+              "boost": 0,
+              "final": 1.215
+            },
+            "matched_terms": [
+              "memorial"
+            ],
+            "matched_phrases": [
+              "Memorial"
+            ]
+          }
+        ],
+        "result_count": 25,
+        "has_more": true
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 10
+  }
+]

@@ -1,0 +1,271 @@
+{
+  "frozen_utc": "2026-12-13T15:29:32Z",
+  "model_version": "v7.0-R8",
+  "ensemble_m": 40,
+  "sy2025_actuals": {
+    "P_rep": 1249518.0,
+    "B": 23848.0,
+    "M": 2377763.0,
+    "C": 11803.0,
+    "H_est": 5270
+  },
+  "hall_mapping": {
+    "us_congs_scraped": 11753,
+    "us_halls_scraped": 5248,
+    "us_groups_scraped": 340,
+    "english_congs_scraped": 7560,
+    "spanish_congs_scraped": 3326,
+    "other_lang_congs_scraped": 867,
+    "congs_per_hall": 2.2395,
+    "scrape_complete": true,
+    "pending_tiles": 0
+  },
+  "branches": {
+    "LB-1": {
+      "years": {
+        "2026": {
+          "P_rep_anchored": 1246707,
+          "P_rep_p10_p90": [
+            1245152,
+            1247946
+          ],
+          "P_rep_yoy_pct": -0.22,
+          "B_endog": 24290,
+          "B_p10_p90": [
+            24174,
+            24407
+          ],
+          "B_yoy_pct": 1.85,
+          "M_anchored": 2371684,
+          "M_p10_p90": [
+            2370372,
+            2372809
+          ],
+          "M_yoy_pct": -0.26,
+          "C_anchored": 11526,
+          "C_p10_p90": [
+            11385,
+            11665
+          ],
+          "C_yoy_delta": -277,
+          "C_rural_anchored": 1196,
+          "C_rural_p10_p90": [
+            1085,
+            1327
+          ],
+          "C_sub_urb_anchored": 10330,
+          "H_physical_est": 5147,
+          "H_p10_p90": [
+            5084,
+            5209
+          ]
+        },
+        "2027": {
+          "P_rep_anchored": 1243158,
+          "P_rep_p10_p90": [
+            1240478,
+            1246040
+          ],
+          "P_rep_yoy_pct": -0.28,
+          "B_endog": 23884,
+          "B_p10_p90": [
+            23745,
+            24016
+          ],
+          "B_yoy_pct": -1.67,
+          "M_anchored": 2364914,
+          "M_p10_p90": [
+            2362605,
+            2367353
+          ],
+          "M_yoy_pct": -0.29,
+          "C_anchored": 11236,
+          "C_p10_p90": [
+            11063,
+            11414
+          ],
+          "C_yoy_delta": -289,
+          "C_rural_anchored": 1067,
+          "C_rural_p10_p90": [
+            949,
+            1175
+          ],
+          "C_sub_urb_anchored": 10169,
+          "H_physical_est": 5017,
+          "H_p10_p90": [
+            4940,
+            5097
+          ]
+        },
+        "2028": {
+          "P_rep_anchored": 1239178,
+          "P_rep_p10_p90": [
+            1235693,
+            1243018
+          ],
+          "P_rep_yoy_pct": -0.32,
+          "B_endog": 23477,
+          "B_p10_p90": [
+            23313,
+            23637
+          ],
+          "B_yoy_pct": -1.71,
+          "M_anchored": 2357739,
+          "M_p10_p90": [
+            2354594,
+            2361140
+          ],
+          "M_yoy_pct": -0.3,
+          "C_anchored": 11010,
+          "C_p10_p90": [
+            10845,
+            11163
+          ],
+          "C_yoy_delta": -226,
+          "C_rural_anchored": 965,
+          "C_rural_p10_p90": [
+            845,
+            1082
+          ],
+          "C_sub_urb_anchored": 10045,
+          "H_physical_est": 4916,
+          "H_p10_p90": [
+            4843,
+            4985
+          ]
+        }
+      },
+      "vs_2025_to_2036": {
+        "P_rep_pct": -4.5,
+        "E1_pct": -9.2,
+        "J_full_pct": -13.7,
+        "C_pct": -19.0,
+        "C_delta_from_2025": -2238,
+        "C_rural_pct": -63.2
+      }
+    },
+    "LB-2": {
+      "years": {
+        "2026": {
+          "P_rep_anchored": 1237974,
+          "P_rep_p10_p90": [
+            1236420,
+            1239256
+          ],
+          "P_rep_yoy_pct": -0.92,
+          "B_endog": 21291,
+          "B_p10_p90": [
+            21182,
+            21400
+          ],
+          "B_yoy_pct": -10.72,
+          "M_anchored": 2363626,
+          "M_p10_p90": [
+            2362266,
+            2364790
+          ],
+          "M_yoy_pct": -0.59,
+          "C_anchored": 11509,
+          "C_p10_p90": [
+            11374,
+            11633
+          ],
+          "C_yoy_delta": -294,
+          "C_rural_anchored": 1183,
+          "C_rural_p10_p90": [
+            1069,
+            1299
+          ],
+          "C_sub_urb_anchored": 10326,
+          "H_physical_est": 5139,
+          "H_p10_p90": [
+            5079,
+            5194
+          ]
+        },
+        "2027": {
+          "P_rep_anchored": 1223136,
+          "P_rep_p10_p90": [
+            1220606,
+            1225837
+          ],
+          "P_rep_yoy_pct": -1.2,
+          "B_endog": 18377,
+          "B_p10_p90": [
+            18259,
+            18496
+          ],
+          "B_yoy_pct": -13.69,
+          "M_anchored": 2346262,
+          "M_p10_p90": [
+            2344133,
+            2348684
+          ],
+          "M_yoy_pct": -0.73,
+          "C_anchored": 11192,
+          "C_p10_p90": [
+            11023,
+            11390
+          ],
+          "C_yoy_delta": -317,
+          "C_rural_anchored": 1034,
+          "C_rural_p10_p90": [
+            916,
+            1154
+          ],
+          "C_sub_urb_anchored": 10158,
+          "H_physical_est": 4997,
+          "H_p10_p90": [
+            4922,
+            5086
+          ]
+        },
+        "2028": {
+          "P_rep_anchored": 1205473,
+          "P_rep_p10_p90": [
+            1201497,
+            1209349
+          ],
+          "P_rep_yoy_pct": -1.44,
+          "B_endog": 15841,
+          "B_p10_p90": [
+            15712,
+            15966
+          ],
+          "B_yoy_pct": -13.8,
+          "M_anchored": 2326147,
+          "M_p10_p90": [
+            2322643,
+            2329540
+          ],
+          "M_yoy_pct": -0.86,
+          "C_anchored": 10939,
+          "C_p10_p90": [
+            10730,
+            11114
+          ],
+          "C_yoy_delta": -252,
+          "C_rural_anchored": 908,
+          "C_rural_p10_p90": [
+            780,
+            1014
+          ],
+          "C_sub_urb_anchored": 10032,
+          "H_physical_est": 4885,
+          "H_p10_p90": [
+            4791,
+            4963
+          ]
+        }
+      },
+      "vs_2025_to_2036": {
+        "P_rep_pct": -19.9,
+        "E1_pct": -31.3,
+        "J_full_pct": -35.2,
+        "C_pct": -25.6,
+        "C_delta_from_2025": -3016,
+        "C_rural_pct": -76.8
+      }
+    }
+  }
+}
