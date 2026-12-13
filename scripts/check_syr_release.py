@@ -80,31 +80,90 @@ def _load_hermes_env() -> Dict[str, str]:
     return vals
 
 
-def _notify(title: str, body: str) -> None:
-    # 1. Desktop notification (best-effort)
+def _notify(title: str, body: str, summary_file: Optional[Path] = None) -> None:
+    # 1. Hermes CLI (Telegram + Signal — matches run_quadmonthly_audit.sh)
+    hermes_bin = shutil.which("hermes") or str(Path.home() / ".local" / "bin" / "hermes")
+    sent_hermes = False
+    if Path(hermes_bin).exists():
+        tmp_msg = summary_file
+        created_tmp = False
+        if tmp_msg is None:
+            tmp_msg = Path("/tmp/jw_syr_alert.txt")
+            tmp_msg.write_text(f"{title}\n\n{body}\n", encoding="utf-8")
+            created_tmp = True
+        for channel in ("telegram", "signal"):
+            try:
+                res = subprocess.run(
+                    [hermes_bin, "send", "--to", channel, "--subject", title, "--file", str(tmp_msg)],
+                    check=False, timeout=30, capture_output=True, text=True,
+                )
+                if res.returncode == 0:
+                    sent_hermes = True
+            except Exception as exc:
+                print(f"Hermes {channel} notify failed: {exc}", file=sys.stderr)
+        if created_tmp and tmp_msg.exists():
+            tmp_msg.unlink(missing_ok=True)
+
+    # 2. Desktop notification (best-effort)
     if shutil.which("notify-send"):
         try:
             subprocess.run(["notify-send", "-u", "normal", title, body], check=False, timeout=5)
         except Exception:
             pass
 
-    # 2. Telegram notification if configured in ~/.hermes/.env (best-effort)
-    env = _load_hermes_env()
-    token = env.get("TELEGRAM_BOT_TOKEN") or os.environ.get("TELEGRAM_BOT_TOKEN", "")
-    chat_id = (
-        env.get("TELEGRAM_CHAT_ID")
-        or env.get("TELEGRAM_HOME_CHANNEL")
-        or env.get("TELEGRAM_ALLOWED_USERS", "").split(",")[0].strip()
-    )
-    if token and chat_id:
-        try:
-            url = f"https://api.telegram.org/bot{token}/sendMessage"
-            payload = urllib.parse.urlencode({"chat_id": chat_id, "text": f"{title}\n\n{body}"}).encode("utf-8")
-            req = urllib.request.Request(url, data=payload, method="POST")
-            with urllib.request.urlopen(req, timeout=15):
-                pass
-        except Exception as exc:
-            print(f"Telegram notify skipped/failed: {exc}", file=sys.stderr)
+    # 3. Direct Telegram fallback if Hermes CLI did not succeed
+    if not sent_hermes:
+        env = _load_hermes_env()
+        token = env.get("TELEGRAM_BOT_TOKEN") or os.environ.get("TELEGRAM_BOT_TOKEN", "")
+        chat_id = (
+            env.get("TELEGRAM_CHAT_ID")
+            or env.get("TELEGRAM_HOME_CHANNEL")
+            or env.get("TELEGRAM_ALLOWED_USERS", "").split(",")[0].strip()
+        )
+        if token and chat_id:
+            try:
+                url = f"https://api.telegram.org/bot{token}/sendMessage"
+                payload = urllib.parse.urlencode({"chat_id": chat_id, "text": f"{title}\n\n{body}"}).encode("utf-8")
+                req = urllib.request.Request(url, data=payload, method="POST")
+                with urllib.request.urlopen(req, timeout=15):
+                    pass
+            except Exception as exc:
+                print(f"Telegram fallback notify skipped/failed: {exc}", file=sys.stderr)
+
+
+def _run_model_and_sync(year: int) -> str:
+    """Run model + render docs + push to GitHub after SYR release detection."""
+    lines = []
+    try:
+        r1 = subprocess.run(
+            [sys.executable, str(PROJECT_DIR / "scripts" / "run_model.py")],
+            cwd=str(PROJECT_DIR), check=False, timeout=900, capture_output=True, text=True,
+        )
+        lines.append(f"run_model.py: exit={r1.returncode}")
+        if r1.returncode == 0:
+            r2 = subprocess.run(
+                [sys.executable, str(PROJECT_DIR / "scripts" / "render_docs.py")],
+                cwd=str(PROJECT_DIR), check=False, timeout=120, capture_output=True, text=True,
+            )
+            lines.append(f"render_docs.py: exit={r2.returncode}")
+            # Extract key LB-1/LB-2 lines from stdout
+            for ln in r1.stdout.splitlines():
+                if "LB-1" in ln or "LB-2" in ln:
+                    lines.append("  " + ln.strip())
+    except Exception as exc:
+        lines.append(f"model run error: {exc}")
+
+    try:
+        rg = subprocess.run(
+            [str(PROJECT_DIR / "scripts" / "sync_github.sh"), f"SY{year} release detected + automated model run"],
+            cwd=str(PROJECT_DIR), check=False, timeout=120, capture_output=True, text=True,
+        )
+        git_msg = (rg.stdout or rg.stderr or "").strip().splitlines()[-1:] or [f"exit={rg.returncode}"]
+        lines.append(f"GitHub sync: {git_msg[0]} (exit={rg.returncode})")
+    except Exception as exc:
+        lines.append(f"GitHub sync error: {exc}")
+
+    return "\n".join(lines)
 
 
 def _download_api_files(pub_code: str, payload: Dict[str, Any], out_dir: Path) -> List[str]:
@@ -233,11 +292,20 @@ def main() -> int:
             if result.get("matches"):
                 for m in result["matches"]:
                     details.append(f"RSS item: {m['title']} ({m['link']})")
-            details.append("Next step: Parse actuals and compare against us-jw-demographics-forecast model.")
+            details.append("Running model pipeline (run_model.py + render_docs.py) and syncing GitHub now...")
             body = "\n".join(details)
-            (out_dir / "RELEASE_ALERT.md").write_text(f"# {title}\n\n{body}\n", encoding="utf-8")
-            _notify(title, body)
+            alert_file = out_dir / "RELEASE_ALERT.md"
+            alert_file.write_text(f"# {title}\n\n{body}\n", encoding="utf-8")
+            _notify(title, body, summary_file=alert_file)
             print(f"[RELEASE DETECTED] {title}\n{body}", flush=True)
+
+            # Automatically run model, regenerate docs, push to GitHub, and send completion alert via Hermes
+            run_report = _run_model_and_sync(args.year)
+            done_title = f"JW SY{args.year} Model Run & GitHub Sync Complete"
+            done_file = out_dir / "MODEL_RUN_REPORT.md"
+            done_file.write_text(f"# {done_title}\n\n{run_report}\n", encoding="utf-8")
+            _notify(done_title, run_report, summary_file=done_file)
+            print(f"[PIPELINE DONE]\n{run_report}", flush=True)
         else:
             print(f"[ALREADY DETECTED] SYR {args.year} via {args.source}", flush=True)
     else:

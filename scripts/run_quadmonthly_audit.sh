@@ -32,7 +32,19 @@ sqlite3 "$DB" "DELETE FROM jw_scrape_tiles; DELETE FROM jw_congregations; DELETE
 python3 "$ROOT/scripts/scrape_jw_halls_us.py"
 python3 "$ROOT/scripts/check_model_vs_snapshot.py" --date "$SNAP_DATE"
 
+# Sync updated SQLite + snapshot reports to GitHub
+GIT_STATUS="skipped"
+if "$ROOT/scripts/sync_github.sh" "Automated U.S. hall snapshot (${SNAP_DATE}, ${SOURCE_TAG})"; then
+    GIT_STATUS="pushed to origin/main"
+else
+    GIT_STATUS="committed locally (push failed — check git credentials)"
+fi
+
 SUMMARY_FILE="$ROOT/outputs/snapshots/${SNAP_DATE}_summary.txt"
+if [[ -f "$SUMMARY_FILE" ]]; then
+    echo "" >> "$SUMMARY_FILE"
+    echo "GitHub sync: ${GIT_STATUS}" >> "$SUMMARY_FILE"
+fi
 SUBJECT="JW U.S. Snapshot ${SNAP_DATE} (${SOURCE_TAG})"
 
 if command -v hermes >/dev/null 2>&1 && [[ -f "$SUMMARY_FILE" ]]; then
