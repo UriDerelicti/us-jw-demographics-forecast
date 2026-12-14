@@ -1,31 +1,28 @@
-# The U.S. Isn't One Branch — It's Two: How Spanish Demographics Hide the Rapid Aging & Rural Collapse of English Congregations
+# The Two Branches Inside the U.S.: Historical Segregation, Modern English vs. Spanish Split, and Why Rural English Congregations Are Collapsing Faster Than the Headline Numbers Show
 
-When people look at Watchtower's annual U.S. Service Year report (`1.25M` publishers, `11,803` congregations), it's easy to assume the U.S. is one uniform population moving together. After pulling all **`11,753` live U.S. congregations (`5,248` physical Kingdom Halls)** from `hub.jw.org`, all **`506` scheduled `2027` regional conventions**, and breaking down the **Pew `2023–24` Religious Landscape Study (`RLS-III`) microdata**, a much sharper picture emerges:
+From 1921 to about 1970, there were effectively two parallel structures in the USA — one for whites and the other originally called the **"Colored Branch"** — with separate conventions, congregations, and, most importantly, Kingdom Halls. It was done to protect property and avoid local friction. The segregated arrangement was finally closed when it became untenable — the Civil Rights Act had passed and most everyone else had done away with segregation.
+
+* **`1921` — Formally Created:** *The Watchtower*, December 15, 1921 announced:
+  > *"After prayerful consideration and consultation with a number of the colored brethren, a four-day convention was recently held in New York, at which time it was determined to organize a colored branch of the Society. This has been done, and Brother T. E. Banks, of Cincinnati, has been appointed to the position..."*
+* **`1921–1931` (Last listed in `1932 Yearbook`, p. 64):** Operated as its own separate **"Colored Branch"** (listed in annual reports right alongside foreign branches like South America and Australasia). The `1932 Yearbook` (p. 64) explicitly noted:
+  > *"When our Colored brethren were made a separate branch there was considerable objection on the part of some, these having the thought that the Colored or Negro race was being pushed aside."*
+* **`1932–1933` — Folded Back Into Brooklyn Headquarters Reporting:** By the `1933 Yearbook`, the separate `"Colored Branch"` heading was dropped and the `"38 organized companies"` were reporting directly to Brooklyn headquarters again.
+* **`1933–late 1960s` — Separate Segregated Circuits & District #7:** Even after the formal "Colored Branch" title ended in `1932`, Watchtower kept Black congregations administratively segregated in the South for another ~35 years — for example, the August 1948 *Informant* established **"District #7"**, *"composed of the 12 colored circuits in the South"* (and in the very next sentence announced: *"A complete Spanish circuit is also being formed..."*). Those segregated southern circuits and halls were finally phased out and integrated after the Civil Rights Act (`~1965–1970`).
+
+*(The YouTube channel **Watchtower History** has a good series on this.)*
+
+I mention this because the data on congregations reveals that there are, in some sense, **two USA branches today** — a Spanish one and an English one (with some "vanity" foreign-language groups).
+
+The relevance comes up when looking at the collapse of the organization. Currently the U.S. congregation count isn't down by much this year. When a congregation closes, people are lost — and recruiting one replacement publisher costs, in an absolute sense, more than the building does. It makes sense to not unnecessarily close congregations right now when people are already being lost due to all the recent policy/doctrinal changes (direction from governments rather than God). The current congregation closures are likely from congregations that actually collapsed and couldn't carry on anymore.
 
 **The United States effectively operates as two demographically separate branches under one statistical roof — and the younger Spanish side is masking how fast the older, rural English side is hollowing out.**
 
----
-
-## 1. Historical Precedent: Parallel Structures Inside the U.S. Branch
-
-Running parallel sub-structures inside the U.S. isn't new for Watchtower.
-
-From the **1930s through the mid-to-late 1960s**, across the American South and border states, Watchtower operated **segregated ("colored" and white) congregations ("companies"), circuits, districts, and separate Kingdom Halls**. Even the *1946 Yearbook* broke out "Negro members" separately for the 1945 Annual Meeting, and earlier Watchtower leadership justified racial separation (going all the way back to Russell's 1914 Photo-Drama gallery segregation) on pragmatic grounds — protecting property, avoiding local legal/social friction, and preventing white attendance from dropping. Black publishers were routinely barred from white Kingdom Halls and had to fund and maintain separate facilities.
-
-That parallel system lasted for decades until post-Civil Rights Act changes (`~1965–1970`) made maintaining separate racial circuits untenable, and Watchtower finally integrated them.
-
----
-
-## 2. Today's Two-Branch Split: Spanish vs. English (+ Niche Foreign-Language Projects)
-
-Today's division is linguistic rather than racial, but administratively it creates the exact same silo effect — separate congregations, separate elder bodies, separate circuits, and separate conventions:
-
-* **The English Sub-Branch:** **`7,560` congregations (`64.3%`)**, plus **`867` other-language congregations (`7.4%`)** and **`340` language groups** across `57` languages. Many of those smaller foreign-language projects (outside large metro immigrant pockets like Haitian Creole or Tagalog) are largely staffed and propped up by English-speaking pioneers — and for conventions, **`98.5%`** (`64` of `65`) of those non-English/non-Spanish conventions are tucked inside JW-owned Assembly Halls.
+* **The English Sub-Branch:** **`7,560` congregations (`64.3%`)**, plus **`867` other-language congregations (`7.4%`)** and **`340` language groups** across `57` languages. Many of those smaller foreign-language projects (outside large metro immigrant pockets like Haitian Creole or Tagalog) are largely staffed and propped up by English-speaking pioneers — and for `2027` conventions, **`98.5%`** (`64` of `65`) of those non-English/non-Spanish conventions are tucked inside JW-owned Assembly Halls.
 * **The Spanish Sub-Branch:** **`3,326` congregations (`28.3%`)** — heavily concentrated (`61.6%`) in just **5 states** (`CA 766`, `TX 575`, `FL 437`, `NY 157`, `IL 114`). In Texas, Spanish congregations actually **outnumber English** (`49.0%` vs. `47.3%`). For `2027` conventions, Spanish accounts for **`31.6%`** (`160` of `506`) of all U.S. regional conventions (`20.8` congs/convention vs. `26.9` for English), with **`68.8%`** held in JW-owned Assembly Halls.
 
 ---
 
-## 3. How Compositional Masking Hides the English Demographic Cliff
+## How Compositional Masking Hides the English Demographic Cliff
 
 When you pool the entire U.S. together in Pew `2023–24` `RLS-III` (`N = 36,908`), U.S. JWs look moderately old (`35.0%` aged `64+`). **Split Hispanic vs. Non-Hispanic JWs, and the illusion disappears immediately:**
 
@@ -45,7 +42,7 @@ Look at what that means:
 
 ---
 
-## 4. Real Estate Confirms It: English-Only America Is Already Hollowed Out
+## Real Estate Confirms It: English-Only America Is Already Hollowed Out
 
 English and Spanish don't mostly own separate buildings — **`40.1%` of all U.S. Kingdom Halls (`2,104` halls) are shared English + Spanish buildings**, and those shared halls are doing all the heavy lifting on Watchtower's utilization metrics:
 
@@ -63,7 +60,7 @@ And when you zoom into individual states, the metro vs. rural split is stark:
 
 ---
 
-## 5. Why Congregations Are Closing Slowly Right Now — And Why Those Closures Matter More
+## Why Congregations Are Closing Slowly Right Now — And Why Those Closures Matter More
 
 Our `Dec 2026` live scrape found **`11,753`** U.S. congregations vs. `11,803` in `SY2025` — a net drop of only **`-50` (`-0.42%`)**, much slower than the aggressive 2016–2019 hall-consolidation wave (`~-550/yr`).
 
