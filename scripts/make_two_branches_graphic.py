@@ -113,7 +113,7 @@ SVG = """<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" view
 
   <!-- Panel 1 Key Takeaway Box -->
   <rect x="72" y="538" width="688" height="28" rx="6" fill="#0f172a"/>
-  <text x="86" y="557" class="font sublabel" style="fill:#cbd5e1;">Takeaway: Hispanic JWs cushion the U.S. age curve via younger baseline &amp; immigration — not higher retention.</text>
+  <text x="86" y="557" class="font sublabel" style="fill:#cbd5e1;">Takeaway: Hispanic JWs cushion the U.S. age curve via younger age &amp; immigration, not higher retention.</text>
 
   <!-- ================= PANEL 2 (TOP RIGHT): HALL UTILIZATION ================= -->
   <g filter="url(#shadow)">
