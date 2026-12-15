@@ -1,0 +1,6 @@
+JW U.S. Congregation Snapshot (2026-12-15)
+Status: WATCH: closure rate <= 0.75%/yr (favors LB-1 / falsifies rapid stress)
+U.S. Congregations: 11,753 (EN: 7,560 | ES: 3,326 | Other: 867)
+Physical Halls: 5,247 (2.24 congs/hall) | Groups: 334
+Model Envelope (2026-12-15): LB-1=11,442 | LB-2=11,417 | Diff vs LB-2=+336
+Diff vs 2026-12-13: +0 added / -0 closed (net +0, +0.00%/yr) | Halls closed: 1

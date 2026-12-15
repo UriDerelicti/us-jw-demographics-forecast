@@ -1,0 +1,130 @@
+{
+  "snapshot_month": "2026-12",
+  "completed_utc": "2026-12-15T04:34:12Z",
+  "total_halls": 56525,
+  "total_congregations": 101349,
+  "total_groups": 4645,
+  "private_home_congs": 638,
+  "unique_languages": 595,
+  "congs_per_hall": 1.793,
+  "single_cong_halls": 32491,
+  "single_cong_halls_pct": 57.48,
+  "tile_errors": 0,
+  "top_25_languages": [
+    {
+      "language": "Spanish",
+      "congregations": 28740
+    },
+    {
+      "language": "English",
+      "congregations": 14243
+    },
+    {
+      "language": "Portuguese (Brazil)",
+      "congregations": 12196
+    },
+    {
+      "language": "Japanese",
+      "congregations": 2727
+    },
+    {
+      "language": "Italian",
+      "congregations": 2484
+    },
+    {
+      "language": "French",
+      "congregations": 2469
+    },
+    {
+      "language": "Chichewa",
+      "congregations": 2430
+    },
+    {
+      "language": "Cibemba",
+      "congregations": 2119
+    },
+    {
+      "language": "German",
+      "congregations": 1591
+    },
+    {
+      "language": "Tagalog",
+      "congregations": 1565
+    },
+    {
+      "language": "Pidgin (West Africa)",
+      "congregations": 1318
+    },
+    {
+      "language": "Polish",
+      "congregations": 1304
+    },
+    {
+      "language": "Cebuano",
+      "congregations": 1244
+    },
+    {
+      "language": "Russian",
+      "congregations": 1210
+    },
+    {
+      "language": "Korean",
+      "congregations": 1198
+    },
+    {
+      "language": "Igbo",
+      "congregations": 980
+    },
+    {
+      "language": "Portuguese (Portugal)",
+      "congregations": 906
+    },
+    {
+      "language": "Yoruba",
+      "congregations": 844
+    },
+    {
+      "language": "Romanian",
+      "congregations": 801
+    },
+    {
+      "language": "Lingala",
+      "congregations": 665
+    },
+    {
+      "language": "Cinyanja",
+      "congregations": 642
+    },
+    {
+      "language": "Swahili",
+      "congregations": 619
+    },
+    {
+      "language": "Shona",
+      "congregations": 573
+    },
+    {
+      "language": "Ukrainian",
+      "congregations": 572
+    },
+    {
+      "language": "Iloko",
+      "congregations": 548
+    }
+  ],
+  "monthly_history": [
+    {
+      "snapshot_month": "2026-12",
+      "completed_utc": "2026-12-15T04:34:12Z",
+      "total_halls": 56525,
+      "total_congregations": 101349,
+      "total_groups": 4645,
+      "private_home_congs": 638,
+      "unique_languages": 595,
+      "congs_per_hall": 1.793,
+      "single_cong_halls": 32491,
+      "tile_errors": 0,
+      "elapsed_sec": 101857.2
+    }
+  ]
+}
