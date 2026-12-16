@@ -18,6 +18,8 @@ import sqlite3
 from datetime import date, datetime, timezone
 from pathlib import Path
 
+from build_risk_tranches import build_tranches
+
 ROOT = Path("/home/rumple/projects/us-jw-demographics-forecast")
 DB_PATH = ROOT / "data" / "us_watchtower_panel_1950_2025.sqlite"
 PREREG_PATH = ROOT / "outputs" / "preregistered_2026_2028.json"
@@ -62,6 +64,17 @@ def init_snapshot_tables(conn: sqlite3.Connection) -> None:
             model_lb1_interp REAL,
             model_lb2_interp REAL,
             status_flag TEXT
+        );
+        CREATE TABLE IF NOT EXISTS jw_tranche_snapshots (
+            snapshot_date TEXT NOT NULL,
+            tranche TEXT NOT NULL,
+            tranche_label TEXT NOT NULL,
+            congregations INTEGER NOT NULL,
+            unique_halls INTEGER NOT NULL,
+            rust_aging_congs INTEGER NOT NULL,
+            prev_congs INTEGER,
+            net_delta INTEGER,
+            PRIMARY KEY (snapshot_date, tranche)
         );
     """)
     conn.commit()
@@ -180,6 +193,25 @@ def main() -> None:
     else:
         flag = "BASELINE_RECORDED"
 
+    # Rebuild T1-T7 operational-failure risk tranches & archive per-tranche counts/deltas
+    tranche_rows = build_tranches(conn)
+    prev_tranches = {}
+    if prev_date:
+        prev_tranches = dict(conn.execute(
+            "SELECT tranche, congregations FROM jw_tranche_snapshots WHERE snapshot_date=?",
+            (prev_date,),
+        ).fetchall())
+    tranche_report = []
+    for r in tranche_rows:
+        t_code, t_lbl, _tier, t_congs, t_pct, t_halls, t_rust, _rpct, _nn, _u = r
+        p_c = prev_tranches.get(t_code)
+        t_delta = (t_congs - p_c) if p_c is not None else None
+        conn.execute(
+            "INSERT OR REPLACE INTO jw_tranche_snapshots VALUES (?,?,?,?,?,?,?,?)",
+            (snap_date, t_code, t_lbl, t_congs, t_halls, t_rust, p_c, t_delta),
+        )
+        tranche_report.append((t_code, t_lbl, t_congs, t_pct, t_halls, t_rust, t_delta))
+
     conn.execute("""
         INSERT OR REPLACE INTO jw_snapshot_summary VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
     """, (
@@ -203,8 +235,22 @@ def main() -> None:
         summary_lines.append(
             f"Diff vs {prev_date}: +{added} added / -{closed} closed (net {net_d:+d}, {ann_pct:+.2f}%/yr) | Halls closed: {closed_halls}"
         )
+    summary_lines.append("Risk Tranches (T1-T7):")
+    for t_code, t_lbl, t_congs, t_pct, t_halls, t_rust, t_delta in tranche_report:
+        d_str = f" (Δ {t_delta:+d})" if t_delta is not None else ""
+        summary_lines.append(f"  {t_code}: {t_congs:,}{d_str} | {t_lbl} [Rust/Midwest={t_rust}]")
     summary_txt = "\n".join(summary_lines) + "\n"
     (SNAP_DIR / f"{snap_date}_summary.txt").write_text(summary_txt, encoding="utf-8")
+
+    tranche_md_rows = [
+        "| Tranche | Description | Congs (% U.S.) | Halls | Rust/Midwest | Net Δ vs. Prev |",
+        "| :---: | :--- | :---: | :---: | :---: | :---: |",
+    ]
+    for t_code, t_lbl, t_congs, t_pct, t_halls, t_rust, t_delta in tranche_report:
+        d_str = f"`{t_delta:+d}`" if t_delta is not None else "*(baseline)*"
+        tranche_md_rows.append(
+            f"| **`{t_code}`** | {t_lbl} | `{t_congs:,}` (`{t_pct:.1f}%`) | `{t_halls:,}` | `{t_rust:,}` | {d_str} |"
+        )
 
     md_txt = f"""# U.S. JW Congregation Snapshot Validation — `{snap_date}`
 
@@ -219,6 +265,9 @@ def main() -> None:
 | U.S. Language Groups | `{us_groups:,}` | Excluded from `C` |
 | Model `LB-1` Interpolated `C` | `{lb1_c:,.1f}` | Gap: `{us_congs - lb1_c:+,.1f}` |
 | Model `LB-2` Interpolated `C` | `{lb2_c:,.1f}` | Gap: `{us_congs - lb2_c:+,.1f}` |
+
+### Operational-Failure Risk Tranches (`T1`–`T7`)
+{chr(10).join(tranche_md_rows)}
 """
     if prev_date:
         md_txt += f"\n### Diff vs. Previous Snapshot (`{prev_date}`)\n- Added: `{added}` | Closed: `{closed}` | Net Δ: `{net_d:+d}` (`{ann_pct:+.2f}%/yr`) | Physical Halls Closed: `{closed_halls}`\n"

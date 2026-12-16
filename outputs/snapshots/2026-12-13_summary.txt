@@ -1,5 +1,13 @@
 JW U.S. Congregation Snapshot (2026-12-13)
 Status: BASELINE_RECORDED
 U.S. Congregations: 11,753 (EN: 7,560 | ES: 3,326 | Other: 867)
-Physical Halls: 5,248 (2.24 congs/hall) | Groups: 340
+Physical Halls: 5,247 (2.24 congs/hall) | Groups: 334
 Model Envelope (2026-12-13): LB-1=11,443 | LB-2=11,419 | Diff vs LB-2=+334
+Risk Tranches (T1-T7):
+  T1: 1,400 | English Rural Standalone (>=10mi, 1/hall) [Rust/Midwest=596]
+  T2: 385 | English Suburban Standalone (<10mi, 1/hall) [Rust/Midwest=148]
+  T3: 1,051 | English Rural Shared (>=10mi, 2+/hall) [Rust/Midwest=219]
+  T4: 4,724 | English Metro/Suburban Shared (<10mi, 2+/hall) [Rust/Midwest=758]
+  T5: 606 | Spanish Rural or Standalone [Rust/Midwest=77]
+  T6: 2,720 | Spanish Metro/Suburban Shared [Rust/Midwest=172]
+  T7: 867 | Other 57 Languages (Niche/Foreign) [Rust/Midwest=85]
