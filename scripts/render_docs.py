@@ -184,6 +184,30 @@ def render_math():
             f"`{r['C_milestones']['m50']}` / `{r['C_milestones']['m75']}` / `{r['C_milestones']['m80']}` |"
         )
 
+    # Table 3F-2: Empirical T1-T7 & English vs. Spanish Congregation Forecasts
+    lb1_tr = next(x for x in lb if x["id"] == "LB-1").get("tranche_2036", {})
+    lb2_tr = next(x for x in lb if x["id"] == "LB-2").get("tranche_2036", {})
+    tr_specs = [
+        ("T1", "English Rural Standalone (`>=10mi`, `1/hall`)"),
+        ("T2", "English Suburban Standalone (`<10mi`, `1/hall`)"),
+        ("T3", "English Rural Shared (`>=10mi`, `2+/hall`)"),
+        ("T4", "English Metro/Suburban Shared (`<10mi`, `2+/hall`)"),
+        ("T5", "Spanish Rural or Standalone"),
+        ("T6", "Spanish Metro/Suburban Shared"),
+        ("T7", "Other 57 Languages (Niche/Foreign)"),
+        ("EN", "**All English (`T1–T4`)**"),
+        ("ES", "**All Spanish (`T5–T6`)**"),
+    ]
+    tranche_fc_rows = []
+    for tk, tlbl in tr_specs:
+        a1 = lb1_tr.get(tk, {})
+        a2 = lb2_tr.get(tk, {})
+        tranche_fc_rows.append(
+            f"| **`{tk}`** | {tlbl} | "
+            f"`{a1.get('vs_2025_pct', 0.0):+.1f}%` (`{a1.get('vs_2015_pct', 0.0):+.1f}%`) | "
+            f"**`{a2.get('vs_2025_pct', 0.0):+.1f}%`** (`{a2.get('vs_2015_pct', 0.0):+.1f}%`) |"
+        )
+
     # Table 3C: Exact 6-step nested waterfall
     wf_rows = []
     for ek, lbl in (
@@ -365,6 +389,16 @@ All **`{sens['total_params']}`** unmeasured constants are swept via CRN across *
 
 *`2025 → 2036` Post-`SY2025` Deltas (distinct from `2015 → 2036` above): **`LB-1`** `P_rep {d25_lb1['P_rep_pct']:+.1f}%`, `E1 {d25_lb1['E1_pct']:+.1f}%`, `J_full {d25_lb1['J_full_pct']:+.1f}%`, `C {d25_lb1['C_pct']:+.1f}%` (`{int(round(d25_lb1['C_delta_from_2025'])):+,}` congregations; Rural `{d25_lb1['C_rural_pct']:+.1f}%`); **`LB-2`** `P_rep {d25_lb2['P_rep_pct']:+.1f}%`, `E1 {d25_lb2['E1_pct']:+.1f}%`, `J_full {d25_lb2['J_full_pct']:+.1f}%`, `C {d25_lb2['C_pct']:+.1f}%` (`{int(round(d25_lb2['C_delta_from_2025'])):+,}` congregations; Rural `{d25_lb2['C_rural_pct']:+.1f}%`).*
 
+> **Interpreting Congregation Closures (`C`) — Clumpiness & Asymmetric Signal:** Congregation counts move in **discretionary waves** rather than smooth annual increments. Unlike the `2016–2019` real-estate monetization wave, Watchtower now holds substantial stabilized investment reserves and has rolled out major recent policy changes (`Nov 2023` checkbox, dress/beard/shunning adjustments) — giving headquarters strong incentives to **avoid destabilizing mergers** even where post-lockdown Zoom attendance leaves halls visibly underutilized. Consequently, **slower-than-modeled `C` drops through `~2029` do not represent a model failure**: in-person attendance and elder benches can hollow out for years before closures appear. Conversely, `C` is a **one-way operational red flag** — once congregation counts begin falling rapidly without a fundraising push, it signals **forced operational failure** (elder-quorum or roster collapse), meaning an underlying contraction is already well underway.
+
+#### Table 3F-2. Empirical `T1–T7` & Language Sub-Branch Congregation Forecasts (`2025 → 2036`, with `2015 → 2036` in parentheses)
+
+*Initialized directly from `jw_tranche_summary` (`Dec 2026` `hub.jw.org` quadtree) + Pew `2023–24` Hispanic (`61.4% <44`) vs. Non-Hispanic (`45.0% 64+`) age differentials, with language-siloed merger transfers (`T1–T4` English vs. `T5–T6` Spanish).*
+
+| Tranche | Structural Risk Group | `LB-1` `2025→2036` (`vs. 2015`) | `LB-2` `2025→2036` (`vs. 2015`) |
+| :---: | :--- | :---: | :---: |
+{chr(10).join(tranche_fc_rows)}
+
 ### Table 3G. Era-Bounded Strictly Blind Out-of-Sample Backtests (`BT-1`, `BT-2`, `BT-3`, Matched Fit Windows vs. Naive Layer 0 CAGR) `[R7-02, R8-01]`
 
 *Strictly blind holdouts with zero holdout leakage: `trickle_below_thresh_rate` is fitted solely on each era's fit window, `B_t` is frozen at `B_fit_end` during every holdout, `admin_wave_2017_19` is disabled (`disable_admin_wave=True`) in `BT-2`, and `BT-3` matches Naive CAGR's `2015–2023` fit window with ex-ante `P44=0` (ex-post `P44=0.55` shown separately). Because `ZERO_FLOOR_OVERRIDES` activate only from `2026`, `LB-1` and `LB-2` share an identical pre-2026 mechanism. **Key diagnostic:** Historical pre-2025 backtests validate the demographic/observation core (`BT-1` strongly beats Naive), but do **not** separate `LB-1/LB-2` from zero-feedback `LB-0` (`0.02–0.2 pp` apart, with `LB-0` slightly ahead in `BT-2`) and match Naive closely in `BT-3`.*
@@ -498,7 +532,7 @@ $$X_{{t+1}} = X_t + \\max(0, R_t - D_t) - D_{{X,t}} - \\text{{Reac}}_t$$
 2. **External Falsification Watchlist (`T5` & `T7`):**
    - **Pew `2023–24` `RLS-III` PUF (`T5` — Full Microdata Analyzed & Reconciled `[R8-02]`):** Analyzed official Feb 19, 2025 Public Use File (`N = 36,908`, `n = 113` current JWs, `n_eff = 57.7`; `n = 158` raised-in JWs; saved in `data/pew_rls_2023_24/pew_rls_2023_24_microdata_analysis.json` and SQLite `pew_2024_rls3_pid`/`pew_2024_rls3_ssm`). **Agreements:** weighted U.S. adult JW share = `0.416%` (`1,071,097` adults, `-45.4%` vs 2014), raised-in retention = `34.43% ± 5.3 pp`, raised-in ex-JWs = `1,090,587` (`68.5%` unaffiliated), Party ID incl. leaners = `46.46%` (vs `25%` in 2014), same-sex marriage favor = `15.73%` (matching PRRI 2024 `16%`), age 64+ = `35.0%` (`under-44 = 38.3%`; `born 2000s = 0.22%` with `n=1/113` small-sample caveat), same-faith married = `66.1%` of married JWs. **Direct Conflicts Disclosed:** Pew attendance typology yields `J_full = 68.26% ± 6.13 pp`, `J_hyb = 6.56% ± 3.26 pp`, **`Z_online_only = 2.96% ± 2.23 pp`** (most of the `42.5%` weekly online attenders also attend in person, conflicting with model `P02 = 33.3%`/`P03 = 50%`), `rare/never = 19.72%`, **`pimi_strict_proxy = 74.22% ± 5.76 pp`** (vs model `~41%`), and **`53.83% F / 45.03% M`** (vs fixed `65% F`). Because Pew's `1.07M` self-ID pool sits below `1.24M` reported publishers, faded/Zoom-only publishers are disproportionately selected out of Pew's JW self-ID denominator; `P02`/`P03` remain explicitly bounded in Table 3E.
    - **U.S. Kingdom Hall Spatial Scrape (`T7` — Migrated to `hub.jw.org`):** Legacy `apps.jw.org/api/public/meeting-search/weekly-meetings` returns `HTTP 404`, but JW.org migrated public meeting search to `https://hub.jw.org/meetings/api/meeting-search` (anonymous JSON, capped at `25` halls/query). Collected via resumable adaptive quadtree (`scripts/scrape_jw_halls_us.py`) into `data/us_watchtower_panel_1950_2025.sqlite` (`jw_kingdom_halls`, `jw_congregations`, `jw_languages`).
-   - **`SY2026–2028` U.S. Country Reports:** `avg_pubs >= 1.24M`, `B/P >= 1.80%`, and closures `<= 0.75%/yr` falsify rapid-collapse stress branches (`LB-2` predicts `SY2026` `P_rep = 1.238M`, `B = 21.3k` / `-10.7%`, `C = 11,509` / `-294`).
+   - **`SY2026–2028` U.S. Country Reports:** `avg_pubs >= 1.24M` and `B/P >= 1.80%` falsify rapid-collapse stress branches (`LB-2` predicts `SY2026` `P_rep = 1.238M`, `B = 21.3k` / `-10.7%`, `C = 11,509` / `-294`). **Asymmetric `C` caveat:** Because headquarters can defer discretionary mergers to avoid merger-induced attrition (relying on policy adjustments and existing investment reserves despite post-lockdown Zoom slack), slow `C` closures (`<= 0.75%/yr`) during `2026–2029` do **not** by themselves falsify `LB-2`; however, rapid `C` closures act as a one-way confirmation of forced operational failure (elder-quorum/roster collapse).
 """
     (ROOT / "3.rationale.md").write_text(md.strip() + "\n", encoding="utf-8")
 

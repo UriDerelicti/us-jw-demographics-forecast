@@ -153,7 +153,26 @@ def load_panel_data(ablate: Optional[str] = None) -> Dict[str, Any]:
         "w_ad_2014": w_ad_2014,
         "q_all_2007_nvsr": q_all_07,
         "q_all_2014_nvsr": q_all_14,
+        "tranche_shares": _load_tranche_shares(DB_PATH),
     }
+
+
+def _load_tranche_shares(db_path: Path) -> Dict[str, float]:
+    """Load empirical T1-T7 shares from jw_tranche_summary (fallback to Dec 2026 verified shares)."""
+    fallback = {
+        "T1": 1400 / 11753, "T2": 385 / 11753, "T3": 1051 / 11753,
+        "T4": 4724 / 11753, "T5": 606 / 11753, "T6": 2720 / 11753, "T7": 867 / 11753,
+    }
+    try:
+        c = sqlite3.connect(db_path)
+        rows = c.execute("SELECT tranche, congregations FROM jw_tranche_summary ORDER BY tranche").fetchall()
+        c.close()
+        tot = sum(r[1] for r in rows)
+        if len(rows) == 7 and tot > 0:
+            return {r[0]: r[1] / tot for r in rows}
+    except Exception:
+        pass
+    return fallback
 
 
 def compute_empirical_diagnostics(data: Dict[str, Any]) -> Dict[str, Any]:
@@ -891,7 +910,7 @@ def apply_congregation_dissolutions(
         age_fac = max(0.0, (c["age_shift"] + 0.30 * max(0, year - 2019)) / 6.5)
         elders_eff = c["elders"] * max(0.25, 1.0 - 0.065 * incap_mult * age_fac)
 
-        risk_mult = 1.6 if c["tranche"] == "rural" else (1.0 if c["tranche"] == "suburban" else 0.7)
+        risk_mult = c.get("risk_mult", 1.6 if c["tranche"] == "rural" else (1.0 if c["tranche"] == "suburban" else 0.7))
         p_tranche = min(0.5, (tranche_haz + admin_wave) * risk_mult * (1.2 if enrolled < 70.0 else 0.6))
 
         cause = None
@@ -945,8 +964,16 @@ def apply_congregation_dissolutions(
         if abs(n_origin - (n_transferred + newly_zoom + newly_inactive)) > 1e-6:
             conservation_ok = False
 
-        same_t = [s for s in surviving if s["tranche"] == c["tranche"]]
-        pool = same_t if same_t else surviving
+        # Language-siloed receiving pool: English (T1-T4) merges into English; Spanish (T5-T6) into Spanish; T7 into T7 or English
+        lg = c.get("lang_group")
+        if lg == "Spanish":
+            same_lang = [s for s in surviving if s.get("lang_group") == "Spanish"]
+        elif lg == "English":
+            same_lang = [s for s in surviving if s.get("lang_group") == "English"]
+        else:
+            same_lang = [s for s in surviving if s.get("lang_group") in ("Other", "English")]
+        same_t = [s for s in (same_lang or surviving) if s["tranche"] == c["tranche"]]
+        pool = same_t if same_t else (same_lang if same_lang else surviving)
         recv = pool[int(crn["u_recv"][cid][yr_idx] * len(pool)) % len(pool)]
         recv_old_n = max(1.0, recv["j_full"] + recv["j_hyb"] + recv["z"])
 
@@ -1042,27 +1069,52 @@ def run_single_seed_lb(
     jh_sh_15 = max(0.02, 1.0 - jf_sh_15 - u_pub_sh_15)
     never_mass = params["tau_never_exit_mass"]
 
-    n_rural = int(round(N_SIM_CONGS * params["rural_cong_share"]))
-    n_sub = int(round(N_SIM_CONGS * 0.49))
+    # Empirical T1-T7 tranche calibration (Dec 2026 SQLite + Pew 2023-24 EN/ES age disparity)
+    # Scaled smoothly by rural_cong_share (P15) so P15 OAT sensitivity remains active.
+    t_sh = data.get("tranche_shares") or {
+        "T1": 1400 / 11753, "T2": 385 / 11753, "T3": 1051 / 11753,
+        "T4": 4724 / 11753, "T5": 606 / 11753, "T6": 2720 / 11753, "T7": 867 / 11753,
+    }
+    r_scale = params["rural_cong_share"] / 0.25
+    n_t1 = int(round(N_SIM_CONGS * min(0.35, t_sh["T1"] * r_scale)))
+    n_t3 = int(round(N_SIM_CONGS * min(0.30, t_sh["T3"] * r_scale)))
+    rem_n = max(1, N_SIM_CONGS - n_t1 - n_t3)
+    non_r_sum = max(1e-6, t_sh["T2"] + t_sh["T4"] + t_sh["T5"] + t_sh["T6"] + t_sh["T7"])
+    n_t2 = int(round(rem_n * (t_sh["T2"] / non_r_sum)))
+    n_t4 = int(round(rem_n * (t_sh["T4"] / non_r_sum)))
+    n_t5 = int(round(rem_n * (t_sh["T5"] / non_r_sum)))
+    n_t6 = int(round(rem_n * (t_sh["T6"] / non_r_sum)))
+    n_t7 = max(0, rem_n - n_t2 - n_t4 - n_t5 - n_t6)
+
+    tranche_specs = [
+        # (count, risk_tranche, coarse_tranche, lang_group, age_sh, size_m, eld_r, risk_mult, w_in)
+        (n_t1, "T1", "rural",    "English", +7.5, 0.68, params["elder_init_ratio_rural"], 1.75, 0.45),
+        (n_t3, "T3", "rural",    "English", +5.0, 0.82, params["elder_init_ratio_rural"], 1.25, 0.65),
+        (n_t2, "T2", "suburban", "English", +5.5, 0.85, 0.080, 1.35, 0.70),
+        (n_t4, "T4", "suburban", "English", +3.0, 1.02, 0.085, 1.00, 0.90),
+        (n_t5, "T5", "suburban", "Spanish", -3.5, 0.92, 0.085, 0.80, 1.15),
+        (n_t6, "T6", "urban",    "Spanish", -6.0, 1.18, 0.092, 0.55, 1.55),
+        (n_t7, "T7", "urban",    "Other",   -1.5, 0.88, 0.085, 1.15, 0.95),
+    ]
     tau_arr = crn["tau_b22"] if params["tau_prior_family"] == "Beta(2,2)" else crn["tau_b315"]
 
     congs = []
-    for idx in range(N_SIM_CONGS):
-        if idx < n_rural:
-            tr, age_sh, size_m, eld_r = "rural", 6.5, 0.72, params["elder_init_ratio_rural"]
-        elif idx < n_rural + n_sub:
-            tr, age_sh, size_m, eld_r = "suburban", 0.0, 1.02, 0.085
-        else:
-            tr, age_sh, size_m, eld_r = "urban", -3.5, 1.12, 0.085
-        n0 = pop_per_cong_2015 * size_m * crn["size_u"][idx]
-        congs.append({
-            "id": idx, "active": True, "tranche": tr, "age_shift": age_sh, "merger_round": 0,
-            "j_full": n0 * jf_sh_15, "j_hyb": n0 * jh_sh_15, "z": 0.0,
-            "never_sub": 0.0,  # set after rescaling
-            "faded": n0 * 0.08, "x_out": n0 * 0.14,  # disjoint initial faded + x_out = 0.22
-            "elders": max(3.6, n0 * eld_r), "s_avg": 1.15, "tau_med": tau_arr[idx],
-            "pimi_share": params["pimi_2015_share"], "prev_n": 0.0, "v_lag": 0.0,
-        })
+    idx = 0
+    for cnt, rtr, tr, lg, age_sh, size_m, eld_r, r_mult, w_in_val in tranche_specs:
+        for _ in range(cnt):
+            if idx >= N_SIM_CONGS:
+                break
+            n0 = pop_per_cong_2015 * size_m * crn["size_u"][idx]
+            congs.append({
+                "id": idx, "active": True, "tranche": tr, "risk_tranche": rtr, "lang_group": lg,
+                "age_shift": age_sh, "risk_mult": r_mult, "w_in": w_in_val, "merger_round": 0,
+                "j_full": n0 * jf_sh_15, "j_hyb": n0 * jh_sh_15, "z": 0.0,
+                "never_sub": 0.0,  # set after rescaling
+                "faded": n0 * 0.08, "x_out": n0 * 0.14,  # disjoint initial faded + x_out = 0.22
+                "elders": max(3.6, n0 * eld_r), "s_avg": 1.15, "tau_med": tau_arr[idx],
+                "pimi_share": params["pimi_2015_share"], "prev_n": 0.0, "v_lag": 0.0,
+            })
+            idx += 1
 
     # Single reconciled active population (congs sum == coh_pop == p2015_obs * (1 - u_pub_sh_15))
     target_enr_15 = p2015_obs * (1.0 - u_pub_sh_15)
@@ -1113,6 +1165,12 @@ def run_single_seed_lb(
         x_out_tot = sum(c["x_out"] for c in congs if c["active"]) * cong_scale
         c_act = sum(1 for c in congs if c["active"]) * cong_scale
         c_rural = sum(1 for c in congs if c["active"] and c["tranche"] == "rural") * cong_scale
+        c_tranches = {
+            f"C_{tk}": sum(1 for c in congs if c["active"] and c.get("risk_tranche") == tk) * cong_scale
+            for tk in ("T1", "T2", "T3", "T4", "T5", "T6", "T7")
+        }
+        c_tranches["C_EN"] = sum(1 for c in congs if c["active"] and c.get("lang_group") == "English") * cong_scale
+        c_tranches["C_ES"] = sum(1 for c in congs if c["active"] and c.get("lang_group") == "Spanish") * cong_scale
         pimi_tot = sum((c["j_full"] + c["j_hyb"] + c["z"]) * c["pimi_share"] for c in congs if c["active"]) * cong_scale
 
         p_rep, memorial = compute_observation_layer(
@@ -1127,7 +1185,7 @@ def run_single_seed_lb(
         yearly[y] = {
             "year": y, "J_full": j_full_tot, "J_hyb": j_hyb_tot, "Z": z_tot,
             "Faded": faded_tot, "P_rep": p_rep, "M": memorial, "C": c_act,
-            "C_rural": c_rural, "B": b_cur, "B_fam": b_fam, "B_conv": b_conv,
+            "C_rural": c_rural, **c_tranches, "B": b_cur, "B_fam": b_fam, "B_conv": b_conv,
             "estimands": ests,
         }
         if y == end_year:
@@ -1229,7 +1287,7 @@ def run_single_seed_lb(
         inflow_tot = b_next + reactivated
         surv_congs = [c for c in congs if c["active"]]
         if surv_congs:
-            w_in = [1.25 if c["tranche"] == "urban" else (1.0 if c["tranche"] == "suburban" else 0.55) for c in surv_congs]
+            w_in = [c.get("w_in", 1.25 if c["tranche"] == "urban" else (1.0 if c["tranche"] == "suburban" else 0.55)) for c in surv_congs]
             sw = sum(w_in)
             for c, wi in zip(surv_congs, w_in):
                 add_c = (inflow_tot / cong_scale) * (wi / sw)
@@ -1319,7 +1377,9 @@ def run_layer_b_ensemble(
     avg_y: Dict[int, Dict[str, Any]] = {}
     for yr in range(2015, end_year + 1):
         rec: Dict[str, Any] = {"year": yr}
-        for k in ("J_full", "J_hyb", "Z", "Faded", "P_rep", "M", "C", "C_rural", "B", "B_fam", "B_conv"):
+        for k in ("J_full", "J_hyb", "Z", "Faded", "P_rep", "M", "C", "C_rural",
+                  "C_T1", "C_T2", "C_T3", "C_T4", "C_T5", "C_T6", "C_T7", "C_EN", "C_ES",
+                  "B", "B_fam", "B_conv"):
             rec[k] = sum(r["yearly"][yr][k] for r in runs) / m_len
         rec["estimands"] = {
             ek: sum(r["yearly"][yr]["estimands"][ek] for r in runs) / m_len
@@ -1382,6 +1442,13 @@ def run_layer_b_ensemble(
         "C_2036_vs_15_pct": c_vs_15_36,
         "C_2036_sd_pp": sd_pct(lambda r: (r["yearly"][2036]["C"] / r["yearly"][2015]["C"] - 1.0) * 100.0),
         "C_rural_2036_vs_15_pct": round((y36["C_rural"] / max(1.0, y15["C_rural"]) - 1.0) * 100.0, 1),
+        "tranche_2036": {
+            tk: {
+                "vs_2015_pct": round((y36[f"C_{tk}"] / max(1.0, y15[f"C_{tk}"]) - 1.0) * 100.0, 1),
+                "vs_2025_pct": round((y36[f"C_{tk}"] / max(1.0, y25[f"C_{tk}"]) - 1.0) * 100.0, 1),
+            }
+            for tk in ("T1", "T2", "T3", "T4", "T5", "T6", "T7", "EN", "ES")
+        },
         "C_milestones": {
             "m50": next((yr for yr in range(2016, end_year + 1) if avg_y[yr]["C"] <= 0.50 * y15["C"]), f">{end_year}"),
             "m75": next((yr for yr in range(2016, end_year + 1) if avg_y[yr]["C"] <= 0.25 * y15["C"]), f">{end_year}"),
