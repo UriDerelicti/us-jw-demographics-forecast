@@ -2036,3 +2036,17 @@ Physical Halls: 5,247 (2.24 congs/hall) | Groups: 334
 Model Envelope (2026-12-15): LB-1=11,442 | LB-2=11,417 | Diff vs LB-2=+336
 Diff vs 2026-12-13: +0 added / -0 closed (net +0, +0.00%/yr) | Halls closed: 1
 
+[main 768268c] Monthly global JW Kingdom Hall snapshot (2026-12)
+ 11 files changed, 5963 insertions(+), 3 deletions(-)
+ create mode 100644 data/jw_global_halls.sqlite.gz
+ create mode 100644 outputs/global_halls_monthly_history.csv
+ create mode 100644 outputs/global_halls_summary.json
+ create mode 100644 outputs/jwmodel_results.json
+ create mode 100644 outputs/snapshots/2026-12-15_summary.txt
+ create mode 100644 outputs/snapshots/2026-12-15_validation.md
+ create mode 100644 outputs/snapshots/global_halls_systemd.log
+To https://github.com/UriDerelicti/us-jw-demographics-forecast.git
+   caaf647..768268c  main -> main
+[GIT] Pushed update to origin/main.
+Sent to telegram home channel (chat_id: 8615154959)
+Sent to signal home channel (chat_id: +18645348216)

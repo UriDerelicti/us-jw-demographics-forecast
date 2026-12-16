@@ -1,0 +1,14 @@
+JW U.S. Congregation Snapshot (2026-12-16)
+Status: WATCH: closure rate <= 0.75%/yr (favors LB-1 / falsifies rapid stress)
+U.S. Congregations: 11,753 (EN: 7,560 | ES: 3,326 | Other: 867)
+Physical Halls: 5,247 (2.24 congs/hall) | Groups: 340
+Model Envelope (2026-12-16): LB-1=11,510 | LB-2=11,490 | Diff vs LB-2=+262
+Diff vs 2026-12-15: +0 added / -0 closed (net +0, +0.00%/yr) | Halls closed: 1
+Risk Tranches (T1-T7):
+  T1: 1,398 | English Rural Standalone (>=10mi, 1/hall) [Rust/Midwest=594]
+  T2: 385 | English Suburban Standalone (<10mi, 1/hall) [Rust/Midwest=148]
+  T3: 1,054 | English Rural Shared (>=10mi, 2+/hall) [Rust/Midwest=222]
+  T4: 4,723 | English Metro/Suburban Shared (<10mi, 2+/hall) [Rust/Midwest=757]
+  T5: 606 | Spanish Rural or Standalone [Rust/Midwest=77]
+  T6: 2,720 | Spanish Metro/Suburban Shared [Rust/Midwest=172]
+  T7: 867 | Other 57 Languages (Niche/Foreign) [Rust/Midwest=85]

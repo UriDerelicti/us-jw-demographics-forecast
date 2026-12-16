@@ -1,0 +1,10 @@
+Global JW Kingdom Hall Snapshot (2026-12)
+Completed: 2026-12-15T04:34:12Z
+Total physical halls: 56,525
+Total congregations:  101,349 (+ 4,645 groups)
+Congs per hall:       1.79
+Single-cong halls:    32,491 (57.5%)
+Private-home congs:   638
+Unique languages:     595
+Tile errors:          0
+GitHub sync: pushed to origin/main

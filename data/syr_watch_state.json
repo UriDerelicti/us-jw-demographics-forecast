@@ -1,14 +1,14 @@
 {
   "detected": {},
   "last_check_api": {
-    "checked_at": "2026-12-14T08:00:01.187740-05:00",
+    "checked_at": "2026-12-16T08:00:00.642003-05:00",
     "year": 2026,
     "status": 404,
     "released": false,
     "error": null
   },
   "last_check_rss": {
-    "checked_at": "2026-12-14T20:00:01.166659-05:00",
+    "checked_at": "2026-12-15T20:00:00.823586-05:00",
     "year": 2026,
     "status": 200,
     "released": false,
